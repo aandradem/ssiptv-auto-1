@@ -1,0 +1,263 @@
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+CACHE_DIR = BASE_DIR / "cache"
+LISTAS_DIR = BASE_DIR / "listas"
+CACHE_SINOPSES = CACHE_DIR / "sinopses.json"
+SAIDA_M3U = LISTAS_DIR / "lista_final.m3u"
+
+M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "").strip()
+M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "").strip()
+TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
+MAX_TMDB_POR_EXECUCAO = int(os.getenv("MAX_TMDB_POR_EXECUCAO", "120"))
+
+FORCAR_STREAMS = {
+    x.strip().lower()
+    for x in os.getenv("FORCAR_STREAMS", "filmes e series,filmes e séries").split(",")
+    if x.strip()
+}
+
+RE_ADULTO = re.compile(
+    r"\b(xxx|adulto|adult|porn|sex|erotic|erotico|erótico|hentai|playboy|xvideos|xnxx|redtube|cam4|chaturbate|onlyfans|18\+|hot\s*tv)\b",
+    re.I,
+)
+RE_EXT_MIDIA = re.compile(r"\.(mp4|mkv|avi|mov)(\?|$)", re.I)
+RE_M3U8 = re.compile(r"\.m3u8(?:$|[?#])", re.I)
+RE_SERIE_CAT = re.compile(r"^(SERIES|SÉRIES|NOVELAS|DORAMAS|ANIMES)\b", re.I)
+RE_FILME_CAT = re.compile(r"^(FILMES|CINEMA|LANÇAMENTOS)\b", re.I)
+RE_ANO = re.compile(r"[\[\(]?\b((?:19|20)\d{2})\b[\]\)]?")
+RE_TAG_LIMPAR = re.compile(
+    r"[\[\(][^\]\)]*(2160p|1080p|720p|480p|4k|uhd|hdr|bluray|blu-ray|web-?dl|webrip|hdrip|dublado|dual|legendado|leg|pt-?br)[^\]\)]*[\]\)]",
+    re.I,
+)
+RE_SERIE_CORTE = re.compile(
+    r"\s*[-–|]?\s*(S\d{1,2}\s*E\d{1,4}|T\d{1,2}\s*E\d{1,4}|0*\d{1,2}x\d{1,4}|(?:EP\.?|EPIS[ÓO]DIO|CAP\.?|CAP[ÍI]TULO)\s*\d+|TEMPORADA\s*\d+).*$",
+    re.I,
+)
+
+
+def baixar_texto(url: str, timeout: int = 25) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; ssiptv-auto/1.0)"},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def extrair_attr(linha: str, attr: str) -> str:
+    for q in ('"', "'"):
+        chave = f"{attr}={q}"
+        i = linha.find(chave)
+        if i != -1:
+            ini = i + len(chave)
+            fim = linha.find(q, ini)
+            if fim != -1:
+                return linha[ini:fim].strip()
+    return ""
+
+
+def limpar_resumo(texto: str, limite: int = 220) -> str:
+    if not texto:
+        return ""
+    limpo = re.sub(r"<[^>]+>", " ", texto)
+    limpo = re.sub(r"[\r\n\t]+", " ", limpo)
+    limpo = limpo.replace('"', "'")
+    limpo = re.sub(r"\s{2,}", " ", limpo).strip()
+    if len(limpo) > limite:
+        return limpo[: limite - 1].rstrip() + "…"
+    return limpo
+
+
+def normalizar_titulo_busca(titulo: str, eh_serie: bool) -> str:
+    t = RE_TAG_LIMPAR.sub(" ", titulo or "")
+    if eh_serie:
+        t = RE_SERIE_CORTE.sub("", t)
+    t = RE_ANO.sub("", t)
+    t = re.sub(r"\s{2,}", " ", t).strip(" -–|:•")
+    return t
+
+
+def detectar_categoria(grupo: str, url: str) -> str:
+    g_low = (grupo or "").strip().lower()
+    u_low = (url or "").strip().lower()
+    if g_low in FORCAR_STREAMS:
+        return "streams"
+    if "/series/" in u_low or RE_SERIE_CAT.search(grupo):
+        return "series"
+    if RE_M3U8.search(u_low):
+        return "streams"
+    if "/movie/" in u_low or RE_EXT_MIDIA.search(u_low) or RE_FILME_CAT.search(grupo):
+        return "filmes"
+    return "streams"
+
+
+def carregar_cache() -> dict:
+    if CACHE_SINOPSES.exists():
+        try:
+            return json.loads(CACHE_SINOPSES.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
+
+
+def salvar_cache(cache: dict) -> None:
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    CACHE_SINOPSES.write_text(
+        json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True),
+        encoding="utf-8",
+    )
+
+
+def buscar_tmdb(titulo: str, eh_serie: bool, ano: str) -> dict:
+    if not TMDB_API_KEY or not titulo:
+        return {}
+    tipo = "tv" if eh_serie else "movie"
+    params = {
+        "api_key": TMDB_API_KEY,
+        "language": "pt-BR",
+        "query": titulo,
+        "include_adult": "false",
+    }
+    if ano:
+        params["first_air_date_year" if eh_serie else "year"] = ano
+    url = f"https://api.themoviedb.org/3/search/{tipo}?{urllib.parse.urlencode(params)}"
+    try:
+        dados = json.loads(baixar_texto(url, timeout=10))
+        results = dados.get("results") or []
+        if not results:
+            return {}
+        top = results[0]
+        return {
+            "desc": limpar_resumo(top.get("overview") or ""),
+            "poster": (
+                f"https://image.tmdb.org/t/p/w300{top['poster_path']}"
+                if top.get("poster_path")
+                else ""
+            ),
+        }
+    except Exception:
+        return {}
+
+
+def injetar_attr(extinf: str, attr: str, valor: str) -> str:
+    if not valor or f'{attr}="' in extinf:
+        return extinf
+    idx = extinf.rfind(",")
+    if idx == -1:
+        return extinf
+    seguro = valor.replace('"', "'")
+    return f'{extinf[:idx]} {attr}="{seguro}"{extinf[idx:]}'
+
+
+def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, saida: list) -> None:
+    linhas = texto.splitlines()
+    info = None
+    desc_ext = ""
+
+    for raw in linhas:
+        linha = raw.strip()
+        if not linha:
+            continue
+        if linha.startswith("#EXTINF:"):
+            info = linha
+            desc_ext = extrair_attr(linha, "tvg-desc") or extrair_attr(linha, "description")
+            continue
+        if linha.startswith("#EXTDESC:") and info:
+            desc_ext = linha[9:].strip()
+            continue
+        if linha.startswith("#") or not info:
+            continue
+
+        stream_url = linha
+        idx_v = info.rfind(",")
+        titulo = info[idx_v + 1 :].strip() if idx_v != -1 else "Sem título"
+        grupo = extrair_attr(info, "group-title") or "Geral"
+
+        if RE_ADULTO.search(f"{grupo} {titulo} {stream_url}"):
+            info = None
+            desc_ext = ""
+            continue
+
+        cat = detectar_categoria(grupo, stream_url)
+        chave_dedup = f"{cat}|{titulo.lower()}|{stream_url.split('?')[0].lower()}"
+        if chave_dedup in vistos:
+            info = None
+            desc_ext = ""
+            continue
+        vistos.add(chave_dedup)
+
+        info_final = info
+        resumo = limpar_resumo(desc_ext)
+
+        if cat in ("filmes", "series") and not resumo and TMDB_API_KEY:
+            eh_serie = cat == "series"
+            t_busca = normalizar_titulo_busca(titulo, eh_serie)
+            m_ano = RE_ANO.search(titulo)
+            ano = m_ano.group(1) if m_ano else ""
+            c_key = f"{cat}:{t_busca.lower()}:{ano}"
+
+            if c_key not in cache and contador_tmdb[0] < MAX_TMDB_POR_EXECUCAO:
+                cache[c_key] = buscar_tmdb(t_busca, eh_serie, ano)
+                contador_tmdb[0] += 1
+
+            meta = cache.get(c_key) or {}
+            resumo = meta.get("desc", "")
+            if meta.get("poster") and not extrair_attr(info_final, "tvg-logo"):
+                info_final = injetar_attr(info_final, "tvg-logo", meta["poster"])
+
+        if resumo:
+            info_final = injetar_attr(info_final, "tvg-desc", resumo)
+
+        saida.append(info_final)
+        saida.append(stream_url)
+        info = None
+        desc_ext = ""
+
+
+def main() -> int:
+    if not M3U_FONTE_URL and not M3U_RESERVA_URL:
+        print("ERRO: defina M3U_FONTE_URL ou M3U_RESERVA_URL.", file=sys.stderr)
+        return 1
+
+    fontes = []
+    for nome, url in (("principal", M3U_FONTE_URL), ("reserva", M3U_RESERVA_URL)):
+        if not url:
+            continue
+        try:
+            fontes.append(baixar_texto(url))
+            print(f"OK: {nome} baixada.")
+        except Exception as exc:
+            print(f"AVISO: falha em {nome}: {exc}", file=sys.stderr)
+
+    if not fontes:
+        print("ERRO: nenhuma fonte disponível.", file=sys.stderr)
+        return 1
+
+    cache = carregar_cache()
+    vistos = set()
+    contador_tmdb = [0]
+    saida = ["#EXTM3U cache=5000"]
+
+    for txt in fontes:
+        processar_m3u(txt, vistos, cache, contador_tmdb, saida)
+
+    LISTAS_DIR.mkdir(parents=True, exist_ok=True)
+    conteudo = "\n".join(saida) + "\n"
+    SAIDA_M3U.write_text(conteudo, encoding="utf-8")
+    salvar_cache(cache)
+
+    digest = hashlib.sha256(conteudo.encode("utf-8")).hexdigest()[:12]
+    print(f"Concluído: {len(vistos)} itens | TMDB novos: {contador_tmdb[0]} | sha256={digest}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
