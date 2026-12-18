@@ -17,6 +17,21 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Verificar presença de scripts/atualizar_lista.py
+        shell: bash
+        run: |
+          SCRIPT="scripts/atualizar_lista.py"
+          if [ ! -f "$SCRIPT" ]; then
+            echo "::error::Arquivo obrigatorio nao encontrado: $SCRIPT (branch: ${GITHUB_REF_NAME:-desconhecida})"
+            echo "Arquivos na raiz do repositorio:"
+            ls -la
+            echo "Arquivos em scripts/ (se existir):"
+            find scripts -maxdepth 3 -type f 2>/dev/null || echo "(pasta scripts nao encontrada)"
+            echo "Scripts Python encontrados no repositorio:"
+            find . -maxdepth 4 -name "*.py" -not -path "./.git/*" || true
+            exit 1
+          fi
+
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
