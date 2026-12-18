@@ -1,139 +1,94 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND NEWS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_NEWS.png" audio-track="por",BAND NEWS FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234139.m3u8
-#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND NEWS HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_NEWS.png" audio-track="por",BAND NEWS HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/232717.m3u8
-#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND NEWS SD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_NEWS.png" audio-track="por",BAND NEWS SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234140.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bbc-news-hd" tvg-name="BBC FHD" tvg-logo="https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg" audio-track="por",BBC FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053445.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bbc-news-hd" tvg-name="BBC HD" tvg-logo="https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg" audio-track="por",BBC HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053444.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bbc-news-hd" tvg-name="BBC SD" tvg-logo="https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg" audio-track="por",BBC SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053443.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bloomberg" tvg-name="BLOOMBERG FHD" tvg-logo="http://www.tmsimg.com/assets/s53168_ll_h3_ac.png" audio-track="por",BLOOMBERG FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234142.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bloomberg" tvg-name="BLOOMBERG HD" tvg-logo="http://www.tmsimg.com/assets/s53168_ll_h3_ac.png" audio-track="por",BLOOMBERG HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234143.m3u8
-#EXTINF:0 type="stream" tvg-id="br#bloomberg" tvg-name="BLOOMBERG SD" tvg-logo="http://www.tmsimg.com/assets/s53168_ll_h3_ac.png" audio-track="por",BLOOMBERG SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234144.m3u8
-#EXTINF:0 type="stream" tvg-id="BMC.br" tvg-name="BM&C FHD" tvg-logo="https://yt3.googleusercontent.com/bsFzdoPjrip16otaZUkehqCeA3weWsoUZOj462bZshrw4Qp8cpJNcs1XSVlBbnnbrTeX7dsn=s900-c-k-c0x00ffffff-no-rj" audio-track="por",BM&C FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053467.m3u8
-#EXTINF:0 type="stream" tvg-id="BMC.br" tvg-name="BM&C HD" tvg-logo="https://yt3.googleusercontent.com/bsFzdoPjrip16otaZUkehqCeA3weWsoUZOj462bZshrw4Qp8cpJNcs1XSVlBbnnbrTeX7dsn=s900-c-k-c0x00ffffff-no-rj" audio-track="por",BM&C HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053468.m3u8
-#EXTINF:0 type="stream" tvg-id="BMC.br" tvg-name="BM&C SD" tvg-logo="https://yt3.googleusercontent.com/bsFzdoPjrip16otaZUkehqCeA3weWsoUZOj462bZshrw4Qp8cpJNcs1XSVlBbnnbrTeX7dsn=s900-c-k-c0x00ffffff-no-rj" audio-track="por",BM&C SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053464.m3u8
-#EXTINF:0 type="stream" tvg-id="UOL.br" tvg-name="CANAL UOL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" audio-track="por",CANAL UOL FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773686.m3u8
-#EXTINF:0 type="stream" tvg-id="UOL.br" tvg-name="CANAL UOL HD" tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" audio-track="por",CANAL UOL HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773687.m3u8
-#EXTINF:0 type="stream" tvg-id="UOL.br" tvg-name="CANAL UOL SD" tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" audio-track="por",CANAL UOL SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773688.m3u8
-#EXTINF:0 type="stream" tvg-id="CGTN.cn" tvg-name="CGTN FHD" tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" audio-track="por",CGTN FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053438.m3u8
-#EXTINF:0 type="stream" tvg-id="CGTN.cn" tvg-name="CGTN HD" tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" audio-track="por",CGTN HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053437.m3u8
-#EXTINF:0 type="stream" tvg-id="CGTN.cn" tvg-name="CGTN SD" tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" audio-track="por",CGTN SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/2053401.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cnn-brasil-1" tvg-name="CNBC BRASIL FHD" tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" audio-track="por",CNBC BRASIL FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234147.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cnn-brasil-1" tvg-name="CNBC BRASIL HD" tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" audio-track="por",CNBC BRASIL HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234146.m3u8
-#EXTINF:0 type="stream" tvg-id="CNBC.br" tvg-name="CNBC BRASIL SD" tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" audio-track="por",CNBC BRASIL SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/676777.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cnn-brasil-1" tvg-name="CNN BRASIL FHD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" audio-track="por",CNN BRASIL FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234154.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cnn-brasil-1" tvg-name="CNN BRASIL HD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" audio-track="por",CNN BRASIL HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234155.m3u8
-#EXTINF:0 type="stream" tvg-id="TVCaboBranco.br" tvg-name="CNN BRASIL MONEY FHD" tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" audio-track="por",CNN BRASIL MONEY FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234160.m3u8
-#EXTINF:0 type="stream" tvg-id="TVCaboBranco.br" tvg-name="CNN BRASIL MONEY HD" tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" audio-track="por",CNN BRASIL MONEY HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234158.m3u8
-#EXTINF:0 type="stream" tvg-id="TVCaboBranco.br" tvg-name="CNN BRASIL MONEY SD" tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" audio-track="por",CNN BRASIL MONEY SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/676774.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cnn-brasil-1" tvg-name="CNN BRASIL SD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" audio-track="por",CNN BRASIL SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234156.m3u8
-#EXTINF:0 type="stream" tvg-id="E.br" tvg-name="CNN INTERNACIONAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" audio-track="por",CNN INTERNACIONAL FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234165.m3u8
-#EXTINF:0 type="stream" tvg-id="E.br" tvg-name="CNN INTERNACIONAL HD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" audio-track="por",CNN INTERNACIONAL HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234166.m3u8
-#EXTINF:0 type="stream" tvg-id="E.br" tvg-name="CNN INTERNACIONAL SD" tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" audio-track="por",CNN INTERNACIONAL SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234167.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-news-hd" tvg-name="GLOBO NEWS FHD" tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png" audio-track="por",GLOBO NEWS FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234179.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-news-hd" tvg-name="GLOBO NEWS HD" tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png" audio-track="por",GLOBO NEWS HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234180.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-news-hd" tvg-name="GLOBO NEWS SD" tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png" audio-track="por",GLOBO NEWS SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234181.m3u8
-#EXTINF:0 type="stream" tvg-id="JPNews.br" tvg-name="JOVEM PAN NEWS FHD" tvg-logo="https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg" audio-track="por",JOVEM PAN NEWS FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234185.m3u8
-#EXTINF:0 type="stream" tvg-id="JPNews.br" tvg-name="JOVEM PAN NEWS HD" tvg-logo="https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg" audio-track="por",JOVEM PAN NEWS HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234186.m3u8
-#EXTINF:0 type="stream" tvg-id="JPNews.br" tvg-name="JOVEM PAN NEWS SD" tvg-logo="https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg" audio-track="por",JOVEM PAN NEWS SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234187.m3u8
-#EXTINF:0 type="stream" tvg-id="br#nhk" tvg-name="NHK FHD" tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" audio-track="por",NHK FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773691.m3u8
-#EXTINF:0 type="stream" tvg-id="br#nhk" tvg-name="NHK HD" tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" audio-track="por",NHK HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773692.m3u8
-#EXTINF:0 type="stream" tvg-id="br#nhk" tvg-name="NHK WORLD JAPAN FHD" tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" audio-track="por",NHK WORLD JAPAN FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773690.m3u8
-#EXTINF:0 type="stream" tvg-id="br#nhk" tvg-name="NHK WORLD JAPAN HD" tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" audio-track="por",NHK WORLD JAPAN HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1773689.m3u8
-#EXTINF:0 type="stream" tvg-id="RecordNews.br" tvg-name="RECORD NEWS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_News_HD.png" audio-track="por",RECORD NEWS FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234191.m3u8
-#EXTINF:0 type="stream" tvg-id="RecordNews.br" tvg-name="RECORD NEWS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_News_HD.png" audio-track="por",RECORD NEWS HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234192.m3u8
-#EXTINF:0 type="stream" tvg-id="RecordNews.br" tvg-name="RECORD NEWS SD" tvg-logo="https://img.onetv.plus/icones_channels/Record_News_HD.png" audio-track="por",RECORD NEWS SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/234193.m3u8
-#EXTINF:0 type="stream" tvg-id="SBTNews.br" tvg-name="SBT NEWS FHD" tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" audio-track="por",SBT NEWS FHD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1643584.m3u8
-#EXTINF:0 type="stream" tvg-id="SBTNews.br" tvg-name="SBT NEWS HD" tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" audio-track="por",SBT NEWS HD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1643583.m3u8
-#EXTINF:0 type="stream" tvg-id="SBTNews.br" tvg-name="SBT NEWS SD" tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" audio-track="por",SBT NEWS SD
-#EXTGRP:NOTÍCIAS
-http://zzzip.lat:80/65689527/29278256/1643582.m3u8
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News FHD" tvg-logo="https://raphmx00.com/Noticias/band_news_fhd.png" audio-track="por",BAND News FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/139115
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News FHD [Alt]" tvg-logo="https://raphmx00.com/Noticias/band_news_fhd.png" audio-track="por",BAND News FHD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147444
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News FHD [H265]" tvg-logo="https://raphmx00.com/Noticias/band_news_fhd.png" audio-track="por",BAND News FHD [H265]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83370
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News HD" tvg-logo="https://raphmx00.com/Noticias/band_news_hd.png" audio-track="por",BAND News HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83308
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News HD [Alt]" tvg-logo="https://raphmx00.com/Noticias/band_news_hd.png" audio-track="por",BAND News HD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147445
+#EXTINF:0 type="stream" tvg-id="BandNews.br" tvg-name="BAND News SD" tvg-logo="https://raphmx00.com/Noticias/band_news_sd.png" audio-track="por",BAND News SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83528
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil FHD" tvg-logo="https://raphmx00.com/Noticias/cnn_brasil_fhd.png" audio-track="por",CNN Brasil FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83436
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil FHD [Alt]" tvg-logo="https://raphmx00.com/Noticias/cnn_brasil_fhd.png" audio-track="por",CNN Brasil FHD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147464
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil FHD [H265]" tvg-logo="https://raphmx00.com/Noticias/cnn_brasil_fhd.png" audio-track="por",CNN Brasil FHD [H265]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/164573
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil HD" tvg-logo="https://raphmx00.com/Noticias/cnn_brasil_hd.png" audio-track="por",CNN Brasil HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83306
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil HD [Alt]" tvg-logo="https://raphmx00.com/Noticias/cnn_hd.png" audio-track="por",CNN Brasil HD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147465
+#EXTINF:0 type="stream" tvg-id="CNNBrasil.br" tvg-name="CNN Brasil SD" tvg-logo="https://raphmx00.com/Noticias/cnn_brasil_sd.png" audio-track="por",CNN Brasil SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83669
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News FHD" tvg-logo="https://raphmx00.com/Noticias/globo_news_fhd.png" audio-track="por",Globo News FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/139102
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News FHD [Alt]" tvg-logo="https://raphmx00.com/Noticias/globo_news_fhd.png" audio-track="por",Globo News FHD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147572
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News FHD [H265]" tvg-logo="https://raphmx00.com/Noticias/globo_news_fhd.png" audio-track="por",Globo News FHD [H265]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83391
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News HD" tvg-logo="https://raphmx00.com/Noticias/globo_news_hd.png" audio-track="por",Globo News HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83219
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News HD [Alt]" tvg-logo="https://raphmx00.com/Noticias/globo_news_hd.png" audio-track="por",Globo News HD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147573
+#EXTINF:0 type="stream" tvg-id="GloboNews.br" tvg-name="Globo News SD" tvg-logo="https://raphmx00.com/Noticias/globo_news_sd.png" audio-track="por",Globo News SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83566
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News FHD" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_fhd.png" audio-track="por",Jovem Pan News FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/152567
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News FHD [Alt]" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_fhd.png" audio-track="por",Jovem Pan News FHD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/183592
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News FHD [H265]" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_fhd.png" audio-track="por",Jovem Pan News FHD [H265]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147559
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News HD" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_hd.png" audio-track="por",Jovem Pan News HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/165441
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News HD [Alt]" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_hd.png" audio-track="por",Jovem Pan News HD [Alt]
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/183591
+#EXTINF:0 type="stream" tvg-id="lch5573" tvg-name="Jovem Pan News SD" tvg-logo="https://raphmx00.com/Noticias/jovem_pan_news_sd.png" audio-track="por",Jovem Pan News SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147560
+#EXTINF:0 type="stream" tvg-id="br#record-news-hd" tvg-name="Record News FHD" tvg-logo="https://raphmx00.com/Noticias/record_news_fhd.png" audio-track="por",Record News FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/139116
+#EXTINF:0 type="stream" tvg-id="br#record-news-hd" tvg-name="Record News HD" tvg-logo="https://raphmx00.com/Noticias/record_news_hd.png" audio-track="por",Record News HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83309
+#EXTINF:0 type="stream" tvg-id="br#record-news-hd" tvg-name="Record News SD" tvg-logo="https://raphmx00.com/Noticias/record_news_sd.png" audio-track="por",Record News SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/83612
+#EXTINF:0 type="stream" tvg-name="SBT News FHD" tvg-logo="https://raphmx00.com/Noticias/sbt_news_fhd.png" audio-track="por",SBT News FHD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147564
+#EXTINF:0 type="stream" tvg-name="SBT News HD" tvg-logo="https://raphmx00.com/Noticias/sbt_news_hd.png" audio-track="por",SBT News HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147570
+#EXTINF:0 type="stream" tvg-name="SBT News SD" tvg-logo="https://raphmx00.com/Noticias/sbt_news_sd.png" audio-track="por",SBT News SD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/147571
+#EXTINF:0 type="stream" tvg-id="SBTNacional.br" tvg-name="SBT TV Jornal Recife HD" tvg-logo="https://raphmx00.com/sbt.png" audio-track="por",SBT TV Jornal Recife HD
+#EXTGRP:Notícias
+http://offthesun.net:80/Q95xJg/7gkKXe/289010

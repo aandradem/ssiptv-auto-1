@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-id="CanalViva.br" tvg-name="GloboPlay Novelas  HD [Alt]" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_hd.png" audio-track="por" description="GloboPlay Novelas HD [Alt] — Novelas Atuais.",GloboPlay Novelas HD [Alt]
+#EXTGRP:Novelas Atuais
+http://offthesun.net:80/Q95xJg/7gkKXe/147745

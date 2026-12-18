@@ -5,6 +5,18 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/coi
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/deus-nao-esta-morto-o-proximo-capitulo-2021/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9MgRXRB8RiLlPewunhcDgkYNt30.jpg" description="1 temp, 1 ep.",Digimon Adventure tri
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/digimon-adventure-tri/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_fhd.png" description="1 temp, 1 ep.",GloboPlay Novelas FHD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-fhd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_fhd.png" description="1 temp, 1 ep.",GloboPlay Novelas FHD [Alt]
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-fhd-alt/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_fhd.png" description="1 temp, 1 ep.",GloboPlay Novelas FHD [H265]
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-fhd-h265/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_hd.png" description="1 temp, 1 ep.",GloboPlay Novelas HD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-hd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_hd.png" description="1 temp, 1 ep.",GloboPlay Novelas HD [Alt]
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-hd-alt/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_sd.png" description="1 temp, 1 ep.",GloboPlay Novelas SD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-sd/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" description="1 temp, 2 ep.",Horizon: Uma Saga Americana
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/horizon-uma-saga-americana/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yVksBmUf2uwEruDttP3XtHamS8q.jpg" description="1 temp, 1 ep.",It Capitulo Dois (2019)
@@ -39,5 +51,15 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seg
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sexta-feira-13-parte-iv-o-capitulo-final-1984/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9L8Ar7ayazSXPNLNxiaVWOCjzrf.jpg" description="1 temp, 1 ep.",Sobrenatural
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sobrenatural/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_fhd.png" description="1 temp, 1 ep.",TNT Novelas FHD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-fhd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_fhd.png" description="1 temp, 1 ep.",TNT Novelas FHD [Alt]
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-fhd-alt/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_hd.png" description="1 temp, 1 ep.",TNT Novelas HD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-hd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_hd.png" description="1 temp, 1 ep.",TNT Novelas HD [Alt]
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-hd-alt/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_sd.png" description="1 temp, 1 ep.",TNT Novelas SD
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-sd/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/x50RGRXzl2Ohib9t6aL6by4m4LW.jpg" description="1 temp, 2 ep.",Watchmen
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/watchmen/index.m3u

@@ -1,5 +1,5 @@
-Total geral: 20531
-Canais ao vivo: 1815 (blocos: 55)
+Total geral: 22355
+Canais ao vivo: 3628 (blocos: 62)
 Filmes: 18688 (categorias: 25)
 Séries: 3 títulos (plataformas: 2, categorias: 3, episódios: 3)
-Novelas: 22 títulos (grupos: 2, episódios: 25)
+Novelas: 33 títulos (grupos: 2, episódios: 36)

@@ -27,8 +27,12 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/adu
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/adultos-ao-vivo.m3u
 #EXTINF:0 type="playlist" description="BAND (32 canais).",BAND
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/band.m3u
+#EXTINF:0 type="playlist" description="Canais 24h (528 canais).",Canais 24h
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/canais-24h.m3u
 #EXTINF:0 type="playlist" description="CANAIS 4K (29 canais).",CANAIS 4K
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/canais-4k.m3u
+#EXTINF:0 type="playlist" description="Canais Abertos (212 canais).",Canais Abertos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/canais-abertos.m3u
 #EXTINF:0 type="playlist" description="CANAIS ABERTOS (50 canais).",CANAIS ABERTOS
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/canais-abertos.m3u
 #EXTINF:0 type="playlist" description="CANAIS LEGENDADOS (81 canais).",CANAIS LEGENDADOS
@@ -43,11 +47,15 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/com
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/discovery.m3u
 #EXTINF:0 type="playlist" description="DISNEY+ (37 canais).",DISNEY+
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/disney.m3u
+#EXTINF:0 type="playlist" description="Documentários (54 canais).",Documentários
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/documentarios.m3u
 #EXTINF:0 type="playlist" description="DOCUMENTÁRIOS (18 canais).",DOCUMENTÁRIOS
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/documentarios.m3u
 #EXTINF:0 type="playlist" description="ESPN (24 canais).",ESPN
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/espn.m3u
 #EXTINF:0 type="playlist" description="ESPORTES (47 canais).",ESPORTES
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/esportes.m3u
+#EXTINF:0 type="playlist" description="Esportes (125 canais).",Esportes
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/esportes.m3u
 #EXTINF:0 type="playlist" description="EVENTOS DO DIA (14 canais).",EVENTOS DO DIA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/eventos-do-dia.m3u
@@ -65,6 +73,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/glo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/globo-sul.m3u
 #EXTINF:0 type="playlist" description="HBO (24 canais).",HBO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/hbo.m3u
+#EXTINF:0 type="playlist" description="Infantil (40 canais).",Infantil
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/infantil.m3u
 #EXTINF:0 type="playlist" description="INFANTIL (25 canais).",INFANTIL
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/infantil.m3u
 #EXTINF:0 type="playlist" description="MAX | TNT SPORTS (52 canais).",MAX | TNT SPORTS
@@ -74,6 +84,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/mus
 #EXTINF:0 type="playlist" description="NBA LEAGUE PASS (31 canais).",NBA LEAGUE PASS
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/nba-league-pass.m3u
 #EXTINF:0 type="playlist" description="NOTÍCIAS (46 canais).",NOTÍCIAS
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/noticias.m3u
+#EXTINF:0 type="playlist" description="Notícias (31 canais).",Notícias
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/noticias.m3u
 #EXTINF:0 type="playlist" description="PARAMOUNT+ (18 canais).",PARAMOUNT+
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/paramount.m3u
@@ -107,5 +119,7 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/spo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/sportynet.m3u
 #EXTINF:0 type="playlist" description="TELECINE (18 canais).",TELECINE
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/telecine.m3u
+#EXTINF:0 type="playlist" description="Variedades (823 canais).",Variedades
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/variedades.m3u
 #EXTINF:0 type="playlist" description="VARIEDADES (62 canais).",VARIEDADES
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais/variedades.m3u

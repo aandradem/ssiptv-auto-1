@@ -1,142 +1,376 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="stream" tvg-name="APPLE TV FHD" tvg-logo="https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png" audio-track="por",APPLE TV FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1605475.m3u8
-#EXTINF:0 type="stream" tvg-name="APPLE TV HD" tvg-logo="https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png" audio-track="por",APPLE TV HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1605474.m3u8
-#EXTINF:0 type="stream" tvg-id="BandSports.br" tvg-name="BAND SPORTS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" audio-track="por",BAND SPORTS FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232867.m3u8
-#EXTINF:0 type="stream" tvg-id="BandSports.br" tvg-name="BAND SPORTS HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" audio-track="por",BAND SPORTS HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232866.m3u8
-#EXTINF:0 type="stream" tvg-id="BandSports.br" tvg-name="BAND SPORTS SD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" audio-track="por",BAND SPORTS SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232865.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="DAZN 01 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN.png" audio-track="por",DAZN 01 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234497.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="DAZN 02 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_2.png" audio-track="por",DAZN 02 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234499.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="DAZN 03 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN3.png" audio-track="por",DAZN 03 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234501.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="DAZN 04 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_4.png" audio-track="por",DAZN 04 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234503.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="DAZN 05 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_5.png" audio-track="por",DAZN 05 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234505.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 1 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png" audio-track="por",ELEVEN SPORTS 1 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233153.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 1 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png" audio-track="por",ELEVEN SPORTS 1 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233154.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 2 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png" audio-track="por",ELEVEN SPORTS 2 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233155.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 2 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png" audio-track="por",ELEVEN SPORTS 2 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233156.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 3 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png" audio-track="por",ELEVEN SPORTS 3 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233157.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 3 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png" audio-track="por",ELEVEN SPORTS 3 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233158.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 4 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png" audio-track="por",ELEVEN SPORTS 4 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233160.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 4 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png" audio-track="por",ELEVEN SPORTS 4 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233159.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 5 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png" audio-track="por",ELEVEN SPORTS 5 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233162.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 5 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png" audio-track="por",ELEVEN SPORTS 5 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233161.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 6 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png" audio-track="por",ELEVEN SPORTS 6 HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233164.m3u8
-#EXTINF:0 type="stream" tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 6 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png" audio-track="por",ELEVEN SPORTS 6 SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233163.m3u8
-#EXTINF:0 type="stream" tvg-id="Eurosport1.pt" tvg-name="EUROSPORT 1 HD²" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_1.png" audio-track="por",EUROSPORT 1 HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773967.m3u8
-#EXTINF:0 type="stream" tvg-id="Eurosport1.pt" tvg-name="EUROSPORT 1 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_1.png" audio-track="por",EUROSPORT 1 HD¹
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773966.m3u8
-#EXTINF:0 type="stream" tvg-id="Eurosport2.pt" tvg-name="EUROSPORT 2 HD²" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_2.png" audio-track="por",EUROSPORT 2 HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773968.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV FHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232869.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV HD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1608808.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV UHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV UHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1713269.m3u8
-#EXTINF:0 type="stream" tvg-id="br#golf-channel" tvg-name="GOLF CHANNEL FHD" tvg-logo="https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj" audio-track="por",GOLF CHANNEL FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1767709.m3u8
-#EXTINF:0 type="stream" tvg-id="br#golf-channel" tvg-name="GOLF CHANNEL HD" tvg-logo="https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj" audio-track="por",GOLF CHANNEL HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1767708.m3u8
-#EXTINF:0 type="stream" tvg-name="MR OLYMPIA HD²" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" audio-track="por",MR OLYMPIA HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773744.m3u8
-#EXTINF:0 type="stream" tvg-name="MR OLYMPIA HD³" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" audio-track="por",MR OLYMPIA HD³
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773745.m3u8
-#EXTINF:0 type="stream" tvg-name="MR OLYMPIA HD¹" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" audio-track="por",MR OLYMPIA HD¹
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1773743.m3u8
-#EXTINF:0 type="stream" tvg-name="NFL TV FHD" tvg-logo="https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png" audio-track="por",NFL TV FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1608807.m3u8
-#EXTINF:0 type="stream" tvg-name="NFL TV HD" tvg-logo="https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png" audio-track="por",NFL TV HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/829095.m3u8
-#EXTINF:0 type="stream" tvg-id="NSports.br" tvg-name="NSPORTS FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" audio-track="por",NSPORTS FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232892.m3u8
-#EXTINF:0 type="stream" tvg-id="NSports.br" tvg-name="NSPORTS HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" audio-track="por",NSPORTS HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/233152.m3u8
-#EXTINF:0 type="stream" tvg-id="NSports.br" tvg-name="NSPORTS SD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" audio-track="por",NSPORTS SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1772685.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 01 HD¹" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" audio-track="por",ONEFOOTBALL 01 HD¹
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234507.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 02 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" audio-track="por",ONEFOOTBALL 02 HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234509.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 03 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" audio-track="por",ONEFOOTBALL 03 HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234510.m3u8
-#EXTINF:0 type="stream" tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 04 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" audio-track="por",ONEFOOTBALL 04 HD²
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/234511.m3u8
-#EXTINF:0 type="stream" tvg-name="RED BULL TV FHD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",RED BULL TV FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/1774631.m3u8
-#EXTINF:0 type="stream" tvg-id="RecordTVMinas.br" tvg-name="RED BULL TV HD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",RED BULL TV HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/232870.m3u8
-#EXTINF:0 type="stream" tvg-id="Xsports.br" tvg-name="XSPORTS FHD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" audio-track="por",XSPORTS FHD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/828933.m3u8
-#EXTINF:0 type="stream" tvg-id="Xsports.br" tvg-name="XSPORTS HD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" audio-track="por",XSPORTS HD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/828934.m3u8
-#EXTINF:0 type="stream" tvg-id="Xsports.br" tvg-name="XSPORTS SD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" audio-track="por",XSPORTS SD
-#EXTGRP:ESPORTES
-http://zzzip.lat:80/65689527/29278256/828935.m3u8
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 01" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_1_hd.png" audio-track="por",Canal GOAT 01
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/162946
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 02" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_2_hd.png" audio-track="por",Canal GOAT 02
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151320
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 03" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_3_hd.png" audio-track="por",Canal GOAT 03
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/359049
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 04" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_4_hd.png" audio-track="por",Canal GOAT 04
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/359415
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 05" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_5_hd.png" audio-track="por",Canal GOAT 05
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/359416
+#EXTINF:0 type="stream" tvg-name="Canal GOAT 06" tvg-logo="https://raphmx00.com/Esportesppv/canal_goat_6_hd.png" audio-track="por",Canal GOAT 06
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/359417
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate 4K" tvg-logo="https://raphmx00.com/combate.png" audio-track="por",Combate 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151035
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate FHD" tvg-logo="https://raphmx00.com/Esporte/combate_fhd.png" audio-track="por",Combate FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83821
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate FHD [Alt]" tvg-logo="https://raphmx00.com/Esporte/combate_fhd.png" audio-track="por",Combate FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147471
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate FHD [H265]" tvg-logo="https://raphmx00.com/Esporte/combate_fhd.png" audio-track="por",Combate FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83376
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate HD" tvg-logo="https://raphmx00.com/Esporte/combate_hd.png" audio-track="por",Combate HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83194
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate HD [Alt]" tvg-logo="https://raphmx00.com/Esporte/combate_hd.png" audio-track="por",Combate HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147472
+#EXTINF:0 type="stream" tvg-id="lch1211" tvg-name="Combate SD" tvg-logo="https://raphmx00.com/Esporte/combate_sd.png" audio-track="por",Combate SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83538
+#EXTINF:0 type="stream" tvg-name="DAZN 01 HD" tvg-logo="https://raphmx00.com/Esportesppv/dazn_1_hd.png" audio-track="por",DAZN 01 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83447
+#EXTINF:0 type="stream" tvg-name="DAZN 02 HD" tvg-logo="https://raphmx00.com/Esportesppv/dazn_2_hd.png" audio-track="por",DAZN 02 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151059
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 4K" tvg-logo="https://raphmx00.com/espn1.png" audio-track="por",ESPN 1 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/155420
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_1_fhd.png" audio-track="por",ESPN 1 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83809
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_1_fhd.png" audio-track="por",ESPN 1 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147541
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_1_fhd.png" audio-track="por",ESPN 1 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83385
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 HD" tvg-logo="https://raphmx00.com/ESPN/espn_1_hd.png" audio-track="por",ESPN 1 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83208
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_1_hd.png" audio-track="por",ESPN 1 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147542
+#EXTINF:0 type="stream" tvg-id="lch211" tvg-name="ESPN 1 SD" tvg-logo="https://raphmx00.com/ESPN/espn_1_sd.png" audio-track="por",ESPN 1 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/162796
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_2_fhd.png" audio-track="por",ESPN 2 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83807
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_2_fhd.png" audio-track="por",ESPN 2 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147545
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_2_fhd.png" audio-track="por",ESPN 2 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83383
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 HD" tvg-logo="https://raphmx00.com/ESPN/espn_2_hd.png" audio-track="por",ESPN 2 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83209
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_2_hd.png" audio-track="por",ESPN 2 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147546
+#EXTINF:0 type="stream" tvg-id="lch464" tvg-name="ESPN 2 SD" tvg-logo="https://raphmx00.com/ESPN/espn_2_sd.png" audio-track="por",ESPN 2 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83552
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 4K" tvg-logo="https://raphmx00.com/espn3.png" audio-track="por",ESPN 3 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151048
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_3_fhd.png" audio-track="por",ESPN 3 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83808
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_3_fhd.png" audio-track="por",ESPN 3 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147539
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_3_fhd.png" audio-track="por",ESPN 3 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83384
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 HD" tvg-logo="https://raphmx00.com/ESPN/espn_3_hd.png" audio-track="por",ESPN 3 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83207
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_3_hd.png" audio-track="por",ESPN 3 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147540
+#EXTINF:0 type="stream" tvg-id="lch49" tvg-name="ESPN 3 SD" tvg-logo="https://raphmx00.com/ESPN/espn_3_sd.png" audio-track="por",ESPN 3 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83553
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 4K" tvg-logo="https://raphmx00.com/espn4.png" audio-track="por",ESPN 4 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151039
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_4_fhd.png" audio-track="por",ESPN 4 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83811
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_4_fhd.png" audio-track="por",ESPN 4 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147568
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_4_fhd.png" audio-track="por",ESPN 4 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83388
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 HD" tvg-logo="https://raphmx00.com/ESPN/espn_4_hd.png" audio-track="por",ESPN 4 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83217
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_4_hd.png" audio-track="por",ESPN 4 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147565
+#EXTINF:0 type="stream" tvg-id="lch144" tvg-name="ESPN 4 SD" tvg-logo="https://raphmx00.com/ESPN/espn_4_sd.png" audio-track="por",ESPN 4 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83560
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 4K" tvg-logo="https://raphmx00.com/espn1.png" audio-track="por",ESPN 5 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151046
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_5_fhd.png" audio-track="por",ESPN 5 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83812
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_5_fhd.png" audio-track="por",ESPN 5 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147566
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_5_fhd.png" audio-track="por",ESPN 5 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83389
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 HD" tvg-logo="https://raphmx00.com/ESPN/espn_5_hd.png" audio-track="por",ESPN 5 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83216
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_5_hd.png" audio-track="por",ESPN 5 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147567
+#EXTINF:0 type="stream" tvg-id="lch855" tvg-name="ESPN 5 SD" tvg-logo="https://raphmx00.com/ESPN/espn_5_sd.png" audio-track="por",ESPN 5 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83561
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 FHD" tvg-logo="https://raphmx00.com/ESPN/espn_6_fhd.png" audio-track="por",ESPN 6 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83810
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 FHD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_6_fhd.png" audio-track="por",ESPN 6 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147543
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 FHD [H265]" tvg-logo="https://raphmx00.com/ESPN/espn_6_fhd.png" audio-track="por",ESPN 6 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83382
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 HD" tvg-logo="https://raphmx00.com/ESPN/espn_6_hd.png" audio-track="por",ESPN 6 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83210
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 HD [Alt]" tvg-logo="https://raphmx00.com/ESPN/espn_6_hd.png" audio-track="por",ESPN 6 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147544
+#EXTINF:0 type="stream" tvg-id="lch3545" tvg-name="ESPN 6 SD" tvg-logo="https://raphmx00.com/ESPN/espn_6_sd.png" audio-track="por",ESPN 6 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/162802
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes 4K" tvg-logo="https://raphmx00.com/premiereclubes.jpg" audio-track="por",Premiere 1 Clubes 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151037
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_1_fhd.png" audio-track="por",Premiere 1 Clubes FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83813
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_1_fhd.png" audio-track="por",Premiere 1 Clubes FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147633
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_1_fhd.png" audio-track="por",Premiere 1 Clubes FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83405
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes HD" tvg-logo="https://raphmx00.com/Premiere/premiere_1_hd.png" audio-track="por",Premiere 1 Clubes HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83251
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_1_hd.png" audio-track="por",Premiere 1 Clubes HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147634
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 1 Clubes SD" tvg-logo="https://raphmx00.com/Premiere/premiere_1_sd.png" audio-track="por",Premiere 1 Clubes SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83601
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_2_fhd.png" audio-track="por",Premiere 2 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/87323
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_2_fhd.png" audio-track="por",Premiere 2 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147635
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_2_fhd.png" audio-track="por",Premiere 2 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83406
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_2_hd.png" audio-track="por",Premiere 2 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83245
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_2_hd.png" audio-track="por",Premiere 2 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147636
+#EXTINF:0 type="stream" tvg-id="br#premiere-2" tvg-name="Premiere 2 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_2_sd.png" audio-track="por",Premiere 2 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83602
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_3_fhd.png" audio-track="por",Premiere 3 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/87321
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_3_fhd.png" audio-track="por",Premiere 3 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147637
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_3_fhd.png" audio-track="por",Premiere 3 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83407
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_3_hd.png" audio-track="por",Premiere 3 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83246
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_3_hd.png" audio-track="por",Premiere 3 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147638
+#EXTINF:0 type="stream" tvg-id="br#premiere-3" tvg-name="Premiere 3 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_3_sd.png" audio-track="por",Premiere 3 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83603
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_4_fhd.png" audio-track="por",Premiere 4 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/87320
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_4_fhd.png" audio-track="por",Premiere 4 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147639
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_4_fhd.png" audio-track="por",Premiere 4 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83408
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_4_hd.png" audio-track="por",Premiere 4 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83247
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_4_hd.png" audio-track="por",Premiere 4 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147640
+#EXTINF:0 type="stream" tvg-id="br#premiere-4" tvg-name="Premiere 4 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_4_sd.png" audio-track="por",Premiere 4 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83604
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_5_fhd.png" audio-track="por",Premiere 5 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/152926
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_5_fhd.png" audio-track="por",Premiere 5 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147641
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_5_fhd.png" audio-track="por",Premiere 5 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83409
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_5_hd.png" audio-track="por",Premiere 5 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83248
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_5_hd.png" audio-track="por",Premiere 5 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147642
+#EXTINF:0 type="stream" tvg-id="br#premiere-5-brazil" tvg-name="Premiere 5 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_5_sd.png" audio-track="por",Premiere 5 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83605
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_6_fhd.png" audio-track="por",Premiere 6 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/87319
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_6_fhd.png" audio-track="por",Premiere 6 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147643
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_6_fhd.png" audio-track="por",Premiere 6 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83410
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_6_hd.png" audio-track="por",Premiere 6 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83249
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_6_hd.png" audio-track="por",Premiere 6 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147644
+#EXTINF:0 type="stream" tvg-id="br#premiere-6" tvg-name="Premiere 6 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_6_sd.png" audio-track="por",Premiere 6 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83606
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_7_fhd.png" audio-track="por",Premiere 7 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/87318
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_7_fhd.png" audio-track="por",Premiere 7 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147645
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 FHD [H265]" tvg-logo="https://raphmx00.com/Premiere/premiere_7_fhd.png" audio-track="por",Premiere 7 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83411
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_7_hd.png" audio-track="por",Premiere 7 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83250
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_7_hd.png" audio-track="por",Premiere 7 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147646
+#EXTINF:0 type="stream" tvg-id="br#premiere-7" tvg-name="Premiere 7 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_7_sd.png" audio-track="por",Premiere 7 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83607
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 8 FHD" tvg-logo="https://raphmx00.com/Premiere/premiere_8_fhd.png" audio-track="por",Premiere 8 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/360814
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="Premiere 8 FHD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_8_fhd.png" audio-track="por",Premiere 8 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/360815
+#EXTINF:0 type="stream" tvg-name="Premiere 8 HD" tvg-logo="https://raphmx00.com/Premiere/premiere_8_hd.png" audio-track="por",Premiere 8 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/360816
+#EXTINF:0 type="stream" tvg-name="Premiere 8 HD [Alt]" tvg-logo="https://raphmx00.com/Premiere/premiere_8_hd.png" audio-track="por",Premiere 8 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/360817
+#EXTINF:0 type="stream" tvg-name="Premiere 8 SD" tvg-logo="https://raphmx00.com/Premiere/premiere_8_sd.png" audio-track="por",Premiere 8 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/360818
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 4K" tvg-logo="https://raphmx00.com/SporTV/sportv_1_fhd.png" audio-track="por",SporTV 1 4K
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/151042
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 FHD" tvg-logo="https://raphmx00.com/SporTV/sportv_1_fhd.png" audio-track="por",SporTV 1 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83814
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 FHD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_1_fhd.png" audio-track="por",SporTV 1 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147688
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 FHD [H265]" tvg-logo="https://i.imgur.com/1CLMaU0.png" audio-track="por",SporTV 1 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83416
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 HD" tvg-logo="https://raphmx00.com/SporTV/sportv_1_hd.png" audio-track="por",SporTV 1 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83257
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 HD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_1_hd.png" audio-track="por",SporTV 1 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147689
+#EXTINF:0 type="stream" tvg-id="SporTV.br" tvg-name="SporTV 1 SD" tvg-logo="https://raphmx00.com/SporTV/sportv_1_sd.png" audio-track="por",SporTV 1 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83623
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 FHD" tvg-logo="https://raphmx00.com/SporTV/sportv_2_fhd.png" audio-track="por",SporTV 2 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83815
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 FHD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_2_fhd.png" audio-track="por",SporTV 2 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147684
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 FHD [H265]" tvg-logo="https://www.tvmagazine.com.br/imagens/icones/150/sportv2.png" audio-track="por",SporTV 2 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83414
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 HD" tvg-logo="https://raphmx00.com/SporTV/sportv_2_hd.png" audio-track="por",SporTV 2 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83255
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 HD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_2_hd.png" audio-track="por",SporTV 2 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147685
+#EXTINF:0 type="stream" tvg-id="SporTV2.br" tvg-name="SporTV 2 SD" tvg-logo="https://raphmx00.com/SporTV/sportv_1_sd.png" audio-track="por",SporTV 2 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83624
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 FHD" tvg-logo="https://raphmx00.com/SporTV/sportv_3_fhd.png" audio-track="por",SporTV 3 FHD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83816
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 FHD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_3_fhd.png" audio-track="por",SporTV 3 FHD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147686
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 FHD [H265]" tvg-logo="https://www.tvmagazine.com.br/imagens/icones/150/sportv3.png" audio-track="por",SporTV 3 FHD [H265]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83415
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 HD" tvg-logo="https://raphmx00.com/SporTV/sportv_3_hd.png" audio-track="por",SporTV 3 HD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83256
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 HD [Alt]" tvg-logo="https://raphmx00.com/SporTV/sportv_3_hd.png" audio-track="por",SporTV 3 HD [Alt]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/147687
+#EXTINF:0 type="stream" tvg-id="SporTV3.br" tvg-name="SporTV 3 SD" tvg-logo="https://raphmx00.com/SporTV/sportv_3_sd.png" audio-track="por",SporTV 3 SD
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83625
+#EXTINF:0 type="stream" tvg-name="UFC Paramount+ FHD [UFC TV]" tvg-logo="https://raphmx00.com/Esportesppv/ufc_paramount_fhd.png" audio-track="por",UFC Paramount+ FHD [UFC TV]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/177436
+#EXTINF:0 type="stream" tvg-name="UFC Paramount+ HD [UFC TV]" tvg-logo="https://raphmx00.com/Esportesppv/ufc_paramount_hd.png" audio-track="por",UFC Paramount+ HD [UFC TV]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/83789
+#EXTINF:0 type="stream" tvg-name="UFC Paramount+ SD [UFC TV]" tvg-logo="https://raphmx00.com/Esportesppv/ufc_paramount_sd.png" audio-track="por",UFC Paramount+ SD [UFC TV]
+#EXTGRP:Esportes
+http://offthesun.net:80/Q95xJg/7gkKXe/169515
