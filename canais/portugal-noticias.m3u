@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="CMTVPOR" tvg-name="Cmtv FHD" tvg-logo="http://top-logos.xyz/pt/cmtv.png" audio-track="por",Cmtv FHD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341192.m3u8
+#EXTINF:0 type="stream" tvg-id="CMTVPOR" tvg-name="Cmtv HD" tvg-logo="http://top-logos.xyz/pt/cmtv.png" audio-track="por",Cmtv HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341193.m3u8
+#EXTINF:0 type="stream" tvg-id="CNBC.pt" tvg-name="Cnbc Europe HD" tvg-logo="http://top-logos.xyz/pt/cnbc.png" audio-track="por",Cnbc Europe HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341194.m3u8
+#EXTINF:0 type="stream" tvg-id="br#cnn" tvg-name="Cnn HD" tvg-logo="http://top-logos.xyz/pt/cnn.png" audio-track="por",Cnn HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341195.m3u8
+#EXTINF:0 type="stream" tvg-id="CNNPortugal" tvg-name="Cnn Portugal HD" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" audio-track="por",Cnn Portugal HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341196.m3u8
+#EXTINF:0 type="stream" tvg-id="CNNPortugal" tvg-name="Cnn Portugall FHD" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" audio-track="por",Cnn Portugall FHD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341197.m3u8
+#EXTINF:0 type="stream" tvg-id="EURONEW" tvg-name="Euro News HD" tvg-logo="http://top-logos.xyz/pt/euronews.png" audio-track="por",Euro News HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341198.m3u8
+#EXTINF:0 type="stream" tvg-id="NEWSN" tvg-name="News Now HD" tvg-logo="https://i.imgur.com/i8wWOtn.png" audio-track="por",News Now HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341199.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordNews.br" tvg-name="Record News HD" tvg-logo="http://top-logos.xyz/pt/recordnews.png" audio-track="por",Record News HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341200.m3u8
+#EXTINF:0 type="stream" tvg-id="RTPNoticias.pt" tvg-name="Rtp Noticias HD" tvg-logo="https://i.imgur.com/ZtCm9wM.jpeg" audio-track="por",Rtp Noticias HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341201.m3u8
+#EXTINF:0 type="stream" tvg-id="SICNoticias.pt" tvg-name="Sic Noticias FHD" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" audio-track="por",Sic Noticias FHD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341202.m3u8
+#EXTINF:0 type="stream" tvg-id="SICNoticias.pt" tvg-name="Sic Noticias HD" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" audio-track="por",Sic Noticias HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341203.m3u8
+#EXTINF:0 type="stream" tvg-id="SKYNWMC" tvg-name="Sky News HD" tvg-logo="http://top-logos.xyz/pt/skynews.png" audio-track="por",Sky News HD
+#EXTGRP:PORTUGAL | NOTÍCIAS
+http://zzzip.lat:80/65689527/29278256/2341204.m3u8

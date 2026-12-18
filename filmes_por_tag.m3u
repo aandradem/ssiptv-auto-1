@@ -1,13 +1,13 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="Tag 4K (425 títulos).",4K
+#EXTINF:0 type="playlist" description="Tag 4K (425).",4K
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/4k.m3u
-#EXTINF:0 type="playlist" description="Tag FHD 1080p (18 títulos).",FHD 1080p
+#EXTINF:0 type="playlist" description="Tag FHD 1080p (18).",FHD 1080p
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/fhd-1080p.m3u
-#EXTINF:0 type="playlist" description="Tag HD 720p (18 títulos).",HD 720p
+#EXTINF:0 type="playlist" description="Tag HD 720p (18).",HD 720p
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/hd-720p.m3u
-#EXTINF:0 type="playlist" description="Tag Dual Áudio (1 títulos).",Dual Áudio
+#EXTINF:0 type="playlist" description="Tag Dual Áudio (1).",Dual Áudio
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/dual-audio.m3u
-#EXTINF:0 type="playlist" description="Tag Legendado (1199 títulos).",Legendado
+#EXTINF:0 type="playlist" description="Tag Legendado (1199).",Legendado
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/legendado.m3u
-#EXTINF:0 type="playlist" description="Tag Nacional (41 títulos).",Nacional
+#EXTINF:0 type="playlist" description="Tag Nacional (41).",Nacional
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/tags/nacional.m3u

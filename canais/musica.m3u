@@ -1,0 +1,58 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="Bis.br" tvg-name="BIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" audio-track="por",BIS FHD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235683.m3u8
+#EXTINF:0 type="stream" tvg-id="Bis.br" tvg-name="BIS HD" tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" audio-track="por",BIS HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235682.m3u8
+#EXTINF:0 type="stream" tvg-id="Bis.br" tvg-name="BIS SD" tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" audio-track="por",BIS SD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235681.m3u8
+#EXTINF:0 type="stream" tvg-id="MSW" tvg-name="Multishow FHD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0rho9QjN1Kh9kXir-vcz6jexAiOC3EEspzrT1qMDNH3GlNXjzrM1HEDJ_1KkEUM2t5kyH2KeF7DM4xVmJ9pbFly1ZqX4AKH2E3ZQ70_UOpTmKjJq5BS5msoKkZ1q9IL9yc1zM7zaXORVQ/s1600/multishow.jpg" audio-track="por",Multishow FHD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386396.m3u8
+#EXTINF:0 type="stream" tvg-id="MSW" tvg-name="Multishow HD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0rho9QjN1Kh9kXir-vcz6jexAiOC3EEspzrT1qMDNH3GlNXjzrM1HEDJ_1KkEUM2t5kyH2KeF7DM4xVmJ9pbFly1ZqX4AKH2E3ZQ70_UOpTmKjJq5BS5msoKkZ1q9IL9yc1zM7zaXORVQ/s1600/multishow.jpg" audio-track="por",Multishow HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386397.m3u8
+#EXTINF:0 type="stream" tvg-id="MusicBoxBrazil.br" tvg-name="MUSIC BOX BRAZIL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png" audio-track="por",MUSIC BOX BRAZIL FHD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235704.m3u8
+#EXTINF:0 type="stream" tvg-id="MusicBoxBrazil.br" tvg-name="MUSIC BOX BRAZIL HD" tvg-logo="https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png" audio-track="por",MUSIC BOX BRAZIL HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235703.m3u8
+#EXTINF:0 type="stream" tvg-id="MusicBoxBrazil.br" tvg-name="MUSIC BOX BRAZIL SD" tvg-logo="https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png" audio-track="por",MUSIC BOX BRAZIL SD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235702.m3u8
+#EXTINF:0 type="stream" tvg-id="br#prime-box-brazil-hd" tvg-name="PRIME BOX BRAZIL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png" audio-track="por",PRIME BOX BRAZIL FHD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235707.m3u8
+#EXTINF:0 type="stream" tvg-id="br#prime-box-brazil-hd" tvg-name="PRIME BOX BRAZIL HD" tvg-logo="https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png" audio-track="por",PRIME BOX BRAZIL HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235706.m3u8
+#EXTINF:0 type="stream" tvg-id="br#prime-box-brazil-hd" tvg-name="PRIME BOX BRAZIL SD" tvg-logo="https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png" audio-track="por",PRIME BOX BRAZIL SD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/235705.m3u8
+#EXTINF:0 type="stream" tvg-id="TraceBrazuca.fr" tvg-name="Trace Brasil FHD" tvg-logo="https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg" audio-track="por",Trace Brasil FHD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386398.m3u8
+#EXTINF:0 type="stream" tvg-id="TraceBrazuca.fr" tvg-name="Trace Brasil HD" tvg-logo="https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg" audio-track="por",Trace Brasil HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386399.m3u8
+#EXTINF:0 type="stream" tvg-id="TraceBrazuca.fr" tvg-name="Trace Brasil SD" tvg-logo="https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg" audio-track="por",Trace Brasil SD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386400.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Zapping Music LoFi HD" tvg-logo="https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051" audio-track="por",Zapping Music LoFi HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386401.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Zapping Music MPB HD" tvg-logo="https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051" audio-track="por",Zapping Music MPB HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386402.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Zapping Music Rock HD" tvg-logo="https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051" audio-track="por",Zapping Music Rock HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386403.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Zapping Music Samba e Pagode HD" tvg-logo="https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051" audio-track="por",Zapping Music Samba e Pagode HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386404.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Zapping Music Soft Pop HD" tvg-logo="https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051" audio-track="por",Zapping Music Soft Pop HD
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/65689527/29278256/2386405.m3u8

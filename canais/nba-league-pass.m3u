@@ -1,0 +1,94 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 01 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 01 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774583.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 01 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 01 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774582.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 02 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 02 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774587.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 02 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 02 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774586.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 03 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 03 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774591.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 03 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 03 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774590.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 04 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 04 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774595.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 04 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 04 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774594.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 05 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 05 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774599.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 05 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 05 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774598.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 06 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 06 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774603.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 06 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 06 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774602.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 07 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 07 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774607.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 07 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 07 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774606.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 08 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 08 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774611.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 08 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 08 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774610.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 09 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 09 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774615.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 09 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 09 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774614.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 10 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 10 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774619.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 10 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 10 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774618.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 11 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 11 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774623.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 11 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 11 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774622.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 12 HD²" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 12 HD²
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774626.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 12 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 12 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774625.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 13 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 13 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1774627.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 14 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 14 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/2419662.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA LEAGUE PASS 15 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA LEAGUE PASS 15 HD¹
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/2419663.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA SPORT HD 1" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA SPORT HD 1
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1770181.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA SPORT HD 2" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA SPORT HD 2
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1770182.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA TV HD 1" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA TV HD 1
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1770183.m3u8
+#EXTINF:0 type="stream" tvg-name="NBA TV HD 2" tvg-logo="https://img.onetv.plus/icones_channels/NBA.png" audio-track="por",NBA TV HD 2
+#EXTGRP:NBA LEAGUE PASS
+http://zzzip.lat:80/65689527/29278256/1770184.m3u8

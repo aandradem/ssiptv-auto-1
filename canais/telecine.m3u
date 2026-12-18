@@ -1,0 +1,55 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" audio-track="por",TELECINE ACTION FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438045.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" audio-track="por",TELECINE ACTION HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438047.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" audio-track="por",TELECINE ACTION SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438049.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" audio-track="por",TELECINE CULT FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438051.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" audio-track="por",TELECINE CULT HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438053.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" audio-track="por",TELECINE CULT SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438055.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" audio-track="por",TELECINE FUN FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438057.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" audio-track="por",TELECINE FUN HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438059.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" audio-track="por",TELECINE FUN SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438061.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438063.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438065.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438067.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" audio-track="por",TELECINE PREMIUM FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438069.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" audio-track="por",TELECINE PREMIUM HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438071.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" audio-track="por",TELECINE PREMIUM SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438073.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" audio-track="por",TELECINE TOUCH FHD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438075.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" audio-track="por",TELECINE TOUCH HD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438077.m3u8
+#EXTINF:0 type="stream" tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" audio-track="por",TELECINE TOUCH SD
+#EXTGRP:TELECINE
+http://zzzip.lat:80/65689527/29278256/438079.m3u8

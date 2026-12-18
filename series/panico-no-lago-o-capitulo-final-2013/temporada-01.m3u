@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/gDnQ1T2xI5Sl7BNiK3UvNu2eOTb.jpg" audio-track="por" description="Pânico no Lago: O Capítulo Final (2013) (2013) — Novelas Atuais.",Pânico no Lago: O Capítulo Final (2013)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1880887.mp4

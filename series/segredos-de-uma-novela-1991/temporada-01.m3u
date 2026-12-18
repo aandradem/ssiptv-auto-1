@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/o8nqC9ypXJtaRDnK1ocWsA2pWqU.jpg" audio-track="por" description="Segredos de uma Novela (1991) (1991) — Novelas Atuais.",Segredos de uma Novela (1991)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1810285.mp4

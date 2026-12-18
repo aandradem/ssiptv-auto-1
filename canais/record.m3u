@@ -1,0 +1,250 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD AL - PAJUÇARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD AL - PAJUÇARA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234667.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD AL - PAJUÇARA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD AL - PAJUÇARA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676604.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD AM - MANAUS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD AM - MANAUS FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235871.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD AM - MANAUS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD AM - MANAUS HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235870.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record" tvg-name="RECORD BA - CABRÁLIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - CABRÁLIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235874.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record" tvg-name="RECORD BA - CABRÁLIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - CABRÁLIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235873.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVItapoan.br" tvg-name="RECORD BA - ITAPOAN FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - ITAPOAN FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235877.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVItapoan.br" tvg-name="RECORD BA - ITAPOAN HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - ITAPOAN HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235876.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD BA - TV Vitoria FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - TV Vitoria FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773729.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-bahia" tvg-name="RECORD BA - TV Vitoria HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BA - TV Vitoria HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773730.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-bahia" tvg-name="RECORD BAHIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BAHIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773728.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-bahia" tvg-name="RECORD BAHIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BAHIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773727.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD BLUMENAU FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BLUMENAU FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773713.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD BLUMENAU HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD BLUMENAU HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773714.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD CE - TV FORTALEZA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD CE - TV FORTALEZA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1774173.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD CE - TV FORTALEZA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD CE - TV FORTALEZA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1774172.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-brasilia" tvg-name="RECORD DF - BRASÍLIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD DF - BRASÍLIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235880.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-brasilia" tvg-name="RECORD DF - BRASÍLIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD DF - BRASÍLIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235879.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD ES - TV VITORIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD ES - TV VITORIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335165.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-goias" tvg-name="RECORD GO - GOÍAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD GO - GOÍAS FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235886.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-goias" tvg-name="RECORD GO - GOÍAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD GO - GOÍAS HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235885.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD LITORAL VALE DO PARNAIBA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD LITORAL VALE DO PARNAIBA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773720.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD LITORAL VALE DO PARNAIBA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD LITORAL VALE DO PARNAIBA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773719.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MA - REMANSO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MA - REMANSO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676609.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MA - REMANSO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MA - REMANSO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234673.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-minas" tvg-name="RECORD MG - MINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MG - MINAS FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235889.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-minas" tvg-name="RECORD MG - MINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MG - MINAS HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235888.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MT - CONQUISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MT - CONQUISTA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676629.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MT - CONQUISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MT - CONQUISTA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234698.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MT - VILA REAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MT - VILA REAL FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676544.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD MT - VILA REAL HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD MT - VILA REAL HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234703.m3u8
+#EXTINF:0 type="stream" tvg-id="br#recordtv-belem-hd" tvg-name="RECORD PA - BELÉM FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PA - BELÉM FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235892.m3u8
+#EXTINF:0 type="stream" tvg-id="br#recordtv-belem-hd" tvg-name="RECORD PA - BELÉM HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PA - BELÉM HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235891.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-minas" tvg-name="RECORD PARANAIBA UBERLANDIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PARANAIBA UBERLANDIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773724.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVMinas.br" tvg-name="RECORD PARANAIBA UBERLANDIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PARANAIBA UBERLANDIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773723.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PB - CORREIO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PB - CORREIO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676540.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PB - CORREIO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PB - CORREIO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234657.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PE - GUARARAPES FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PE - GUARARAPES FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235894.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PE - TV GUARARAPES HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PE - TV GUARARAPES HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676562.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD PIAUI FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PIAUI FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773731.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD PIAUI HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PIAUI HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773732.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PR - RIC TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PR - RIC TV FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235897.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD PR - RIC TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD PR - RIC TV HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235896.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD RECIFE FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RECIFE FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773725.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-hd" tvg-name="RECORD RECIFE HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RECIFE HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773726.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RJ - RIO DE JANEIRO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RJ - RIO DE JANEIRO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235900.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RJ - RIO DE JANEIRO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RJ - RIO DE JANEIRO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235899.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RJ- CAMPOS DOS GOYTACAZES FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RJ- CAMPOS DOS GOYTACAZES FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235905.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RJ- CAMPOS DOS GOYTACAZES HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RJ- CAMPOS DOS GOYTACAZES HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235904.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RN - TROPICAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RN - TROPICAL FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235907.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RN - TROPICAL HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RN - TROPICAL HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235906.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RO - SIC TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RO - SIC TV FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676531.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RO - SIC TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RO - SIC TV HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/676532.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RS - GUAIBA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RS - GUAIBA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235910.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD RS - GUAIBA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RS - GUAIBA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235909.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-porto-alegre" tvg-name="RECORD RS - PORTO ALEGRE FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RS - PORTO ALEGRE FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235913.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-porto-alegre" tvg-name="RECORD RS - PORTO ALEGRE HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD RS - PORTO ALEGRE HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235912.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SC - NDTV FLORIANOPOLIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SC - NDTV FLORIANOPOLIS FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773721.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SC - NDTV FLORIANOPOLIS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SC - NDTV FLORIANOPOLIS HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773722.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-florianopolis" tvg-name="RECORD SC - NDTV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SC - NDTV HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2052532.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SE - ATALAIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SE - ATALAIA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235918.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SE - ATALAIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SE - ATALAIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235917.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SJR.PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SJR.PRETO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335169.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SJR.PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SJR.PRETO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335170.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - BAURU FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - BAURU FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/673350.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - BAURU HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - BAURU HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/234668.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - PAULISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - PAULISTA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235927.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - PAULISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - PAULISTA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235926.m3u8
+#EXTINF:0 type="stream" tvg-id="br#eptv-sul-de-minas-hd" tvg-name="RECORD SP - RIBEIRÃO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - RIBEIRÃO PRETO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235902.m3u8
+#EXTINF:0 type="stream" tvg-id="br#eptv-sul-de-minas-hd" tvg-name="RECORD SP - RIBEIRÃO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - RIBEIRÃO PRETO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235901.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SP - RIO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - RIO PRETO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235930.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SP - RIO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - RIO PRETO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235929.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVSaoPaulo.br" tvg-name="RECORD SP - SÃO PAULO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - SÃO PAULO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235933.m3u8
+#EXTINF:0 type="stream" tvg-id="RecordTVSaoPaulo.br" tvg-name="RECORD SP - SÃO PAULO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - SÃO PAULO HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235932.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SP - TH+ CAMPINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - TH+ CAMPINAS FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235921.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD SP - TH+ CAMPINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD SP - TH+ CAMPINAS HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/235920.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD TO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD TO FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335171.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD TV CIDADE CEARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD TV CIDADE CEARA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335164.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD TV GOIANIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD TV GOIANIA HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335166.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD TV JUARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD TV JUARA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335167.m3u8
+#EXTINF:0 type="stream" tvg-id="Record.br" tvg-name="RECORD TV JUINA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",RECORD TV JUINA FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/2335168.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-rio" tvg-name="REDE RECORD RJ INTERIOR FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",REDE RECORD RJ INTERIOR FHD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773715.m3u8
+#EXTINF:0 type="stream" tvg-id="br#record-rio" tvg-name="REDE RECORD RJ INTERIOR HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" audio-track="por",REDE RECORD RJ INTERIOR HD
+#EXTGRP:RECORD
+http://zzzip.lat:80/65689527/29278256/1773716.m3u8
