@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -42,14 +43,34 @@ RE_SERIE_CORTE = re.compile(
     re.I,
 )
 
+USER_AGENTS = [
+    "VLC/3.0.20 LibVLC/3.0.20",
+    "IPTVSmartersPlayer",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+]
 
-def baixar_texto(url: str, timeout: int = 25) -> str:
-    req = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; ssiptv-auto/1.0)"},
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+
+def baixar_texto(url: str, timeout: int = 35, tentativas: int = 3) -> str:
+    ultimo_erro = None
+    for tentativa in range(1, tentativas + 1):
+        ua = USER_AGENTS[(tentativa - 1) % len(USER_AGENTS)]
+        headers = {
+            "User-Agent": ua,
+            "Accept": "*/*",
+            "Connection": "close",
+        }
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                conteudo = resp.read().decode("utf-8", errors="ignore")
+                if "#EXTM3U" not in conteudo and "#EXTINF:" not in conteudo:
+                    raise ValueError("Resposta sem cabeçalho M3U válido (possível bloqueio/HTML).")
+                return conteudo
+        except Exception as exc:
+            ultimo_erro = exc
+            if tentativa < tentativas:
+                time.sleep(2 * tentativa)
+    raise ultimo_erro
 
 
 def extrair_attr(linha: str, attr: str) -> str:
@@ -130,7 +151,9 @@ def buscar_tmdb(titulo: str, eh_serie: bool, ano: str) -> dict:
         params["first_air_date_year" if eh_serie else "year"] = ano
     url = f"https://api.themoviedb.org/3/search/{tipo}?{urllib.parse.urlencode(params)}"
     try:
-        dados = json.loads(baixar_texto(url, timeout=10))
+        req = urllib.request.Request(url, headers={"User-Agent": "ssiptv-auto/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            dados = json.loads(resp.read().decode("utf-8", errors="ignore"))
         results = dados.get("results") or []
         if not results:
             return {}
@@ -238,7 +261,13 @@ def main() -> int:
             print(f"AVISO: falha em {nome}: {exc}", file=sys.stderr)
 
     if not fontes:
-        print("ERRO: nenhuma fonte disponível.", file=sys.stderr)
+        if SAIDA_M3U.exists() and SAIDA_M3U.stat().st_size > 0:
+            print(
+                "AVISO: fontes indisponíveis; mantendo listas/lista_final.m3u anterior.",
+                file=sys.stderr,
+            )
+            return 0
+        print("ERRO: nenhuma fonte disponível e sem lista anterior.", file=sys.stderr)
         return 1
 
     cache = carregar_cache()
