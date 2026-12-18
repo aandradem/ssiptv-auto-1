@@ -1,7 +1,7 @@
 #EXTM3U size="Big" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="Canais ao vivo (838).",Canais ao Vivo
+#EXTINF:0 type="playlist" description="Canais ao vivo (2114).",Canais ao Vivo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/streams.m3u
-#EXTINF:0 type="playlist" description="Filmes por categoria (31655).",Filmes
+#EXTINF:0 type="playlist" description="Filmes por categoria (13082).",Filmes
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/categorias_filmes.m3u
-#EXTINF:0 type="playlist" description="Séries por temporada (10 títulos).",Séries
+#EXTINF:0 type="playlist" description="Séries por temporada (6 títulos).",Séries
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_index.m3u

@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Corre, Mulher, Corre (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL0x47xkZp.jpg" audio-track="por" description="Mulher, Corre (2021)' tvg-logo='https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL0x47xkZp.jpg' group-title='COMÉDIA',Corre, Mulher, Corre (2021) (2021) — COMÉDIA.",Mulher, Corre (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL0x47xkZp.jpg" group-title="COMÉDIA",Corre, Mulher, Corre (2021)
+#EXTGRP:COMÉDIA
+http://zzzip.lat:80/movie/65689527/29278256/2381052.mp4
