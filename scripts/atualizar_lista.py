@@ -342,7 +342,27 @@ def main() -> int:
         resumo_cats.append(f"{cat}={contagens.get(cat, 0)}({h})")
 
     salvar_cache(cache)
+    dist_dir = Path(os.getenv("DIST_SSIPTV_DIR", str(BASE_DIR / "dist" / "ssiptv")))
+    base_url = os.getenv(
+        "SSIPTV_BASE_URL",
+        "https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist",
+    ).rstrip("/")
+    capas_base = os.getenv(
+        "SSIPTV_CAPAS_BASE",
+        "https://image.tmdb.org/t/p/w500",
+    ).rstrip("/")
 
+    try:
+        from scripts.gerar_niveis_ssiptv import gerar_niveis
+    except ImportError:
+        from gerar_niveis_ssiptv import gerar_niveis
+
+    gerar_niveis(
+        entrada_m3u=str(SAIDA_FINAL_M3U),
+        saida_dir=str(dist_dir),
+        base_url=base_url,
+        capas_base=capas_base,
+    )
     print(
         f"Concluído: total={len(vistos)} ({digest_final}) | "
         f"{' '.join(resumo_cats)} | TMDB novos: {contador_tmdb[0]}"
