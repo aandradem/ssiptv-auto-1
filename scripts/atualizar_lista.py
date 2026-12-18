@@ -14,8 +14,8 @@ LISTAS_DIR = BASE_DIR / "listas"
 CACHE_SINOPSES = CACHE_DIR / "sinopses.json"
 SAIDA_M3U = LISTAS_DIR / "lista_final.m3u"
 
-M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "").strip()
-M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "").strip()
+M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "http://4t75eg.cloud/get.php?username=hZ9He8&password=1Uf2Uw&type=m3u_plus").strip()
+M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "http://zzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=hls").strip()
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
 MAX_TMDB_POR_EXECUCAO = int(os.getenv("MAX_TMDB_POR_EXECUCAO", "120"))
 
