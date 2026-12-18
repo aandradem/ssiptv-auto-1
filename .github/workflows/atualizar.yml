@@ -16,40 +16,73 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Verificar presença de scripts/atualizar_lista.py
+      - name: Verificar presença dos scripts
         shell: bash
         run: |
-          SCRIPT="scripts/atualizar_lista.py"
-          if [ ! -f "$SCRIPT" ]; then
-            echo "::error::Arquivo obrigatorio nao encontrado: $SCRIPT (branch: ${GITHUB_REF_NAME:-desconhecida})"
-            ls -la
-            find scripts -maxdepth 3 -type f 2>/dev/null || true
-            exit 1
-          fi
+          for f in "scripts/atualizar_lista.py" "scripts/gerar_niveis_ssiptv.py"; do
+            if [ ! -f "$f" ]; then
+              echo "::error::Arquivo obrigatorio nao encontrado: $f (branch: ${GITHUB_REF_NAME:-desconhecida})"
+              exit 1
+            fi
+          done
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Gerar lista final e enriquecer sinopses
+      - name: Gerar lista final, níveis SS IPTV e enriquecer sinopses
         env:
           M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
           M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           MAX_TMDB_POR_EXECUCAO: "150"
+          DIST_SSIPTV_DIR: dist/ssiptv
+          SSIPTV_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/ssiptv-dist
         run: python scripts/atualizar_lista.py
 
-      - name: Commit seguro (somente se houver mudança)
+      - name: Commit seguro no main (listas e cache)
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/lista_final.m3u cache/sinopses.json
+          git add listas/lista_final.m3u listas/filmes.m3u listas/series.m3u listas/streams.m3u cache/sinopses.json
           if git diff --cached --quiet; then
-            echo "Sem alterações para commitar."
-            exit 0
+            echo "Sem alterações para commitar no main."
+          else
+            git commit -m "chore: atualizar listas e cache de sinopses"
+            git pull --rebase origin main
+            git push origin main
           fi
-          git commit -m "chore: atualizar lista_final.m3u e cache de sinopses"
-          git pull --rebase origin main
-          git push origin main
+
+      - name: Publicar dist/ssiptv na branch ssiptv-dist
+        run: |
+          set -euo pipefail
+          test -s dist/ssiptv/index.m3u
+          WORKTREE_DIR="$(mktemp -d)"
+          git fetch origin ssiptv-dist || true
+
+          if git show-ref --verify --quiet refs/remotes/origin/ssiptv-dist; then
+            git worktree add -B ssiptv-dist "$WORKTREE_DIR" origin/ssiptv-dist
+          else
+            git worktree add --orphan -b ssiptv-dist "$WORKTREE_DIR"
+          fi
+
+          rm -rf "$WORKTREE_DIR"/*
+          cp -r dist/ssiptv/. "$WORKTREE_DIR"/
+
+          cd "$WORKTREE_DIR"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sem alterações em dist/ssiptv."
+          else
+            git commit -m "chore(ssiptv): publicar dist/ssiptv (${GITHUB_RUN_NUMBER})"
+            git pull --rebase -X ours origin ssiptv-dist || true
+            git push -u origin ssiptv-dist
+          fi
+
+          cd "${{ github.workspace }}"
+          git worktree remove --force "$WORKTREE_DIR"
