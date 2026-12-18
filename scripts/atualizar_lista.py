@@ -13,10 +13,22 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 CACHE_DIR = BASE_DIR / "cache"
 LISTAS_DIR = BASE_DIR / "listas"
 CACHE_SINOPSES = CACHE_DIR / "sinopses.json"
-SAIDA_M3U = LISTAS_DIR / "lista_final.m3u"
 
-M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "").strip()
-M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "").strip()
+SAIDA_FINAL_M3U = LISTAS_DIR / "lista_final.m3u"
+SAIDAS_POR_CAT = {
+    "filmes": LISTAS_DIR / "filmes.m3u",
+    "series": LISTAS_DIR / "series.m3u",
+    "streams": LISTAS_DIR / "streams.m3u",
+}
+
+M3U_FONTE_URL = os.getenv(
+    "M3U_FONTE_URL",
+    "http://dbonline.tech-cdn.top:80/get.php?username=ke-vin-0928392083&password=PZjF6XATTZ&type=m3u_plus&output=m3u8",
+).strip()
+M3U_RESERVA_URL = os.getenv(
+    "M3U_RESERVA_URL",
+    "http://zzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=hls",
+).strip()
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
 MAX_TMDB_POR_EXECUCAO = int(os.getenv("MAX_TMDB_POR_EXECUCAO", "120"))
 TMDB_TTL_FALHA_SEG = int(os.getenv("TMDB_TTL_FALHA_SEG", str(7 * 86400)))
@@ -44,7 +56,6 @@ RE_SERIE_CORTE = re.compile(
     r"\s*[-–|]?\s*(S\d{1,2}\s*E\d{1,4}|T\d{1,2}\s*E\d{1,4}|0*\d{1,2}x\d{1,4}|(?:EP\.?|EPIS[ÓO]DIO|CAP\.?|CAP[ÍI]TULO)\s*\d+|TEMPORADA\s*\d+).*$",
     re.I,
 )
-RE_ATTR = re.compile(r"""(?i)\b{attr}\s*=\s*(['"])(.*?)\1""")
 
 USER_AGENTS = [
     "VLC/3.0.20 LibVLC/3.0.20",
@@ -194,7 +205,23 @@ def cache_valido(meta: dict, agora: int) -> bool:
     return (agora - miss_at) < TMDB_TTL_FALHA_SEG
 
 
-def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, saida: list) -> None:
+def escrever_m3u(caminho: Path, linhas: list) -> str:
+    conteudo = "\n".join(linhas) + "\n"
+    tmp = caminho.with_suffix(".m3u.tmp")
+    tmp.write_text(conteudo, encoding="utf-8")
+    tmp.replace(caminho)
+    return hashlib.sha256(conteudo.encode("utf-8")).hexdigest()[:12]
+
+
+def processar_m3u(
+    texto: str,
+    vistos: set,
+    cache: dict,
+    contador_tmdb: list,
+    saidas_cat: dict,
+    saida_final: list,
+    contagens: dict,
+) -> None:
     linhas = texto.splitlines()
     info = None
     desc_ext = ""
@@ -258,8 +285,14 @@ def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, sai
         if resumo:
             info_final = injetar_attr(info_final, "tvg-desc", resumo)
 
-        saida.append(info_final)
-        saida.append(stream_url)
+        saida_final.append(info_final)
+        saida_final.append(stream_url)
+
+        destino = saidas_cat.setdefault(cat, ["#EXTM3U cache=5000"])
+        destino.append(info_final)
+        destino.append(stream_url)
+
+        contagens[cat] = contagens.get(cat, 0) + 1
         info = None
         desc_ext = ""
 
@@ -280,9 +313,9 @@ def main() -> int:
             print(f"AVISO: falha em {nome}: {exc}", file=sys.stderr)
 
     if not fontes:
-        if SAIDA_M3U.exists() and SAIDA_M3U.stat().st_size > 0:
+        if SAIDA_FINAL_M3U.exists() and SAIDA_FINAL_M3U.stat().st_size > 0:
             print(
-                "AVISO: fontes indisponíveis; mantendo listas/lista_final.m3u anterior.",
+                "AVISO: fontes indisponíveis; mantendo listas anteriores.",
                 file=sys.stderr,
             )
             return 0
@@ -292,20 +325,28 @@ def main() -> int:
     cache = carregar_cache()
     vistos = set()
     contador_tmdb = [0]
-    saida = ["#EXTM3U cache=5000"]
+    contagens = {"filmes": 0, "series": 0, "streams": 0}
+
+    saida_final = ["#EXTM3U cache=5000"]
+    saidas_cat = {cat: ["#EXTM3U cache=5000"] for cat in SAIDAS_POR_CAT}
 
     for txt in fontes:
-        processar_m3u(txt, vistos, cache, contador_tmdb, saida)
+        processar_m3u(txt, vistos, cache, contador_tmdb, saidas_cat, saida_final, contagens)
 
     LISTAS_DIR.mkdir(parents=True, exist_ok=True)
-    conteudo = "\n".join(saida) + "\n"
-    tmp_m3u = SAIDA_M3U.with_suffix(".m3u.tmp")
-    tmp_m3u.write_text(conteudo, encoding="utf-8")
-    tmp_m3u.replace(SAIDA_M3U)
+    digest_final = escrever_m3u(SAIDA_FINAL_M3U, saida_final)
+
+    resumo_cats = []
+    for cat, caminho in SAIDAS_POR_CAT.items():
+        h = escrever_m3u(caminho, saidas_cat.get(cat, ["#EXTM3U cache=5000"]))
+        resumo_cats.append(f"{cat}={contagens.get(cat, 0)}({h})")
+
     salvar_cache(cache)
 
-    digest = hashlib.sha256(conteudo.encode("utf-8")).hexdigest()[:12]
-    print(f"Concluído: {len(vistos)} itens | TMDB novos: {contador_tmdb[0]} | sha256={digest}")
+    print(
+        f"Concluído: total={len(vistos)} ({digest_final}) | "
+        f"{' '.join(resumo_cats)} | TMDB novos: {contador_tmdb[0]}"
+    )
     return 0
 
 
