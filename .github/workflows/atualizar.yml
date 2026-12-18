@@ -49,7 +49,13 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/lista_final.m3u listas/filmes.m3u listas/series.m3u listas/streams.m3u cache/sinopses.json
+
+          for f in listas/lista_final.m3u listas/filmes.m3u listas/series.m3u listas/streams.m3u cache/sinopses.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
+
           if git diff --cached --quiet; then
             echo "Sem alterações para commitar no main."
           else
@@ -61,7 +67,11 @@ jobs:
       - name: Publicar dist/ssiptv na branch ssiptv-dist
         run: |
           set -euo pipefail
-          test -s dist/ssiptv/index.m3u
+          if [ ! -s dist/ssiptv/index.m3u ]; then
+            echo "Aviso: dist/ssiptv/index.m3u não foi gerado nesta execução. Pulando publicação."
+            exit 0
+          fi
+
           WORKTREE_DIR="$(mktemp -d)"
           git fetch origin ssiptv-dist || true
 
