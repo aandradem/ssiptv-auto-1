@@ -23,6 +23,9 @@ http://zzzip.lat:80/65689527/29278256/438173.m3u8
 #EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX HD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX HD — FILMES E SÉRIES.",MEGAPIX HD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438178.m3u8
+#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL HD — FILMES E SÉRIES.",PARAMOUNT CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438184.m3u8
 #EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE HD — FILMES E SÉRIES.",SPACE HD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438190.m3u8
@@ -50,6 +53,3 @@ http://zzzip.lat:80/65689527/29278256/438233.m3u8
 #EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL HD — FILMES E SÉRIES.",WARNER CHANNEL HD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438241.m3u8
-#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL HD — FILMES E SÉRIES.",PARAMOUNT CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438184.m3u8

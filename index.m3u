@@ -1,13 +1,13 @@
 #EXTM3U size="Big" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="Toda a base agregada (14643 itens).",Índice Geral (Toda a Base)
+#EXTINF:0 type="playlist" description="Toda a base agregada (20506 itens).",Índice Geral (Toda a Base)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/indice_geral.m3u
 #EXTINF:0 type="playlist" description="Canais ao vivo (1815).",Canais ao Vivo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/streams.m3u
-#EXTINF:0 type="playlist" description="Filmes por categoria (12826).",Filmes (Categorias)
+#EXTINF:0 type="playlist" description="Filmes por categoria (18688).",Filmes (Categorias)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/categorias_filmes.m3u
 #EXTINF:0 type="playlist" description="Filmes separados por faixa de ano.",Filmes (Por Ano)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes_por_ano.m3u
 #EXTINF:0 type="playlist" description="Filmes separados por qualidade/áudio/tags.",Filmes (Por Tags)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes_por_tag.m3u
-#EXTINF:0 type="playlist" description="Séries por temporada (2 títulos).",Séries
+#EXTINF:0 type="playlist" description="Séries por temporada (3 títulos).",Séries
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_index.m3u

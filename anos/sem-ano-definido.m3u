@@ -1,166 +1,97 @@
 #EXTM3U size="Big" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E SD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E SD — FILMES E SÉRIES.",A&E SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438133.m3u8
-#EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E HD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E HD — FILMES E SÉRIES.",A&E HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438131.m3u8
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/tqcSehEOf0mgaYRvyF9VHUPSZR0.jpg" audio-track="por" description="A Caminho do Verão — Geral.",A Caminho do Verão
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1851182.mp4
+#EXTINF:0 type="video" tvg-name="A Conquista Da Lua Parte 1 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//fkjkkFbtZ7vGspQkV4OKuFtf1Qp.jpg" audio-track="por" description="A Conquista Da Lua Parte 1 - 0 — DOCUMENTÁRIO.",A Conquista Da Lua Parte 1 - 0
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2386780.mp4
+#EXTINF:0 type="video" tvg-name="A Conquista Da Lua Parte 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//o2CZydIkxCQJJHlvhrMcd8GAflw.jpg" audio-track="por" description="A Conquista Da Lua Parte 2 - 0 — DOCUMENTÁRIO.",A Conquista Da Lua Parte 2 - 0
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2393640.mp4
+#EXTINF:0 type="video" tvg-name="A Escola Da Vida - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="A Escola Da Vida - 0 — VARIADOS.",A Escola Da Vida - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387116.mp4
+#EXTINF:0 type="video" tvg-name="A Good Person - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="A Good Person - 0 — VARIADOS.",A Good Person - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387818.mp4
 #EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E FHD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E FHD — FILMES E SÉRIES.",A&E FHD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438129.m3u8
-#EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC SD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC SD — FILMES E SÉRIES.",AMC SD
+#EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E HD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E HD — FILMES E SÉRIES.",A&E HD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438139.m3u8
-#EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC HD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC HD — FILMES E SÉRIES.",AMC HD
+http://zzzip.lat:80/65689527/29278256/438131.m3u8
+#EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E SD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E SD — FILMES E SÉRIES.",A&E SD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438137.m3u8
+http://zzzip.lat:80/65689527/29278256/438133.m3u8
 #EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC FHD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC FHD — FILMES E SÉRIES.",AMC FHD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438135.m3u8
-#EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN SD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN SD — FILMES E SÉRIES.",AXN SD
+#EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC HD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC HD — FILMES E SÉRIES.",AMC HD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438145.m3u8
-#EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN HD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN HD — FILMES E SÉRIES.",AXN HD
+http://zzzip.lat:80/65689527/29278256/438137.m3u8
+#EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC SD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC SD — FILMES E SÉRIES.",AMC SD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438143.m3u8
+http://zzzip.lat:80/65689527/29278256/438139.m3u8
+#EXTINF:0 type="video" tvg-name="Amor² para Sempre - 0" tvg-logo="https://image.tmdb.org/t/p/w500//aMoRvFEZpoR1wS9YAY68oVSTz6p.jpg" audio-track="por" description="Amor² para Sempre - 0 — VARIADOS.",Amor² para Sempre - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2386713.mp4
+#EXTINF:0 type="video" tvg-name="Ann Rule's Danger in the Dorm - 0" tvg-logo="https://image.tmdb.org/t/p/w500//2Kad4mEwgwiPsbI5pPxZz5epH9T.jpg" audio-track="por" description="Ann Rule's Danger in the Dorm - 0 — CINEMA TV.",Ann Rule's Danger in the Dorm - 0
+#EXTGRP:CINEMA TV
+http://zzzip.lat:80/movie/65689527/29278256/2387230.mp4
+#EXTINF:0 type="video" tvg-name="As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0" tvg-logo="https://image.tmdb.org/t/p/w500//bkVICY7cPup6ZLURmwfNDDLtXBf.jpg" audio-track="por" description="As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0 — VARIADOS.",As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/1891515.mp4
+#EXTINF:0 type="video" tvg-name="Assalto! - 0" tvg-logo="https://image.tmdb.org/t/p/w500//qau4xA1zi1pooxG7hItZSQDZymI.jpg" audio-track="por" description="Assalto! - 0 — Geral.",Assalto! - 0
+#EXTGRP:AÇÃO
+http://zzzip.lat:80/movie/65689527/29278256/2387568.mp4
 #EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN FHD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN FHD — FILMES E SÉRIES.",AXN FHD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438141.m3u8
-#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL SD — FILMES E SÉRIES.",CANAL BRASIL SD
+#EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN HD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN HD — FILMES E SÉRIES.",AXN HD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438151.m3u8
-#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL HD — FILMES E SÉRIES.",CANAL BRASIL HD
+http://zzzip.lat:80/65689527/29278256/438143.m3u8
+#EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN SD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN SD — FILMES E SÉRIES.",AXN SD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438149.m3u8
+http://zzzip.lat:80/65689527/29278256/438145.m3u8
+#EXTINF:0 type="video" tvg-name="Blade Runner" tvg-logo="https://image.tmdb.org/t/p/w500//gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" audio-track="por" description="Blade Runner — FICÇÃO CIENTÍFICA.",Blade Runner
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/1881458.mp4
+#EXTINF:0 type="video" tvg-name="Bon Jovi  Live at Rock In Rio - 0" tvg-logo="https://image.tmdb.org/t/p/w500//omnH1Vu2CtSZKznSA18WFJBObDx.jpg" audio-track="por" description="Bon Jovi Live at Rock In Rio - 0 — VARIADOS.",Bon Jovi Live at Rock In Rio - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/1891687.mp4
+#EXTINF:0 type="video" tvg-name="Cama de Gato - 0" tvg-logo="https://image.tmdb.org/t/p/w500//lVo3yMIJGtCPpqSgyBVwfCpPMWV.jpg" audio-track="por" description="Cama de Gato - 0 — THRILLER.",Cama de Gato - 0
+#EXTGRP:THRILLER
+http://zzzip.lat:80/movie/65689527/29278256/2386867.mp4
+#EXTINF:0 type="video" tvg-name="CamGirls - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="CamGirls - 0 — DOCUMENTÁRIO.",CamGirls - 0
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2393622.mp4
+#EXTINF:0 type="video" tvg-name="Campo Minado - 0" tvg-logo="https://image.tmdb.org/t/p/w500//g8Rgbd8XcvI8xoI4PLlOHnmsjwH.jpg" audio-track="por" description="Campo Minado - 0 — VARIADOS.",Campo Minado - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387942.mp4
 #EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL FHD — FILMES E SÉRIES.",CANAL BRASIL FHD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438147.m3u8
-#EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY SD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY SD — FILMES E SÉRIES.",CANAL SONY SD
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL HD — FILMES E SÉRIES.",CANAL BRASIL HD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438157.m3u8
-#EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY HD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY HD — FILMES E SÉRIES.",CANAL SONY HD
+http://zzzip.lat:80/65689527/29278256/438149.m3u8
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL SD — FILMES E SÉRIES.",CANAL BRASIL SD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438155.m3u8
+http://zzzip.lat:80/65689527/29278256/438151.m3u8
 #EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY FHD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY FHD — FILMES E SÉRIES.",CANAL SONY FHD
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/438153.m3u8
-#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX SD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX SD — FILMES E SÉRIES.",CINEMAX SD
+#EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY HD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY HD — FILMES E SÉRIES.",CANAL SONY HD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438169.m3u8
-#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX HD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX HD — FILMES E SÉRIES.",CINEMAX HD
+http://zzzip.lat:80/65689527/29278256/438155.m3u8
+#EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY SD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY SD — FILMES E SÉRIES.",CANAL SONY SD
 #EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438167.m3u8
-#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX FHD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX FHD — FILMES E SÉRIES.",CINEMAX FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438165.m3u8
-#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS SD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS SD — FILMES E SÉRIES.",FILM&ARTS SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438175.m3u8
-#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS HD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS HD — FILMES E SÉRIES.",FILM&ARTS HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438173.m3u8
-#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS FHD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS FHD — FILMES E SÉRIES.",FILM&ARTS FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438171.m3u8
-#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX SD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX SD — FILMES E SÉRIES.",MEGAPIX SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438180.m3u8
-#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX HD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX HD — FILMES E SÉRIES.",MEGAPIX HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438178.m3u8
-#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX FHD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX FHD — FILMES E SÉRIES.",MEGAPIX FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438176.m3u8
-#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE SD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE SD — FILMES E SÉRIES.",SPACE SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438191.m3u8
-#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE HD — FILMES E SÉRIES.",SPACE HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438190.m3u8
-#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE FHD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE FHD — FILMES E SÉRIES.",SPACE FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438188.m3u8
-#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL SD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL SD — FILMES E SÉRIES.",STUDIO UNIVERSAL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438198.m3u8
-#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL HD — FILMES E SÉRIES.",STUDIO UNIVERSAL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438196.m3u8
-#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL FHD — FILMES E SÉRIES.",STUDIO UNIVERSAL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438194.m3u8
-#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY SD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY SD — FILMES E SÉRIES.",SYFY SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438204.m3u8
-#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY HD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY HD — FILMES E SÉRIES.",SYFY HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438202.m3u8
-#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY FHD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY FHD — FILMES E SÉRIES.",SYFY FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438200.m3u8
-#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM SD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM SD — FILMES E SÉRIES.",TCM SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438210.m3u8
-#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM HD — FILMES E SÉRIES.",TCM HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438208.m3u8
-#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM FHD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM FHD — FILMES E SÉRIES.",TCM FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438206.m3u8
-#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT SD — FILMES E SÉRIES.",TNT SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438216.m3u8
-#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT HD — FILMES E SÉRIES.",TNT HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438214.m3u8
-#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT FHD — FILMES E SÉRIES.",TNT FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438212.m3u8
-#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES SD — FILMES E SÉRIES.",TNT SÉRIES SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438222.m3u8
-#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES HD — FILMES E SÉRIES.",TNT SÉRIES HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438220.m3u8
-#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES FHD — FILMES E SÉRIES.",TNT SÉRIES FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438218.m3u8
-#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL SD — FILMES E SÉRIES.",UNIVERSAL CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438228.m3u8
-#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL HD — FILMES E SÉRIES.",UNIVERSAL CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438226.m3u8
-#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL FHD — FILMES E SÉRIES.",UNIVERSAL CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438224.m3u8
-#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE SD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE SD — FILMES E SÉRIES.",UNIVERSAL PREMIERE SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/809289.m3u8
-#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE HD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE HD — FILMES E SÉRIES.",UNIVERSAL PREMIERE HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438233.m3u8
-#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE FHD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE FHD — FILMES E SÉRIES.",UNIVERSAL PREMIERE FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438230.m3u8
-#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL SD — FILMES E SÉRIES.",WARNER CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438243.m3u8
-#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL HD — FILMES E SÉRIES.",WARNER CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438241.m3u8
-#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL FHD — FILMES E SÉRIES.",WARNER CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438239.m3u8
-#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL SD — FILMES E SÉRIES.",PARAMOUNT CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438186.m3u8
-#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL HD — FILMES E SÉRIES.",PARAMOUNT CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438184.m3u8
-#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL FHD — FILMES E SÉRIES.",PARAMOUNT CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/809287.m3u8
+http://zzzip.lat:80/65689527/29278256/438157.m3u8
+#EXTINF:0 type="video" tvg-name="Central Station - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Central Station - 0 — FICÇÃO CIENTÍFICA.",Central Station - 0
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/2388071.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Quem Corre - 0" tvg-logo="https://image.tmdb.org/t/p/w500//ktn3jJwdI62KHuv8v9pVlPyFHMT.jpg" audio-track="por" description="Cidade de Quem Corre - 0 — VARIADOS.",Cidade de Quem Corre - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387128.mp4
 #EXTINF:0 type="video" tvg-id="IdealTV.br" tvg-name="CINE 01" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por" description="CINE 01 — FILMES E SÉRIES.",CINE 01
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/235860.m3u8
@@ -188,6 +119,93 @@ http://zzzip.lat:80/65689527/29278256/235867.m3u8
 #EXTINF:0 type="video" tvg-id="IdealTV.br" tvg-name="CINE 09" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por" description="CINE 09 — FILMES E SÉRIES.",CINE 09
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/235868.m3u8
+#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX FHD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX FHD — FILMES E SÉRIES.",CINEMAX FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438165.m3u8
+#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX HD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX HD — FILMES E SÉRIES.",CINEMAX HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438167.m3u8
+#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX SD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX SD — FILMES E SÉRIES.",CINEMAX SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438169.m3u8
+#EXTINF:0 type="video" tvg-name="Coronavirus Como Tudo Comecou - 0" tvg-logo="https://image.tmdb.org/t/p/w500//yYGBVZIRy8uSz8XGrHwIRAABkJ3.jpg" audio-track="por" description="Coronavirus Como Tudo Comecou - 0 — DOCUMENTÁRIO.",Coronavirus Como Tudo Comecou - 0
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/1867344.mp4
+#EXTINF:0 type="video" tvg-name="De Roger Corman Corrida Mortal" tvg-logo="https://image.tmdb.org/t/p/w500//cVLgEozCt7Sws03V2dIVphBsFYK.jpg" audio-track="por" description="De Roger Corman Corrida Mortal — FICÇÃO CIENTÍFICA.",De Roger Corman Corrida Mortal
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/1881565.mp4
+#EXTINF:0 type="video" tvg-name="De Un Rancho A Otro - 0" tvg-logo="https://image.tmdb.org/t/p/w500//xGQBhKguTw5kXfvwZNFGP2ZYBeB.jpg" audio-track="por" description="De Un Rancho A Otro - 0 — VARIADOS.",De Un Rancho A Otro - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2365415.mp4
+#EXTINF:0 type="video" tvg-name="Domingo - 0" tvg-logo="https://image.tmdb.org/t/p/w500//f6SOxN5FaQwVINvbomofcorC5q8.jpg" audio-track="por" description="Domingo - 0 — VARIADOS.",Domingo - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2386660.mp4
+#EXTINF:0 type="video" tvg-name="Dua Lipa – Studio" tvg-logo="https://image.tmdb.org/t/p/w500//vNc07FNh70eFEWOz4wGhkneYbNg.jpg" audio-track="por" description="Dua Lipa – Studio — MÚSICA.",Dua Lipa – Studio
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/movie/65689527/29278256/2385225.mp4
+#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS FHD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS FHD — FILMES E SÉRIES.",FILM&ARTS FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438171.m3u8
+#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS HD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS HD — FILMES E SÉRIES.",FILM&ARTS HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438173.m3u8
+#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS SD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS SD — FILMES E SÉRIES.",FILM&ARTS SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438175.m3u8
+#EXTINF:0 type="video" tvg-name="GRUPO REVELACAO AO VIVO NO MORRO - 0" tvg-logo="https://image.tmdb.org/t/p/w500//dkQtDRg5yE7U7aoxLOQ8cRQLMwc.jpg" audio-track="por" description="GRUPO REVELACAO AO VIVO NO MORRO - 0 — MÚSICA.",GRUPO REVELACAO AO VIVO NO MORRO - 0
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/movie/65689527/29278256/1888524.mp4
+#EXTINF:0 type="video" tvg-name="Mahalia - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Mahalia - 0 — VARIADOS.",Mahalia - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387916.mp4
+#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX FHD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX FHD — FILMES E SÉRIES.",MEGAPIX FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438176.m3u8
+#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX HD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX HD — FILMES E SÉRIES.",MEGAPIX HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438178.m3u8
+#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX SD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX SD — FILMES E SÉRIES.",MEGAPIX SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438180.m3u8
+#EXTINF:0 type="video" tvg-name="Nando Viana  A vida nao ta nem ai pro teu planejamento - 0" tvg-logo="https://image.tmdb.org/t/p/w500//h9np5V0a9kwxMkv4HzI2GED1Njb.jpg" audio-track="por" description="Nando Viana A vida nao ta nem ai pro teu planejamento - 0 — VARIADOS.",Nando Viana A vida nao ta nem ai pro teu planejamento - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/1891740.mp4
+#EXTINF:0 type="video" tvg-name="Nauru" tvg-logo="https://image.tmdb.org/t/p/w780/b2MfIdDTdXkK65HgnSsdjlPDBk6.jpg" audio-track="por" description="Nauru — FICÇÃO CIENTÍFICA.",Nauru
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/2054804.mp4
+#EXTINF:0 type="video" tvg-name="O Garoto Perdido - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="O Garoto Perdido - 0 — VARIADOS.",O Garoto Perdido - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387592.mp4
+#EXTINF:0 type="video" tvg-name="O Presente Perfeito - 0" tvg-logo="https://image.tmdb.org/t/p/w500//8VnWYBhnhRedjsjzng2NITGnC8X.jpg" audio-track="por" description="O Presente Perfeito - 0 — ROMANCE.",O Presente Perfeito - 0
+#EXTGRP:ROMANCE
+http://zzzip.lat:80/movie/65689527/29278256/2332833.mp4
+#EXTINF:0 type="video" tvg-name="O Show do Século - Ao Vivo - 0" tvg-logo="https://image.tmdb.org/t/p/w500//lFIbA0M4r8PUH8AWJAGhywsRbke.jpg" audio-track="por" description="O Show do Século - Ao Vivo - 0 — VARIADOS.",O Show do Século - Ao Vivo - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/1891616.mp4
+#EXTINF:0 type="video" tvg-name="O Último Guerreiro - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="O Último Guerreiro - 0 — VARIADOS.",O Último Guerreiro - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387890.mp4
+#EXTINF:0 type="video" tvg-name="Onde Está Deus? - 0" tvg-logo="https://image.tmdb.org/t/p/w500//5dqCKpU1IazRKrSQa0fpd0IqO0k.jpg" audio-track="por" description="Onde Está Deus? - 0 — DOCUMENTÁRIO.",Onde Está Deus? - 0
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2387694.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/" audio-track="por" description="Operacao Cupido - 0 — Geral.",Operacao Cupido - 0
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1865809.mp4
+#EXTINF:0 type="video" tvg-name="Paralelos - 0" tvg-logo="https://image.tmdb.org/t/p/w500//bD4VwV9VAcWz0ZKGI41dI2WiCyv.jpg" audio-track="por" description="Paralelos - 0 — FICÇÃO CIENTÍFICA.",Paralelos - 0
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/2387294.mp4
+#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL FHD — FILMES E SÉRIES.",PARAMOUNT CHANNEL FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/809287.m3u8
+#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL HD — FILMES E SÉRIES.",PARAMOUNT CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438184.m3u8
+#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL SD — FILMES E SÉRIES.",PARAMOUNT CHANNEL SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438186.m3u8
+#EXTINF:0 type="video" tvg-name="Renato Albani Compilado interagindo com a plateia - 0" tvg-logo="https://image.tmdb.org/t/p/w500//foQj3evAQSPEFhETJUrKpcBZH2G.jpg" audio-track="por" description="Renato Albani Compilado interagindo com a plateia - 0 — VARIADOS.",Renato Albani Compilado interagindo com a plateia - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/1891502.mp4
 #EXTINF:0 type="video" tvg-id="TVRaTimBum.br" tvg-name="RUNTIME AÇÃO" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por" description="RUNTIME AÇÃO — FILMES E SÉRIES.",RUNTIME AÇÃO
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/231438.m3u8
@@ -209,126 +227,117 @@ http://zzzip.lat:80/65689527/29278256/231445.m3u8
 #EXTINF:0 type="video" tvg-id="RBITV.br" tvg-name="RUNTIME TV & FILMES" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por" description="RUNTIME TV & FILMES — FILMES E SÉRIES.",RUNTIME TV & FILMES
 #EXTGRP:FILMES E SÉRIES
 http://zzzip.lat:80/65689527/29278256/231447.m3u8
-#EXTINF:0 type="video" tvg-name="Tomb Raider 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//qR0eGUZzYLjs3YddQGZAhqY6IEy.jpg" audio-track="por" description="Tomb Raider 2 - 0 — VARIADOS.",Tomb Raider 2 - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2393653.mp4
-#EXTINF:0 type="video" tvg-name="A Conquista Da Lua Parte 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//o2CZydIkxCQJJHlvhrMcd8GAflw.jpg" audio-track="por" description="A Conquista Da Lua Parte 2 - 0 — DOCUMENTÁRIO.",A Conquista Da Lua Parte 2 - 0
-#EXTGRP:DOCUMENTÁRIO
-http://zzzip.lat:80/movie/65689527/29278256/2393640.mp4
-#EXTINF:0 type="video" tvg-name="CamGirls - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="CamGirls - 0 — DOCUMENTÁRIO.",CamGirls - 0
-#EXTGRP:DOCUMENTÁRIO
-http://zzzip.lat:80/movie/65689527/29278256/2393622.mp4
-#EXTINF:0 type="video" tvg-name="Central Station - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Central Station - 0 — FICÇÃO CIENTÍFICA.",Central Station - 0
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/2388071.mp4
-#EXTINF:0 type="video" tvg-name="Campo Minado - 0" tvg-logo="https://image.tmdb.org/t/p/w500//g8Rgbd8XcvI8xoI4PLlOHnmsjwH.jpg" audio-track="por" description="Campo Minado - 0 — VARIADOS.",Campo Minado - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387942.mp4
-#EXTINF:0 type="video" tvg-name="Mahalia - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Mahalia - 0 — VARIADOS.",Mahalia - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387916.mp4
-#EXTINF:0 type="video" tvg-name="O Último Guerreiro - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="O Último Guerreiro - 0 — VARIADOS.",O Último Guerreiro - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387890.mp4
-#EXTINF:0 type="video" tvg-name="A Good Person - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="A Good Person - 0 — VARIADOS.",A Good Person - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387818.mp4
-#EXTINF:0 type="video" tvg-name="Onde Está Deus? - 0" tvg-logo="https://image.tmdb.org/t/p/w500//5dqCKpU1IazRKrSQa0fpd0IqO0k.jpg" audio-track="por" description="Onde Está Deus? - 0 — DOCUMENTÁRIO.",Onde Está Deus? - 0
-#EXTGRP:DOCUMENTÁRIO
-http://zzzip.lat:80/movie/65689527/29278256/2387694.mp4
-#EXTINF:0 type="video" tvg-name="O Garoto Perdido - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="O Garoto Perdido - 0 — VARIADOS.",O Garoto Perdido - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387592.mp4
-#EXTINF:0 type="video" tvg-name="Assalto! - 0" tvg-logo="https://image.tmdb.org/t/p/w500//qau4xA1zi1pooxG7hItZSQDZymI.jpg" audio-track="por" description="Assalto! - 0 — AÇÃO.",Assalto! - 0
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2387568.mp4
 #EXTINF:0 type="video" tvg-name="Sem Controle - 0" tvg-logo="https://image.tmdb.org/t/p/w500//7QbT9y4uqe1CfHh2I1b6yNUJLbg.jpg" audio-track="por" description="Sem Controle - 0 — FICÇÃO CIENTÍFICA.",Sem Controle - 0
 #EXTGRP:FICÇÃO CIENTÍFICA
 http://zzzip.lat:80/movie/65689527/29278256/2387532.mp4
-#EXTINF:0 type="video" tvg-name="Todos A Bordo - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Todos A Bordo - 0 — VARIADOS.",Todos A Bordo - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387454.mp4
-#EXTINF:0 type="video" tvg-name="Star Wars 3 - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Star Wars 3 - 0 — FICÇÃO CIENTÍFICA.",Star Wars 3 - 0
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/2387309.mp4
-#EXTINF:0 type="video" tvg-name="Paralelos - 0" tvg-logo="https://image.tmdb.org/t/p/w500//bD4VwV9VAcWz0ZKGI41dI2WiCyv.jpg" audio-track="por" description="Paralelos - 0 — FICÇÃO CIENTÍFICA.",Paralelos - 0
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/2387294.mp4
-#EXTINF:0 type="video" tvg-name="Ann Rule's Danger in the Dorm - 0" tvg-logo="https://image.tmdb.org/t/p/w500//2Kad4mEwgwiPsbI5pPxZz5epH9T.jpg" audio-track="por" description="Ann Rule's Danger in the Dorm - 0 — CINEMA TV.",Ann Rule's Danger in the Dorm - 0
-#EXTGRP:CINEMA TV
-http://zzzip.lat:80/movie/65689527/29278256/2387230.mp4
-#EXTINF:0 type="video" tvg-name="Were Wool [Dublagem Nao Oficial] - 0" tvg-logo="https://image.tmdb.org/t/p/w500//jbKw44g8qguVfcxOanz0PwEm458.jpg" audio-track="por" description="Were Wool [Dublagem Nao Oficial] - 0 — VARIADOS.",Were Wool [Dublagem Nao Oficial] - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387177.mp4
-#EXTINF:0 type="video" tvg-name="Cidade de Quem Corre - 0" tvg-logo="https://image.tmdb.org/t/p/w500//ktn3jJwdI62KHuv8v9pVlPyFHMT.jpg" audio-track="por" description="Cidade de Quem Corre - 0 — VARIADOS.",Cidade de Quem Corre - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387128.mp4
-#EXTINF:0 type="video" tvg-name="A Escola Da Vida - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="A Escola Da Vida - 0 — VARIADOS.",A Escola Da Vida - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2387116.mp4
-#EXTINF:0 type="video" tvg-name="Cama de Gato - 0" tvg-logo="https://image.tmdb.org/t/p/w500//lVo3yMIJGtCPpqSgyBVwfCpPMWV.jpg" audio-track="por" description="Cama de Gato - 0 — THRILLER.",Cama de Gato - 0
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2386867.mp4
-#EXTINF:0 type="video" tvg-name="A Conquista Da Lua Parte 1 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//fkjkkFbtZ7vGspQkV4OKuFtf1Qp.jpg" audio-track="por" description="A Conquista Da Lua Parte 1 - 0 — DOCUMENTÁRIO.",A Conquista Da Lua Parte 1 - 0
-#EXTGRP:DOCUMENTÁRIO
-http://zzzip.lat:80/movie/65689527/29278256/2386780.mp4
-#EXTINF:0 type="video" tvg-name="Amor² para Sempre - 0" tvg-logo="https://image.tmdb.org/t/p/w500//aMoRvFEZpoR1wS9YAY68oVSTz6p.jpg" audio-track="por" description="Amor² para Sempre - 0 — VARIADOS.",Amor² para Sempre - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2386713.mp4
-#EXTINF:0 type="video" tvg-name="Domingo - 0" tvg-logo="https://image.tmdb.org/t/p/w500//f6SOxN5FaQwVINvbomofcorC5q8.jpg" audio-track="por" description="Domingo - 0 — VARIADOS.",Domingo - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2386660.mp4
-#EXTINF:0 type="video" tvg-name="The Professor (1919)" tvg-logo="https://image.tmdb.org/t/p/w500//tFKtHDJQBKadOX5NY7enrZRbcee.jpg" audio-track="por" description="The Professor (1919) — COMÉDIA.",The Professor (1919)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2386609.mp4
+#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE FHD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE FHD — FILMES E SÉRIES.",SPACE FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438188.m3u8
+#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE HD — FILMES E SÉRIES.",SPACE HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438190.m3u8
+#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE SD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE SD — FILMES E SÉRIES.",SPACE SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438191.m3u8
 #EXTINF:0 type="video" tvg-name="Star Wars 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Star Wars 2 - 0 — FICÇÃO CIENTÍFICA.",Star Wars 2 - 0
 #EXTGRP:FICÇÃO CIENTÍFICA
 http://zzzip.lat:80/movie/65689527/29278256/2386589.mp4
-#EXTINF:0 type="video" tvg-name="Dua Lipa – Studio" tvg-logo="https://image.tmdb.org/t/p/w500//vNc07FNh70eFEWOz4wGhkneYbNg.jpg" audio-track="por" description="Dua Lipa – Studio — MÚSICA.",Dua Lipa – Studio
-#EXTGRP:MÚSICA
-http://zzzip.lat:80/movie/65689527/29278256/2385225.mp4
-#EXTINF:0 type="video" tvg-name="Torcidas Violentas - 0" tvg-logo="https://image.tmdb.org/t/p/w500//xirgAz0mSgaKO8HpBGPBT2Iyjc3.jpg" audio-track="por" description="Torcidas Violentas - 0 — VARIADOS.",Torcidas Violentas - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2367553.mp4
-#EXTINF:0 type="video" tvg-name="De Un Rancho A Otro - 0" tvg-logo="https://image.tmdb.org/t/p/w500//xGQBhKguTw5kXfvwZNFGP2ZYBeB.jpg" audio-track="por" description="De Un Rancho A Otro - 0 — VARIADOS.",De Un Rancho A Otro - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/2365415.mp4
+#EXTINF:0 type="video" tvg-name="Star Wars 3 - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Star Wars 3 - 0 — FICÇÃO CIENTÍFICA.",Star Wars 3 - 0
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/2387309.mp4
+#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL FHD — FILMES E SÉRIES.",STUDIO UNIVERSAL FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438194.m3u8
+#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL HD — FILMES E SÉRIES.",STUDIO UNIVERSAL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438196.m3u8
+#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL SD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL SD — FILMES E SÉRIES.",STUDIO UNIVERSAL SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438198.m3u8
+#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY FHD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY FHD — FILMES E SÉRIES.",SYFY FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438200.m3u8
+#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY HD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY HD — FILMES E SÉRIES.",SYFY HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438202.m3u8
+#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY SD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY SD — FILMES E SÉRIES.",SYFY SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438204.m3u8
+#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM FHD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM FHD — FILMES E SÉRIES.",TCM FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438206.m3u8
+#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM HD — FILMES E SÉRIES.",TCM HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438208.m3u8
+#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM SD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM SD — FILMES E SÉRIES.",TCM SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438210.m3u8
+#EXTINF:0 type="video" tvg-name="The Professor (1919)" tvg-logo="https://image.tmdb.org/t/p/w500//tFKtHDJQBKadOX5NY7enrZRbcee.jpg" audio-track="por" description="The Professor (1919) — COMÉDIA.",The Professor (1919)
+#EXTGRP:COMÉDIA
+http://zzzip.lat:80/movie/65689527/29278256/2386609.mp4
 #EXTINF:0 type="video" tvg-name="The Weight of Eyes - 0" tvg-logo="https://image.tmdb.org/t/p/w500//gCZH2F6rNAZ5mxlACPMo3hfhn6y.jpg" audio-track="por" description="The Weight of Eyes - 0 — TERROR.",The Weight of Eyes - 0
 #EXTGRP:TERROR
 http://zzzip.lat:80/movie/65689527/29278256/2365395.mp4
-#EXTINF:0 type="video" tvg-name="O Presente Perfeito - 0" tvg-logo="https://image.tmdb.org/t/p/w500//8VnWYBhnhRedjsjzng2NITGnC8X.jpg" audio-track="por" description="O Presente Perfeito - 0 — ROMANCE.",O Presente Perfeito - 0
-#EXTGRP:ROMANCE
-http://zzzip.lat:80/movie/65689527/29278256/2332833.mp4
-#EXTINF:0 type="video" tvg-name="Nauru" tvg-logo="https://image.tmdb.org/t/p/w780/b2MfIdDTdXkK65HgnSsdjlPDBk6.jpg" audio-track="por" description="Nauru — FICÇÃO CIENTÍFICA.",Nauru
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/2054804.mp4
-#EXTINF:0 type="video" tvg-name="Nando Viana  A vida nao ta nem ai pro teu planejamento - 0" tvg-logo="https://image.tmdb.org/t/p/w500//h9np5V0a9kwxMkv4HzI2GED1Njb.jpg" audio-track="por" description="Nando Viana A vida nao ta nem ai pro teu planejamento - 0 — VARIADOS.",Nando Viana A vida nao ta nem ai pro teu planejamento - 0
+#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT FHD — FILMES E SÉRIES.",TNT FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438212.m3u8
+#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT HD — FILMES E SÉRIES.",TNT HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438214.m3u8
+#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT SD — FILMES E SÉRIES.",TNT SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438216.m3u8
+#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES FHD — FILMES E SÉRIES.",TNT SÉRIES FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438218.m3u8
+#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES HD — FILMES E SÉRIES.",TNT SÉRIES HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438220.m3u8
+#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES SD — FILMES E SÉRIES.",TNT SÉRIES SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438222.m3u8
+#EXTINF:0 type="video" tvg-name="Todos A Bordo - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Todos A Bordo - 0 — VARIADOS.",Todos A Bordo - 0
 #EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/1891740.mp4
-#EXTINF:0 type="video" tvg-name="Bon Jovi  Live at Rock In Rio - 0" tvg-logo="https://image.tmdb.org/t/p/w500//omnH1Vu2CtSZKznSA18WFJBObDx.jpg" audio-track="por" description="Bon Jovi Live at Rock In Rio - 0 — VARIADOS.",Bon Jovi Live at Rock In Rio - 0
+http://zzzip.lat:80/movie/65689527/29278256/2387454.mp4
+#EXTINF:0 type="video" tvg-name="Tomb Raider 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//qR0eGUZzYLjs3YddQGZAhqY6IEy.jpg" audio-track="por" description="Tomb Raider 2 - 0 — VARIADOS.",Tomb Raider 2 - 0
 #EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/1891687.mp4
-#EXTINF:0 type="video" tvg-name="O Show do Século - Ao Vivo - 0" tvg-logo="https://image.tmdb.org/t/p/w500//lFIbA0M4r8PUH8AWJAGhywsRbke.jpg" audio-track="por" description="O Show do Século - Ao Vivo - 0 — VARIADOS.",O Show do Século - Ao Vivo - 0
+http://zzzip.lat:80/movie/65689527/29278256/2393653.mp4
+#EXTINF:0 type="video" tvg-name="Torcidas Violentas - 0" tvg-logo="https://image.tmdb.org/t/p/w500//xirgAz0mSgaKO8HpBGPBT2Iyjc3.jpg" audio-track="por" description="Torcidas Violentas - 0 — VARIADOS.",Torcidas Violentas - 0
 #EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/1891616.mp4
-#EXTINF:0 type="video" tvg-name="As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0" tvg-logo="https://image.tmdb.org/t/p/w500//bkVICY7cPup6ZLURmwfNDDLtXBf.jpg" audio-track="por" description="As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0 — VARIADOS.",As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/1891515.mp4
-#EXTINF:0 type="video" tvg-name="Renato Albani Compilado interagindo com a plateia - 0" tvg-logo="https://image.tmdb.org/t/p/w500//foQj3evAQSPEFhETJUrKpcBZH2G.jpg" audio-track="por" description="Renato Albani Compilado interagindo com a plateia - 0 — VARIADOS.",Renato Albani Compilado interagindo com a plateia - 0
-#EXTGRP:VARIADOS
-http://zzzip.lat:80/movie/65689527/29278256/1891502.mp4
-#EXTINF:0 type="video" tvg-name="GRUPO REVELACAO AO VIVO NO MORRO - 0" tvg-logo="https://image.tmdb.org/t/p/w500//dkQtDRg5yE7U7aoxLOQ8cRQLMwc.jpg" audio-track="por" description="GRUPO REVELACAO AO VIVO NO MORRO - 0 — MÚSICA.",GRUPO REVELACAO AO VIVO NO MORRO - 0
-#EXTGRP:MÚSICA
-http://zzzip.lat:80/movie/65689527/29278256/1888524.mp4
+http://zzzip.lat:80/movie/65689527/29278256/2367553.mp4
 #EXTINF:0 type="video" tvg-name="Transmission Volume 1 - 0" tvg-logo="https://image.tmdb.org/t/p/w500//af7tLr3pQJ1xykDnzXHdNGIVIPu.jpg" audio-track="por" description="Transmission Volume 1 - 0 — FICÇÃO CIENTÍFICA.",Transmission Volume 1 - 0
 #EXTGRP:FICÇÃO CIENTÍFICA
 http://zzzip.lat:80/movie/65689527/29278256/1883162.mp4
-#EXTINF:0 type="video" tvg-name="De Roger Corman Corrida Mortal" tvg-logo="https://image.tmdb.org/t/p/w500//cVLgEozCt7Sws03V2dIVphBsFYK.jpg" audio-track="por" description="De Roger Corman Corrida Mortal — FICÇÃO CIENTÍFICA.",De Roger Corman Corrida Mortal
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/1881565.mp4
-#EXTINF:0 type="video" tvg-name="Blade Runner" tvg-logo="https://image.tmdb.org/t/p/w500//gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" audio-track="por" description="Blade Runner — FICÇÃO CIENTÍFICA.",Blade Runner
-#EXTGRP:FICÇÃO CIENTÍFICA
-http://zzzip.lat:80/movie/65689527/29278256/1881458.mp4
-#EXTINF:0 type="video" tvg-name="Coronavirus Como Tudo Comecou - 0" tvg-logo="https://image.tmdb.org/t/p/w500//yYGBVZIRy8uSz8XGrHwIRAABkJ3.jpg" audio-track="por" description="Coronavirus Como Tudo Comecou - 0 — DOCUMENTÁRIO.",Coronavirus Como Tudo Comecou - 0
-#EXTGRP:DOCUMENTÁRIO
-http://zzzip.lat:80/movie/65689527/29278256/1867344.mp4
+#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL FHD — FILMES E SÉRIES.",UNIVERSAL CHANNEL FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438224.m3u8
+#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL HD — FILMES E SÉRIES.",UNIVERSAL CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438226.m3u8
+#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL SD — FILMES E SÉRIES.",UNIVERSAL CHANNEL SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438228.m3u8
+#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE FHD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE FHD — FILMES E SÉRIES.",UNIVERSAL PREMIERE FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438230.m3u8
+#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE HD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE HD — FILMES E SÉRIES.",UNIVERSAL PREMIERE HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438233.m3u8
+#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE SD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE SD — FILMES E SÉRIES.",UNIVERSAL PREMIERE SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/809289.m3u8
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/iRAtzvJy03t7bpdonoF7YXGxsov.jpg" audio-track="por" description="Vida de Cachorro (1918) — Geral.",Vida de Cachorro (1918)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1807975.mp4
+#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL FHD — FILMES E SÉRIES.",WARNER CHANNEL FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438239.m3u8
+#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL HD — FILMES E SÉRIES.",WARNER CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438241.m3u8
+#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL SD — FILMES E SÉRIES.",WARNER CHANNEL SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438243.m3u8
+#EXTINF:0 type="video" tvg-name="Were Wool [Dublagem Nao Oficial] - 0" tvg-logo="https://image.tmdb.org/t/p/w500//jbKw44g8qguVfcxOanz0PwEm458.jpg" audio-track="por" description="Were Wool [Dublagem Nao Oficial] - 0 — VARIADOS.",Were Wool [Dublagem Nao Oficial] - 0
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387177.mp4

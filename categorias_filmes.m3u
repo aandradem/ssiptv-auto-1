@@ -27,6 +27,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/fic
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-4k.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-e-series.png" description="FILMES E SÉRIES (70).",FILMES E SÉRIES
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-e-series.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/geral.png" description="Geral (5862).",Geral
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/geral.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/guerra.png" description="GUERRA (531).",GUERRA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/guerra.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/historia.png" description="HISTÓRIA (695).",HISTÓRIA
