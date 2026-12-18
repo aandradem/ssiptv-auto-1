@@ -4,6 +4,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -14,10 +15,11 @@ LISTAS_DIR = BASE_DIR / "listas"
 CACHE_SINOPSES = CACHE_DIR / "sinopses.json"
 SAIDA_M3U = LISTAS_DIR / "lista_final.m3u"
 
-M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "http://4t75eg.cloud/get.php?username=hZ9He8&password=1Uf2Uw&type=m3u_plus").strip()
-M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "http://zzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=hls").strip()
+M3U_FONTE_URL = os.getenv("M3U_FONTE_URL", "").strip()
+M3U_RESERVA_URL = os.getenv("M3U_RESERVA_URL", "").strip()
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
 MAX_TMDB_POR_EXECUCAO = int(os.getenv("MAX_TMDB_POR_EXECUCAO", "120"))
+TMDB_TTL_FALHA_SEG = int(os.getenv("TMDB_TTL_FALHA_SEG", str(7 * 86400)))
 
 FORCAR_STREAMS = {
     x.strip().lower()
@@ -26,10 +28,10 @@ FORCAR_STREAMS = {
 }
 
 RE_ADULTO = re.compile(
-    r"\b(xxx|adulto|adult|porn|sex|erotic|erotico|erótico|hentai|playboy|xvideos|xnxx|redtube|cam4|chaturbate|onlyfans|18\+|hot\s*tv)\b",
+    r"\b(xxx|adulto|porn|erotic|erotico|erótico|hentai|playboy|xvideos|xnxx|redtube|cam4|chaturbate|onlyfans|18\+)\b",
     re.I,
 )
-RE_EXT_MIDIA = re.compile(r"\.(mp4|mkv|avi|mov)(\?|$)", re.I)
+RE_EXT_MIDIA = re.compile(r"\.(mp4|mkv|avi|mov|ts)(\?|$)", re.I)
 RE_M3U8 = re.compile(r"\.m3u8(?:$|[?#])", re.I)
 RE_SERIE_CAT = re.compile(r"^(SERIES|SÉRIES|NOVELAS|DORAMAS|ANIMES)\b", re.I)
 RE_FILME_CAT = re.compile(r"^(FILMES|CINEMA|LANÇAMENTOS)\b", re.I)
@@ -42,6 +44,7 @@ RE_SERIE_CORTE = re.compile(
     r"\s*[-–|]?\s*(S\d{1,2}\s*E\d{1,4}|T\d{1,2}\s*E\d{1,4}|0*\d{1,2}x\d{1,4}|(?:EP\.?|EPIS[ÓO]DIO|CAP\.?|CAP[ÍI]TULO)\s*\d+|TEMPORADA\s*\d+).*$",
     re.I,
 )
+RE_ATTR = re.compile(r"""(?i)\b{attr}\s*=\s*(['"])(.*?)\1""")
 
 USER_AGENTS = [
     "VLC/3.0.20 LibVLC/3.0.20",
@@ -50,15 +53,16 @@ USER_AGENTS = [
 ]
 
 
+def normalizar_ascii(texto: str) -> str:
+    nfkd = unicodedata.normalize("NFKD", texto or "")
+    return "".join(ch for ch in nfkd if not unicodedata.combining(ch)).lower().strip()
+
+
 def baixar_texto(url: str, timeout: int = 35, tentativas: int = 3) -> str:
     ultimo_erro = None
     for tentativa in range(1, tentativas + 1):
         ua = USER_AGENTS[(tentativa - 1) % len(USER_AGENTS)]
-        headers = {
-            "User-Agent": ua,
-            "Accept": "*/*",
-            "Connection": "close",
-        }
+        headers = {"User-Agent": ua, "Accept": "*/*", "Connection": "close"}
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -74,15 +78,13 @@ def baixar_texto(url: str, timeout: int = 35, tentativas: int = 3) -> str:
 
 
 def extrair_attr(linha: str, attr: str) -> str:
-    for q in ('"', "'"):
-        chave = f"{attr}={q}"
-        i = linha.find(chave)
-        if i != -1:
-            ini = i + len(chave)
-            fim = linha.find(q, ini)
-            if fim != -1:
-                return linha[ini:fim].strip()
-    return ""
+    padrao = re.compile(rf"""(?i)\b{re.escape(attr)}\s*=\s*(['"])(.*?)\1""")
+    m = padrao.search(linha)
+    return m.group(2).strip() if m else ""
+
+
+def tem_attr(linha: str, attr: str) -> bool:
+    return bool(re.search(rf"""(?i)\b{re.escape(attr)}\s*=""", linha))
 
 
 def limpar_resumo(texto: str, limite: int = 220) -> str:
@@ -107,15 +109,15 @@ def normalizar_titulo_busca(titulo: str, eh_serie: bool) -> str:
 
 
 def detectar_categoria(grupo: str, url: str) -> str:
-    g_low = (grupo or "").strip().lower()
+    g_norm = normalizar_ascii(grupo)
     u_low = (url or "").strip().lower()
-    if g_low in FORCAR_STREAMS:
+    if g_norm in {normalizar_ascii(x) for x in FORCAR_STREAMS}:
         return "streams"
-    if "/series/" in u_low or RE_SERIE_CAT.search(grupo):
+    if "/series/" in u_low or RE_SERIE_CAT.search(grupo or ""):
         return "series"
     if RE_M3U8.search(u_low):
         return "streams"
-    if "/movie/" in u_low or RE_EXT_MIDIA.search(u_low) or RE_FILME_CAT.search(grupo):
+    if "/movie/" in u_low or RE_EXT_MIDIA.search(u_low) or RE_FILME_CAT.search(grupo or ""):
         return "filmes"
     return "streams"
 
@@ -123,7 +125,8 @@ def detectar_categoria(grupo: str, url: str) -> str:
 def carregar_cache() -> dict:
     if CACHE_SINOPSES.exists():
         try:
-            return json.loads(CACHE_SINOPSES.read_text(encoding="utf-8"))
+            data = json.loads(CACHE_SINOPSES.read_text(encoding="utf-8"))
+            return data if isinstance(data, dict) else {}
         except Exception:
             return {}
     return {}
@@ -131,15 +134,17 @@ def carregar_cache() -> dict:
 
 def salvar_cache(cache: dict) -> None:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    CACHE_SINOPSES.write_text(
+    tmp = CACHE_SINOPSES.with_suffix(".json.tmp")
+    tmp.write_text(
         json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True),
         encoding="utf-8",
     )
+    tmp.replace(CACHE_SINOPSES)
 
 
 def buscar_tmdb(titulo: str, eh_serie: bool, ano: str) -> dict:
     if not TMDB_API_KEY or not titulo:
-        return {}
+        return {"miss_at": int(time.time())}
     tipo = "tv" if eh_serie else "movie"
     params = {
         "api_key": TMDB_API_KEY,
@@ -156,7 +161,7 @@ def buscar_tmdb(titulo: str, eh_serie: bool, ano: str) -> dict:
             dados = json.loads(resp.read().decode("utf-8", errors="ignore"))
         results = dados.get("results") or []
         if not results:
-            return {}
+            return {"miss_at": int(time.time())}
         top = results[0]
         return {
             "desc": limpar_resumo(top.get("overview") or ""),
@@ -167,11 +172,11 @@ def buscar_tmdb(titulo: str, eh_serie: bool, ano: str) -> dict:
             ),
         }
     except Exception:
-        return {}
+        return {"miss_at": int(time.time())}
 
 
 def injetar_attr(extinf: str, attr: str, valor: str) -> str:
-    if not valor or f'{attr}="' in extinf:
+    if not valor or tem_attr(extinf, attr):
         return extinf
     idx = extinf.rfind(",")
     if idx == -1:
@@ -180,10 +185,20 @@ def injetar_attr(extinf: str, attr: str, valor: str) -> str:
     return f'{extinf[:idx]} {attr}="{seguro}"{extinf[idx:]}'
 
 
+def cache_valido(meta: dict, agora: int) -> bool:
+    if not meta:
+        return False
+    if meta.get("desc") or meta.get("poster"):
+        return True
+    miss_at = meta.get("miss_at", 0)
+    return (agora - miss_at) < TMDB_TTL_FALHA_SEG
+
+
 def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, saida: list) -> None:
     linhas = texto.splitlines()
     info = None
     desc_ext = ""
+    agora = int(time.time())
 
     for raw in linhas:
         linha = raw.strip()
@@ -210,7 +225,8 @@ def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, sai
             continue
 
         cat = detectar_categoria(grupo, stream_url)
-        chave_dedup = f"{cat}|{titulo.lower()}|{stream_url.split('?')[0].lower()}"
+        titulo_norm = normalizar_ascii(normalizar_titulo_busca(titulo, cat == "series"))
+        chave_dedup = f"{cat}|{titulo_norm}|{stream_url.split('?')[0].lower()}"
         if chave_dedup in vistos:
             info = None
             desc_ext = ""
@@ -225,13 +241,16 @@ def processar_m3u(texto: str, vistos: set, cache: dict, contador_tmdb: list, sai
             t_busca = normalizar_titulo_busca(titulo, eh_serie)
             m_ano = RE_ANO.search(titulo)
             ano = m_ano.group(1) if m_ano else ""
-            c_key = f"{cat}:{t_busca.lower()}:{ano}"
+            c_key = f"{cat}:{normalizar_ascii(t_busca)}:{ano}"
 
-            if c_key not in cache and contador_tmdb[0] < MAX_TMDB_POR_EXECUCAO:
-                cache[c_key] = buscar_tmdb(t_busca, eh_serie, ano)
+            meta = cache.get(c_key)
+            if not cache_valido(meta or {}, agora) and contador_tmdb[0] < MAX_TMDB_POR_EXECUCAO:
+                meta = buscar_tmdb(t_busca, eh_serie, ano)
+                cache[c_key] = meta
                 contador_tmdb[0] += 1
+                time.sleep(0.15)
 
-            meta = cache.get(c_key) or {}
+            meta = meta or {}
             resumo = meta.get("desc", "")
             if meta.get("poster") and not extrair_attr(info_final, "tvg-logo"):
                 info_final = injetar_attr(info_final, "tvg-logo", meta["poster"])
@@ -280,7 +299,9 @@ def main() -> int:
 
     LISTAS_DIR.mkdir(parents=True, exist_ok=True)
     conteudo = "\n".join(saida) + "\n"
-    SAIDA_M3U.write_text(conteudo, encoding="utf-8")
+    tmp_m3u = SAIDA_M3U.with_suffix(".m3u.tmp")
+    tmp_m3u.write_text(conteudo, encoding="utf-8")
+    tmp_m3u.replace(SAIDA_M3U)
     salvar_cache(cache)
 
     digest = hashlib.sha256(conteudo.encode("utf-8")).hexdigest()[:12]
