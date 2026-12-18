@@ -49,13 +49,11 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           for f in listas/lista_final.m3u listas/filmes.m3u listas/series.m3u listas/streams.m3u cache/sinopses.json; do
             if [ -f "$f" ]; then
               git add "$f"
             fi
           done
-
           if git diff --cached --quiet; then
             echo "Sem alterações para commitar no main."
           else
@@ -71,19 +69,15 @@ jobs:
             echo "Aviso: dist/ssiptv/index.m3u não foi gerado nesta execução. Pulando publicação."
             exit 0
           fi
-
           WORKTREE_DIR="$(mktemp -d)"
           git fetch origin ssiptv-dist || true
-
           if git show-ref --verify --quiet refs/remotes/origin/ssiptv-dist; then
             git worktree add -B ssiptv-dist "$WORKTREE_DIR" origin/ssiptv-dist
           else
             git worktree add --orphan -b ssiptv-dist "$WORKTREE_DIR"
           fi
-
           rm -rf "$WORKTREE_DIR"/*
           cp -r dist/ssiptv/. "$WORKTREE_DIR"/
-
           cd "$WORKTREE_DIR"
           git add -A
           if git diff --cached --quiet; then
@@ -93,6 +87,5 @@ jobs:
             git pull --rebase -X ours origin ssiptv-dist || true
             git push -u origin ssiptv-dist
           fi
-
           cd "${{ github.workspace }}"
           git worktree remove --force "$WORKTREE_DIR"
