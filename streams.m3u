@@ -1766,13 +1766,13 @@ http://zzzip.lat:80/65689527/29278256/235801.m3u8
 #EXTINF:0 type="stream" tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN SD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" audio-track="por",TELECINE FUN SD LEGENDADO
 #EXTGRP:CANAIS LEGENDADOS
 http://zzzip.lat:80/65689527/29278256/235800.m3u8
-#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  FHD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA  FHD LEGENDADO
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  FHD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA FHD LEGENDADO
 #EXTGRP:CANAIS LEGENDADOS
 http://zzzip.lat:80/65689527/29278256/235799.m3u8
-#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  HD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA  HD LEGENDADO
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  HD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA HD LEGENDADO
 #EXTGRP:CANAIS LEGENDADOS
 http://zzzip.lat:80/65689527/29278256/235798.m3u8
-#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  SD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA  SD LEGENDADO
+#EXTINF:0 type="stream" tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA  SD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" audio-track="por",TELECINE PIPOCA SD LEGENDADO
 #EXTGRP:CANAIS LEGENDADOS
 http://zzzip.lat:80/65689527/29278256/235797.m3u8
 #EXTINF:0 type="stream" tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM FHD LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" audio-track="por",TELECINE PREMIUM FHD LEGENDADO
@@ -1847,13 +1847,13 @@ http://zzzip.lat:80/65689527/29278256/828934.m3u8
 #EXTINF:0 type="stream" tvg-id="Xsports.br" tvg-name="XSPORTS FHD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" audio-track="por",XSPORTS FHD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/828933.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV HD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV HD
+#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV HD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV HD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/1608808.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV FHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV FHD
+#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV FHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV FHD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/232869.m3u8
-#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV UHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV UHD
+#EXTINF:0 type="stream" tvg-id="GETV.br" tvg-name="GE TV UHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" audio-track="por",GE TV UHD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/1713269.m3u8
 #EXTINF:0 type="stream" tvg-id="NSports.br" tvg-name="NSPORTS SD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" audio-track="por",NSPORTS SD
@@ -2693,216 +2693,6 @@ http://zzzip.lat:80/65689527/29278256/438125.m3u8
 #EXTINF:0 type="stream" tvg-id="HBOXtreme.br" tvg-name="HBO XTREME FHD" tvg-logo="https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png" audio-track="por",HBO XTREME FHD
 #EXTGRP:HBO
 http://zzzip.lat:80/65689527/29278256/438123.m3u8
-#EXTINF:0 type="stream" tvg-id="AE.br" tvg-name="A&E SD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por",A&E SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438133.m3u8
-#EXTINF:0 type="stream" tvg-id="AE.br" tvg-name="A&E HD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por",A&E HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438131.m3u8
-#EXTINF:0 type="stream" tvg-id="AE.br" tvg-name="A&E FHD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por",A&E FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438129.m3u8
-#EXTINF:0 type="stream" tvg-id="AMC.br" tvg-name="AMC SD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por",AMC SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438139.m3u8
-#EXTINF:0 type="stream" tvg-id="AMC.br" tvg-name="AMC HD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por",AMC HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438137.m3u8
-#EXTINF:0 type="stream" tvg-id="AMC.br" tvg-name="AMC FHD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por",AMC FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438135.m3u8
-#EXTINF:0 type="stream" tvg-id="AXN.br" tvg-name="AXN SD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por",AXN SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438145.m3u8
-#EXTINF:0 type="stream" tvg-id="AXN.br" tvg-name="AXN HD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por",AXN HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438143.m3u8
-#EXTINF:0 type="stream" tvg-id="AXN.br" tvg-name="AXN FHD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por",AXN FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438141.m3u8
-#EXTINF:0 type="stream" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por",CANAL BRASIL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438151.m3u8
-#EXTINF:0 type="stream" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por",CANAL BRASIL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438149.m3u8
-#EXTINF:0 type="stream" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por",CANAL BRASIL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438147.m3u8
-#EXTINF:0 type="stream" tvg-id="SonyChannel.br" tvg-name="CANAL SONY SD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por",CANAL SONY SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438157.m3u8
-#EXTINF:0 type="stream" tvg-id="SonyChannel.br" tvg-name="CANAL SONY HD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por",CANAL SONY HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438155.m3u8
-#EXTINF:0 type="stream" tvg-id="SonyChannel.br" tvg-name="CANAL SONY FHD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por",CANAL SONY FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438153.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cinemax-1" tvg-name="CINEMAX SD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por",CINEMAX SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438169.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cinemax-1" tvg-name="CINEMAX HD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por",CINEMAX HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438167.m3u8
-#EXTINF:0 type="stream" tvg-id="br#cinemax-1" tvg-name="CINEMAX FHD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por",CINEMAX FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438165.m3u8
-#EXTINF:0 type="stream" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS SD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por",FILM&ARTS SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438175.m3u8
-#EXTINF:0 type="stream" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS HD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por",FILM&ARTS HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438173.m3u8
-#EXTINF:0 type="stream" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS FHD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por",FILM&ARTS FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438171.m3u8
-#EXTINF:0 type="stream" tvg-id="br#megapix-hd" tvg-name="MEGAPIX SD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por",MEGAPIX SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438180.m3u8
-#EXTINF:0 type="stream" tvg-id="br#megapix-hd" tvg-name="MEGAPIX HD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por",MEGAPIX HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438178.m3u8
-#EXTINF:0 type="stream" tvg-id="br#megapix-hd" tvg-name="MEGAPIX FHD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por",MEGAPIX FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438176.m3u8
-#EXTINF:0 type="stream" tvg-id="Space.br" tvg-name="SPACE SD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por",SPACE SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438191.m3u8
-#EXTINF:0 type="stream" tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por",SPACE HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438190.m3u8
-#EXTINF:0 type="stream" tvg-id="Space.br" tvg-name="SPACE FHD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por",SPACE FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438188.m3u8
-#EXTINF:0 type="stream" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL SD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por",STUDIO UNIVERSAL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438198.m3u8
-#EXTINF:0 type="stream" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por",STUDIO UNIVERSAL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438196.m3u8
-#EXTINF:0 type="stream" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por",STUDIO UNIVERSAL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438194.m3u8
-#EXTINF:0 type="stream" tvg-id="br#syfy-hd" tvg-name="SYFY SD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por",SYFY SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438204.m3u8
-#EXTINF:0 type="stream" tvg-id="br#syfy-hd" tvg-name="SYFY HD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por",SYFY HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438202.m3u8
-#EXTINF:0 type="stream" tvg-id="br#syfy-hd" tvg-name="SYFY FHD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por",SYFY FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438200.m3u8
-#EXTINF:0 type="stream" tvg-id="TCM.br" tvg-name="TCM SD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por",TCM SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438210.m3u8
-#EXTINF:0 type="stream" tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por",TCM HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438208.m3u8
-#EXTINF:0 type="stream" tvg-id="TCM.br" tvg-name="TCM FHD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por",TCM FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438206.m3u8
-#EXTINF:0 type="stream" tvg-id="br#tnt-hd" tvg-name="TNT SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por",TNT SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438216.m3u8
-#EXTINF:0 type="stream" tvg-id="br#tnt-hd" tvg-name="TNT HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por",TNT HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438214.m3u8
-#EXTINF:0 type="stream" tvg-id="br#tnt-hd" tvg-name="TNT FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por",TNT FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438212.m3u8
-#EXTINF:0 type="stream" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por",TNT SÉRIES SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438222.m3u8
-#EXTINF:0 type="stream" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por",TNT SÉRIES HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438220.m3u8
-#EXTINF:0 type="stream" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por",TNT SÉRIES FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438218.m3u8
-#EXTINF:0 type="stream" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por",UNIVERSAL CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438228.m3u8
-#EXTINF:0 type="stream" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por",UNIVERSAL CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438226.m3u8
-#EXTINF:0 type="stream" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por",UNIVERSAL CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438224.m3u8
-#EXTINF:0 type="stream" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE SD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por",UNIVERSAL PREMIERE SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/809289.m3u8
-#EXTINF:0 type="stream" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE HD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por",UNIVERSAL PREMIERE HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438233.m3u8
-#EXTINF:0 type="stream" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE FHD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por",UNIVERSAL PREMIERE FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438230.m3u8
-#EXTINF:0 type="stream" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por",WARNER CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438243.m3u8
-#EXTINF:0 type="stream" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por",WARNER CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438241.m3u8
-#EXTINF:0 type="stream" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por",WARNER CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438239.m3u8
-#EXTINF:0 type="stream" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por",PARAMOUNT CHANNEL SD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438186.m3u8
-#EXTINF:0 type="stream" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por",PARAMOUNT CHANNEL HD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/438184.m3u8
-#EXTINF:0 type="stream" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por",PARAMOUNT CHANNEL FHD
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/809287.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 01" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 01
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235860.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 02" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 02
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235861.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 03" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 03
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235862.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 04" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 04
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235863.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 05" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 05
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235864.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 06" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 06
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235865.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 07" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 07
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235866.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 08" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 08
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235867.m3u8
-#EXTINF:0 type="stream" tvg-id="IdealTV.br" tvg-name="CINE 09" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" audio-track="por",CINE 09
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/235868.m3u8
-#EXTINF:0 type="stream" tvg-id="TVRaTimBum.br" tvg-name="RUNTIME AÇÃO" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME AÇÃO
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231438.m3u8
-#EXTINF:0 type="stream" tvg-id="RedeMinas.br" tvg-name="RUNTIME CINE ESPANTO" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME CINE ESPANTO
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231440.m3u8
-#EXTINF:0 type="stream" tvg-id="TVJustica.br" tvg-name="RUNTIME COMÉDIA" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME COMÉDIA
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231441.m3u8
-#EXTINF:0 type="stream" tvg-id="TVACritica.br" tvg-name="RUNTIME CRIME" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME CRIME
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231442.m3u8
-#EXTINF:0 type="stream" tvg-id="TVLiberal.br" tvg-name="RUNTIME FAMÍLIA" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME FAMÍLIA
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231443.m3u8
-#EXTINF:0 type="stream" tvg-id="TVVerdesMares.br" tvg-name="RUNTIME ROMANCE" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME ROMANCE
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231445.m3u8
-#EXTINF:0 type="stream" tvg-id="RBITV.br" tvg-name="RUNTIME TV & FILMES" tvg-logo="http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png" audio-track="por",RUNTIME TV & FILMES
-#EXTGRP:FILMES E SÉRIES
-http://zzzip.lat:80/65689527/29278256/231447.m3u8
 #EXTINF:0 type="stream" tvg-id="br#curta-hd" tvg-name="CURTA! SD" tvg-logo="https://img.onetv.plus/icones_channels/Curta_HD.png" audio-track="por",CURTA! SD
 #EXTGRP:VARIEDADES
 http://zzzip.lat:80/65689527/29278256/235751.m3u8
@@ -3479,10 +3269,10 @@ http://zzzip.lat:80/65689527/29278256/829095.m3u8
 #EXTINF:0 type="stream" tvg-name="NFL TV FHD" tvg-logo="https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png" audio-track="por",NFL TV FHD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/1608807.m3u8
-#EXTINF:0 type="stream" tvg-id="RecordTVMinas.br" tvg-name="RED BULL TV HD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" group-title="ESPORTES",RED BULL TV HD
+#EXTINF:0 type="stream" tvg-id="RecordTVMinas.br" tvg-name="RED BULL TV HD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",RED BULL TV HD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/232870.m3u8
-#EXTINF:0 type="stream" tvg-name="RED BULL TV FHD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" group-title="ESPORTES",RED BULL TV FHD
+#EXTINF:0 type="stream" tvg-name="RED BULL TV FHD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" audio-track="por",RED BULL TV FHD
 #EXTGRP:ESPORTES
 http://zzzip.lat:80/65689527/29278256/1774631.m3u8
 #EXTINF:0 type="stream" tvg-name="MR OLYMPIA HD¹" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" audio-track="por",MR OLYMPIA HD¹
@@ -3977,7 +3767,7 @@ http://zzzip.lat:80/65689527/29278256/2341204.m3u8
 #EXTINF:0 type="stream" tvg-id="24KITNL" tvg-name="24 Kitchen HD" tvg-logo="http://top-logos.xyz/pt/24kitchen.png" audio-track="por",24 Kitchen HD
 #EXTGRP:PORTUGAL | CANAIS ABERTOS
 http://zzzip.lat:80/65689527/29278256/2341205.m3u8
-#EXTINF:0 type="stream" tvg-id="CANALQ.pt" tvg-name="Canal  Q HD" tvg-logo="http://top-logos.xyz/pt/canalq.png" audio-track="por",Canal  Q HD
+#EXTINF:0 type="stream" tvg-id="CANALQ.pt" tvg-name="Canal  Q HD" tvg-logo="http://top-logos.xyz/pt/canalq.png" audio-track="por",Canal Q HD
 #EXTGRP:PORTUGAL | CANAIS ABERTOS
 http://zzzip.lat:80/65689527/29278256/2341206.m3u8
 #EXTINF:0 type="stream" tvg-id="Globo.pt" tvg-name="Globo Portugall HD" tvg-logo="http://top-logos.xyz/pt/tvglobo.png" audio-track="por",Globo Portugall HD
@@ -4073,7 +3863,7 @@ http://zzzip.lat:80/65689527/29278256/2341237.m3u8
 #EXTINF:0 type="stream" tvg-id="DogTV.us" tvg-name="Dog TV HD" tvg-logo="http://top-logos.xyz/pt/dogtv.png" audio-track="por",Dog TV HD
 #EXTGRP:PORTUGAL | VARIEDADES
 http://zzzip.lat:80/65689527/29278256/2341238.m3u8
-#EXTINF:0 type="stream" tvg-id="FoodNetwork.br" tvg-name="Food  Network HD" tvg-logo="http://top-logos.xyz/pt/food.png" audio-track="por",Food  Network HD
+#EXTINF:0 type="stream" tvg-id="FoodNetwork.br" tvg-name="Food  Network HD" tvg-logo="http://top-logos.xyz/pt/food.png" audio-track="por",Food Network HD
 #EXTGRP:PORTUGAL | VARIEDADES
 http://zzzip.lat:80/65689527/29278256/2341239.m3u8
 #EXTINF:0 type="stream" tvg-id="History.br" tvg-name="History HD" tvg-logo="http://top-logos.xyz/pt/historia.png" audio-track="por",History HD
@@ -4109,7 +3899,7 @@ http://zzzip.lat:80/65689527/29278256/2341249.m3u8
 #EXTINF:0 type="stream" tvg-id="TLC.br" tvg-name="Tlc HD" tvg-logo="http://top-logos.xyz/pt/tlc.png" audio-track="por",Tlc HD
 #EXTGRP:PORTUGAL | VARIEDADES
 http://zzzip.lat:80/65689527/29278256/2341250.m3u8
-#EXTINF:0 type="stream" tvg-id="TraceToca.pt" tvg-name="Trace  Toca HD" tvg-logo="http://top-logos.xyz/pt/tracetoca.png" audio-track="por",Trace  Toca HD
+#EXTINF:0 type="stream" tvg-id="TraceToca.pt" tvg-name="Trace  Toca HD" tvg-logo="http://top-logos.xyz/pt/tracetoca.png" audio-track="por",Trace Toca HD
 #EXTGRP:PORTUGAL | VARIEDADES
 http://zzzip.lat:80/65689527/29278256/2341251.m3u8
 #EXTINF:0 type="stream" tvg-id="TRCURSD" tvg-name="Trace Urban HD" tvg-logo="http://top-logos.xyz/pt/traceurban.png" audio-track="por",Trace Urban HD
@@ -4178,7 +3968,7 @@ http://zzzip.lat:80/65689527/29278256/2341272.m3u8
 #EXTINF:0 type="stream" tvg-id="ABolaTV.pt" tvg-name="Bola TV FHD" tvg-logo="http://top-logos.xyz/pt/abolatv.png" audio-track="por",Bola TV FHD
 #EXTGRP:PORTUGAL | ESPORTES
 http://zzzip.lat:80/65689527/29278256/2341273.m3u8
-#EXTINF:0 type="stream" tvg-id="BTV.pt" tvg-name="Btv  FHD" tvg-logo="https://i.imgur.com/LKgrMqx.png" audio-track="por",Btv  FHD
+#EXTINF:0 type="stream" tvg-id="BTV.pt" tvg-name="Btv  FHD" tvg-logo="https://i.imgur.com/LKgrMqx.png" audio-track="por",Btv FHD
 #EXTGRP:PORTUGAL | ESPORTES
 http://zzzip.lat:80/65689527/29278256/2341274.m3u8
 #EXTINF:0 type="stream" tvg-id="BTV.pt" tvg-name="Btv HD" tvg-logo="http://top-logos.xyz/pt/benficatv.png" audio-track="por",Btv HD
@@ -5282,13 +5072,13 @@ http://zzzip.lat:80/65689527/29278256/2386477.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Capital AM - 1040 AM - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/capital.png" audio-track="por",Capital AM - 1040 AM - SP
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386478.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="CBN FM  90.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/cbn.png" audio-track="por",CBN FM  90.5 - SP
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="CBN FM  90.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/cbn.png" audio-track="por",CBN FM 90.5 - SP
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386479.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Clube FM 105.5 - DF" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/clube-brasilia.png" audio-track="por",Clube FM 105.5 - DF
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386480.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Energia 97 FM  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/energia.png" audio-track="por",Energia 97 FM  - SP
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Energia 97 FM  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/energia.png" audio-track="por",Energia 97 FM - SP
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386481.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Feliz FM 92.1 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/feliz.png" audio-track="por",Feliz FM 92.1 - SP
@@ -5303,7 +5093,7 @@ http://zzzip.lat:80/65689527/29278256/2386484.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="JB FM 99.9 - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/jb-fm.png" audio-track="por",JB FM 99.9 - RJ
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386485.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Jovem Pan FM  101.7 - SC" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png" audio-track="por",Jovem Pan FM  101.7 - SC
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Jovem Pan FM  101.7 - SC" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png" audio-track="por",Jovem Pan FM 101.7 - SC
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386486.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Kiss FM 92.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/kiss.png" audio-track="por",Kiss FM 92.5 - SP
@@ -5312,7 +5102,7 @@ http://zzzip.lat:80/65689527/29278256/2386487.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Melodia FM 97.5 - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/melodia-rj.png" audio-track="por",Melodia FM 97.5 - RJ
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386488.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Metropole FM 101.3  - BA" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png" audio-track="por",Metropole FM 101.3  - BA
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Metropole FM 101.3  - BA" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png" audio-track="por",Metropole FM 101.3 - BA
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386489.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Metropolitana FM 98.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/metropolitana-online.png" audio-track="por",Metropolitana FM 98.5 - SP
@@ -5333,16 +5123,16 @@ http://zzzip.lat:80/65689527/29278256/2386494.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Disney FM 91.3 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/disney.png" audio-track="por",Rádio Disney FM 91.3 - SP
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386495.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Globo FM 98.1  - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/globo.png" audio-track="por",Rádio Globo FM 98.1  - RJ
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Globo FM 98.1  - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/globo.png" audio-track="por",Rádio Globo FM 98.1 - RJ
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386496.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Nova Paradiso 89.5 FM  - RJ" tvg-logo="https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg" audio-track="por",Rádio Nova Paradiso 89.5 FM  - RJ
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Nova Paradiso 89.5 FM  - RJ" tvg-logo="https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg" audio-track="por",Rádio Nova Paradiso 89.5 FM - RJ
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386497.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Top 104.9 FM - SC" tvg-logo="https://img.radios.com.br/radio/lg/radio13919_1712584526.jpg" audio-track="por",Rádio Top 104.9 FM - SC
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386498.m3u8
-#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Saudade FM 99.7  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/saudade.png" audio-track="por",Saudade FM 99.7  - SP
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Saudade FM 99.7  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/saudade.png" audio-track="por",Saudade FM 99.7 - SP
 #EXTGRP:RADIOS
 http://zzzip.lat:80/65689527/29278256/2386499.m3u8
 #EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="TMC FM 100.1 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/transamerica.png" audio-track="por",TMC FM 100.1 - SP
@@ -5360,7 +5150,7 @@ http://zzzip.lat:80/65689527/29278256/2386537.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H- Zé Neto & Cristiano -Caldas Country" tvg-logo="https://www.guairanews.com/wp-content/uploads/2022/08/Villa-Country-traz-Ze-Neto-e-Cristiano-no-dia-20-de-outubro.jpg" audio-track="por",24H- Zé Neto & Cristiano -Caldas Country
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386538.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-30 Seconds to Mars   Live at Download Festival 2013" tvg-logo="https://www.davidsonfamily.ca/wp-content/uploads/2020/09/thirty-seconds-to-mars-itunes-festival-2013-680x675.jpg" audio-track="por",24H-30 Seconds to Mars   Live at Download Festival 2013
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-30 Seconds to Mars   Live at Download Festival 2013" tvg-logo="https://www.davidsonfamily.ca/wp-content/uploads/2020/09/thirty-seconds-to-mars-itunes-festival-2013-680x675.jpg" audio-track="por",24H-30 Seconds to Mars Live at Download Festival 2013
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386539.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Alok - Villa Mix Goiânia 2017" tvg-logo="https://i1.sndcdn.com/artworks-ZzmITV9mDLxl1glB-bB9WLQ-t500x500.jpg" audio-track="por",24H-Alok - Villa Mix Goiânia 2017
@@ -5384,13 +5174,13 @@ http://zzzip.lat:80/65689527/29278256/2386545.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-David Guetta - United at Home - Paris 2020" tvg-logo="https://blog.abudhabicityguide.com/wp-content/uploads/2021/12/Untitled-32.jpg" audio-track="por",24H-David Guetta - United at Home - Paris 2020
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386546.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Evanescence  Rock am Ring 2007" tvg-logo="https://i1.sndcdn.com/artworks-000115091084-zvb4b2-t500x500.jpg" audio-track="por",24H-Evanescence  Rock am Ring 2007
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Evanescence  Rock am Ring 2007" tvg-logo="https://i1.sndcdn.com/artworks-000115091084-zvb4b2-t500x500.jpg" audio-track="por",24H-Evanescence Rock am Ring 2007
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386547.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Fernandinho - Galileu -2017" tvg-logo="https://pbs.twimg.com/media/CN1UU6QVEAA-QRF.jpg" audio-track="por",24H-Fernandinho - Galileu -2017
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386548.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Floor Jansen  Live in Amsterdam -2021" tvg-logo="https://i.pinimg.com/736x/7d/26/2d/7d262dc2cc8e05940d2243c963970e9c.jpg" audio-track="por",24H-Floor Jansen  Live in Amsterdam -2021
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Floor Jansen  Live in Amsterdam -2021" tvg-logo="https://i.pinimg.com/736x/7d/26/2d/7d262dc2cc8e05940d2243c963970e9c.jpg" audio-track="por",24H-Floor Jansen Live in Amsterdam -2021
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386549.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Gusttavo Lima - 50 50 -2016" tvg-logo="https://4.bp.blogspot.com/-p3mFlI6qCiA/V4eArsIFLKI/AAAAAAAAIzQ/_2rll2FFtoc-9APRVXp5u7317h7aNYtjACLcB/s1600/Gusttavo-Lima-5050-2016.jpg" audio-track="por",24H-Gusttavo Lima - 50 50 -2016
@@ -5399,7 +5189,7 @@ http://zzzip.lat:80/65689527/29278256/2386550.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Gusttavo Lima - No Buteco" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGo2u9N1hyKjiRoGX1asR-78L3Z3VXtEkrUL2Si0a-IizJThYt4udeYXxrBFg8lW8t1wlDHe8yEfQ5k5aWMvDXf2WIwzQ51KIVsljunRI9m_ok3yrZdoXeVRUMtq7jCwgQYQSnP-qeKak/s1400/Buteco+do+Gusttavo+Lima+-+Vol.+2+%2528Capa+Frente%2529.jpg" audio-track="por",24H-Gusttavo Lima - No Buteco
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386551.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Hans Zimmer  Live in Prague -2017" tvg-logo="https://lplike.com/vinyl/2719/large_800_9360.jpg" audio-track="por",24H-Hans Zimmer  Live in Prague -2017
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Hans Zimmer  Live in Prague -2017" tvg-logo="https://lplike.com/vinyl/2719/large_800_9360.jpg" audio-track="por",24H-Hans Zimmer Live in Prague -2017
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386552.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Henrique & Juliano Ao Vivo Em Brasília -2014" tvg-logo="https://d3alv7ekdacjys.cloudfront.net/Custom/Content/Products/11/00/1100326_henrique-e-juliano-ao-vivo-em-brasilia-cd-sertanejo-ms_z1_637383496054658786.jpg" audio-track="por",24H-Henrique & Juliano Ao Vivo Em Brasília -2014
@@ -5408,7 +5198,7 @@ http://zzzip.lat:80/65689527/29278256/2386553.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Holo Live At Coachella -2006" tvg-logo="https://cdn.justjared.com/wp-content/uploads/headlines/2016/04/coachella-2016-live-stream.jpg" audio-track="por",24H-Holo Live At Coachella -2006
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386554.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-James Brown  Live -2004" tvg-logo="https://m.media-amazon.com/images/I/51qDd3U1LPL.jpg" audio-track="por",24H-James Brown  Live -2004
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-James Brown  Live -2004" tvg-logo="https://m.media-amazon.com/images/I/51qDd3U1LPL.jpg" audio-track="por",24H-James Brown Live -2004
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386555.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Jorge & Mateus - 40 Sucessos -2016" tvg-logo="https://i1.sndcdn.com/artworks-000077978734-wtt0j2-t1080x1080.jpg" audio-track="por",24H-Jorge & Mateus - 40 Sucessos -2016
@@ -5420,16 +5210,16 @@ http://zzzip.lat:80/65689527/29278256/2386557.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Linkin Park - Living Things World Ao Vivo São Paulo -2012" tvg-logo="https://3.bp.blogspot.com/-BpC7iCrg4IY/T--PjBAGPnI/AAAAAAAAAGQ/Cwnin1K2jr8/s1600/newversioncoverLP.jpg" audio-track="por",24H-Linkin Park - Living Things World Ao Vivo São Paulo -2012
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386558.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Luan Santana  O Nosso Tempo é Hoje -2013" tvg-logo="https://cdn-images.dzcdn.net/images/cover/d0adbddb3459e22d58d35ee4e1961c29/500x500.jpg" audio-track="por",24H-Luan Santana  O Nosso Tempo é Hoje -2013
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Luan Santana  O Nosso Tempo é Hoje -2013" tvg-logo="https://cdn-images.dzcdn.net/images/cover/d0adbddb3459e22d58d35ee4e1961c29/500x500.jpg" audio-track="por",24H-Luan Santana O Nosso Tempo é Hoje -2013
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386559.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Luan Santana  VIVA -2019" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/43/2c/11432c7f-1394-0990-05ee-436d068eb5bf/194491211714.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Luan Santana  VIVA -2019
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Luan Santana  VIVA -2019" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/43/2c/11432c7f-1394-0990-05ee-436d068eb5bf/194491211714.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Luan Santana VIVA -2019
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386560.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Ludmilla Numanice -2024" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/c3/16/99c3160e-6c9d-02d0-6759-5117eff6af77/5054197474255.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Ludmilla Numanice -2024
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386561.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Marília Mendonça  Ao Vivo -2016" tvg-logo="https://is5-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Marília Mendonça  Ao Vivo -2016
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Marília Mendonça  Ao Vivo -2016" tvg-logo="https://is5-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Marília Mendonça Ao Vivo -2016
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386562.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Marília Mendonça - Festa Das Patroas" tvg-logo="https://www.godela.com.br/agenda/midia/centrodeconvencoes_20170408.jpg" audio-track="por",24H-Marília Mendonça - Festa Das Patroas
@@ -5438,7 +5228,7 @@ http://zzzip.lat:80/65689527/29278256/2386563.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Matheus e Kauan - na Praia 02 -2017" tvg-logo="https://i1.sndcdn.com/artworks-076dc4e8-9f98-4314-906f-3ba32a214be3-0-t500x500.jpg" audio-track="por",24H-Matheus e Kauan - na Praia 02 -2017
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386564.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Metallica  Rock in Rio -2012" tvg-logo="https://roquereverso.com/wp-content/uploads/2015/10/metallica-rir.jpg" audio-track="por",24H-Metallica  Rock in Rio -2012
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Metallica  Rock in Rio -2012" tvg-logo="https://roquereverso.com/wp-content/uploads/2015/10/metallica-rir.jpg" audio-track="por",24H-Metallica Rock in Rio -2012
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386565.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Mulheres no Sertanejo - Clipes Mais Assistidos" tvg-logo="https://cdn-images.dzcdn.net/images/playlist/2d9c0001d67a6fe04a42c47a19e6c712/500x500.jpg" audio-track="por",24H-Mulheres no Sertanejo - Clipes Mais Assistidos
@@ -5456,7 +5246,7 @@ http://zzzip.lat:80/65689527/29278256/2386569.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Raça Negra & Leonardo" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bd/a2/f6/bda2f696-9f07-a5a7-4fbf-b40fc8d67001/06UMGIM57555.rgb.jpg/1200x1200bf-60.jpg" audio-track="por",24H-Raça Negra & Leonardo
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386570.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Rihanna  Rock in Rio -2015" tvg-logo="https://i1.sndcdn.com/artworks-000130893134-iq9m64-t500x500.jpg" audio-track="por",24H-Rihanna  Rock in Rio -2015
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Rihanna  Rock in Rio -2015" tvg-logo="https://i1.sndcdn.com/artworks-000130893134-iq9m64-t500x500.jpg" audio-track="por",24H-Rihanna Rock in Rio -2015
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386571.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Roupa Nova 40 anos" tvg-logo="https://img.onetv.plus/icones_channels/Roupa_Nova_40_Anos.jpg" audio-track="por",24H-Roupa Nova 40 anos
@@ -5471,7 +5261,7 @@ http://zzzip.lat:80/65689527/29278256/2386574.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-System of a Down - Rock in Rio - 2015" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZfKNItFJBQz0pXPLxRAyNQOkhFBmL2f53cOsgdXpchJ60GRjmaYmaHLjvXvKKSErH3PqcZSbEZDlKKNm-eyL-tBNY-e3XvXDBfwIVJivJHbKhCSDMflQhU8Do0UNRm9sGpPpiN61tPMiJ/s1600/Capa+-+System+Of+A+Down+-+Rock+In+Rio.jpg" audio-track="por",24H-System of a Down - Rock in Rio - 2015
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386575.m3u8
-#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Thiaguinho  Ousadia & Alegria -2012" tvg-logo="https://4.bp.blogspot.com/-E43AHojIoV4/T_MJHaCv69I/AAAAAAAANgs/tQa9hwpWjFs/s1600/Thiaguinho+-+Ousadia+&+Alegria+(Capa+Oficial+do+%C3%81lbum)+[www.coverbrasil-leko017.blogspot.com].jpg" audio-track="por",24H-Thiaguinho  Ousadia & Alegria -2012
+#EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-Thiaguinho  Ousadia & Alegria -2012" tvg-logo="https://4.bp.blogspot.com/-E43AHojIoV4/T_MJHaCv69I/AAAAAAAANgs/tQa9hwpWjFs/s1600/Thiaguinho+-+Ousadia+&+Alegria+(Capa+Oficial+do+%C3%81lbum)+[www.coverbrasil-leko017.blogspot.com].jpg" audio-track="por",24H-Thiaguinho Ousadia & Alegria -2012
 #EXTGRP:24H | SHOWS
 http://zzzip.lat:80/65689527/29278256/2386576.m3u8
 #EXTINF:0 type="stream" tvg-id="24HShows" tvg-name="24H-TIM Music Rio Monobloco" tvg-logo="https://pbs.twimg.com/media/FSGNM2eXsAAiQ2y.jpg" audio-track="por",24H-TIM Music Rio Monobloco
@@ -5531,555 +5321,6 @@ http://zzzip.lat:80/65689527/29278256/2421041.m3u8
 #EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="16:45 LECCE x INTER 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",16:45 LECCE x INTER 3
 #EXTGRP:EVENTOS DO DIA
 http://zzzip.lat:80/65689527/29278256/2421042.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 01 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 01 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769979.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 02 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 02 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769980.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 03 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 03 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769981.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 04 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 04 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769982.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 05 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 05 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769983.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 06 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 06 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769984.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 07 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 07 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769985.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 08 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 08 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769986.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 09 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 09 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769987.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 10 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 10 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769988.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 100 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 100 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769989.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 101 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 101 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769990.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 102 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 102 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769991.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 103 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 103 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769992.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 104 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 104 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769993.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 105 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 105 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769994.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 106 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 106 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769995.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 107 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 107 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769996.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 108 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 108 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769997.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 109 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 109 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769998.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 11 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 11 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1769999.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 110 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 110 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770000.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 111 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 111 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770001.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 112 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 112 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770002.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 113 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 113 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770003.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 114 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 114 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770004.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 115 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 115 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770005.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 116 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 116 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770006.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 117 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 117 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770007.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 118 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 118 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770008.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 119 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 119 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770009.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 12 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 12 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770010.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 120 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 120 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770011.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 121 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 121 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770012.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 122 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 122 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770013.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 123 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 123 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770014.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 124 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 124 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770015.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 125 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 125 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770016.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 126 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 126 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770017.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 127 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 127 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770018.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 128 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 128 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770019.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 129 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 129 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770020.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 13 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 13 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770021.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 130 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 130 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770022.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 131 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 131 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770023.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 132 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 132 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770024.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 133 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 133 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770025.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 134 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 134 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770026.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 135 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 135 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770027.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 136 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 136 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770028.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 137 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 137 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770029.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 138 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 138 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770030.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 139 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 139 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770031.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 14 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 14 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770032.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 140 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 140 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770033.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 141 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 141 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770034.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 142 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 142 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770035.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 143 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 143 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770036.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 144 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 144 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770037.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 145 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 145 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770038.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 146 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 146 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770039.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 147 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 147 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770040.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 148 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 148 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770041.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 149 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 149 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770042.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 15 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 15 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770043.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 150 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 150 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770044.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 151 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 151 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770045.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 152 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 152 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770046.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 153 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 153 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770047.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 154 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 154 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770048.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 155 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 155 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770049.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 156 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 156 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770050.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 157 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 157 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770051.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 158 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 158 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770052.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 159 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 159 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770053.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 16 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 16 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770054.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 160 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 160 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770055.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 161 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 161 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770056.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 162 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 162 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770057.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 163 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 163 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770058.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 164 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 164 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770059.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 165 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 165 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770060.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 166 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 166 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770061.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 167 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 167 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770062.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 168 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 168 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770063.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 169 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 169 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770064.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 17 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 17 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770065.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 170 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 170 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770066.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 171 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 171 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770067.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 172 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 172 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770068.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 173 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 173 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770069.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 174 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 174 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770070.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 175 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 175 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770071.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 176 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 176 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770072.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 177 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 177 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770073.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 178 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 178 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770074.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 179 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 179 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770075.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 18 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 18 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770076.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 180 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 180 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770077.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 181 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 181 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770078.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 19 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 19 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770079.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 20 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 20 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770080.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 21 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 21 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770081.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 22 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 22 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770082.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 23 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 23 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770083.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 24 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 24 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770084.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 25 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 25 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770085.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 26 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 26 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770086.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 27 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 27 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770087.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 28 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 28 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770088.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 29 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 29 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770089.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 30HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 30HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770090.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 31 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 31 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770091.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 32 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 32 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770092.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 33 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 33 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770093.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 34HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 34HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770094.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 35 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 35 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770095.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 36 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 36 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770096.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 37 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 37 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770097.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 38 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 38 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770098.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 39 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 39 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770099.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 40 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 40 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770100.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 41 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 41 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770101.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 42 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 42 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770102.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 44 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 44 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770103.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 45 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 45 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770104.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 46 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 46 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770105.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 47 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 47 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770106.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 48 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 48 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770107.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 49 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 49 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770108.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 50 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 50 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770109.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 51 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 51 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770110.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 52 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 52 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770111.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 53 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 53 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770112.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 54 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 54 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770113.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 55 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 55 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770114.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 56 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 56 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770115.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 57 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 57 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770116.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 58 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 58 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770117.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 59 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 59 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770118.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 60 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 60 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770119.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 61 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 61 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770120.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 62 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 62 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770121.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 63 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 63 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770122.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 64 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 64 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770123.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 65 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 65 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770124.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 66 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 66 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770125.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 67 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 67 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770126.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 68 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 68 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770127.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 69 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 69 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770128.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 70 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 70 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770129.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 71 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 71 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770130.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 72 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 72 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770131.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 73 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 73 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770132.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 74 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 74 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770133.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 75 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 75 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770134.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 76 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 76 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770135.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 77 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 77 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770136.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 78 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 78 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770137.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 79 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 79 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770138.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 80 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 80 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770139.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 81 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 81 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770140.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 82 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 82 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770141.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 83 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 83 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770142.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 84 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 84 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770143.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 85 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 85 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770144.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 86 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 86 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770145.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 87 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 87 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770146.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 88 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 88 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770147.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 89 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 89 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770148.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 90 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 90 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770149.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 91 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 91 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770150.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 92 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 92 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770151.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 93 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 93 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770152.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 94 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 94 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770153.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 95 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 95 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770154.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 96 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 96 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770155.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 97 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 97 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770156.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 98 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 98 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770157.m3u8
-#EXTINF:0 type="stream" tvg-name="Adulto 99 HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",Adulto 99 HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770158.m3u8
-#EXTINF:0 type="stream" tvg-id="1344.etv" tvg-name="aline-faria" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",aline-faria
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343026.m3u8
-#EXTINF:0 type="stream" tvg-id="1345.etv" tvg-name="ayarla-souza" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",ayarla-souza
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343027.m3u8
-#EXTINF:0 type="stream" tvg-id="1346.etv" tvg-name="bianca-souza" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",bianca-souza
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343028.m3u8
 #EXTINF:0 type="stream" tvg-id="1394.etv" tvg-name="Brasileirinhas 1" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",Brasileirinhas 1
 #EXTGRP:ADULTOS | 24H
 http://zzzip.lat:80/65689527/29278256/2343125.m3u8
@@ -6101,111 +5342,6 @@ http://zzzip.lat:80/65689527/29278256/2343130.m3u8
 #EXTINF:0 type="stream" tvg-id="1400.etv" tvg-name="Brasileirinhas 7" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",Brasileirinhas 7
 #EXTGRP:ADULTOS | 24H
 http://zzzip.lat:80/65689527/29278256/2343131.m3u8
-#EXTINF:0 type="stream" tvg-id="1347.etv" tvg-name="camila-oliveira" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",camila-oliveira
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343029.m3u8
-#EXTINF:0 type="stream" tvg-id="1348.etv" tvg-name="cerejinha-petuziano" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",cerejinha-petuziano
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343030.m3u8
-#EXTINF:0 type="stream" tvg-id="1349.etv" tvg-name="cibelly-ferreira" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",cibelly-ferreira
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343031.m3u8
-#EXTINF:0 type="stream" tvg-id="1350.etv" tvg-name="debora-peixoto" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",debora-peixoto
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343032.m3u8
-#EXTINF:0 type="stream" tvg-id="1351.etv" tvg-name="denise-rocha" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",denise-rocha
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343033.m3u8
-#EXTINF:0 type="stream" tvg-id="1352.etv" tvg-name="di-maia" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",di-maia
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343034.m3u8
-#EXTINF:0 type="stream" tvg-id="1353.etv" tvg-name="dj-nathi" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",dj-nathi
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343035.m3u8
-#EXTINF:0 type="stream" tvg-id="1355.etv" tvg-name="emily-ferrer" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",emily-ferrer
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343037.m3u8
-#EXTINF:0 type="stream" tvg-id="1356.etv" tvg-name="ester-muniz" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",ester-muniz
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343038.m3u8
-#EXTINF:0 type="stream" tvg-id="1357.etv" tvg-name="francine-piaia" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",francine-piaia
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343039.m3u8
-#EXTINF:0 type="stream" tvg-id="1358.etv" tvg-name="gabi-sousa" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",gabi-sousa
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343040.m3u8
-#EXTINF:0 type="stream" tvg-id="1359.etv" tvg-name="geisy-arruda" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",geisy-arruda
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343041.m3u8
-#EXTINF:0 type="stream" tvg-id="1360.etv" tvg-name="grazi-mourao" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",grazi-mourao
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343042.m3u8
-#EXTINF:0 type="stream" tvg-id="1361.etv" tvg-name="i-am-lilika" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",i-am-lilika
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343043.m3u8
-#EXTINF:0 type="stream" tvg-id="1362.etv" tvg-name="isadora-vale" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",isadora-vale
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343044.m3u8
-#EXTINF:0 type="stream" tvg-id="1363.etv" tvg-name="jaiane-limma" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",jaiane-limma
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343045.m3u8
-#EXTINF:0 type="stream" tvg-id="1364.etv" tvg-name="japa-nordestina" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",japa-nordestina
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343046.m3u8
-#EXTINF:0 type="stream" tvg-id="1365.etv" tvg-name="jenifer-novaki" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",jenifer-novaki
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343047.m3u8
-#EXTINF:0 type="stream" tvg-id="1366.etv" tvg-name="juju-alves" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",juju-alves
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343048.m3u8
-#EXTINF:0 type="stream" tvg-id="1368.etv" tvg-name="karol-rosalin" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",karol-rosalin
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343050.m3u8
-#EXTINF:0 type="stream" tvg-id="1369.etv" tvg-name="kerolay-chaves" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",kerolay-chaves
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343051.m3u8
-#EXTINF:0 type="stream" tvg-id="1370.etv" tvg-name="ketlin-groisman" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",ketlin-groisman
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343052.m3u8
-#EXTINF:0 type="stream" tvg-id="1371.etv" tvg-name="kinechan" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",kinechan
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343053.m3u8
-#EXTINF:0 type="stream" tvg-id="1373.etv" tvg-name="lise-kunz" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",lise-kunz
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343055.m3u8
-#EXTINF:0 type="stream" tvg-id="1374.etv" tvg-name="lorrana-joyce" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",lorrana-joyce
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343056.m3u8
-#EXTINF:0 type="stream" tvg-id="1376.etv" tvg-name="ludmilla-lira" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",ludmilla-lira
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343058.m3u8
-#EXTINF:0 type="stream" tvg-id="1377.etv" tvg-name="luiza-ambiel" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",luiza-ambiel
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343059.m3u8
-#EXTINF:0 type="stream" tvg-id="1378.etv" tvg-name="luiza-marcato" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",luiza-marcato
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343060.m3u8
-#EXTINF:0 type="stream" tvg-id="1379.etv" tvg-name="mari-avila" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",mari-avila
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343061.m3u8
-#EXTINF:0 type="stream" tvg-id="1380.etv" tvg-name="martina" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",martina
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343062.m3u8
-#EXTINF:0 type="stream" tvg-id="1381.etv" tvg-name="mc-mirella" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",mc-mirella
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343063.m3u8
-#EXTINF:0 type="stream" tvg-id="1382.etv" tvg-name="mc-pipokinha" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",mc-pipokinha
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343064.m3u8
-#EXTINF:0 type="stream" tvg-id="1383.etv" tvg-name="mel-bertoja" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",mel-bertoja
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343065.m3u8
-#EXTINF:0 type="stream" tvg-id="1384.etv" tvg-name="nega-do-cafe" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",nega-do-cafe
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343066.m3u8
-#EXTINF:0 type="stream" tvg-id="1385.etv" tvg-name="pamela-makeup" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",pamela-makeup
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343067.m3u8
 #EXTINF:0 type="stream" tvg-id="1401.etv" tvg-name="Porno Legendado 1" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",Porno Legendado 1
 #EXTGRP:ADULTOS | 24H
 http://zzzip.lat:80/65689527/29278256/2343134.m3u8
@@ -6260,37 +5396,13 @@ http://zzzip.lat:80/65689527/29278256/2343142.m3u8
 #EXTINF:0 type="stream" tvg-id="1410.etv" tvg-name="Porno Legendado 18" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",Porno Legendado 18
 #EXTGRP:ADULTOS | 24H
 http://zzzip.lat:80/65689527/29278256/2343143.m3u8
-#EXTINF:0 type="stream" tvg-id="1386.etv" tvg-name="renata-frisson" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",renata-frisson
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343068.m3u8
-#EXTINF:0 type="stream" tvg-id="1387.etv" tvg-name="sheila-bella" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",sheila-bella
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343069.m3u8
-#EXTINF:0 type="stream" tvg-id="1388.etv" tvg-name="sil-torra" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",sil-torra
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343070.m3u8
-#EXTINF:0 type="stream" tvg-id="1389.etv" tvg-name="stheffany-brito" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",stheffany-brito
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343071.m3u8
-#EXTINF:0 type="stream" tvg-id="1390.etv" tvg-name="tal-da-loira" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",tal-da-loira
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343072.m3u8
-#EXTINF:0 type="stream" tvg-id="1391.etv" tvg-name="tati-zaqui" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",tati-zaqui
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343073.m3u8
-#EXTINF:0 type="stream" tvg-id="1392.etv" tvg-name="torinha" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",torinha
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343074.m3u8
-#EXTINF:0 type="stream" tvg-id="1393.etv" tvg-name="xehli-g" tvg-logo="http://69.162.119.170:8790/logos/24hs.png" audio-track="por",xehli-g
-#EXTGRP:ADULTOS | ONLYFANS E PRIVACY 24H
-http://zzzip.lat:80/65689527/29278256/2343075.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX  Hot Pleasure HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX  Hot Pleasure HD
+#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX  Hot Pleasure HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX Hot Pleasure HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770159.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX  Vivid TV Europe HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX  Vivid TV Europe HD
+#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX  Vivid TV Europe HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX Vivid TV Europe HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770160.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX BRASILEIRINHAS  HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX BRASILEIRINHAS  HD
+#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX BRASILEIRINHAS  HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX BRASILEIRINHAS HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770161.m3u8
 #EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX CENTOXCENTO HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX CENTOXCENTO HD
@@ -6299,9 +5411,6 @@ http://zzzip.lat:80/65689527/29278256/1770162.m3u8
 #EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX Frenchlover TV HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX Frenchlover TV HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770163.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX Playboy TV HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX Playboy TV HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770164.m3u8
 #EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX REDLIGHT HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX REDLIGHT HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770165.m3u8
@@ -6335,9 +5444,3 @@ http://zzzip.lat:80/65689527/29278256/1770174.m3u8
 #EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XX XY Plus HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XX XY Plus HD
 #EXTGRP:ADULTOS | AO VIVO
 http://zzzip.lat:80/65689527/29278256/1770175.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XXX Fantazzy TV HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XXX Fantazzy TV HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770176.m3u8
-#EXTINF:0 type="stream" tvg-id="CanalAdulto" tvg-name="XXX Vivid Red HD" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" audio-track="por",XXX Vivid Red HD
-#EXTGRP:ADULTOS | AO VIVO
-http://zzzip.lat:80/65689527/29278256/1770177.m3u8

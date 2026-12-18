@@ -1,0 +1,55 @@
+#EXTM3U size="Big" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-id="AE.br" tvg-name="A&E HD" tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" audio-track="por" description="A&E HD — FILMES E SÉRIES.",A&E HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438131.m3u8
+#EXTINF:0 type="video" tvg-id="AMC.br" tvg-name="AMC HD" tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" audio-track="por" description="AMC HD — FILMES E SÉRIES.",AMC HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438137.m3u8
+#EXTINF:0 type="video" tvg-id="AXN.br" tvg-name="AXN HD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" audio-track="por" description="AXN HD — FILMES E SÉRIES.",AXN HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438143.m3u8
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL HD — FILMES E SÉRIES.",CANAL BRASIL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438149.m3u8
+#EXTINF:0 type="video" tvg-id="SonyChannel.br" tvg-name="CANAL SONY HD" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" audio-track="por" description="CANAL SONY HD — FILMES E SÉRIES.",CANAL SONY HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438155.m3u8
+#EXTINF:0 type="video" tvg-id="br#cinemax-1" tvg-name="CINEMAX HD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" audio-track="por" description="CINEMAX HD — FILMES E SÉRIES.",CINEMAX HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438167.m3u8
+#EXTINF:0 type="video" tvg-id="br#film-arts-hd" tvg-name="FILM&ARTS HD" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" audio-track="por" description="FILM&ARTS HD — FILMES E SÉRIES.",FILM&ARTS HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438173.m3u8
+#EXTINF:0 type="video" tvg-id="br#megapix-hd" tvg-name="MEGAPIX HD" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" audio-track="por" description="MEGAPIX HD — FILMES E SÉRIES.",MEGAPIX HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438178.m3u8
+#EXTINF:0 type="video" tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" audio-track="por" description="SPACE HD — FILMES E SÉRIES.",SPACE HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438190.m3u8
+#EXTINF:0 type="video" tvg-id="br#studio-universal-hd" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" audio-track="por" description="STUDIO UNIVERSAL HD — FILMES E SÉRIES.",STUDIO UNIVERSAL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438196.m3u8
+#EXTINF:0 type="video" tvg-id="br#syfy-hd" tvg-name="SYFY HD" tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" audio-track="por" description="SYFY HD — FILMES E SÉRIES.",SYFY HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438202.m3u8
+#EXTINF:0 type="video" tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" audio-track="por" description="TCM HD — FILMES E SÉRIES.",TCM HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438208.m3u8
+#EXTINF:0 type="video" tvg-id="br#tnt-hd" tvg-name="TNT HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" audio-track="por" description="TNT HD — FILMES E SÉRIES.",TNT HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438214.m3u8
+#EXTINF:0 type="video" tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" audio-track="por" description="TNT SÉRIES HD — FILMES E SÉRIES.",TNT SÉRIES HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438220.m3u8
+#EXTINF:0 type="video" tvg-id="br#universal-hd" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" audio-track="por" description="UNIVERSAL CHANNEL HD — FILMES E SÉRIES.",UNIVERSAL CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438226.m3u8
+#EXTINF:0 type="video" tvg-id="UniversalPremiere.br" tvg-name="UNIVERSAL PREMIERE HD" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" audio-track="por" description="UNIVERSAL PREMIERE HD — FILMES E SÉRIES.",UNIVERSAL PREMIERE HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438233.m3u8
+#EXTINF:0 type="video" tvg-id="br#warner-channel-hd" tvg-name="WARNER CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" audio-track="por" description="WARNER CHANNEL HD — FILMES E SÉRIES.",WARNER CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438241.m3u8
+#EXTINF:0 type="video" tvg-id="br#paramount-brasil-hd" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png" audio-track="por" description="PARAMOUNT CHANNEL HD — FILMES E SÉRIES.",PARAMOUNT CHANNEL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438184.m3u8

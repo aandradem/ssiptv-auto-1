@@ -89,9 +89,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2393731.mp4
 #EXTINF:0 type="video" tvg-name="A Dupla Explosiva (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//3cl6oytCYbWYZY3pOD7zpmYy6AT.jpg" audio-track="por" description="A Dupla Explosiva (1974) (1974) — AÇÃO.",A Dupla Explosiva (1974)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2393654.mp4
-#EXTINF:0 type="video" tvg-name="DSI: Departamento Secreto de Intervenção (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1mev1rnC2Cb3MD0oevXGnSjd1LP.jpg" audio-track="por" description="DSI: Departamento Secreto de Intervenção (2024) (2024) (2024) — AÇÃO.",DSI: Departamento Secreto de Intervenção (2024) (2024)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2393644.mp4
 #EXTINF:0 type="video" tvg-name="Esquadrão de Elite (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//zYgTy29GCTyVvmiPVXdxEeSAWiV.jpg" audio-track="por" description="Esquadrão de Elite (2015) (2015) — AÇÃO.",Esquadrão de Elite (2015)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2393623.mp4
@@ -104,13 +101,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2388032.mp4
 #EXTINF:0 type="video" tvg-name="Terra de Desafios (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//97HM98jnhZhaJEUasQ3NZix7mp4.jpg" audio-track="por" description="Terra de Desafios (2005) (2005) (2005) — AÇÃO.",Terra de Desafios (2005) (2005)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387950.mp4
-#EXTINF:0 type="video" tvg-name="Bruce Lee, Meu Irmão (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//txXFfNeGguClbLIbbHRPjZTtVy7.jpg" audio-track="por" description="Meu Irmão (2010) (2010)' tvg-logo='https://image.tmdb.org/t/p/w500//txXFfNeGguClbLIbbHRPjZTtVy7.jpg' group-title='AÇÃO',Bruce Lee, Meu Irmão (2010) (2010) (2010) — AÇÃO.",Meu Irmão (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//txXFfNeGguClbLIbbHRPjZTtVy7.jpg" group-title="AÇÃO",Bruce Lee, Meu Irmão (2010) (2010)
+#EXTINF:0 type="video" tvg-name="Bruce Lee, Meu Irmão (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//txXFfNeGguClbLIbbHRPjZTtVy7.jpg" audio-track="por" description="Meu Irmão (2010) (2010) (2010) — AÇÃO.",Meu Irmão (2010) (2010)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387931.mp4
 #EXTINF:0 type="video" tvg-name="O Coiote (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//dZs27ta7UAAh3dcL0wUzgbjUFpA.jpg" audio-track="por" description="O Coiote (2013) (2013) — AÇÃO.",O Coiote (2013)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387915.mp4
-#EXTINF:0 type="video" tvg-name="Fora de Controle (1984) (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//8tUDKaIGggjtNJimOZB65Zq7Xcq.jpg" audio-track="por" description="Fora de Controle (1984) (1985) (1984) — AÇÃO.",Fora de Controle (1984) (1985)
+#EXTINF:0 type="video" tvg-name="Fora de Controle (1984) (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//8tUDKaIGggjtNJimOZB65Zq7Xcq.jpg" audio-track="por" description="Fora de Controle (1984) (1985) (1985) — AÇÃO.",Fora de Controle (1984) (1985)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387911.mp4
 #EXTINF:0 type="video" tvg-name="Gata em Fuga (2011) (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//8TKq9yjTY0QaWNAIHCzeGlvwl6D.jpg" audio-track="por" description="Gata em Fuga (2011) (2011) (2011) — AÇÃO.",Gata em Fuga (2011) (2011)
@@ -194,7 +191,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387281.mp4
 #EXTINF:0 type="video" tvg-name="Recrutas da Pesada (1981) (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//dPpGc8M4aEXUcXNQf4tFgxYw0yi.jpg" audio-track="por" description="Recrutas da Pesada (1981) (1981) (1981) — AÇÃO.",Recrutas da Pesada (1981) (1981)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387278.mp4
-#EXTINF:0 type="video" tvg-name="Eu, Você, Ele e os Outros (1984) (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//gmo7STsDlHjz3gnUMqHSZbXpBNv.jpg" audio-track="por" description="Você, Ele e os Outros (1984) (1984)' tvg-logo='https://image.tmdb.org/t/p/w500//gmo7STsDlHjz3gnUMqHSZbXpBNv.jpg' group-title='AÇÃO',Eu, Você, Ele e os Outros (1984) (1984) (1984) — AÇÃO.",Você, Ele e os Outros (1984) (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//gmo7STsDlHjz3gnUMqHSZbXpBNv.jpg" group-title="AÇÃO",Eu, Você, Ele e os Outros (1984) (1984)
+#EXTINF:0 type="video" tvg-name="Eu, Você, Ele e os Outros (1984) (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//gmo7STsDlHjz3gnUMqHSZbXpBNv.jpg" audio-track="por" description="Ele e os Outros (1984) (1984) (1984) — AÇÃO.",Ele e os Outros (1984) (1984)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387271.mp4
 #EXTINF:0 type="video" tvg-name="Headshot (2016) (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//4AZ6hCCFrtkrd3CXRCUUH9wIpQz.jpg" audio-track="por" description="Headshot (2016) (2016) (2016) — AÇÃO.",Headshot (2016) (2016)
@@ -239,9 +236,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387085.mp4
 #EXTINF:0 type="video" tvg-name="O Cara (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//qQ7flwul8aFVSnU9IL1fDAzrJbS.jpg" audio-track="por" description="O Cara (2005) (2005) (2005) — AÇÃO.",O Cara (2005) (2005)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387080.mp4
-#EXTINF:0 type="video" tvg-name="Perigo nas Alturas (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3pwW7HGyDdt8eDF6ZFfc5a8xtbI.jpg" audio-track="por" description="Perigo nas Alturas (2024) (2024) (2024) — AÇÃO.",Perigo nas Alturas (2024) (2024)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2387079.mp4
 #EXTINF:0 type="video" tvg-name="Adrenalina Máxima (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//dXGAu3KZAzsXlLYn9lPD08cl8Tk.jpg" audio-track="por" description="Adrenalina Máxima (1993) (1993) — AÇÃO.",Adrenalina Máxima (1993)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2387048.mp4
@@ -278,9 +272,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386665.mp4
 #EXTINF:0 type="video" tvg-name="Protocolo de Fuga (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//bHIz7i3VVFQfoqoAhQHU3lkbDQ6.jpg" audio-track="por" description="Protocolo de Fuga (2025) (2025) (2025) — AÇÃO.",Protocolo de Fuga (2025) (2025)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2386636.mp4
-#EXTINF:0 type="video" tvg-name="Escalada de Violência (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//b6BKVACegc07mbBWoo6MKNC17Mf.jpg" audio-track="por" description="Escalada de Violência (2023) (2023) (2023) — AÇÃO.",Escalada de Violência (2023) (2023)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2386615.mp4
 #EXTINF:0 type="video" tvg-name="Entrevista com Hitman (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//tTMRZ9Ten5jdUTmGtZKq0xT8aMw.jpg" audio-track="por" description="Entrevista com Hitman (2012) (2012) (2012) — AÇÃO.",Entrevista com Hitman (2012) (2012)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2386608.mp4
@@ -371,9 +362,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2343474.mp4
 #EXTINF:0 type="video" tvg-name="Armadilha Mortal (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//yW7oEJQxPaTCZRD4y4vhMg4EC57.jpg" audio-track="por" description="Armadilha Mortal (2025) (2025) — AÇÃO.",Armadilha Mortal (2025)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2340206.mp4
-#EXTINF:0 type="video" tvg-name="Portões do Inferno (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1hHbYJTZmNmNv5zQBQqUhIHfKGR.jpg" audio-track="por" description="Portões do Inferno (2025) (2025) — AÇÃO.",Portões do Inferno (2025)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2340205.mp4
 #EXTINF:0 type="video" tvg-name="Fim da Linha (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//5PJKK0NP3cyoZMmcB8tLeGBgZPU.jpg" audio-track="por" description="Fim da Linha (2016) (2016) — AÇÃO.",Fim da Linha (2016)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2337793.mp4
@@ -443,9 +431,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325238.mp4
 #EXTINF:0 type="video" tvg-name="No Rastro do Perigo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//y08wfeMlfXr1VkKwl3CvyXWB5C3.jpg" audio-track="por" description="No Rastro do Perigo (2025) (2025) — AÇÃO.",No Rastro do Perigo (2025)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2071039.mp4
-#EXTINF:0 type="video" tvg-name="Meu Querido Assassino (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9ZfPvLEx1xcuTkfAtrVyIbA5Vaw.jpg" audio-track="por" description="Meu Querido Assassino (2026) (2026) — AÇÃO.",Meu Querido Assassino (2026)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2071038.mp4
 #EXTINF:0 type="video" tvg-name="Covil de Ladrões (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//8SNJ1Y0j6ARfwl1h9ek1XixXz0G.jpg" audio-track="por" description="Covil de Ladrões (2018) (2018) — AÇÃO.",Covil de Ladrões (2018)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2070896.mp4
@@ -461,9 +446,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2070874.mp4
 #EXTINF:0 type="video" tvg-name="O Atirador: Sem Nação (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//gGhjs14pomQA6N8parCw5Bl3qoh.jpg" audio-track="por" description="O Atirador: Sem Nação (2026) (2026) — AÇÃO.",O Atirador: Sem Nação (2026)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2069365.mp4
-#EXTINF:0 type="video" tvg-name="O Monstro da Ilha (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//mvGem9E8avZEg33F9csGHGBT7kM.jpg" audio-track="por" description="O Monstro da Ilha (2025) (2025) — AÇÃO.",O Monstro da Ilha (2025)
-#EXTGRP:AÇÃO
-http://zzzip.lat:80/movie/65689527/29278256/2068702.mp4
 #EXTINF:0 type="video" tvg-name="Uma Emboscada para o Rei (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bhU6KbZYR7cxvX9IXq2iwRznQOv.jpg" audio-track="por" description="Uma Emboscada para o Rei (2022) (2022) (2022) — AÇÃO.",Uma Emboscada para o Rei (2022) (2022)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2068402.mp4
@@ -485,7 +467,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2054325.mp4
 #EXTINF:0 type="video" tvg-name="Caça Explosiva (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//wy8A7Lsh5WLXi99VeJa47l8MC5l.jpg" audio-track="por" description="Caça Explosiva (2021) (2021) — AÇÃO.",Caça Explosiva (2021)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2054324.mp4
-#EXTINF:0 type="video" tvg-name="Ichi, o Assassino (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" audio-track="por" description="o Assassino (2001)' tvg-logo='https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg' group-title='AÇÃO',Ichi, o Assassino (2001) (2001) — AÇÃO.",o Assassino (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" group-title="AÇÃO",Ichi, o Assassino (2001)
+#EXTINF:0 type="video" tvg-name="Ichi, o Assassino (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" audio-track="por" description="o Assassino (2001) (2001) — AÇÃO.",o Assassino (2001)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/2053312.mp4
 #EXTINF:0 type="video" tvg-name="Invasão U.S.A. (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//n38Da1K9TfjzcPgMKIgky0HNBzF.jpg" audio-track="por" description="Invasão U.S.A. (1985) (1985) — AÇÃO.",Invasão U.S.A. (1985)
@@ -788,7 +770,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1878265.mp4
 #EXTINF:0 type="video" tvg-name="Rookie: Um Profissional do Perigo (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//abnGPeBcYxoV1HVBETFaf9Kq0vr.jpg" audio-track="por" description="Rookie: Um Profissional do Perigo (1990) (1990) — AÇÃO.",Rookie: Um Profissional do Perigo (1990)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1878238.mp4
-#EXTINF:0 type="video" tvg-name="Salaar Part 1  Ceasefire (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nlu9WbcetNFRGXXPWITr30ob7W6.jpg" audio-track="por" description="Salaar Part 1 Ceasefire (2023) (2023) — AÇÃO.",Salaar Part 1  Ceasefire (2023)
+#EXTINF:0 type="video" tvg-name="Salaar Part 1  Ceasefire (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nlu9WbcetNFRGXXPWITr30ob7W6.jpg" audio-track="por" description="Salaar Part 1 Ceasefire (2023) (2023) — AÇÃO.",Salaar Part 1 Ceasefire (2023)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1878189.mp4
 #EXTINF:0 type="video" tvg-name="Momentum (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//49bPrxvgwUqEtvOfvTe3x92hEFV.jpg" audio-track="por" description="Momentum (2015) (2015) — AÇÃO.",Momentum (2015)
@@ -884,7 +866,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877581.mp4
 #EXTINF:0 type="video" tvg-name="Parceiros do Crime (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//h6NwCLfzQodvD7BvK7Oo4XaU2VF.jpg" audio-track="por" description="Parceiros do Crime (1993) (1993) — AÇÃO.",Parceiros do Crime (1993)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1877570.mp4
-#EXTINF:0 type="video" tvg-name="1992 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//HV5hFJsqogckCfHiAwgKpP9R1j.jpg" audio-track="por" description="1992 (2024) (1992) — AÇÃO.",1992 (2024)
+#EXTINF:0 type="video" tvg-name="1992 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//HV5hFJsqogckCfHiAwgKpP9R1j.jpg" audio-track="por" description="1992 (2024) (2024) — AÇÃO.",1992 (2024)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1877562.mp4
 #EXTINF:0 type="video" tvg-name="O Homem Sem Medo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jILHhjChpQgKwMMPxKEhK1YzDnx.jpg" audio-track="por" description="O Homem Sem Medo (2022) (2022) — AÇÃO.",O Homem Sem Medo (2022)
@@ -953,7 +935,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877060.mp4
 #EXTINF:0 type="video" tvg-name="Na Mira Dos Assassinos (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//gyz4sBxx4V6Ja0s8WJ1fSLIdQFx.jpg" audio-track="por" description="Na Mira Dos Assassinos (2012) (2012) — AÇÃO.",Na Mira Dos Assassinos (2012)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1877021.mp4
-#EXTINF:0 type="video" tvg-name="48 Horas, Parte 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//3HORahsyRhkxUx3HF6N3sR1j4c6.jpg" audio-track="por" description="Parte 2 (1990)' tvg-logo='https://image.tmdb.org/t/p/w500//3HORahsyRhkxUx3HF6N3sR1j4c6.jpg' group-title='AÇÃO',48 Horas, Parte 2 (1990) (1990) — AÇÃO.",Parte 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//3HORahsyRhkxUx3HF6N3sR1j4c6.jpg" group-title="AÇÃO",48 Horas, Parte 2 (1990)
+#EXTINF:0 type="video" tvg-name="48 Horas, Parte 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//3HORahsyRhkxUx3HF6N3sR1j4c6.jpg" audio-track="por" description="Parte 2 (1990) (1990) — AÇÃO.",Parte 2 (1990)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1877007.mp4
 #EXTINF:0 type="video" tvg-name="O Herói e o Terror (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//eEOLxVXmpD0JJxuRu92O5wBWke9.jpg" audio-track="por" description="O Herói e o Terror (1988) (1988) — AÇÃO.",O Herói e o Terror (1988)
@@ -1148,13 +1130,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1873297.mp4
 #EXTINF:0 type="video" tvg-name="Instinto Assassino (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//4Mynv1TcKx5AwCsv1wr5Y2hnm6S.jpg" audio-track="por" description="Instinto Assassino (2021) (2021) — AÇÃO.",Instinto Assassino (2021)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1873091.mp4
-#EXTINF:0 type="video" tvg-name="Gotcha  Uma Arma do Barulho (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg" audio-track="por" description="Gotcha Uma Arma do Barulho (1985) (1985) — AÇÃO.",Gotcha  Uma Arma do Barulho (1985)
+#EXTINF:0 type="video" tvg-name="Gotcha  Uma Arma do Barulho (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg" audio-track="por" description="Gotcha Uma Arma do Barulho (1985) (1985) — AÇÃO.",Gotcha Uma Arma do Barulho (1985)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1872531.mp4
 #EXTINF:0 type="video" tvg-name="Terremoto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//oujtI4p0lolCnjBt2kvkPvmm0qK.jpg" audio-track="por" description="Terremoto (2018) (2018) — AÇÃO.",Terremoto (2018)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1872518.mp4
-#EXTINF:0 type="video" tvg-name="Eraser  Reborn (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5F5ZRXiyEuDLN0IZgAb082SErhw.jpg" audio-track="por" description="Eraser Reborn (2022) (2022) — AÇÃO.",Eraser  Reborn (2022)
+#EXTINF:0 type="video" tvg-name="Eraser  Reborn (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5F5ZRXiyEuDLN0IZgAb082SErhw.jpg" audio-track="por" description="Eraser Reborn (2022) (2022) — AÇÃO.",Eraser Reborn (2022)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1872351.mp4
 #EXTINF:0 type="video" tvg-name="Vingança à Sangue Frio (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mOCg1AURsjnZWlUBm282y3zvjzn.jpg" audio-track="por" description="Vingança à Sangue Frio (2019) (2019) — AÇÃO.",Vingança à Sangue Frio (2019)
@@ -1202,7 +1184,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1871611.mp4
 #EXTINF:0 type="video" tvg-name="Risco Máximo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//c7Cqkzm89eBENSYk3AaNlxzEeSC.jpg" audio-track="por" description="Risco Máximo (2017) (2017) — AÇÃO.",Risco Máximo (2017)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1871583.mp4
-#EXTINF:0 type="video" tvg-name="Sniper, O Atirador (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//bVIRvLEjitBYwcdGMc32Q6keCfn.jpg" audio-track="por" description="O Atirador (1993)' tvg-logo='https://image.tmdb.org/t/p/w500//bVIRvLEjitBYwcdGMc32Q6keCfn.jpg' group-title='AÇÃO',Sniper, O Atirador (1993) (1993) — AÇÃO.",O Atirador (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//bVIRvLEjitBYwcdGMc32Q6keCfn.jpg" group-title="AÇÃO",Sniper, O Atirador (1993)
+#EXTINF:0 type="video" tvg-name="Sniper, O Atirador (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//bVIRvLEjitBYwcdGMc32Q6keCfn.jpg" audio-track="por" description="O Atirador (1993) (1993) — AÇÃO.",O Atirador (1993)
 #EXTGRP:AÇÃO
 http://zzzip.lat:80/movie/65689527/29278256/1871541.mp4
 #EXTINF:0 type="video" tvg-name="Condenação Brutal (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//fDyEClXTDc13iEXjEZaw6mNb4uy.jpg" audio-track="por" description="Condenação Brutal (1989) (1989) — AÇÃO.",Condenação Brutal (1989)

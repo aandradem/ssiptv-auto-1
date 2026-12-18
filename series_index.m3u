@@ -1,13 +1,5 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//nZfra58X0bWqBFUbXXCXWvkax7q.jpg" description="1 temporada(s), 1 episódio(s).",Amores e Jogos de Verão (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nZfra
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amores-e-jogos-de-verao-2025-2025-tvg-logo-https-image-tmdb-org-t-p-w500-nzfra/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6tjLASOwot6Nt6X9nRMRtAsfvqv.jpg" description="1 temporada(s), 1 episódio(s).",Charlie Brown (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//6tjLASOwot6Nt
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/charlie-brown-1986-tvg-logo-https-image-tmdb-org-t-p-w500-6tjlasowot6nt/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//egMETBYual2JtfFGigXTA0tGkME.jpg" description="1 temporada(s), 1 episódio(s).",MISTÉRIO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/misterio/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL0x47xkZp.jpg" description="1 temporada(s), 1 episódio(s).",Mulher, Corre (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mulher-corre-2021-tvg-logo-https-image-tmdb-org-t-p-w500-cezyhc2vzyv4urafxpl/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//gMJwGghKysgj6qgcLAWJFhDjFBs.jpg" description="1 temporada(s), 1 episódio(s).",THRILLER
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/thriller/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/dlCvghl1H12X7glOXUpSa0gtTxB.jpg" description="1 temporada(s), 1 episódio(s).",Voce, Nos (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dlCvghl1H
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/voce-nos-2026-2026-tvg-logo-https-image-tmdb-org-t-p-w500-dlcvghl1h/index.m3u

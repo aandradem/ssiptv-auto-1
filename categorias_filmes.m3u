@@ -1,49 +1,49 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/lancamentos-2026.png" description="Destaques de 2026 (1202).",Lançamentos 2026
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/lancamentos-2026.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/animacao.png" description="ANIMAÇÃO (153).",ANIMAÇÃO
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/animacao.png" description="ANIMAÇÃO (151).",ANIMAÇÃO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/animacao.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/aventura.png" description="AVENTURA (188).",AVENTURA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/aventura.png" description="AVENTURA (185).",AVENTURA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/aventura.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/acao.png" description="AÇÃO (422).",AÇÃO
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/acao.png" description="AÇÃO (416).",AÇÃO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/acao.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/cinema-tv.png" description="CINEMA TV (155).",CINEMA TV
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/cinema-tv.png" description="CINEMA TV (153).",CINEMA TV
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/cinema-tv.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/comedia.png" description="COMÉDIA (251).",COMÉDIA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/comedia.png" description="COMÉDIA (246).",COMÉDIA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/comedia.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/crime.png" description="CRIME (1075).",CRIME
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/crime.png" description="CRIME (1070).",CRIME
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/crime.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/documentario.png" description="DOCUMENTÁRIO (624).",DOCUMENTÁRIO
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/documentario.png" description="DOCUMENTÁRIO (622).",DOCUMENTÁRIO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/documentario.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/drama.png" description="DRAMA (311).",DRAMA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/drama.png" description="DRAMA (301).",DRAMA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/drama.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/familia.png" description="FAMÍLIA (130).",FAMÍLIA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/familia.png" description="FAMÍLIA (129).",FAMÍLIA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/familia.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/fantasia.png" description="FANTASIA (134).",FANTASIA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/fantasia.png" description="FANTASIA (132).",FANTASIA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/fantasia.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/faroeste.png" description="FAROESTE (334).",FAROESTE
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/faroeste.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/ficcao-cientifica.png" description="FICÇÃO CIENTÍFICA (972).",FICÇÃO CIENTÍFICA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/ficcao-cientifica.png" description="FICÇÃO CIENTÍFICA (966).",FICÇÃO CIENTÍFICA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/ficcao-cientifica.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-4k.png" description="FILMES 4K (414).",FILMES 4K
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-4k.png" description="FILMES 4K (286).",FILMES 4K
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-4k.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/guerra.png" description="GUERRA (536).",GUERRA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-e-series.png" description="FILMES E SÉRIES (70).",FILMES E SÉRIES
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-e-series.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/guerra.png" description="GUERRA (531).",GUERRA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/guerra.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/historia.png" description="HISTÓRIA (697).",HISTÓRIA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/historia.png" description="HISTÓRIA (695).",HISTÓRIA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/historia.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/lancamento.png" description="LANÇAMENTO (854).",LANÇAMENTO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/lancamento.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/legendado.png" description="LEGENDADO (1180).",LEGENDADO
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/legendado.png" description="LEGENDADO (1058).",LEGENDADO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/legendado.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/misterio.png" description="MISTÉRIO (1061).",MISTÉRIO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/misterio.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/musica.png" description="MÚSICA (695).",MÚSICA
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/musica.png" description="MÚSICA (694).",MÚSICA
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/musica.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/romance.png" description="ROMANCE (206).",ROMANCE
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/romance.png" description="ROMANCE (200).",ROMANCE
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/romance.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/terror.png" description="TERROR (1249).",TERROR
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/terror.png" description="TERROR (1242).",TERROR
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/terror.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/thriller.png" description="THRILLER (1199).",THRILLER
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/thriller.png" description="THRILLER (1191).",THRILLER
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/thriller.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/variados.png" description="VARIADOS (242).",VARIADOS
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/variados.png" description="VARIADOS (239).",VARIADOS
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/variados.m3u

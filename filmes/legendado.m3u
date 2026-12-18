@@ -140,7 +140,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386904.mp4
 #EXTINF:0 type="video" tvg-name="Minha Arma Era a Lei [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kwl5FxszBJ9kfdHuy14pv8pJspT.jpg" audio-track="por" description="Minha Arma Era a Lei [L] (2023) (2023) — LEGENDADO.",Minha Arma Era a Lei [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386882.mp4
-#EXTINF:0 type="video" tvg-name="Adeus, June 4K [HDR] (2025) [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fXxAHrmq986R7W7l8jyXYTNH8mO.jpg" audio-track="por" description="June 4K [HDR] (2025) [L] (2025)' tvg-logo='https://image.tmdb.org/t/p/w500//fXxAHrmq986R7W7l8jyXYTNH8mO.jpg' group-title='LEGENDADO',Adeus, June 4K [HDR] (2025) [L] (2025) (2025) — LEGENDADO.",June 4K [HDR] (2025) [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fXxAHrmq986R7W7l8jyXYTNH8mO.jpg" group-title="LEGENDADO",Adeus, June 4K [HDR] (2025) [L] (2025)
+#EXTINF:0 type="video" tvg-name="Adeus, June 4K [HDR] (2025) [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fXxAHrmq986R7W7l8jyXYTNH8mO.jpg" audio-track="por" description="June 4K [HDR] (2025) [L] (2025) (2025) — LEGENDADO.",June 4K [HDR] (2025) [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386836.mp4
 #EXTINF:0 type="video" tvg-name="Não Fale com Estranhos [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dpO5gWdTuY2q0DRSMEi3twXjFUj.jpg" audio-track="por" description="Não Fale com Estranhos [L] (2021) (2021) — LEGENDADO.",Não Fale com Estranhos [L] (2021)
@@ -155,9 +155,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386771.mp4
 #EXTINF:0 type="video" tvg-name="Control Freak [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//paTptYlcHy0I72DEunt5pcLNQom.jpg" audio-track="por" description="Control Freak [L] (2025) (2025) — LEGENDADO.",Control Freak [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386770.mp4
-#EXTINF:0 type="video" tvg-name="Hope O Primeiro Impacto [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//yfWe8Vaac8b8f9dagmzBWOroUcg.jpg" audio-track="por" description="Hope O Primeiro Impacto [L] (2026) (2026) — LEGENDADO.",Hope O Primeiro Impacto [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2386769.mp4
 #EXTINF:0 type="video" tvg-name="Nuvem [L] (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//gxScFod2LkznnZEUeHj8lgb0xog.jpg" audio-track="por" description="Nuvem [L] (1992) (1992) — LEGENDADO.",Nuvem [L] (1992)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386768.mp4
@@ -170,9 +167,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386706.mp4
 #EXTINF:0 type="video" tvg-name="Bagman [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//1T65isNukiXiIkAZouu5436Ykd4.jpg" audio-track="por" description="Bagman [L] (2026) (2026) — LEGENDADO.",Bagman [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386698.mp4
-#EXTINF:0 type="video" tvg-name="Monstro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//rv3PprTMvEf317skaiTeEYAfJcr.jpg" audio-track="por" description="Monstro [L] (2026) (2026) — LEGENDADO.",Monstro [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2386695.mp4
 #EXTINF:0 type="video" tvg-name="O Último Duelo [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//mhrzzNauB1PKrwnqVbLQODNNTJN.jpg" audio-track="por" description="O Último Duelo [L] (2021) (2021) — LEGENDADO.",O Último Duelo [L] (2021)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2386685.mp4
@@ -242,18 +236,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2384979.mp4
 #EXTINF:0 type="video" tvg-name="కింగ్డమ్‌ [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//6x0wmp2LlLqhEbd8XKjJpTHdHsT.jpg" audio-track="por" description="కింగ్డమ్‌ [L] (2025) (2025) — LEGENDADO.",కింగ్డమ్‌ [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384937.mp4
-#EXTINF:0 type="video" tvg-name="É Preciso um Vilarejo… [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//mMEwzTwI9MZ8sCNF4tgd5Z2ZmzJ.jpg" audio-track="por" description="É Preciso um Vilarejo… [L] (2026) (2026) — LEGENDADO.",É Preciso um Vilarejo… [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2384936.mp4
 #EXTINF:0 type="video" tvg-name="منطقه بحرانی [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vBZ1iWedjwNwn9fs1MO2YeqM44P.jpg" audio-track="por" description="منطقه بحرانی [L] (2024) (2024) — LEGENDADO.",منطقه بحرانی [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384935.mp4
 #EXTINF:0 type="video" tvg-name="Pé na Estrada – O Movimento de uma Nação [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//csvc2q2o4dJWqYipE9Lv0nPoDT4.jpg" audio-track="por" description="Pé na Estrada – O Movimento de uma Nação [L] (2025) (2025) — LEGENDADO.",Pé na Estrada – O Movimento de uma Nação [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384934.mp4
-#EXTINF:0 type="video" tvg-name="“O Morro dos Ventos Uivantes” [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//762vOiAWzosAH95sKLzUqYaAoHR.jpg" audio-track="por" description="“O Morro dos Ventos Uivantes” [L] (2026) (2026) — LEGENDADO.",“O Morro dos Ventos Uivantes” [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2384933.mp4
 #EXTINF:0 type="video" tvg-name="Μινόρε [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//w95whXyEQLg6y3bkypCUOzXRae1.jpg" audio-track="por" description="Μινόρε [L] (2024) (2024) — LEGENDADO.",Μινόρε [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384851.mp4
@@ -293,7 +281,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2384495.mp4
 #EXTINF:0 type="video" tvg-name="దె కాల్ హిమ్ ఓజి [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//7KQb1DLRrPV14wbntZ5bWzCUItr.jpg" audio-track="por" description="దె కాల్ హిమ్ ఓజి [L] (2025) (2025) — LEGENDADO.",దె కాల్ హిమ్ ఓజి [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384494.mp4
-#EXTINF:0 type="video" tvg-name="Haruki Murakami, de Underground à 1Q84, l’attentat de la secte Aum [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1b5lHH2TfN7wE6PATMeKAxn1sW1.jpg" audio-track="por" description="de Underground à 1Q84, l’attentat de la secte Aum [L] (2024)' tvg-logo='https://image.tmdb.org/t/p/w500//1b5lHH2TfN7wE6PATMeKAxn1sW1.jpg' group-title='LEGENDADO',Haruki Murakami, de Underground à 1Q84, l’attentat de la…",de Underground à 1Q84, l’attentat de la secte Aum [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1b5lHH2TfN7wE6PATMeKAxn1sW1.jpg" group-title="LEGENDADO",Haruki Murakami, de Underground à 1Q84, l’attentat de la secte Aum [L] (2024)
+#EXTINF:0 type="video" tvg-name="Haruki Murakami, de Underground à 1Q84, l’attentat de la secte Aum [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1b5lHH2TfN7wE6PATMeKAxn1sW1.jpg" audio-track="por" description="l’attentat de la secte Aum [L] (2024) (2024) — LEGENDADO.",l’attentat de la secte Aum [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2384493.mp4
 #EXTINF:0 type="video" tvg-name="Se Organizar Direitinho… [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//hxJ1wFaUqOq5TmxA751VRJastGV.jpg" audio-track="por" description="Se Organizar Direitinho… [L] (2021) (2021) — LEGENDADO.",Se Organizar Direitinho… [L] (2021)
@@ -371,24 +359,15 @@ http://zzzip.lat:80/movie/65689527/29278256/2367800.mp4
 #EXTINF:0 type="video" tvg-name="Demon Slayer: Kimetsu no Yaiba Castelo Infinito (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//c55sXCaQBj3vuHqZe62tv90xCQS.jpg" audio-track="por" description="Demon Slayer: Kimetsu no Yaiba Castelo Infinito (2025) (2025) — LEGENDADO.",Demon Slayer: Kimetsu no Yaiba Castelo Infinito (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2367097.mp4
-#EXTINF:0 type="video" tvg-name="O Convite - QUALIDADE CINEMA [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg" audio-track="por" description="O Convite - QUALIDADE CINEMA [L] (2026) (2026) — LEGENDADO.",O Convite - QUALIDADE CINEMA [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2343341.mp4
 #EXTINF:0 type="video" tvg-name="Repay It in Blood [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//cpUW98HrLlyaKSWQr4wFCdAO4sH.jpg" audio-track="por" description="Repay It in Blood [L] (2026) (2026) — LEGENDADO.",Repay It in Blood [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2339479.mp4
 #EXTINF:0 type="video" tvg-name="Sentidos do Amor [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//kOWO8CMDTnQy8qmFhCVMJ0aBgjg.jpg" audio-track="por" description="Sentidos do Amor [L] (2011) (2011) — LEGENDADO.",Sentidos do Amor [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2337784.mp4
-#EXTINF:0 type="video" tvg-name="Nothing to Lose [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//lYQmXiKEooImScqysi2HbjjRrgC.jpg" audio-track="por" description="Nothing to Lose [L] (2026) (2026) — LEGENDADO.",Nothing to Lose [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2337783.mp4
 #EXTINF:0 type="video" tvg-name="Ondas do Destino [L] (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//1RS1KCNNPiJHgKs3nN202r9swYF.jpg" audio-track="por" description="Ondas do Destino [L] (1996) (1996) — LEGENDADO.",Ondas do Destino [L] (1996)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2335190.mp4
-#EXTINF:0 type="video" tvg-name="Golpe Explosivo [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9ZxbfDA3OCcwAFwIgOGC4Rauogn.jpg" audio-track="por" description="Golpe Explosivo [L] (2026) (2026) — LEGENDADO.",Golpe Explosivo [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2335090.mp4
 #EXTINF:0 type="video" tvg-name="BARDO Falsa Cronica de Algumas Verdades [L] (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mrtScSw8gPVIFe0c1Z9MqxPWM6l.jpg" audio-track="por" description="BARDO Falsa Cronica de Algumas Verdades [L] (2022) (2022) — LEGENDADO.",BARDO Falsa Cronica de Algumas Verdades [L] (2022)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332150.mp4
@@ -410,7 +389,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2332145.mp4
 #EXTINF:0 type="video" tvg-name="Last and First Men [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//7B9t8lTFCJQ6GVvSbhrbrA7nsVu.jpg" audio-track="por" description="Last and First Men [L] (2020) (2020) — LEGENDADO.",Last and First Men [L] (2020)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332144.mp4
-#EXTINF:0 type="video" tvg-name="Dirty John, The Dirty Truth [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg" audio-track="por" description="The Dirty Truth [L] (2019)' tvg-logo='https://image.tmdb.org/t/p/w500//ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg' group-title='LEGENDADO',Dirty John, The Dirty Truth [L] (2019) (2019) — LEGENDADO.",The Dirty Truth [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg" group-title="LEGENDADO",Dirty John, The Dirty Truth [L] (2019)
+#EXTINF:0 type="video" tvg-name="Dirty John, The Dirty Truth [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg" audio-track="por" description="The Dirty Truth [L] (2019) (2019) — LEGENDADO.",The Dirty Truth [L] (2019)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332143.mp4
 #EXTINF:0 type="video" tvg-name="Albert Brooks Defending My Life [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//slZsCmKcSW0vsUzGnaYNbox5PT5.jpg" audio-track="por" description="Albert Brooks Defending My Life [L] (2023) (2023) — LEGENDADO.",Albert Brooks Defending My Life [L] (2023)
@@ -449,7 +428,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2332132.mp4
 #EXTINF:0 type="video" tvg-name="Onoda 10 Mil Noites Na selva [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nltdsqfZGRvySMbv3ggDznefmzc.jpg" audio-track="por" description="Onoda 10 Mil Noites Na selva [L] (2021) (2021) — LEGENDADO.",Onoda 10 Mil Noites Na selva [L] (2021)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332131.mp4
-#EXTINF:0 type="video" tvg-name="Nadia, Butterfly [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//e9M6XCr2YEJAu6LIE2IlLXOaXPX.jpg" audio-track="por" description="Butterfly [L] (2020)' tvg-logo='https://image.tmdb.org/t/p/w500//e9M6XCr2YEJAu6LIE2IlLXOaXPX.jpg' group-title='LEGENDADO',Nadia, Butterfly [L] (2020) (2020) — LEGENDADO.",Butterfly [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//e9M6XCr2YEJAu6LIE2IlLXOaXPX.jpg" group-title="LEGENDADO",Nadia, Butterfly [L] (2020)
+#EXTINF:0 type="video" tvg-name="Nadia, Butterfly [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//e9M6XCr2YEJAu6LIE2IlLXOaXPX.jpg" audio-track="por" description="Butterfly [L] (2020) (2020) — LEGENDADO.",Butterfly [L] (2020)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332130.mp4
 #EXTINF:0 type="video" tvg-name="Ponniyin Selvan Part II [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//loV0hgeIcf1frKAUmS13U22wQzN.jpg" audio-track="por" description="Ponniyin Selvan Part II [L] (2023) (2023) — LEGENDADO.",Ponniyin Selvan Part II [L] (2023)
@@ -545,21 +524,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2332099.mp4
 #EXTINF:0 type="video" tvg-name="Mulheres ao Ataque [L] (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//dWWkDxsOnHnl6vP2wQiENwdTLHr.jpg" audio-track="por" description="Mulheres ao Ataque [L] (2014) (2014) — LEGENDADO.",Mulheres ao Ataque [L] (2014)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332098.mp4
-#EXTINF:0 type="video" tvg-name="México 1986 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//3iRYwrs9JSKzGDXgyoHsFGYwMrz.jpg" audio-track="por" description="México 1986 [L] (2026) (1986) — LEGENDADO.",México 1986 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332097.mp4
 #EXTINF:0 type="video" tvg-name="Tomb Raider: A Origem [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//wa0GU7H38ZBXHnzpInqkEHpJm84.jpg" audio-track="por" description="Tomb Raider: A Origem [L] (2018) (2018) — LEGENDADO.",Tomb Raider: A Origem [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332096.mp4
 #EXTINF:0 type="video" tvg-name="Sexo a Três [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//eb51HSRLHSc8SY9gG69b1Q43rvg.jpg" audio-track="por" description="Sexo a Três [L] (2018) (2018) — LEGENDADO.",Sexo a Três [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332095.mp4
-#EXTINF:0 type="video" tvg-name="A Desconhecida [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//4RVwOa0lgMIIJNYccEQVvShHUNZ.jpg" audio-track="por" description="A Desconhecida [L] (2026) (2026) — LEGENDADO.",A Desconhecida [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332094.mp4
-#EXTINF:0 type="video" tvg-name="Rio de Sangue [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" audio-track="por" description="Rio de Sangue [L] (2026) (2026) — LEGENDADO.",Rio de Sangue [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332093.mp4
 #EXTINF:0 type="video" tvg-name="Fuga de Ravenshead [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ss7yvN0PAKX16lNOGVGTPQiujgD.jpg" audio-track="por" description="Fuga de Ravenshead [L] (2010) (2010) — LEGENDADO.",Fuga de Ravenshead [L] (2010)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332092.mp4
@@ -569,9 +539,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2332091.mp4
 #EXTINF:0 type="video" tvg-name="O Paraíso é Logo Aqui [L] (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//jFVGOOt8b5QO17MjZnklyVVdMiI.jpg" audio-track="por" description="O Paraíso é Logo Aqui [L] (2008) (2008) — LEGENDADO.",O Paraíso é Logo Aqui [L] (2008)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332090.mp4
-#EXTINF:0 type="video" tvg-name="A Sobriedade Está Me Matando [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//d7Xu9JfMWvtb4hmWvdFOqE7avmh.jpg" audio-track="por" description="A Sobriedade Está Me Matando [L] (2026) (2026) — LEGENDADO.",A Sobriedade Está Me Matando [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332089.mp4
 #EXTINF:0 type="video" tvg-name="Com 007 Só Se Vive Duas Vezes [L] (1967)" tvg-logo="https://image.tmdb.org/t/p/w500//oUXRXL8z6Ia4RtBTnrN11WppxRa.jpg" audio-track="por" description="Com 007 Só Se Vive Duas Vezes [L] (1967) (1967) — LEGENDADO.",Com 007 Só Se Vive Duas Vezes [L] (1967)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332088.mp4
@@ -638,9 +605,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2332068.mp4
 #EXTINF:0 type="video" tvg-name="007: Somente para Seus Olhos [L] (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//v3TFKkWFgsQcBvN29s1P7meOt2j.jpg" audio-track="por" description="007: Somente para Seus Olhos [L] (1981) (1981) — LEGENDADO.",007: Somente para Seus Olhos [L] (1981)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332067.mp4
-#EXTINF:0 type="video" tvg-name="O Diabo Veste Prada 2 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//50yWyY981TyUHhoxxSEKwO70FmQ.jpg" audio-track="por" description="O Diabo Veste Prada 2 [L] (2026) (2026) — LEGENDADO.",O Diabo Veste Prada 2 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332066.mp4
 #EXTINF:0 type="video" tvg-name="Os Caça-Noivas [L] (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//9DSX3jqwR3zMMcNowqz1Ge3Bju8.jpg" audio-track="por" description="Os Caça-Noivas [L] (2016) (2016) — LEGENDADO.",Os Caça-Noivas [L] (2016)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332065.mp4
@@ -653,7 +617,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2332063.mp4
 #EXTINF:0 type="video" tvg-name="Papillon [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//ixMdCpwvpRgVlx9X7wQvIAAVjgC.jpg" audio-track="por" description="Papillon [L] (2017) (2017) — LEGENDADO.",Papillon [L] (2017)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332062.mp4
-#EXTINF:0 type="video" tvg-name="Amor, Sublime Amor [L] (1961)" tvg-logo="https://image.tmdb.org/t/p/w500//pGSWoKvUFhPHI3AkOUczJr91t9q.jpg" audio-track="por" description="Sublime Amor [L] (1961)' tvg-logo='https://image.tmdb.org/t/p/w500//pGSWoKvUFhPHI3AkOUczJr91t9q.jpg' group-title='LEGENDADO',Amor, Sublime Amor [L] (1961) (1961) — LEGENDADO.",Sublime Amor [L] (1961)" tvg-logo="https://image.tmdb.org/t/p/w500//pGSWoKvUFhPHI3AkOUczJr91t9q.jpg" group-title="LEGENDADO",Amor, Sublime Amor [L] (1961)
+#EXTINF:0 type="video" tvg-name="Amor, Sublime Amor [L] (1961)" tvg-logo="https://image.tmdb.org/t/p/w500//pGSWoKvUFhPHI3AkOUczJr91t9q.jpg" audio-track="por" description="Sublime Amor [L] (1961) (1961) — LEGENDADO.",Sublime Amor [L] (1961)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332061.mp4
 #EXTINF:0 type="video" tvg-name="Como Ser Solteira [L] (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//rZparClNSC5qI99PdauqEM9n8x4.jpg" audio-track="por" description="Como Ser Solteira [L] (2016) (2016) — LEGENDADO.",Como Ser Solteira [L] (2016)
@@ -674,9 +638,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2332056.mp4
 #EXTINF:0 type="video" tvg-name="No.1 Sentai Gozyuger vs. Boonboomger [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ycGUy1cjJ2Fr2LtMscCWgtncoLW.jpg" audio-track="por" description="No.1 Sentai Gozyuger vs. Boonboomger [L] (2026) (2026) — LEGENDADO.",No.1 Sentai Gozyuger vs. Boonboomger [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332055.mp4
-#EXTINF:0 type="video" tvg-name="As Cores do Mal: Preto [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//iLRaOUwqi7zTYl8x0CeZOMEihBu.jpg" audio-track="por" description="As Cores do Mal: Preto [L] (2026) (2026) — LEGENDADO.",As Cores do Mal: Preto [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332054.mp4
 #EXTINF:0 type="video" tvg-name="Elle [L] (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//4lbQtYYEXphkDvjJ8sD8EM6eo11.jpg" audio-track="por" description="Elle [L] (2016) (2016) — LEGENDADO.",Elle [L] (2016)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332053.mp4
@@ -695,15 +656,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2332049.mp4
 #EXTINF:0 type="video" tvg-name="Silêncio [L] (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//jI5CXUc870quIL6G5oDA8DzWR3U.jpg" audio-track="por" description="Silêncio [L] (2016) (2016) — LEGENDADO.",Silêncio [L] (2016)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332048.mp4
-#EXTINF:0 type="video" tvg-name="O Assassinato de Rachel Nickell [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ArCOJVC5fYvmsxEyzoxvgugJnon.jpg" audio-track="por" description="O Assassinato de Rachel Nickell [L] (2026) (2026) — LEGENDADO.",O Assassinato de Rachel Nickell [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332047.mp4
 #EXTINF:0 type="video" tvg-name="Antes do Amanhecer [L] (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//fbVO1qBOt3jiWQTJpwHvSMUT0lf.jpg" audio-track="por" description="Antes do Amanhecer [L] (1995) (1995) — LEGENDADO.",Antes do Amanhecer [L] (1995)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332046.mp4
-#EXTINF:0 type="video" tvg-name="O Sussurro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//q0bphkSVusohktnIhtXzdimO6xR.jpg" audio-track="por" description="O Sussurro [L] (2026) (2026) — LEGENDADO.",O Sussurro [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2332045.mp4
 #EXTINF:0 type="video" tvg-name="Bling Ring: A Gangue de Hollywood [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//9nzGZBvbqhzkxPz2L511BDriBqs.jpg" audio-track="por" description="Bling Ring: A Gangue de Hollywood [L] (2013) (2013) — LEGENDADO.",Bling Ring: A Gangue de Hollywood [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2332044.mp4
@@ -1031,9 +986,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2330603.mp4
 #EXTINF:0 type="video" tvg-name="Operação Invasão 2 [L] (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//7wubJeBNod3z4UTG30XvEhXA7Xr.jpg" audio-track="por" description="Operação Invasão 2 [L] (2014) (2014) — LEGENDADO.",Operação Invasão 2 [L] (2014)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330602.mp4
-#EXTINF:0 type="video" tvg-name="Mortal Kombat 2 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//l2OwwZBGZxJDWRglKqbFhx7Eok.jpg" audio-track="por" description="Mortal Kombat 2 [L] (2026) (2026) — LEGENDADO.",Mortal Kombat 2 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330601.mp4
 #EXTINF:0 type="video" tvg-name="Alvin e os Esquilos: Na Estrada [L] (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//1XuMjOFkfSpMz0ID6SSG2ISawVP.jpg" audio-track="por" description="Alvin e os Esquilos: Na Estrada [L] (2015) (2015) — LEGENDADO.",Alvin e os Esquilos: Na Estrada [L] (2015)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330600.mp4
@@ -1076,24 +1028,15 @@ http://zzzip.lat:80/movie/65689527/29278256/2330588.mp4
 #EXTINF:0 type="video" tvg-name="Desert Warrior [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//waxnw1NpzTPY5JkqWvu0muSopRJ.jpg" audio-track="por" description="Desert Warrior [L] (2026) (2026) — LEGENDADO.",Desert Warrior [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330587.mp4
-#EXTINF:0 type="video" tvg-name="Tetra: Acreditar de Novo [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//7vW1BD3416Ev2rdB7CHKXGnzdGv.jpg" audio-track="por" description="Tetra: Acreditar de Novo [L] (2026) (2026) — LEGENDADO.",Tetra: Acreditar de Novo [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330586.mp4
 #EXTINF:0 type="video" tvg-name="007 Contra o Homem com a Pistola de Ouro [L] (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//rqC546GsvQqNEM4Tmlw6y132Dst.jpg" audio-track="por" description="007 Contra o Homem com a Pistola de Ouro [L] (1974) (1974) — LEGENDADO.",007 Contra o Homem com a Pistola de Ouro [L] (1974)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330585.mp4
 #EXTINF:0 type="video" tvg-name="Andy Warhol: Um Sonho Americano [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1f5JXum0PqaQ6QHuckGSp99CdHd.jpg" audio-track="por" description="Andy Warhol: Um Sonho Americano [L] (2023) (2023) — LEGENDADO.",Andy Warhol: Um Sonho Americano [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330584.mp4
-#EXTINF:0 type="video" tvg-name="Podolski [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ylgaqq0NdSlnrBRtWMePYvDlTDa.jpg" audio-track="por" description="Podolski [L] (2026) (2026) — LEGENDADO.",Podolski [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330583.mp4
 #EXTINF:0 type="video" tvg-name="Oro - A Cidade Perdida [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//5L8ni4ll8ZwYknpiocPgiapqbUt.jpg" audio-track="por" description="Oro - A Cidade Perdida [L] (2017) (2017) — LEGENDADO.",Oro - A Cidade Perdida [L] (2017)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330582.mp4
-#EXTINF:0 type="video" tvg-name="Iron Maiden: Burning Ambition [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//yZqhFJDenLfgF1VygOOCNmAdS1P.jpg" audio-track="por" description="Iron Maiden: Burning Ambition [L] (2026) (2026) — LEGENDADO.",Iron Maiden: Burning Ambition [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330581.mp4
 #EXTINF:0 type="video" tvg-name="Abismo do Medo [L] (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//dSi7PfC9MiKZwntUZBArUpwbXZa.jpg" audio-track="por" description="Abismo do Medo [L] (2005) (2005) — LEGENDADO.",Abismo do Medo [L] (2005)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330580.mp4
@@ -1127,18 +1070,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2330571.mp4
 #EXTINF:0 type="video" tvg-name="007 Contra Octopussy [L] (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//orK0ZbPR6teSzBH2ZsWlVY4m5GL.jpg" audio-track="por" description="007 Contra Octopussy [L] (1983) (1983) — LEGENDADO.",007 Contra Octopussy [L] (1983)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330570.mp4
-#EXTINF:0 type="video" tvg-name="Até Que Amanheça [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg" audio-track="por" description="Até Que Amanheça [L] (2026) (2026) — LEGENDADO.",Até Que Amanheça [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330569.mp4
 #EXTINF:0 type="video" tvg-name="Deu a Louca no Mundo [L] (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//amyE3Yzj8mv2LYLIVXCwg1lIyyf.jpg" audio-track="por" description="Deu a Louca no Mundo [L] (1963) (1963) — LEGENDADO.",Deu a Louca no Mundo [L] (1963)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330568.mp4
 #EXTINF:0 type="video" tvg-name="7 Segundos [L] (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//mnm2lbuQxkRJhg135Jwb5dicJVZ.jpg" audio-track="por" description="7 Segundos [L] (2005) (2005) — LEGENDADO.",7 Segundos [L] (2005)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330567.mp4
-#EXTINF:0 type="video" tvg-name="A Casa de Verão [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//thYgwU7wrT1mb3SJklkmJnAzxTS.jpg" audio-track="por" description="A Casa de Verão [L] (2026) (2026) — LEGENDADO.",A Casa de Verão [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330566.mp4
 #EXTINF:0 type="video" tvg-name="Enigmas de um Crime [L] (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//xJbnfeDqCeyLDVkIsfze95QpCI0.jpg" audio-track="por" description="Enigmas de um Crime [L] (2008) (2008) — LEGENDADO.",Enigmas de um Crime [L] (2008)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330565.mp4
@@ -1157,9 +1094,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2330561.mp4
 #EXTINF:0 type="video" tvg-name="Kong: A Ilha da Caveira [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//vhSXxrwfkFDiFRR8S6BSBQuCeQT.jpg" audio-track="por" description="Kong: A Ilha da Caveira [L] (2017) (2017) — LEGENDADO.",Kong: A Ilha da Caveira [L] (2017)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330560.mp4
-#EXTINF:0 type="video" tvg-name="Paixão de Escritório [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" audio-track="por" description="Paixão de Escritório [L] (2026) (2026) — LEGENDADO.",Paixão de Escritório [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330559.mp4
 #EXTINF:0 type="video" tvg-name="007 Contra GoldenEye [L] (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//gp8jxHD3Yk4zeizXhlcQpJxls3u.jpg" audio-track="por" description="007 Contra GoldenEye [L] (1995) (1995) — LEGENDADO.",007 Contra GoldenEye [L] (1995)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330558.mp4
@@ -1196,9 +1130,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2330548.mp4
 #EXTINF:0 type="video" tvg-name="007 Contra o Satânico Dr. No [L] (1962)" tvg-logo="https://image.tmdb.org/t/p/w500//zJPZPtBqPSN73m6UmpS7uTTOZSo.jpg" audio-track="por" description="007 Contra o Satânico Dr. No [L] (1962) (1962) — LEGENDADO.",007 Contra o Satânico Dr. No [L] (1962)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330547.mp4
-#EXTINF:0 type="video" tvg-name="Michael [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//2FYFBgdNVVaUgVfNSh9z5WVTZ9y.jpg" audio-track="por" description="Michael [L] (2026) (2026) — LEGENDADO.",Michael [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330546.mp4
 #EXTINF:0 type="video" tvg-name="O Último Dragão [L] (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//u3FrqvjAukv0GDmGmMnsEsddfCx.jpg" audio-track="por" description="O Último Dragão [L] (1985) (1985) — LEGENDADO.",O Último Dragão [L] (1985)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330545.mp4
@@ -1229,7 +1160,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2330537.mp4
 #EXTINF:0 type="video" tvg-name="007: Os Diamantes São Eternos [L] (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//n0UhYapEWDcrgDgKvRKHZMyv4z6.jpg" audio-track="por" description="007: Os Diamantes São Eternos [L] (1971) (1971) — LEGENDADO.",007: Os Diamantes São Eternos [L] (1971)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330536.mp4
-#EXTINF:0 type="video" tvg-name="Eu, Eu Mesmo & Irene [L] (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//gzoeXKICGubWgdQ0EYRNZceVpPs.jpg" audio-track="por" description="Eu Mesmo & Irene [L] (2000)' tvg-logo='https://image.tmdb.org/t/p/w500//gzoeXKICGubWgdQ0EYRNZceVpPs.jpg' group-title='LEGENDADO',Eu, Eu Mesmo & Irene [L] (2000) (2000) — LEGENDADO.",Eu Mesmo & Irene [L] (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//gzoeXKICGubWgdQ0EYRNZceVpPs.jpg" group-title="LEGENDADO",Eu, Eu Mesmo & Irene [L] (2000)
+#EXTINF:0 type="video" tvg-name="Eu, Eu Mesmo & Irene [L] (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//gzoeXKICGubWgdQ0EYRNZceVpPs.jpg" audio-track="por" description="Eu Mesmo & Irene [L] (2000) (2000) — LEGENDADO.",Eu Mesmo & Irene [L] (2000)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330535.mp4
 #EXTINF:0 type="video" tvg-name="Pillion [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//w5Ws1UCeTw1ywrvOG7ucu81mM6f.jpg" audio-track="por" description="Pillion [L] (2025) (2025) — LEGENDADO.",Pillion [L] (2025)
@@ -1238,24 +1169,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2330534.mp4
 #EXTINF:0 type="video" tvg-name="Fúria no Asfalto [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//syF9NoxCRQJcNwNAo5OEZxc7a2C.jpg" audio-track="por" description="Fúria no Asfalto [L] (2025) (2025) — LEGENDADO.",Fúria no Asfalto [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2330533.mp4
-#EXTINF:0 type="video" tvg-name="Filhas, Deu Ruim! [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9SkVFb3Xgc0TtLirjXb2J2EPC70.jpg" audio-track="por" description="Deu Ruim! [L] (2026)' tvg-logo='https://image.tmdb.org/t/p/w500//9SkVFb3Xgc0TtLirjXb2J2EPC70.jpg' group-title='LEGENDADO',Filhas, Deu Ruim! [L] (2026) (2026) — LEGENDADO.",Deu Ruim! [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9SkVFb3Xgc0TtLirjXb2J2EPC70.jpg" group-title="LEGENDADO",Filhas, Deu Ruim! [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330532.mp4
-#EXTINF:0 type="video" tvg-name="Vidas Entrelaçadas [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//aEwUSfuJErxc5h75djN2IYPZPcg.jpg" audio-track="por" description="Vidas Entrelaçadas [L] (2026) (2026) — LEGENDADO.",Vidas Entrelaçadas [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2330531.mp4
-#EXTINF:0 type="video" tvg-name="Por Cima do seu Cadáver [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9ghTSDRXDYZagU9hOf285EjOmgD.jpg" audio-track="por" description="Por Cima do seu Cadáver [L] (2026) (2026) — LEGENDADO.",Por Cima do seu Cadáver [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329644.mp4
-#EXTINF:0 type="video" tvg-name="Risa e o Telefone do Vento [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//oplfuv5KbwAKn9HFUlZrUmPDo3f.jpg" audio-track="por" description="Risa e o Telefone do Vento [L] (2026) (2026) — LEGENDADO.",Risa e o Telefone do Vento [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329643.mp4
-#EXTINF:0 type="video" tvg-name="Hokum: O Pesadelo da Bruxa [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//l8tUMXgpEtSHuHjipX3rrOtCfe1.jpg" audio-track="por" description="Hokum: O Pesadelo da Bruxa [L] (2026) (2026) — LEGENDADO.",Hokum: O Pesadelo da Bruxa [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329642.mp4
-#EXTINF:0 type="video" tvg-name="Na Zona Cinzenta [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//x8lAJde9fcXBFv5M2cOEv4YpIs5.jpg" audio-track="por" description="Na Zona Cinzenta [L] (2026) (2026) — LEGENDADO.",Na Zona Cinzenta [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329641.mp4
 #EXTINF:0 type="video" tvg-name="Addicted to Change [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//7Eewbbdv7MRsV87jlRWvwp1EFFE.jpg" audio-track="por" description="Addicted to Change [L] (2026) (2026) — LEGENDADO.",Addicted to Change [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329640.mp4
@@ -1268,16 +1181,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2329638.mp4
 #EXTINF:0 type="video" tvg-name="Coka Chicas [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fL5TReWJO7dHR3BdJxJ9g93mLLC.jpg" audio-track="por" description="Coka Chicas [L] (2025) (2025) — LEGENDADO.",Coka Chicas [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329332.mp4
-#EXTINF:0 type="video" tvg-name="Expresso Galático Metrô Via-Lácteo: O Filme [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//p2wClSPUcs0NidsNBueaTBmGkJd.jpg" audio-track="por" description="Expresso Galático Metrô Via-Lácteo: O Filme [L] (2026) (2026) — LEGENDADO.",Expresso Galático Metrô Via-Lácteo: O Filme [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329331.mp4
 #EXTINF:0 type="video" tvg-name="Iron Lung: Oceano de Sangue [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//nMUcWDevmYy4gM0L5ZAt2OBFACC.jpg" audio-track="por" description="Iron Lung: Oceano de Sangue [L] (2026) (2026) — LEGENDADO.",Iron Lung: Oceano de Sangue [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329330.mp4
 #EXTINF:0 type="video" tvg-name="Topuria Matador [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//t67EVJZpjyZdYS5mK6Ra3si044c.jpg" audio-track="por" description="Topuria Matador [L] (2024) (2024) — LEGENDADO.",Topuria Matador [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329329.mp4
-#EXTINF:0 type="video" tvg-name="Wind, Tide & Oar [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aP91dwpmRvD8wUWT5sjMKCUJ4vg.jpg" audio-track="por" description="Tide & Oar [L] (2025)' tvg-logo='https://image.tmdb.org/t/p/w500//aP91dwpmRvD8wUWT5sjMKCUJ4vg.jpg' group-title='LEGENDADO',Wind, Tide & Oar [L] (2025) (2025) — LEGENDADO.",Tide & Oar [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aP91dwpmRvD8wUWT5sjMKCUJ4vg.jpg" group-title="LEGENDADO",Wind, Tide & Oar [L] (2025)
+#EXTINF:0 type="video" tvg-name="Wind, Tide & Oar [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aP91dwpmRvD8wUWT5sjMKCUJ4vg.jpg" audio-track="por" description="Tide & Oar [L] (2025) (2025) — LEGENDADO.",Tide & Oar [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329328.mp4
 #EXTINF:0 type="video" tvg-name="Speed Expeditions [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nkNySj5Q8CB7RZQoHVsc4JQhVIb.jpg" audio-track="por" description="Speed Expeditions [L] (2023) (2023) — LEGENDADO.",Speed Expeditions [L] (2023)
@@ -1289,9 +1199,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2329326.mp4
 #EXTINF:0 type="video" tvg-name="Pas Peur du Bonheur [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//yHP9LP1Ivawrk1oc4A6L14Yxs2A.jpg" audio-track="por" description="Pas Peur du Bonheur [L] (2025) (2025) — LEGENDADO.",Pas Peur du Bonheur [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329325.mp4
-#EXTINF:0 type="video" tvg-name="O Silêncio da Noite [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//nGliruGn73neANnXfeEWNPv33m3.jpg" audio-track="por" description="O Silêncio da Noite [L] (2024) (2024) — LEGENDADO.",O Silêncio da Noite [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329324.mp4
 #EXTINF:0 type="video" tvg-name="Women & the Wind [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nErDsB6IFyfYoLrUWwRAnRhndOW.jpg" audio-track="por" description="Women & the Wind [L] (2025) (2025) — LEGENDADO.",Women & the Wind [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329323.mp4
@@ -1301,9 +1208,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2329322.mp4
 #EXTINF:0 type="video" tvg-name="O Jogo da Verdade [L] (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//rKJ1DwaH8pM3qDNxKFxvsQEg6wE.jpg" audio-track="por" description="O Jogo da Verdade [L] (1995) (1995) — LEGENDADO.",O Jogo da Verdade [L] (1995)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329321.mp4
-#EXTINF:0 type="video" tvg-name="K-Pops! [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//72KQHN1xUO6gWHLRRPyJcCQXlve.jpg" audio-track="por" description="K-Pops! [L] (2026) (2026) — LEGENDADO.",K-Pops! [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2329320.mp4
 #EXTINF:0 type="video" tvg-name="A Cor do Dinheiro [L] (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//7M8LLegpR45NUpPNBmQ9PdoaLuF.jpg" audio-track="por" description="A Cor do Dinheiro [L] (1986) (1986) — LEGENDADO.",A Cor do Dinheiro [L] (1986)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2329319.mp4
@@ -1337,9 +1241,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328594.mp4
 #EXTINF:0 type="video" tvg-name="Com as Próprias Mãos [L] (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//nC9rh9kG839WlElEH7FQIDHrKri.jpg" audio-track="por" description="Com as Próprias Mãos [L] (2004) (2004) — LEGENDADO.",Com as Próprias Mãos [L] (2004)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328593.mp4
-#EXTINF:0 type="video" tvg-name="Urso Sangrento: A Noite do Terror [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//lGS6aiYtZjh08ci3UAhunoAiBWk.jpg" audio-track="por" description="Urso Sangrento: A Noite do Terror [L] (2026) (2026) — LEGENDADO.",Urso Sangrento: A Noite do Terror [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328592.mp4
 #EXTINF:0 type="video" tvg-name="Homem de Ferro: A Batalha Contra Ezekiel Stane [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//3vgn4p1gZ8RLk7ti4pYXVhiEfiE.jpg" audio-track="por" description="Homem de Ferro: A Batalha Contra Ezekiel Stane [L] (2013) (2013) — LEGENDADO.",Homem de Ferro: A Batalha Contra Ezekiel Stane [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328591.mp4
@@ -1349,9 +1250,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328590.mp4
 #EXTINF:0 type="video" tvg-name="Sr. Blake Ao Seu Dispor [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//bbIeqxgV1x24RhWF7kSq9c41l0i.jpg" audio-track="por" description="Sr. Blake Ao Seu Dispor [L] (2023) (2023) — LEGENDADO.",Sr. Blake Ao Seu Dispor [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328589.mp4
-#EXTINF:0 type="video" tvg-name="Companhia Assassina [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//WeVazQDp2gYmrsGxZ5gK0gVrVJ.jpg" audio-track="por" description="Companhia Assassina [L] (2024) (2024) — LEGENDADO.",Companhia Assassina [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328588.mp4
 #EXTINF:0 type="video" tvg-name="Pesadelo no Inferno [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//j7p3JKIAwysHpZsmdINLNeVjApg.jpg" audio-track="por" description="Pesadelo no Inferno [L] (2018) (2018) — LEGENDADO.",Pesadelo no Inferno [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328587.mp4
@@ -1400,9 +1298,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328573.mp4
 #EXTINF:0 type="video" tvg-name="Cocktail [L] (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//jFRhEPhtsln9tDwzMdZN3OlhUob.jpg" audio-track="por" description="Cocktail [L] (1988) (1988) — LEGENDADO.",Cocktail [L] (1988)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328572.mp4
-#EXTINF:0 type="video" tvg-name="A Porrada Vai Comer! [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//2ujZDnUE0g309LxhLtQFIDQgGyM.jpg" audio-track="por" description="A Porrada Vai Comer! [L] (2024) (2024) — LEGENDADO.",A Porrada Vai Comer! [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328571.mp4
 #EXTINF:0 type="video" tvg-name="La jeune fille qui pleurait des perles [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//8JukQhOB7r3ynmDYZs3Y9wCNZ7f.jpg" audio-track="por" description="La jeune fille qui pleurait des perles [L] (2025) (2025) — LEGENDADO.",La jeune fille qui pleurait des perles [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328570.mp4
@@ -1436,7 +1331,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2328561.mp4
 #EXTINF:0 type="video" tvg-name="Celular: Um Grito de Socorro [L] (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//dGuEWEfHJydS4AfkcfPLDVADYI0.jpg" audio-track="por" description="Celular: Um Grito de Socorro [L] (2004) (2004) — LEGENDADO.",Celular: Um Grito de Socorro [L] (2004)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328560.mp4
-#EXTINF:0 type="video" tvg-name="Blade Runner 2049 [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" audio-track="por" description="Blade Runner 2049 [L] (2017) (2049) — LEGENDADO.",Blade Runner 2049 [L] (2017)
+#EXTINF:0 type="video" tvg-name="Blade Runner 2049 [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" audio-track="por" description="Blade Runner 2049 [L] (2017) (2017) — LEGENDADO.",Blade Runner 2049 [L] (2017)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328559.mp4
 #EXTINF:0 type="video" tvg-name="Quando Os Gritos Começam [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dfMoDjv8MglnMmxSyrwbTLMwgCC.jpg" audio-track="por" description="Quando Os Gritos Começam [L] (2021) (2021) — LEGENDADO.",Quando Os Gritos Começam [L] (2021)
@@ -1478,15 +1373,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2328547.mp4
 #EXTINF:0 type="video" tvg-name="Eu Queria Ter a Sua Vida [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//iM9IE9khJDIWFwwzGoxWSi5vOyf.jpg" audio-track="por" description="Eu Queria Ter a Sua Vida [L] (2011) (2011) — LEGENDADO.",Eu Queria Ter a Sua Vida [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328546.mp4
-#EXTINF:0 type="video" tvg-name="The Yeti [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//zaqEfoKcWkVni2eONhJ7DRhMO8Q.jpg" audio-track="por" description="The Yeti [L] (2026) (2026) — LEGENDADO.",The Yeti [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328545.mp4
 #EXTINF:0 type="video" tvg-name="Um Homem de Família [L] (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//y5NhCKNzua21rQYiFNq7t4kUyHv.jpg" audio-track="por" description="Um Homem de Família [L] (2000) (2000) — LEGENDADO.",Um Homem de Família [L] (2000)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328544.mp4
-#EXTINF:0 type="video" tvg-name="Untold Reino Unido: Vinnie Jones [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//7IOFqkArtYgpftXnviaLD6awQ1U.jpg" audio-track="por" description="Untold Reino Unido: Vinnie Jones [L] (2026) (2026) — LEGENDADO.",Untold Reino Unido: Vinnie Jones [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328543.mp4
 #EXTINF:0 type="video" tvg-name="Deus Não Está Morto: Em Deus Confiamos [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hMLnHK0DuMciSHWkXQz6V4xg9Of.jpg" audio-track="por" description="Deus Não Está Morto: Em Deus Confiamos [L] (2024) (2024) — LEGENDADO.",Deus Não Está Morto: Em Deus Confiamos [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328542.mp4
@@ -1544,12 +1433,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328525.mp4
 #EXTINF:0 type="video" tvg-name="Match Point [L] (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//vHjEVTD8ucuwKSFOZJeyAnTZYli.jpg" audio-track="por" description="Match Point [L] (2005) (2005) — LEGENDADO.",Match Point [L] (2005)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328524.mp4
-#EXTINF:0 type="video" tvg-name="Velhos Bandidos [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//eYZUzJMumKoUPX5Q40xBsgFs6dY.jpg" audio-track="por" description="Velhos Bandidos [L] (2026) (2026) — LEGENDADO.",Velhos Bandidos [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328523.mp4
-#EXTINF:0 type="video" tvg-name="Dibu Martínez: O Garoto que Parava o Tempo [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ns7hOXCSuDtoVUyqx1v806y0XGF.jpg" audio-track="por" description="Dibu Martínez: O Garoto que Parava o Tempo [L] (2026) (2026) — LEGENDADO.",Dibu Martínez: O Garoto que Parava o Tempo [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328522.mp4
 #EXTINF:0 type="video" tvg-name="13º Distrito [L] (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//fJwAFbjWXdbu0nl8wZPYn1VZkNj.jpg" audio-track="por" description="13º Distrito [L] (2014) (2014) — LEGENDADO.",13º Distrito [L] (2014)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328521.mp4
@@ -1595,12 +1478,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328508.mp4
 #EXTINF:0 type="video" tvg-name="Movimento [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//4UCqZj1Eki00mJUf8oyq5Vyo6QT.jpg" audio-track="por" description="Movimento [L] (2025) (2025) — LEGENDADO.",Movimento [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328507.mp4
-#EXTINF:0 type="video" tvg-name="A Fábrica de Fake News [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9BzHo1CfB1yFAowe3E0THzucek6.jpg" audio-track="por" description="A Fábrica de Fake News [L] (2024) (2024) — LEGENDADO.",A Fábrica de Fake News [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328506.mp4
-#EXTINF:0 type="video" tvg-name="Aventuras nas Alturas [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//2CfaoWBSBUA1wquEa0CF45f4Aaa.jpg" audio-track="por" description="Aventuras nas Alturas [L] (2026) (2026) — LEGENDADO.",Aventuras nas Alturas [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328505.mp4
 #EXTINF:0 type="video" tvg-name="Juwanna Mann [L] (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//1m5sbTbifesBhCrkE0gJncwMGXw.jpg" audio-track="por" description="Juwanna Mann [L] (2002) (2002) — LEGENDADO.",Juwanna Mann [L] (2002)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328504.mp4
@@ -1613,39 +1490,24 @@ http://zzzip.lat:80/movie/65689527/29278256/2328502.mp4
 #EXTINF:0 type="video" tvg-name="Hamburger Hill [L] (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//u2ZbbYAhsfzFVdUB8co9lHr1xO6.jpg" audio-track="por" description="Hamburger Hill [L] (1987) (1987) — LEGENDADO.",Hamburger Hill [L] (1987)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328501.mp4
-#EXTINF:0 type="video" tvg-name="Primeiro as Damas [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//tW10rRdxMwJC4r1zldQzxcyzEUS.jpg" audio-track="por" description="Primeiro as Damas [L] (2026) (2026) — LEGENDADO.",Primeiro as Damas [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328500.mp4
 #EXTINF:0 type="video" tvg-name="Quebra de Fidelidade [L] (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//iIiqXnMhplIkUK6QOnf40zmYGwc.jpg" audio-track="por" description="Quebra de Fidelidade [L] (1997) (1997) — LEGENDADO.",Quebra de Fidelidade [L] (1997)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328499.mp4
-#EXTINF:0 type="video" tvg-name="Cara de Um, Focinho de Outro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ftPFJBGbldoWiiPrmesW96zBzdH.jpg" audio-track="por" description="Focinho de Outro [L] (2026)' tvg-logo='https://image.tmdb.org/t/p/w500//ftPFJBGbldoWiiPrmesW96zBzdH.jpg' group-title='LEGENDADO',Cara de Um, Focinho de Outro [L] (2026) (2026) — LEGENDADO.",Focinho de Outro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ftPFJBGbldoWiiPrmesW96zBzdH.jpg" group-title="LEGENDADO",Cara de Um, Focinho de Outro [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328498.mp4
 #EXTINF:0 type="video" tvg-name="Esquadrão Suicida [L] (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//4UNw4Z105Eke1b4Eb1zldym9R6.jpg" audio-track="por" description="Esquadrão Suicida [L] (2016) (2016) — LEGENDADO.",Esquadrão Suicida [L] (2016)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328497.mp4
 #EXTINF:0 type="video" tvg-name="A Rosa Púrpura do Cairo [L] (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//2OSZfcF1FDOk3ZttFVnipTeFrdK.jpg" audio-track="por" description="A Rosa Púrpura do Cairo [L] (1985) (1985) — LEGENDADO.",A Rosa Púrpura do Cairo [L] (1985)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328496.mp4
-#EXTINF:0 type="video" tvg-name="O Mago do Kremlin [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//7joKjcNIzDsJszsIlsUUMta17yX.jpg" audio-track="por" description="O Mago do Kremlin [L] (2026) (2026) — LEGENDADO.",O Mago do Kremlin [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328495.mp4
 #EXTINF:0 type="video" tvg-name="Cafarnaum [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ReHOMkW1rVTo3Yslqe1xATl8c8.jpg" audio-track="por" description="Cafarnaum [L] (2018) (2018) — LEGENDADO.",Cafarnaum [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328494.mp4
-#EXTINF:0 type="video" tvg-name="Mother Mary [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//qMgUI6pxkPtIuoXX4DcJ6X7bdt2.jpg" audio-track="por" description="Mother Mary [L] (2026) (2026) — LEGENDADO.",Mother Mary [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328493.mp4
 #EXTINF:0 type="video" tvg-name="A Trilha [L] (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//4UANiY70sSh2K51ZHiWrKqYhLlR.jpg" audio-track="por" description="A Trilha [L] (2009) (2009) — LEGENDADO.",A Trilha [L] (2009)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328492.mp4
 #EXTINF:0 type="video" tvg-name="Milagre Vivo [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gCfpSg8AXcfFRkouhLniHnWINZ9.jpg" audio-track="por" description="Milagre Vivo [L] (2024) (2024) — LEGENDADO.",Milagre Vivo [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328491.mp4
-#EXTINF:0 type="video" tvg-name="El Salvador - O dia em que o medo mudou de lado [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//bg4KbU1M53QRFKGtoHOJPjFonbu.jpg" audio-track="por" description="El Salvador - O dia em que o medo mudou de lado [L] (2026) (2026) — LEGENDADO.",El Salvador - O dia em que o medo mudou de lado [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2328490.mp4
 #EXTINF:0 type="video" tvg-name="Profissão de Risco [L] (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//x2kQsIt6dclw8oq30I417O1lGdd.jpg" audio-track="por" description="Profissão de Risco [L] (2014) (2014) — LEGENDADO.",Profissão de Risco [L] (2014)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2328489.mp4
@@ -1682,9 +1544,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2326220.mp4
 #EXTINF:0 type="video" tvg-name="Untold Reino Unido: A Vitória do Liverpool [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//oS1ad6L9ybHYEJLljmTkxn4ORDC.jpg" audio-track="por" description="Untold Reino Unido: A Vitória do Liverpool [L] (2026) (2026) — LEGENDADO.",Untold Reino Unido: A Vitória do Liverpool [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2326219.mp4
-#EXTINF:0 type="video" tvg-name="Perturbado Pelo Passado [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//aefbl9hqx44kU4jqmwQY6CXZYWK.jpg" audio-track="por" description="Perturbado Pelo Passado [L] (2026) (2026) — LEGENDADO.",Perturbado Pelo Passado [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2326218.mp4
 #EXTINF:0 type="video" tvg-name="Arda Turan: Confronto [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dLn3DpqfXYQwjJAk2naLfuHFL99.jpg" audio-track="por" description="Arda Turan: Confronto [L] (2024) (2024) — LEGENDADO.",Arda Turan: Confronto [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2326217.mp4
@@ -1754,24 +1613,15 @@ http://zzzip.lat:80/movie/65689527/29278256/2325789.mp4
 #EXTINF:0 type="video" tvg-name="15h17: Trem Para Paris [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//bLfcN4pTbG78sxS4rQGciJCoNAb.jpg" audio-track="por" description="15h17: Trem Para Paris [L] (2018) (2018) — LEGENDADO.",15h17: Trem Para Paris [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325788.mp4
-#EXTINF:0 type="video" tvg-name="Maldição da Múmia [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ubN87iHY2DyWtwU2JHS0SQ1KqJu.jpg" audio-track="por" description="Maldição da Múmia [L] (2026) (2026) — LEGENDADO.",Maldição da Múmia [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325787.mp4
 #EXTINF:0 type="video" tvg-name="Pinóquio [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//hZ6N6lvCbXsRYfy13nZ26AeZIz0.jpg" audio-track="por" description="Pinóquio [L] (2026) (2026) — LEGENDADO.",Pinóquio [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325786.mp4
 #EXTINF:0 type="video" tvg-name="Breaking Glass: The Pat Summitt Story [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//Ck1ZHDTgOAQt1ZQl4FOHYYIQsz.jpg" audio-track="por" description="Breaking Glass: The Pat Summitt Story [L] (2026) (2026) — LEGENDADO.",Breaking Glass: The Pat Summitt Story [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325785.mp4
-#EXTINF:0 type="video" tvg-name="A Noiva do Ano [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//geFc71rCYM8fErbROLY6n1LfAS6.jpg" audio-track="por" description="A Noiva do Ano [L] (2026) (2026) — LEGENDADO.",A Noiva do Ano [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325784.mp4
 #EXTINF:0 type="video" tvg-name="Murder in the Dark [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//sat1BIAnQeGNHNGJgEvIz1QbXG1.jpg" audio-track="por" description="Murder in the Dark [L] (2013) (2013) — LEGENDADO.",Murder in the Dark [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325783.mp4
-#EXTINF:0 type="video" tvg-name="Youngblood [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//jEX9tAjzlQG165Uymjv6CrACEmU.jpg" audio-track="por" description="Youngblood [L] (2026) (2026) — LEGENDADO.",Youngblood [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325782.mp4
 #EXTINF:0 type="video" tvg-name="O Rei Tirano [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//tCo1U9Yec13jToCkUNkBv9IspSr.jpg" audio-track="por" description="O Rei Tirano [L] (2024) (2024) — LEGENDADO.",O Rei Tirano [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325781.mp4
@@ -1781,9 +1631,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325780.mp4
 #EXTINF:0 type="video" tvg-name="Além do Dever [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9VQvX7a05FgDKAiSGg71MHTXsyF.jpg" audio-track="por" description="Além do Dever [L] (2026) (2026) — LEGENDADO.",Além do Dever [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325779.mp4
-#EXTINF:0 type="video" tvg-name="Colisão: Acidente ou Homicídio? [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//94AQpf6Rg6tblNpa65ogzYw4q6P.jpg" audio-track="por" description="Colisão: Acidente ou Homicídio? [L] (2026) (2026) — LEGENDADO.",Colisão: Acidente ou Homicídio? [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325778.mp4
 #EXTINF:0 type="video" tvg-name="Ilusão Macabra [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//fWsWD1IIYtZFvKmOBMZKGUYyXeA.jpg" audio-track="por" description="Ilusão Macabra [L] (2026) (2026) — LEGENDADO.",Ilusão Macabra [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325777.mp4
@@ -1793,7 +1640,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2325463.mp4
 #EXTINF:0 type="video" tvg-name="Ditto: Conexões do Amor [L] (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//q1nqUry5Sd3bDDRCcKGYdr2VnrO.jpg" audio-track="por" description="Ditto: Conexões do Amor [L] (2022) (2022) — LEGENDADO.",Ditto: Conexões do Amor [L] (2022)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325462.mp4
-#EXTINF:0 type="video" tvg-name="13 Dias, 13 Noites [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg" audio-track="por" description="13 Noites [L] (2025)' tvg-logo='https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg' group-title='LEGENDADO',13 Dias, 13 Noites [L] (2025) (2025) — LEGENDADO.",13 Noites [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg" group-title="LEGENDADO",13 Dias, 13 Noites [L] (2025)
+#EXTINF:0 type="video" tvg-name="13 Dias, 13 Noites [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg" audio-track="por" description="13 Noites [L] (2025) (2025) — LEGENDADO.",13 Noites [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325461.mp4
 #EXTINF:0 type="video" tvg-name="Pequenos Pecados [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//uq3g14YhhJBC2ePPCygF69naiRK.jpg" audio-track="por" description="Pequenos Pecados [L] (2025) (2025) — LEGENDADO.",Pequenos Pecados [L] (2025)
@@ -1844,18 +1691,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325344.mp4
 #EXTINF:0 type="video" tvg-name="Atos de Violência [L] (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//5BFwjwDyoAkulZjKtUZpVLZ5DFa.jpg" audio-track="por" description="Atos de Violência [L] (2018) (2018) — LEGENDADO.",Atos de Violência [L] (2018)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325343.mp4
-#EXTINF:0 type="video" tvg-name="O Justiceiro: Uma Última Morte [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ppRmgI2MbEOADvKKvlNoRJHPXOT.jpg" audio-track="por" description="O Justiceiro: Uma Última Morte [L] (2026) (2026) — LEGENDADO.",O Justiceiro: Uma Última Morte [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325232.mp4
-#EXTINF:0 type="video" tvg-name="O Preço da Violência [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//mU9kqIHmmxLo4zwkkJwurdqSOV6.jpg" audio-track="por" description="O Preço da Violência [L] (2025) (2025) — LEGENDADO.",O Preço da Violência [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325231.mp4
-#EXTINF:0 type="video" tvg-name="A Greve da Seleção da França [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//sOsS71qbsHDjGkjnOACvz4Pvfee.jpg" audio-track="por" description="A Greve da Seleção da França [L] (2026) (2026) — LEGENDADO.",A Greve da Seleção da França [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325230.mp4
-#EXTINF:0 type="video" tvg-name="Garota Desconhecida [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gCzBuPXsj8UUwqKJ3Q4IntzujCV.jpg" audio-track="por" description="Garota Desconhecida [L] (2023) (2023) — LEGENDADO.",Garota Desconhecida [L] (2023)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325229.mp4
 #EXTINF:0 type="video" tvg-name="Entre Garotos [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ksxch1HeoKe9VQIaQs7qSfAkC5t.jpg" audio-track="por" description="Entre Garotos [L] (2025) (2025) — LEGENDADO.",Entre Garotos [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325228.mp4
@@ -1865,9 +1700,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325227.mp4
 #EXTINF:0 type="video" tvg-name="Imortais [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lsn9IR64RyO83GvIDnfROJ2O4LL.jpg" audio-track="por" description="Imortais [L] (2025) (2025) — LEGENDADO.",Imortais [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325226.mp4
-#EXTINF:0 type="video" tvg-name="A Última Fagulha de Esperança [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//3DsigoWxV0S0z31OzNG6L42q4aj.jpg" audio-track="por" description="A Última Fagulha de Esperança [L] (2023) (2023) — LEGENDADO.",A Última Fagulha de Esperança [L] (2023)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325225.mp4
 #EXTINF:0 type="video" tvg-name="Atsuko Oktsuka: Novas Descobertas [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//4SMWDxKR4DJfSew7VK8qHxxXiB7.jpg" audio-track="por" description="Atsuko Oktsuka: Novas Descobertas [L] (2025) (2025) — LEGENDADO.",Atsuko Oktsuka: Novas Descobertas [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325224.mp4
@@ -1880,15 +1712,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2325222.mp4
 #EXTINF:0 type="video" tvg-name="Alimento de Família [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//9ViF6UTWMh14gx77RvFALe5R6AL.jpg" audio-track="por" description="Alimento de Família [L] (2025) (2025) — LEGENDADO.",Alimento de Família [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325221.mp4
-#EXTINF:0 type="video" tvg-name="Untold Reino Unido: Jamie Vardy [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//t3cxqW5ZlQnLO8rhzKbrW8uOgaI.jpg" audio-track="por" description="Untold Reino Unido: Jamie Vardy [L] (2026) (2026) — LEGENDADO.",Untold Reino Unido: Jamie Vardy [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325220.mp4
 #EXTINF:0 type="video" tvg-name="Um Casal Quase Perfeito - Fogo e Gelo [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//32bl23pVtHC78gUF0OKXCNxaptj.jpg" audio-track="por" description="Um Casal Quase Perfeito - Fogo e Gelo [L] (2010) (2010) — LEGENDADO.",Um Casal Quase Perfeito - Fogo e Gelo [L] (2010)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325219.mp4
-#EXTINF:0 type="video" tvg-name="Eu Só Posso Imaginar 2 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//kwuXe0945dfCFQv5VX9pLvmb3Jl.jpg" audio-track="por" description="Eu Só Posso Imaginar 2 [L] (2026) (2026) — LEGENDADO.",Eu Só Posso Imaginar 2 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325218.mp4
 #EXTINF:0 type="video" tvg-name="Beto - O Travesso [L] (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//fbjWCoOfdMvVUIvZjxWHXxc9rJr.jpg" audio-track="por" description="Beto - O Travesso [L] (2005) (2005) — LEGENDADO.",Beto - O Travesso [L] (2005)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325217.mp4
@@ -1925,9 +1751,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325207.mp4
 #EXTINF:0 type="video" tvg-name="De Volta ao Meu Coração [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//a9xfA2ir7RfViL7esrXHvuCJ2sw.jpg" audio-track="por" description="De Volta ao Meu Coração [L] (2023) (2023) — LEGENDADO.",De Volta ao Meu Coração [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325206.mp4
-#EXTINF:0 type="video" tvg-name="Rastro do Ouro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//or8efRgDO5SRNCcpi3DYESF0D0K.jpg" audio-track="por" description="Rastro do Ouro [L] (2026) (2026) — LEGENDADO.",Rastro do Ouro [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325205.mp4
 #EXTINF:0 type="video" tvg-name="Sem Limites [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//poiTgNzPbT3ZuS4QnmrLNv2M6rD.jpg" audio-track="por" description="Sem Limites [L] (2011) (2011) — LEGENDADO.",Sem Limites [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325204.mp4
@@ -1937,9 +1760,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325203.mp4
 #EXTINF:0 type="video" tvg-name="Hércules e as Amazonas [L] (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//aTcAL4khfIAZjmbOeKIMqOtv1kd.jpg" audio-track="por" description="Hércules e as Amazonas [L] (1994) (1994) — LEGENDADO.",Hércules e as Amazonas [L] (1994)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325202.mp4
-#EXTINF:0 type="video" tvg-name="Martin Short: Uma Vida de Comédia [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//udQ4UWZaaN5s46jVHTBmEkWVpst.jpg" audio-track="por" description="Martin Short: Uma Vida de Comédia [L] (2026) (2026) — LEGENDADO.",Martin Short: Uma Vida de Comédia [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2325201.mp4
 #EXTINF:0 type="video" tvg-name="Dead Leaves [L] (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//793WvrgqnX6Xvz7XNAXmKGLVfiC.jpg" audio-track="por" description="Dead Leaves [L] (2004) (2004) — LEGENDADO.",Dead Leaves [L] (2004)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2325200.mp4
@@ -2069,9 +1889,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2323950.mp4
 #EXTINF:0 type="video" tvg-name="No Rastro do Perigo [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//y08wfeMlfXr1VkKwl3CvyXWB5C3.jpg" audio-track="por" description="No Rastro do Perigo [L] (2025) (2025) — LEGENDADO.",No Rastro do Perigo [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2323949.mp4
-#EXTINF:0 type="video" tvg-name="O Drama [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//tM3hbeEwJZdQAjwwt5UjFn638AY.jpg" audio-track="por" description="O Drama [L] (2026) (2026) — LEGENDADO.",O Drama [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2323948.mp4
 #EXTINF:0 type="video" tvg-name="Uma Segunda Chance [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//fjoCW8IqXMCaK1dMEJVR8mfc2of.jpg" audio-track="por" description="Uma Segunda Chance [L] (2013) (2013) — LEGENDADO.",Uma Segunda Chance [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2323947.mp4
@@ -2099,12 +1916,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2323940.mp4
 #EXTINF:0 type="video" tvg-name="Sitting in Limbo [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6eNu5Bg1MIcUPPeyM6rQHn2jzYD.jpg" audio-track="por" description="Sitting in Limbo [L] (2020) (2020) — LEGENDADO.",Sitting in Limbo [L] (2020)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2323939.mp4
-#EXTINF:0 type="video" tvg-name="Da Toscana, Com Amor [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg" audio-track="por" description="Com Amor [L] (2026)' tvg-logo='https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg' group-title='LEGENDADO',Da Toscana, Com Amor [L] (2026) (2026) — LEGENDADO.",Com Amor [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg" group-title="LEGENDADO",Da Toscana, Com Amor [L] (2026)
+#EXTINF:0 type="video" tvg-name="Da Toscana, Com Amor [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg" audio-track="por" description="Com Amor [L] (2026) (2026) — LEGENDADO.",Com Amor [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2323938.mp4
-#EXTINF:0 type="video" tvg-name="Criaturas Extraordinariamente Brilhantes [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//iMJaRPY4xx4lScIaIWd67yWJuqc.jpg" audio-track="por" description="Criaturas Extraordinariamente Brilhantes [L] (2026) (2026) — LEGENDADO.",Criaturas Extraordinariamente Brilhantes [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2323937.mp4
 #EXTINF:0 type="video" tvg-name="Para o Que Der e Vier [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//AqwtFPLQBldn4m6jqH0lKJYNtcJ.jpg" audio-track="por" description="Para o Que Der e Vier [L] (2013) (2013) — LEGENDADO.",Para o Que Der e Vier [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2323936.mp4
@@ -2165,9 +1979,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2070870.mp4
 #EXTINF:0 type="video" tvg-name="The Peanut Butter Falcon [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//dGNG2ActRe7eFL082KDdXl8Otpm.jpg" audio-track="por" description="The Peanut Butter Falcon [L] (2019) (2019) — LEGENDADO.",The Peanut Butter Falcon [L] (2019)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2070869.mp4
-#EXTINF:0 type="video" tvg-name="Undertone [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg" audio-track="por" description="Undertone [L] (2026) (2026) — LEGENDADO.",Undertone [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2070868.mp4
 #EXTINF:0 type="video" tvg-name="Greta [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//vnqzWNawJqHctllEXw6iEGd42rL.jpg" audio-track="por" description="Greta [L] (2019) (2019) — LEGENDADO.",Greta [L] (2019)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2070867.mp4
@@ -2267,9 +2078,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2070836.mp4
 #EXTINF:0 type="video" tvg-name="Breakthrough [L] - (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qNrL1DAHxLA5Bh5sc2xMWJ1pHa8.jpg" audio-track="por" description="Breakthrough [L] - (2019) (2019) — LEGENDADO.",Breakthrough [L] - (2019)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2070835.mp4
-#EXTINF:0 type="video" tvg-name="O Estrangeiro [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1O6jXFzPO3LBThgmrJDqoUZ61Ik.jpg" audio-track="por" description="O Estrangeiro [L] (2025) (2025) — LEGENDADO.",O Estrangeiro [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2070834.mp4
 #EXTINF:0 type="video" tvg-name="Captain Marvel [L] (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//n3BisLdTMceUWcdP1ooP5VwN9JF.jpg" audio-track="por" description="Captain Marvel [L] (2019) (2019) — LEGENDADO.",Captain Marvel [L] (2019)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2070833.mp4
@@ -2498,9 +2306,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2069187.mp4
 #EXTINF:0 type="video" tvg-name="Um Dia [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//jgEZqFqQgM81nVyHKtXDV0UxKGa.jpg" audio-track="por" description="Um Dia [L] (2011) (2011) — LEGENDADO.",Um Dia [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069186.mp4
-#EXTINF:0 type="video" tvg-name="Meu Nome é Agneta [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//jFFPtC0kj3MFspj76enfKIGNxqy.jpg" audio-track="por" description="Meu Nome é Agneta [L] (2026) (2026) — LEGENDADO.",Meu Nome é Agneta [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2069185.mp4
 #EXTINF:0 type="video" tvg-name="A Filha do Meu Melhor Amigo [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//vcgvxKKtvkqhgAhgkv1IADipjJ2.jpg" audio-track="por" description="A Filha do Meu Melhor Amigo [L] (2011) (2011) — LEGENDADO.",A Filha do Meu Melhor Amigo [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069184.mp4
@@ -2510,27 +2315,18 @@ http://zzzip.lat:80/movie/65689527/29278256/2069183.mp4
 #EXTINF:0 type="video" tvg-name="Letras da Morte [L] (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//i93doagNFt4uBoHa5ZKPyVntKK.jpg" audio-track="por" description="Letras da Morte [L] (2017) (2017) — LEGENDADO.",Letras da Morte [L] (2017)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069182.mp4
-#EXTINF:0 type="video" tvg-name="Como Mágica [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//sRdbZJR44YzDoJo3FPYqAkT0Z4o.jpg" audio-track="por" description="Como Mágica [L] (2026) (2026) — LEGENDADO.",Como Mágica [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2069181.mp4
 #EXTINF:0 type="video" tvg-name="Confrontando o Passado [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zQSlqu4z2qCXDaRmSGa5sxvq4P6.jpg" audio-track="por" description="Confrontando o Passado [L] (2024) (2024) — LEGENDADO.",Confrontando o Passado [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069180.mp4
 #EXTINF:0 type="video" tvg-name="Bom Caminho [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//4buulRVfRJcqgkR3AF6ln23TqR6.jpg" audio-track="por" description="Bom Caminho [L] (2025) (2025) — LEGENDADO.",Bom Caminho [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069179.mp4
-#EXTINF:0 type="video" tvg-name="Minha Querida Senhorita [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//gKJpNEcYCC6clmlfuAshJ5QiV24.jpg" audio-track="por" description="Minha Querida Senhorita [L] (2026) (2026) — LEGENDADO.",Minha Querida Senhorita [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2069178.mp4
 #EXTINF:0 type="video" tvg-name="Além de um Olhar [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//37UB5wTXUBzaIjm9wJdxfMSvEyL.jpg" audio-track="por" description="Além de um Olhar [L] (2025) (2025) — LEGENDADO.",Além de um Olhar [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069177.mp4
 #EXTINF:0 type="video" tvg-name="Samia - Correndo Atrás de um Sonho [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kqlZ6QPITs6jGg9wMdEsR9pKWGm.jpg" audio-track="por" description="Samia - Correndo Atrás de um Sonho [L] (2024) (2024) — LEGENDADO.",Samia - Correndo Atrás de um Sonho [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069176.mp4
-#EXTINF:0 type="video" tvg-name="O Retorno de Davy Crockett [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//r3eg88OcnLcCihQdaW3IAOlui4F.jpg" audio-track="por" description="O Retorno de Davy Crockett [L] (2024) (2024) — LEGENDADO.",O Retorno de Davy Crockett [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2069175.mp4
 #EXTINF:0 type="video" tvg-name="Em Nome do Rei 2: Entre Dois Mundos [L] (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//oGzYSdiRJxGZAdX6bx6GfAtpRdd.jpg" audio-track="por" description="Em Nome do Rei 2: Entre Dois Mundos [L] (2011) (2011) — LEGENDADO.",Em Nome do Rei 2: Entre Dois Mundos [L] (2011)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069174.mp4
@@ -2585,18 +2381,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2069158.mp4
 #EXTINF:0 type="video" tvg-name="Amor no Paraíso [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//c1opV8GaG4HGAPiSEZwDf0ULjls.jpg" audio-track="por" description="Amor no Paraíso [L] (2026) (2026) — LEGENDADO.",Amor no Paraíso [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2069157.mp4
-#EXTINF:0 type="video" tvg-name="O Genro [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//pS1hk20bUfGZ4tFf9r0Ws0gGPoZ.jpg" audio-track="por" description="O Genro [L] (2026) (2026) — LEGENDADO.",O Genro [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2069156.mp4
 #EXTINF:0 type="video" tvg-name="Agon [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//sA9jDFJBJdYGCFFZeOr9vqF693R.jpg" audio-track="por" description="Agon [L] (2025) (2025) — LEGENDADO.",Agon [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068280.mp4
 #EXTINF:0 type="video" tvg-name="Nikki Glaser: Good Girl [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//aKPxBMJo1o3NNDetVDkvExbRlMC.jpg" audio-track="por" description="Nikki Glaser: Good Girl [L] (2026) (2026) — LEGENDADO.",Nikki Glaser: Good Girl [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068279.mp4
-#EXTINF:0 type="video" tvg-name="Vingadora [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//opSO2DkAbHob8cdgMCjLhNK1gIf.jpg" audio-track="por" description="Vingadora [L] (2026) (2026) — LEGENDADO.",Vingadora [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2068278.mp4
 #EXTINF:0 type="video" tvg-name="O Envelope Vermelho [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//sOxB9Cw5fooumk5EdJUgyW0YZhc.jpg" audio-track="por" description="O Envelope Vermelho [L] (2025) (2025) — LEGENDADO.",O Envelope Vermelho [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068277.mp4
@@ -2609,21 +2399,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2068275.mp4
 #EXTINF:0 type="video" tvg-name="A Lenda de Hei 2 [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//rmdy6AVOlFEne4IM5Jj0WBOhCBP.jpg" audio-track="por" description="A Lenda de Hei 2 [L] (2025) (2025) — LEGENDADO.",A Lenda de Hei 2 [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068099.mp4
-#EXTINF:0 type="video" tvg-name="O Jogo do Predador [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//s0ub7FDXEyu8DqGcHKQpaOSem49.jpg" audio-track="por" description="O Jogo do Predador [L] (2026) (2026) — LEGENDADO.",O Jogo do Predador [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2068098.mp4
-#EXTINF:0 type="video" tvg-name="Monstro a Bordo [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fGKaYbPMx4ovrx2DlLS4CUarqOS.jpg" audio-track="por" description="Monstro a Bordo [L] (2024) (2024) — LEGENDADO.",Monstro a Bordo [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2068097.mp4
 #EXTINF:0 type="video" tvg-name="Krishnamurti: A Revolução do Silêncio [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//zjVka6tCsdTtmCbAyFNxnOU6EO8.jpg" audio-track="por" description="Krishnamurti: A Revolução do Silêncio [L] (2025) (2025) — LEGENDADO.",Krishnamurti: A Revolução do Silêncio [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068096.mp4
 #EXTINF:0 type="video" tvg-name="Não Pisque [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vagg05j0CC1GgyKXF0JjAtBoCej.jpg" audio-track="por" description="Não Pisque [L] (2025) (2025) — LEGENDADO.",Não Pisque [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068095.mp4
-#EXTINF:0 type="video" tvg-name="Cigarros Mortais [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vFO43OAqQLP1ojSLZzQUpB01GGD.jpg" audio-track="por" description="Cigarros Mortais [L] (2024) (2024) — LEGENDADO.",Cigarros Mortais [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2068094.mp4
 #EXTINF:0 type="video" tvg-name="Il corpo [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//d0DNnLkkSoTxOXNjTjEb7WWFoWX.jpg" audio-track="por" description="Il corpo [L] (2024) (2024) — LEGENDADO.",Il corpo [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068093.mp4
@@ -2654,21 +2435,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2068080.mp4
 #EXTINF:0 type="video" tvg-name="Um Jurado Muito Louco [L] (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//r1b5EDtKIz50m281Kn924Ih1mRI.jpg" audio-track="por" description="Um Jurado Muito Louco [L] (1995) (1995) — LEGENDADO.",Um Jurado Muito Louco [L] (1995)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2068079.mp4
-#EXTINF:0 type="video" tvg-name="A Dois Passos do Assassino [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//xbBpMvfntGLYSQ3MJ39cOt5NGgD.jpg" audio-track="por" description="A Dois Passos do Assassino [L] (2024) (2024) — LEGENDADO.",A Dois Passos do Assassino [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056755.mp4
 #EXTINF:0 type="video" tvg-name="Halloween - O Espantalho Assassino [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//f53HjThQrgUIge5bVwGynnla1E7.jpg" audio-track="por" description="Halloween - O Espantalho Assassino [L] (2025) (2025) — LEGENDADO.",Halloween - O Espantalho Assassino [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056754.mp4
-#EXTINF:0 type="video" tvg-name="Mexicali: Terra sem Lei [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9lljJwaDdsTXvrs2umGSONO0k4q.jpg" audio-track="por" description="Mexicali: Terra sem Lei [L] (2026) (2026) — LEGENDADO.",Mexicali: Terra sem Lei [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056753.mp4
-#EXTINF:0 type="video" tvg-name="Ele Te Vê Enquanto Você Dorme [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ciqCPFDKYtvQjCjjEwGFoj5ywn2.jpg" audio-track="por" description="Ele Te Vê Enquanto Você Dorme [L] (2024) (2024) — LEGENDADO.",Ele Te Vê Enquanto Você Dorme [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056752.mp4
-#EXTINF:0 type="video" tvg-name="PUSH: No Limite do Medo [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aIOTrlX82mYw6o6LEuMn9yUrhd2.jpg" audio-track="por" description="PUSH: No Limite do Medo [L] (2025) (2025) — LEGENDADO.",PUSH: No Limite do Medo [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056751.mp4
 #EXTINF:0 type="video" tvg-name="O Medo Atrás da Tela [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zzYnc8OK0z9yq2A2ffrYntXRBxz.jpg" audio-track="por" description="O Medo Atrás da Tela [L] (2024) (2024) — LEGENDADO.",O Medo Atrás da Tela [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056750.mp4
@@ -2681,7 +2450,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2056748.mp4
 #EXTINF:0 type="video" tvg-name="Gafanhoto [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//sRZOq9IGIPe2m1OmLCz5UgP867p.jpg" audio-track="por" description="Gafanhoto [L] (2025) (2025) — LEGENDADO.",Gafanhoto [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056683.mp4
-#EXTINF:0 type="video" tvg-name="2073 [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//l67ir3kU53FYd6Vjwhqrkih1H1P.jpg" audio-track="por" description="2073 [L] (2024) (2073) — LEGENDADO.",2073 [L] (2024)
+#EXTINF:0 type="video" tvg-name="2073 [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//l67ir3kU53FYd6Vjwhqrkih1H1P.jpg" audio-track="por" description="2073 [L] (2024) (2024) — LEGENDADO.",2073 [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056682.mp4
 #EXTINF:0 type="video" tvg-name="O Segredo do Ourives [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//uNuZwlnpH7Dk3H4gWVq9cGe6AwY.jpg" audio-track="por" description="O Segredo do Ourives [L] (2025) (2025) — LEGENDADO.",O Segredo do Ourives [L] (2025)
@@ -2690,33 +2459,18 @@ http://zzzip.lat:80/movie/65689527/29278256/2056681.mp4
 #EXTINF:0 type="video" tvg-name="Orangutan [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9bsOuq34lbMb74OEoJ62aR7Bm2E.jpg" audio-track="por" description="Orangutan [L] (2026) (2026) — LEGENDADO.",Orangutan [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056680.mp4
-#EXTINF:0 type="video" tvg-name="Anatema [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4akd1zxzCUdow2gXX1ovbRE3ZoO.jpg" audio-track="por" description="Anatema [L] (2024) (2024) — LEGENDADO.",Anatema [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056679.mp4
-#EXTINF:0 type="video" tvg-name="O Estágio [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//boefNT9mmIP7giAc76XJb0fpxRj.jpg" audio-track="por" description="O Estágio [L] (2026) (2026) — LEGENDADO.",O Estágio [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056276.mp4
 #EXTINF:0 type="video" tvg-name="Os Efeitos da Mentira [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6Mx9PVxrPSM2wYRlSC2bW2fjEf9.jpg" audio-track="por" description="Os Efeitos da Mentira [L] (2023) (2023) — LEGENDADO.",Os Efeitos da Mentira [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056275.mp4
 #EXTINF:0 type="video" tvg-name="Quando o Mal Desperta [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zHCRl12HdPQ50c0OCPq37E83xGs.jpg" audio-track="por" description="Quando o Mal Desperta [L] (2024) (2024) — LEGENDADO.",Quando o Mal Desperta [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056274.mp4
-#EXTINF:0 type="video" tvg-name="Untold: Crime em Hawthorne Hill [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//xXTvSUjdwxXU096CsnAoxa0uYpW.jpg" audio-track="por" description="Untold: Crime em Hawthorne Hill [L] (2026) (2026) — LEGENDADO.",Untold: Crime em Hawthorne Hill [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056273.mp4
 #EXTINF:0 type="video" tvg-name="Vale dos Vermes do Rei Xian e Lâmpada Fantasma [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//dzzB67NRFDFNRayJ9UOX6rSNRSV.jpg" audio-track="por" description="Vale dos Vermes do Rei Xian e Lâmpada Fantasma [L] (2023) (2023) — LEGENDADO.",Vale dos Vermes do Rei Xian e Lâmpada Fantasma [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056272.mp4
 #EXTINF:0 type="video" tvg-name="Cabana do Medo: O Último Fim de Semana do Verão [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gaSqrnpSnTq5oYno0KnDyDXAF5r.jpg" audio-track="por" description="Cabana do Medo: O Último Fim de Semana do Verão [L] (2024) (2024) — LEGENDADO.",Cabana do Medo: O Último Fim de Semana do Verão [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056271.mp4
-#EXTINF:0 type="video" tvg-name="Turbulência [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//jRuiKL4S9UpLma2ZlM47xIu2gbe.jpg" audio-track="por" description="Turbulência [L] (2025) (2025) — LEGENDADO.",Turbulência [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056170.mp4
-#EXTINF:0 type="video" tvg-name="Uma Segunda Chance [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//yC3byha23vhC2GMR139p4W42n36.jpg" audio-track="por" description="Uma Segunda Chance [L] (2026) (2026) — LEGENDADO.",Uma Segunda Chance [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056169.mp4
 #EXTINF:0 type="video" tvg-name="#SKYKING [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//4uXL16pegV9mccBeUqB9VGos5hv.jpg" audio-track="por" description="#SKYKING [L] (2026) (2026) — LEGENDADO.",#SKYKING [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056119.mp4
@@ -2738,9 +2492,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2056114.mp4
 #EXTINF:0 type="video" tvg-name="Fitas Proibidas - Antologia do Terror [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kGKGKTOAvo5bLBcdyqY0gBkF0Bh.jpg" audio-track="por" description="Fitas Proibidas - Antologia do Terror [L] (2024) (2024) — LEGENDADO.",Fitas Proibidas - Antologia do Terror [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056113.mp4
-#EXTINF:0 type="video" tvg-name="O Último Conquistador [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//4kxZC9T2i0bDkPoXGK00C2A4Z5l.jpg" audio-track="por" description="O Último Conquistador [L] (2026) (2026) — LEGENDADO.",O Último Conquistador [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2056112.mp4
 #EXTINF:0 type="video" tvg-name="Operação Arriscada [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//kZUox1zoYvH8tHTPDmisQ5T6S5z.jpg" audio-track="por" description="Operação Arriscada [L] (2025) (2025) — LEGENDADO.",Operação Arriscada [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2056111.mp4
@@ -2786,12 +2537,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2055951.mp4
 #EXTINF:0 type="video" tvg-name="Dias Sem Fim [L] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//spMoofhPZfSOMJpbsDfltvWkU9p.jpg" audio-track="por" description="Dias Sem Fim [L] (2020) (2020) — LEGENDADO.",Dias Sem Fim [L] (2020)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055950.mp4
-#EXTINF:0 type="video" tvg-name="Algo viejo, algo nuevo, algo prestado [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1UzC8PhVIohmFCGvWmzzzcGhUt2.jpg" audio-track="por" description="algo nuevo, algo prestado [L] (2025)' tvg-logo='https://image.tmdb.org/t/p/w500//1UzC8PhVIohmFCGvWmzzzcGhUt2.jpg' group-title='LEGENDADO',Algo viejo, algo nuevo, algo prestado [L] (2025) (2025) — LEGENDADO.",algo nuevo, algo prestado [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1UzC8PhVIohmFCGvWmzzzcGhUt2.jpg" group-title="LEGENDADO",Algo viejo, algo nuevo, algo prestado [L] (2025)
+#EXTINF:0 type="video" tvg-name="Algo viejo, algo nuevo, algo prestado [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1UzC8PhVIohmFCGvWmzzzcGhUt2.jpg" audio-track="por" description="algo prestado [L] (2025) (2025) — LEGENDADO.",algo prestado [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055776.mp4
-#EXTINF:0 type="video" tvg-name="A História de Um Gorila com David Attenborough [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//jdbhjmDymtYdcYfzsmBlQEsOExV.jpg" audio-track="por" description="A História de Um Gorila com David Attenborough [L] (2026) (2026) — LEGENDADO.",A História de Um Gorila com David Attenborough [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055775.mp4
 #EXTINF:0 type="video" tvg-name="Blue Box [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dMFk6ZhIsoetlSbTdB3nWEqdH06.jpg" audio-track="por" description="Blue Box [L] (2021) (2021) — LEGENDADO.",Blue Box [L] (2021)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055774.mp4
@@ -2801,45 +2549,21 @@ http://zzzip.lat:80/movie/65689527/29278256/2055773.mp4
 #EXTINF:0 type="video" tvg-name="Venganza [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//lIjRieKxDXaifeFc4RJ4h8Pr6cn.jpg" audio-track="por" description="Venganza [L] (2026) (2026) — LEGENDADO.",Venganza [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055772.mp4
-#EXTINF:0 type="video" tvg-name="A Colega Perfeita [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//36zoDJG52EkHnMm60M9BdLw8Siv.jpg" audio-track="por" description="A Colega Perfeita [L] (2026) (2026) — LEGENDADO.",A Colega Perfeita [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055771.mp4
 #EXTINF:0 type="video" tvg-name="Pesadelo na Montanha [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//rOGiPPqIiQKpfqOgLCWA1xUqTqi.jpg" audio-track="por" description="Pesadelo na Montanha [L] (2023) (2023) — LEGENDADO.",Pesadelo na Montanha [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055770.mp4
-#EXTINF:0 type="video" tvg-name="180 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9ISjrhA38HpSSGtfiCk8lpziC3K.jpg" audio-track="por" description="180 [L] (2026) (2026) — LEGENDADO.",180 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055769.mp4
 #EXTINF:0 type="video" tvg-name="Jerry West: O Logo [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ssu6M6sHP1e0KmySVuoNBZdh5Sq.jpg" audio-track="por" description="Jerry West: O Logo [L] (2026) (2026) — LEGENDADO.",Jerry West: O Logo [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055768.mp4
-#EXTINF:0 type="video" tvg-name="Charlie: O Super Cão [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//uvXHs10CYWRyerGSX2WuN2dzxse.jpg" audio-track="por" description="Charlie: O Super Cão [L] (2025) (2025) — LEGENDADO.",Charlie: O Super Cão [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055689.mp4
 #EXTINF:0 type="video" tvg-name="Grace by Night [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cDAws6LhkKmIjoRGsxzo6RgBgNT.jpg" audio-track="por" description="Grace by Night [L] (2024) (2024) — LEGENDADO.",Grace by Night [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055688.mp4
-#EXTINF:0 type="video" tvg-name="Alerta Apocalipse [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//3Ap6J9pYqgrxQaYWYdX2fyBYBWF.jpg" audio-track="por" description="Alerta Apocalipse [L] (2026) (2026) — LEGENDADO.",Alerta Apocalipse [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055687.mp4
-#EXTINF:0 type="video" tvg-name="Manual Prático da Vingança Lucrativa [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//eyYbgERxVuWBhCeZZLNFlZVWLz2.jpg" audio-track="por" description="Manual Prático da Vingança Lucrativa [L] (2026) (2026) — LEGENDADO.",Manual Prático da Vingança Lucrativa [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055686.mp4
-#EXTINF:0 type="video" tvg-name="Bola pra Cima [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9uMTLWiDPFWYxEwP11G9Sp9cVAk.jpg" audio-track="por" description="Bola pra Cima [L] (2026) (2026) — LEGENDADO.",Bola pra Cima [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055579.mp4
-#EXTINF:0 type="video" tvg-name="A Torradeira [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//cbYyWHc1dL1bfwEJbaMYDYKgWG2.jpg" audio-track="por" description="A Torradeira [L] (2026) (2026) — LEGENDADO.",A Torradeira [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055578.mp4
 #EXTINF:0 type="video" tvg-name="Stray Kids: The dominATE Experience [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//bHqQvO1BifBciDdLG16yyLHcvkj.jpg" audio-track="por" description="Stray Kids: The dominATE Experience [L] (2026) (2026) — LEGENDADO.",Stray Kids: The dominATE Experience [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055577.mp4
 #EXTINF:0 type="video" tvg-name="Happy Patel Khatarnak Jasoos [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//tZJBXGNyDanSne6a2TLRU45Uhwu.jpg" audio-track="por" description="Happy Patel Khatarnak Jasoos [L] (2026) (2026) — LEGENDADO.",Happy Patel Khatarnak Jasoos [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055576.mp4
-#EXTINF:0 type="video" tvg-name="Untold: Jail Blazers [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//vmp45llJTRr6JLaIamt3RlfxgTH.jpg" audio-track="por" description="Untold: Jail Blazers [L] (2026) (2026) — LEGENDADO.",Untold: Jail Blazers [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055575.mp4
 #EXTINF:0 type="video" tvg-name="Sabedoria da Felicidade: Uma Experiência Com o Dalai Lama [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qigUDdP23FhLmMVKcy3TTdwFqQu.jpg" audio-track="por" description="Sabedoria da Felicidade: Uma Experiência Com o Dalai Lama [L] (2024) (2024) — LEGENDADO.",Sabedoria da Felicidade: Uma Experiência Com o Dalai Lama [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055574.mp4
@@ -2891,9 +2615,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2055435.mp4
 #EXTINF:0 type="video" tvg-name="Mundo Sombrio: Equilibrium [L] (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//kYLaT0MoljCcFFj1lWFpaHQ3fCI.jpg" audio-track="por" description="Mundo Sombrio: Equilibrium [L] (2013) (2013) — LEGENDADO.",Mundo Sombrio: Equilibrium [L] (2013)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055434.mp4
-#EXTINF:0 type="video" tvg-name="Noah Kahan: Out of Body [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//8VtZAonOgK8hae7FwOZCSg7XmCu.jpg" audio-track="por" description="Noah Kahan: Out of Body [L] (2026) (2026) — LEGENDADO.",Noah Kahan: Out of Body [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055433.mp4
 #EXTINF:0 type="video" tvg-name="O Código [L] (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//oAW1cpxsJh4QS5nsS18VpVBeaKI.jpg" audio-track="por" description="O Código [L] (2012) (2012) — LEGENDADO.",O Código [L] (2012)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055432.mp4
@@ -2936,9 +2657,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2055420.mp4
 #EXTINF:0 type="video" tvg-name="No Ritmo do Amor [L] (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//gmR7QXCznvQRdgzxgEl0VDhevFj.jpg" audio-track="por" description="No Ritmo do Amor [L] (2006) (2006) — LEGENDADO.",No Ritmo do Amor [L] (2006)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055419.mp4
-#EXTINF:0 type="video" tvg-name="Psycho Killer [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg" audio-track="por" description="Psycho Killer [L] (2026) (2026) — LEGENDADO.",Psycho Killer [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055418.mp4
 #EXTINF:0 type="video" tvg-name="Hanami [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//s9mpHQe4RNCbjp4KgU4K1WorfB.jpg" audio-track="por" description="Hanami [L] (2025) (2025) — LEGENDADO.",Hanami [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055417.mp4
@@ -2966,15 +2684,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2055410.mp4
 #EXTINF:0 type="video" tvg-name="À Procura de Harry: A Arte por Trás da Magia [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//yKsg1Q9IZmKlN6a1ykxUZf8BkGL.jpg" audio-track="por" description="À Procura de Harry: A Arte por Trás da Magia [L] (2026) (2026) — LEGENDADO.",À Procura de Harry: A Arte por Trás da Magia [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055409.mp4
-#EXTINF:0 type="video" tvg-name="Consequência [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//dTQZwcItQNEeSjpk3BYKYg27v9t.jpg" audio-track="por" description="Consequência [L] (2026) (2026) — LEGENDADO.",Consequência [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055408.mp4
-#EXTINF:0 type="video" tvg-name="Ataque Brutal [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//349RbnEbWd38iLlqzELTUppjSt2.jpg" audio-track="por" description="Ataque Brutal [L] (2026) (2026) — LEGENDADO.",Ataque Brutal [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055407.mp4
-#EXTINF:0 type="video" tvg-name="18 Rosas [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//1TApAJqCQekKeoRV1Nza2damyfz.jpg" audio-track="por" description="18 Rosas [L] (2026) (2026) — LEGENDADO.",18 Rosas [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055406.mp4
 #EXTINF:0 type="video" tvg-name="Future Brilliant [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//spUkrCgTgqxpSM2C3nDp0KQRpEZ.jpg" audio-track="por" description="Future Brilliant [L] (2023) (2023) — LEGENDADO.",Future Brilliant [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055405.mp4
@@ -2990,7 +2699,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055402.mp4
 #EXTINF:0 type="video" tvg-name="Isso Ainda Está de Pé? [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//x8NI9gdziDkOP0j81Sb5PCFkdpu.jpg" audio-track="por" description="Isso Ainda Está de Pé? [L] (2025) (2025) — LEGENDADO.",Isso Ainda Está de Pé? [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055401.mp4
-#EXTINF:0 type="video" tvg-name="Doce armadilha: uma história real de amor, mentiras e o FBI [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1M4cfkajQQEOy3SZ3whtA4UWLsy.jpg" audio-track="por" description="mentiras e o FBI [L] (2024)' tvg-logo='https://image.tmdb.org/t/p/w500//1M4cfkajQQEOy3SZ3whtA4UWLsy.jpg' group-title='LEGENDADO',Doce armadilha: uma história real de amor, mentiras e o FBI [L] (2024) (2024) — LEGENDADO.",mentiras e o FBI [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1M4cfkajQQEOy3SZ3whtA4UWLsy.jpg" group-title="LEGENDADO",Doce armadilha: uma história real de amor, mentiras e o FBI [L] (2024)
+#EXTINF:0 type="video" tvg-name="Doce armadilha: uma história real de amor, mentiras e o FBI [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1M4cfkajQQEOy3SZ3whtA4UWLsy.jpg" audio-track="por" description="mentiras e o FBI [L] (2024) (2024) — LEGENDADO.",mentiras e o FBI [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055400.mp4
 #EXTINF:0 type="video" tvg-name="Paul McCartney: Homem em Fuga [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//knvjDPSFRhsGpQR6QvJE8l14zpy.jpg" audio-track="por" description="Paul McCartney: Homem em Fuga [L] (2026) (2026) — LEGENDADO.",Paul McCartney: Homem em Fuga [L] (2026)
@@ -2999,9 +2708,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2055399.mp4
 #EXTINF:0 type="video" tvg-name="Das Verschwinden des Josef Mengele [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//zks36yiaYlHBSShvNE11sdoXrsY.jpg" audio-track="por" description="Das Verschwinden des Josef Mengele [L] (2025) (2025) — LEGENDADO.",Das Verschwinden des Josef Mengele [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055398.mp4
-#EXTINF:0 type="video" tvg-name="Dolly: A Boneca Maldita [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//gA6KpMPrixKiAgXvzVNrgQKv9bj.jpg" audio-track="por" description="Dolly: A Boneca Maldita [L] (2026) (2026) — LEGENDADO.",Dolly: A Boneca Maldita [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2055397.mp4
 #EXTINF:0 type="video" tvg-name="Dois Procuradores [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2RnG8jrSpRYEoVpPZuY0eekcfA6.jpg" audio-track="por" description="Dois Procuradores [L] (2025) (2025) — LEGENDADO.",Dois Procuradores [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055396.mp4
@@ -3029,10 +2735,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055389.mp4
 #EXTINF:0 type="video" tvg-name="Boss [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//tOMd1oZxW0FR0jATgSMavI4igcS.jpg" audio-track="por" description="Boss [L] (2025) (2025) — LEGENDADO.",Boss [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2055388.mp4
-#EXTINF:0 type="video" tvg-name="A Noiva! [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//vcdnSEcm0f0shJohkJnrOBcCq1m.jpg" audio-track="por" description="A Noiva! [L] (2026) (2026) — LEGENDADO.",A Noiva! [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2054319.mp4
-#EXTINF:0 type="video" tvg-name="Jovens, Doidos e Alucinados [L] (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//pfLTDC1JZ0ETMawUaTDXuASurT6.jpg" audio-track="por" description="Doidos e Alucinados [L] (2006)' tvg-logo='https://image.tmdb.org/t/p/w500//pfLTDC1JZ0ETMawUaTDXuASurT6.jpg' group-title='LEGENDADO',Jovens, Doidos e Alucinados [L] (2006) (2006) — LEGENDADO.",Doidos e Alucinados [L] (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//pfLTDC1JZ0ETMawUaTDXuASurT6.jpg" group-title="LEGENDADO",Jovens, Doidos e Alucinados [L] (2006)
+#EXTINF:0 type="video" tvg-name="Jovens, Doidos e Alucinados [L] (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//pfLTDC1JZ0ETMawUaTDXuASurT6.jpg" audio-track="por" description="Doidos e Alucinados [L] (2006) (2006) — LEGENDADO.",Doidos e Alucinados [L] (2006)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2054318.mp4
 #EXTINF:0 type="video" tvg-name="Um Pobretão na Casa Branca [L] (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//mEtNbzeo3fUwYE9UhkFQoLkrALh.jpg" audio-track="por" description="Um Pobretão na Casa Branca [L] (2003) (2003) — LEGENDADO.",Um Pobretão na Casa Branca [L] (2003)
@@ -3152,19 +2855,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2054280.mp4
 #EXTINF:0 type="video" tvg-name="Como Fotografar um Fantasma [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//juugxsRNFnGIEGI3cbMtzKyUmq1.jpg" audio-track="por" description="Como Fotografar um Fantasma [L] (2025) (2025) — LEGENDADO.",Como Fotografar um Fantasma [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2054279.mp4
-#EXTINF:0 type="video" tvg-name="O Caso dos Estrangeiros [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vKQU66LSt5nT9i86GS4whmW88fK.jpg" audio-track="por" description="O Caso dos Estrangeiros [L] (2025) (2025) — LEGENDADO.",O Caso dos Estrangeiros [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053930.mp4
-#EXTINF:0 type="video" tvg-name="Sinta a Minha Voz [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//kaXWWskVuOumpcqWdjImjvolOWu.jpg" audio-track="por" description="Sinta a Minha Voz [L] (2026) (2026) — LEGENDADO.",Sinta a Minha Voz [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053929.mp4
-#EXTINF:0 type="video" tvg-name="Invasão à Venezuela [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//lD1vYyKuO1omlQXtwrGVdz8yfnt.jpg" audio-track="por" description="Invasão à Venezuela [L] (2024) (2024) — LEGENDADO.",Invasão à Venezuela [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053928.mp4
-#EXTINF:0 type="video" tvg-name="A Tragédia de Moriah Wilson [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//mVwDPMZr6x3u2uEq9pclqbigPh2.jpg" audio-track="por" description="A Tragédia de Moriah Wilson [L] (2026) (2026) — LEGENDADO.",A Tragédia de Moriah Wilson [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053927.mp4
-#EXTINF:0 type="video" tvg-name="John and Carolyn: Love, Beauty and Loss [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ds0ROwKXcDQUycABGUmFtGIsiSY.jpg" audio-track="por" description="Beauty and Loss [L] (2026)' tvg-logo='https://image.tmdb.org/t/p/w500//ds0ROwKXcDQUycABGUmFtGIsiSY.jpg' group-title='LEGENDADO',John and Carolyn: Love, Beauty and Loss [L] (2026) (2026) — LEGENDADO.",Beauty and Loss [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ds0ROwKXcDQUycABGUmFtGIsiSY.jpg" group-title="LEGENDADO",John and Carolyn: Love, Beauty and Loss [L] (2026)
+#EXTINF:0 type="video" tvg-name="John and Carolyn: Love, Beauty and Loss [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//ds0ROwKXcDQUycABGUmFtGIsiSY.jpg" audio-track="por" description="Beauty and Loss [L] (2026) (2026) — LEGENDADO.",Beauty and Loss [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053926.mp4
 #EXTINF:0 type="video" tvg-name="Pizza Movie [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//8Ft1lbz9AgR2BTRu3IygkZHP523.jpg" audio-track="por" description="Pizza Movie [L] (2026) (2026) — LEGENDADO.",Pizza Movie [L] (2026)
@@ -3215,48 +2906,24 @@ http://zzzip.lat:80/movie/65689527/29278256/2053911.mp4
 #EXTINF:0 type="video" tvg-name="Starbright [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//m1Zl07DNYeSyNcz9hf8hDsS2oB5.jpg" audio-track="por" description="Starbright [L] (2026) (2026) — LEGENDADO.",Starbright [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053573.mp4
-#EXTINF:0 type="video" tvg-name="O Último Gigante [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//rxQE2GmdabPcLQtrG0ik2MYyMu3.jpg" audio-track="por" description="O Último Gigante [L] (2026) (2026) — LEGENDADO.",O Último Gigante [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053572.mp4
-#EXTINF:0 type="video" tvg-name="Scarlet [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//tw4y4LYXgStufkU0FFUmYPwHaRf.jpg" audio-track="por" description="Scarlet [L] (2025) (2025) — LEGENDADO.",Scarlet [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053571.mp4
 #EXTINF:0 type="video" tvg-name="Escape From The 21st Century [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//tzVakGUagwlH3gmyhvTbKFjeu0Z.jpg" audio-track="por" description="Escape From The 21st Century [L] (2024) (2024) — LEGENDADO.",Escape From The 21st Century [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053570.mp4
 #EXTINF:0 type="video" tvg-name="O Testamento de Ann Lee [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//jeZBNXstpDovLZqzFog4Dhznu3X.jpg" audio-track="por" description="O Testamento de Ann Lee [L] (2025) (2025) — LEGENDADO.",O Testamento de Ann Lee [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053569.mp4
-#EXTINF:0 type="video" tvg-name="Comer, Rezar, Ladrar [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//zzjhOgtbXePGcKuacjeDmy5t4RH.jpg" audio-track="por" description="Rezar, Ladrar [L] (2026)' tvg-logo='https://image.tmdb.org/t/p/w500//zzjhOgtbXePGcKuacjeDmy5t4RH.jpg' group-title='LEGENDADO',Comer, Rezar, Ladrar [L] (2026) (2026) — LEGENDADO.",Rezar, Ladrar [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//zzjhOgtbXePGcKuacjeDmy5t4RH.jpg" group-title="LEGENDADO",Comer, Rezar, Ladrar [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053568.mp4
-#EXTINF:0 type="video" tvg-name="Inteligência Humana [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//zmv8yxTmswmMZk7mUktzY9wWXcO.jpg" audio-track="por" description="Inteligência Humana [L] (2026) (2026) — LEGENDADO.",Inteligência Humana [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053567.mp4
-#EXTINF:0 type="video" tvg-name="Caminhos do Crime [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//3u8Pr8WF9hqMptlnuYL52YXSs8F.jpg" audio-track="por" description="Caminhos do Crime [L] (2026) (2026) — LEGENDADO.",Caminhos do Crime [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053566.mp4
 #EXTINF:0 type="video" tvg-name="Lumière! A Aventura Continua [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1vjvokcYqlEokuOnYcfxleVaFTz.jpg" audio-track="por" description="Lumière! A Aventura Continua [L] (2024) (2024) — LEGENDADO.",Lumière! A Aventura Continua [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053459.mp4
 #EXTINF:0 type="video" tvg-name="De Volta à Roma [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//garunRJFmqavDTMukXAUvCsCuq2.jpg" audio-track="por" description="De Volta à Roma [L] (2024) (2024) — LEGENDADO.",De Volta à Roma [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053458.mp4
-#EXTINF:0 type="video" tvg-name="Sonho de Arrocha [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//mkGoa5rJ5H4xBbdRRj3rHXRPeFq.jpg" audio-track="por" description="Sonho de Arrocha [L] (2026) (2026) — LEGENDADO.",Sonho de Arrocha [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053457.mp4
-#EXTINF:0 type="video" tvg-name="Untold: A Morte e a Vida de Lamar Odom [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//kkYAx1reAT0hPlBb5sReFNu5qj9.jpg" audio-track="por" description="Untold: A Morte e a Vida de Lamar Odom [L] (2026) (2026) — LEGENDADO.",Untold: A Morte e a Vida de Lamar Odom [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053456.mp4
 #EXTINF:0 type="video" tvg-name="Rory McIlroy: The Masters Wait [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//e0a1f18TuiioWTiloYSmei1VHGQ.jpg" audio-track="por" description="Rory McIlroy: The Masters Wait [L] (2026) (2026) — LEGENDADO.",Rory McIlroy: The Masters Wait [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053455.mp4
-#EXTINF:0 type="video" tvg-name="Eu te amo, Bressan [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" audio-track="por" description="Bressan [L] (2021)' tvg-logo='https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg' group-title='LEGENDADO',Eu te amo, Bressan [L] (2021) (2021) — LEGENDADO.",Bressan [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" group-title="LEGENDADO",Eu te amo, Bressan [L] (2021)
+#EXTINF:0 type="video" tvg-name="Eu te amo, Bressan [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" audio-track="por" description="Bressan [L] (2021) (2021) — LEGENDADO.",Bressan [L] (2021)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053454.mp4
-#EXTINF:0 type="video" tvg-name="Pânico 7 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//rEevavl5vebCVEd5imx7D1k8nmV.jpg" audio-track="por" description="Pânico 7 [L] (2026) (2026) — LEGENDADO.",Pânico 7 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053453.mp4
 #EXTINF:0 type="video" tvg-name="Três Pessoas Sem Destino [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//84qLndeVbYigiVDEMNkUOgFSw7Q.jpg" audio-track="por" description="Três Pessoas Sem Destino [L] (2023) (2023) — LEGENDADO.",Três Pessoas Sem Destino [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053452.mp4
@@ -3266,18 +2933,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2053451.mp4
 #EXTINF:0 type="video" tvg-name="Avatar: Fogo e Cinzas [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//9k2zKeUfcKkAz1dGt5MP6dZMm4G.jpg" audio-track="por" description="Avatar: Fogo e Cinzas [L] (2025) (2025) — LEGENDADO.",Avatar: Fogo e Cinzas [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053450.mp4
-#EXTINF:0 type="video" tvg-name="A História do Som [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dR7HYAE56gEY8WcGVRZPLS3GEaR.jpg" audio-track="por" description="A História do Som [L] (2025) (2025) — LEGENDADO.",A História do Som [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053449.mp4
 #EXTINF:0 type="video" tvg-name="Resgate no Golfo [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//jvWVIUukhmbcRdDdlSAsj3cswia.jpg" audio-track="por" description="Resgate no Golfo [L] (2025) (2025) — LEGENDADO.",Resgate no Golfo [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053448.mp4
 #EXTINF:0 type="video" tvg-name="Bauxita [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nZ6fjxnwUWsnqfOqhTh2XH9jmMK.jpg" audio-track="por" description="Bauxita [L] (2023) (2023) — LEGENDADO.",Bauxita [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053447.mp4
-#EXTINF:0 type="video" tvg-name="The Mortuary Assistant [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//1J8OvKva6G6tsk3ZGXeptU037z8.jpg" audio-track="por" description="The Mortuary Assistant [L] (2026) (2026) — LEGENDADO.",The Mortuary Assistant [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053446.mp4
 #EXTINF:0 type="video" tvg-name="Exorcismus: A Possessão [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//9mNSRW05Y80iS9HdwvP5SIq4oL5.jpg" audio-track="por" description="Exorcismus: A Possessão [L] (2010) (2010) — LEGENDADO.",Exorcismus: A Possessão [L] (2010)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053306.mp4
@@ -3314,7 +2975,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2053296.mp4
 #EXTINF:0 type="video" tvg-name="36 [L] (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//2PNnavWkEmNbvP7Q9BLjIQ2UTmr.jpg" audio-track="por" description="36 [L] (2004) (2004) — LEGENDADO.",36 [L] (2004)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053295.mp4
-#EXTINF:0 type="video" tvg-name="Comer, Rezar, Amar [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//5CMhiQnnLsKx5bgtndz6C5vhgRr.jpg" audio-track="por" description="Rezar, Amar [L] (2010)' tvg-logo='https://image.tmdb.org/t/p/w500//5CMhiQnnLsKx5bgtndz6C5vhgRr.jpg' group-title='LEGENDADO',Comer, Rezar, Amar [L] (2010) (2010) — LEGENDADO.",Rezar, Amar [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//5CMhiQnnLsKx5bgtndz6C5vhgRr.jpg" group-title="LEGENDADO",Comer, Rezar, Amar [L] (2010)
+#EXTINF:0 type="video" tvg-name="Comer, Rezar, Amar [L] (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//5CMhiQnnLsKx5bgtndz6C5vhgRr.jpg" audio-track="por" description="Amar [L] (2010) (2010) — LEGENDADO.",Amar [L] (2010)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053294.mp4
 #EXTINF:0 type="video" tvg-name="Detroit Rock City [L] (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//tfqJbrQc23kqiT7jU0SMypyLJqg.jpg" audio-track="por" description="Detroit Rock City [L] (1999) (1999) — LEGENDADO.",Detroit Rock City [L] (1999)
@@ -3374,7 +3035,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2053276.mp4
 #EXTINF:0 type="video" tvg-name="A Espiã Que Sabia de Menos [L] (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//bft6EuB96z0ureK832edqwAplDS.jpg" audio-track="por" description="A Espiã Que Sabia de Menos [L] (2015) (2015) — LEGENDADO.",A Espiã Que Sabia de Menos [L] (2015)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053275.mp4
-#EXTINF:0 type="video" tvg-name="Ichi, o Assassino [L] (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" audio-track="por" description="o Assassino [L] (2001)' tvg-logo='https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg' group-title='LEGENDADO',Ichi, o Assassino [L] (2001) (2001) — LEGENDADO.",o Assassino [L] (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" group-title="LEGENDADO",Ichi, o Assassino [L] (2001)
+#EXTINF:0 type="video" tvg-name="Ichi, o Assassino [L] (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" audio-track="por" description="o Assassino [L] (2001) (2001) — LEGENDADO.",o Assassino [L] (2001)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053274.mp4
 #EXTINF:0 type="video" tvg-name="Perdidos na Noite [L] (1969)" tvg-logo="https://image.tmdb.org/t/p/w500//95F9mJEXJNcsrlVNKQ9BwN7cXpj.jpg" audio-track="por" description="Perdidos na Noite [L] (1969) (1969) — LEGENDADO.",Perdidos na Noite [L] (1969)
@@ -3413,33 +3074,21 @@ http://zzzip.lat:80/movie/65689527/29278256/2053263.mp4
 #EXTINF:0 type="video" tvg-name="Um Sonho de Natal [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vwYoyk5w4oeNuh2yaxouGSbv4l.jpg" audio-track="por" description="Um Sonho de Natal [L] (2024) (2024) — LEGENDADO.",Um Sonho de Natal [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053262.mp4
-#EXTINF:0 type="video" tvg-name="Treinada para Matar [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qxzn5xrGtIuSO5E3g4O6KiwetA8.jpg" audio-track="por" description="Treinada para Matar [L] (2024) (2024) — LEGENDADO.",Treinada para Matar [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053261.mp4
 #EXTINF:0 type="video" tvg-name="Costura Rasgada [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//6N3bJq0VInPhifYml7cZ0TjRrXb.jpg" audio-track="por" description="Costura Rasgada [L] (2025) (2025) — LEGENDADO.",Costura Rasgada [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053260.mp4
 #EXTINF:0 type="video" tvg-name="Não Entre [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//stM9N7eJmHKLmFR59JG4tLdN7Wk.jpg" audio-track="por" description="Não Entre [L] (2026) (2026) — LEGENDADO.",Não Entre [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053259.mp4
-#EXTINF:0 type="video" tvg-name="Arco [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//agkPfqKgwA8M3OSkrkTGk9zzm72.jpg" audio-track="por" description="Arco [L] (2025) (2025) — LEGENDADO.",Arco [L] (2025)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053258.mp4
 #EXTINF:0 type="video" tvg-name="Me Ame Com Ternura [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//AduoTT36Hru8EjFkzVEA8zaZOCM.jpg" audio-track="por" description="Me Ame Com Ternura [L] (2025) (2025) — LEGENDADO.",Me Ame Com Ternura [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053257.mp4
 #EXTINF:0 type="video" tvg-name="O Amor Está no Campo [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//8PXmPYxnzPEjhRuNMepDOF7oUPc.jpg" audio-track="por" description="O Amor Está no Campo [L] (2024) (2024) — LEGENDADO.",O Amor Está no Campo [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053256.mp4
-#EXTINF:0 type="video" tvg-name="Contrato das Sombras [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zHITbNWPLuyrJ8F7kZGZLEBPwar.jpg" audio-track="por" description="Contrato das Sombras [L] (2024) (2024) — LEGENDADO.",Contrato das Sombras [L] (2024)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053255.mp4
 #EXTINF:0 type="video" tvg-name="Luz Fantasma [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//tFUY5AkdWeyKh5uIzeyLp6lBSZw.jpg" audio-track="por" description="Luz Fantasma [L] (2024) (2024) — LEGENDADO.",Luz Fantasma [L] (2024)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053254.mp4
-#EXTINF:0 type="video" tvg-name="Corajosa 3 [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//odEZ7CY6TlELZHptwEyNy65XaRg.jpg" audio-track="por" description="Corajosa 3 [L] (2026) (2026) — LEGENDADO.",Corajosa 3 [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2053253.mp4
 #EXTINF:0 type="video" tvg-name="Ghost Killer [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//d9TaFd00by5J0zMUsUNMwGOmKIn.jpg" audio-track="por" description="Ghost Killer [L] (2025) (2025) — LEGENDADO.",Ghost Killer [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2053252.mp4
@@ -3473,24 +3122,15 @@ http://zzzip.lat:80/movie/65689527/29278256/2052658.mp4
 #EXTINF:0 type="video" tvg-name="Pai Mãe Irmã Irmão [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//bnDQDMw1fizmV2U6wxr2Z3puTKX.jpg" audio-track="por" description="Pai Mãe Irmã Irmão [L] (2025) (2025) — LEGENDADO.",Pai Mãe Irmã Irmão [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052657.mp4
-#EXTINF:0 type="video" tvg-name="53 Domingos [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//tlgGaC3OZfs6F9Kcg4as6StvJFG.jpg" audio-track="por" description="53 Domingos [L] (2026) (2026) — LEGENDADO.",53 Domingos [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2052656.mp4
 #EXTINF:0 type="video" tvg-name="Mike & Nick & Nick & Alice [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//6cA8tHo8TpGF3SsO2KGWgKZm6l.jpg" audio-track="por" description="Mike & Nick & Nick & Alice [L] (2026) (2026) — LEGENDADO.",Mike & Nick & Nick & Alice [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052655.mp4
 #EXTINF:0 type="video" tvg-name="Alpha [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//89rX9774vG6GzE128Varjy6rKOl.jpg" audio-track="por" description="Alpha [L] (2025) (2025) — LEGENDADO.",Alpha [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052654.mp4
-#EXTINF:0 type="video" tvg-name="A Virgem da Pedreira [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//f3TvzHqcFTb2TPokvV6hjC6Ypsz.jpg" audio-track="por" description="A Virgem da Pedreira [L] (2026) (2026) — LEGENDADO.",A Virgem da Pedreira [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2052653.mp4
 #EXTINF:0 type="video" tvg-name="O Que Sobrou de Nós [L] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//AhckG5jeO91VEI0vt8E0yMJhodG.jpg" audio-track="por" description="O Que Sobrou de Nós [L] (2023) (2023) — LEGENDADO.",O Que Sobrou de Nós [L] (2023)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052478.mp4
-#EXTINF:0 type="video" tvg-name="Desligue! [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//wqKMWmVp3ikis54weAzATE2mB56.jpg" audio-track="por" description="Desligue! [L] (2026) (2026) — LEGENDADO.",Desligue! [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2052477.mp4
 #EXTINF:0 type="video" tvg-name="Tudo Acontece à Noite [L] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kbTxHamitLRNHZm2w8BWsseTxCb.jpg" audio-track="por" description="Tudo Acontece à Noite [L] (2021) (2021) — LEGENDADO.",Tudo Acontece à Noite [L] (2021)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052476.mp4
@@ -3521,18 +3161,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2052468.mp4
 #EXTINF:0 type="video" tvg-name="Questão de Sobrevivência [L] (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//3AXS71Q5jAvxuFDZUnoRRNUrDpd.jpg" audio-track="por" description="Questão de Sobrevivência [L] (2022) (2022) — LEGENDADO.",Questão de Sobrevivência [L] (2022)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052467.mp4
-#EXTINF:0 type="video" tvg-name="Lindas e Letais [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//6vbABd8OYF2bbZyYOift0BxhQnv.jpg" audio-track="por" description="Lindas e Letais [L] (2026) (2026) — LEGENDADO.",Lindas e Letais [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2052466.mp4
 #EXTINF:0 type="video" tvg-name="Oscar Shaw [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//tsE3nySukwrfUjouz8vzvKTcXNC.jpg" audio-track="por" description="Oscar Shaw [L] (2026) (2026) — LEGENDADO.",Oscar Shaw [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052125.mp4
 #EXTINF:0 type="video" tvg-name="Hannah Montana: Especial de 20° Aniversário [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//v3U31jWWRCAurkJ12jmv1Axh0PZ.jpg" audio-track="por" description="Hannah Montana: Especial de 20° Aniversário [L] (2026) (2026) — LEGENDADO.",Hannah Montana: Especial de 20° Aniversário [L] (2026)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052124.mp4
-#EXTINF:0 type="video" tvg-name="Um Cabra Bom de Bola [L] (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//x0SRTrltSJi1iQiIAUpyvkxnr41.jpg" audio-track="por" description="Um Cabra Bom de Bola [L] (2026) (2026) — LEGENDADO.",Um Cabra Bom de Bola [L] (2026)
-#EXTGRP:LEGENDADO
-http://zzzip.lat:80/movie/65689527/29278256/2052123.mp4
 #EXTINF:0 type="video" tvg-name="Fackham Hall [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fwpdRe6WGmzqXFEJYJVepDQ6jrw.jpg" audio-track="por" description="Fackham Hall [L] (2025) (2025) — LEGENDADO.",Fackham Hall [L] (2025)
 #EXTGRP:LEGENDADO
 http://zzzip.lat:80/movie/65689527/29278256/2052122.mp4

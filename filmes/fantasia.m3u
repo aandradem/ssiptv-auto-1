@@ -164,7 +164,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386933.mp4
 #EXTINF:0 type="video" tvg-name="Vampire Hunter D (1985) (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//dI8KnEKNCySmS8ZCKxBwsNAYAky.jpg" audio-track="por" description="Vampire Hunter D (1985) (1985) (1985) — FANTASIA.",Vampire Hunter D (1985) (1985)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2386853.mp4
-#EXTINF:0 type="video" tvg-name="Super Onze O Filme: A Força Final, A Equipe Ogro Ataca! (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//iCWxuUZUx8dn1vLvKZqjntkkyvO.jpg" audio-track="por" description="A Equipe Ogro Ataca! (2010) (2010)' tvg-logo='https://image.tmdb.org/t/p/w500//iCWxuUZUx8dn1vLvKZqjntkkyvO.jpg' group-title='FANTASIA',Super Onze O Filme: A Força Final, A Equipe Ogro Ataca! (2010) (2010) (2010) —…",A Equipe Ogro Ataca! (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//iCWxuUZUx8dn1vLvKZqjntkkyvO.jpg" group-title="FANTASIA",Super Onze O Filme: A Força Final, A Equipe Ogro Ataca! (2010) (2010)
+#EXTINF:0 type="video" tvg-name="Super Onze O Filme: A Força Final, A Equipe Ogro Ataca! (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//iCWxuUZUx8dn1vLvKZqjntkkyvO.jpg" audio-track="por" description="A Equipe Ogro Ataca! (2010) (2010) (2010) — FANTASIA.",A Equipe Ogro Ataca! (2010) (2010)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2386818.mp4
 #EXTINF:0 type="video" tvg-name="As Novas Aventuras de Pippi Meia-Longa (1988) (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//a9o3WEzGjr36YjqTnzuikxHvyET.jpg" audio-track="por" description="As Novas Aventuras de Pippi Meia-Longa (1988) (1988) (1988) — FANTASIA.",As Novas Aventuras de Pippi Meia-Longa (1988) (1988)
@@ -305,12 +305,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2070873.mp4
 #EXTINF:0 type="video" tvg-name="Shazam! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rwkriXzzP9FoiIF5nTdxBsUcds4.jpg" audio-track="por" description="Shazam! (2019) (2019) — FANTASIA.",Shazam! (2019)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2070872.mp4
-#EXTINF:0 type="video" tvg-name="Home Sweet Home: Recomeço (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//3nbaY2kyFxnM6hdlUBGdfqSeoMD.jpg" audio-track="por" description="Home Sweet Home: Recomeço (2025) (2025) — FANTASIA.",Home Sweet Home: Recomeço (2025)
-#EXTGRP:FANTASIA
-http://zzzip.lat:80/movie/65689527/29278256/2069364.mp4
-#EXTINF:0 type="video" tvg-name="Super Mario Galaxy O Filme (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//b3WeTp42eJSRuE4UZfyPCOJW4c.jpg" audio-track="por" description="Super Mario Galaxy O Filme (2026) (2026) (2026) — FANTASIA.",Super Mario Galaxy O Filme (2026) (2026)
-#EXTGRP:FANTASIA
-http://zzzip.lat:80/movie/65689527/29278256/2068558.mp4
 #EXTINF:0 type="video" tvg-name="João e Maria (1988) (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//lpPYH3QSz1Nm9CVqtnbNHF7lPOH.jpg" audio-track="por" description="João e Maria (1988) (1988) (1988) — FANTASIA.",João e Maria (1988) (1988)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2068405.mp4
@@ -341,7 +335,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2054326.mp4
 #EXTINF:0 type="video" tvg-name="Porque Eu Te Amo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//rmfmjn7OXP9ZVNrNu02ghqgqUb3.jpg" audio-track="por" description="Porque Eu Te Amo (2017) (2017) — FANTASIA.",Porque Eu Te Amo (2017)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2054323.mp4
-#EXTINF:0 type="video" tvg-name="Eu te amo, Bressan (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" audio-track="por" description="Bressan (2021)' tvg-logo='https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg' group-title='FANTASIA',Eu te amo, Bressan (2021) (2021) — FANTASIA.",Bressan (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" group-title="FANTASIA",Eu te amo, Bressan (2021)
+#EXTINF:0 type="video" tvg-name="Eu te amo, Bressan (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yNjbGf2gC50R6SpoI1Q1EP6gZ0O.jpg" audio-track="por" description="Bressan (2021) (2021) — FANTASIA.",Bressan (2021)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/2053462.mp4
 #EXTINF:0 type="video" tvg-name="Contrato das Sombras (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zHITbNWPLuyrJ8F7kZGZLEBPwar.jpg" audio-track="por" description="Contrato das Sombras (2024) (2024) — FANTASIA.",Contrato das Sombras (2024)
@@ -362,7 +356,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883840.mp4
 #EXTINF:0 type="video" tvg-name="Ghost: Do Outro Lado da Vida (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//ci0JmrrZVvXGmGVR5OHk5iANBSZ.jpg" audio-track="por" description="Ghost: Do Outro Lado da Vida (1990) (1990) — FANTASIA.",Ghost: Do Outro Lado da Vida (1990)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/1883822.mp4
-#EXTINF:0 type="video" tvg-name="A Dama na  Água (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//wNGKdj46mM4Uyl1PLcYquX97Vo5.jpg" audio-track="por" description="A Dama na Água (2006) (2006) — FANTASIA.",A Dama na  Água (2006)
+#EXTINF:0 type="video" tvg-name="A Dama na  Água (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//wNGKdj46mM4Uyl1PLcYquX97Vo5.jpg" audio-track="por" description="A Dama na Água (2006) (2006) — FANTASIA.",A Dama na Água (2006)
 #EXTGRP:FANTASIA
 http://zzzip.lat:80/movie/65689527/29278256/1883814.mp4
 #EXTINF:0 type="video" tvg-name="Scooby-Doo 2: Monstros à Solta (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//c0mA7YFHM0apmvYMKhueFwwCPfC.jpg" audio-track="por" description="Scooby-Doo 2: Monstros à Solta (2004) (2004) — FANTASIA.",Scooby-Doo 2: Monstros à Solta (2004)

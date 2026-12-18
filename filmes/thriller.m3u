@@ -119,10 +119,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2387986.mp4
 #EXTINF:0 type="video" tvg-name="Desconectados (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//3ANjE8hHrLHDmhRFD6PJXa9aECt.jpg" audio-track="por" description="Desconectados (2013) (2013) — THRILLER.",Desconectados (2013)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387978.mp4
-#EXTINF:0 type="video" tvg-name="Bonitinha, Mas Ordinária (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//zzZcNQsN3OesIPFKDaYlNa2SbkE.jpg" audio-track="por" description="Mas Ordinária (1963)' tvg-logo='https://image.tmdb.org/t/p/w500//zzZcNQsN3OesIPFKDaYlNa2SbkE.jpg' group-title='THRILLER',Bonitinha, Mas Ordinária (1963) (1963) — THRILLER.",Mas Ordinária (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//zzZcNQsN3OesIPFKDaYlNa2SbkE.jpg" group-title="THRILLER",Bonitinha, Mas Ordinária (1963)
+#EXTINF:0 type="video" tvg-name="Bonitinha, Mas Ordinária (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//zzZcNQsN3OesIPFKDaYlNa2SbkE.jpg" audio-track="por" description="Mas Ordinária (1963) (1963) — THRILLER.",Mas Ordinária (1963)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387934.mp4
-#EXTINF:0 type="video" tvg-name="Mercador de Guerra (1989) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//yqnTGtcYzYVcCeJUJeAtthgdEq.jpg" audio-track="por" description="Mercador de Guerra (1989) (2006) (1989) — THRILLER.",Mercador de Guerra (1989) (2006)
+#EXTINF:0 type="video" tvg-name="Mercador de Guerra (1989) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//yqnTGtcYzYVcCeJUJeAtthgdEq.jpg" audio-track="por" description="Mercador de Guerra (1989) (2006) (2006) — THRILLER.",Mercador de Guerra (1989) (2006)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387899.mp4
 #EXTINF:0 type="video" tvg-name="Infectado (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//ra74Uh7WiXJWvsESbWbP4bOjT7.jpg" audio-track="por" description="Infectado (2014) (2014) (2014) — THRILLER.",Infectado (2014) (2014)
@@ -158,9 +158,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387655.mp4
 #EXTINF:0 type="video" tvg-name="Segredos de Sangue (2013) (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//xr4AmNDPTswzMRZAnTCF4jlwQGY.jpg" audio-track="por" description="Segredos de Sangue (2013) (2013) (2013) — THRILLER.",Segredos de Sangue (2013) (2013)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387645.mp4
-#EXTINF:0 type="video" tvg-name="Em Nome do Mal (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//p3ZJo7pcPDFb3qwHP4TBJPPw5KY.jpg" audio-track="por" description="Em Nome do Mal (2023) (2023) (2023) — THRILLER.",Em Nome do Mal (2023) (2023)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2387621.mp4
 #EXTINF:0 type="video" tvg-name="Os Infectados (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//b52Ra5R87q23sMxHrHDHptFuCJa.jpg" audio-track="por" description="Os Infectados (2010) (2010) (2010) — THRILLER.",Os Infectados (2010) (2010)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387605.mp4
@@ -212,9 +209,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387247.mp4
 #EXTINF:0 type="video" tvg-name="88 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//fXJgvXGj1kkiLQd3qcntZFzIx2B.jpg" audio-track="por" description="88 (2015) (2015) — THRILLER.",88 (2015)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387235.mp4
-#EXTINF:0 type="video" tvg-name="A Indústria do Vício (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//jytXj7LMo5JHZqhDeUy1o0xrJKr.jpg" audio-track="por" description="A Indústria do Vício (2024) (2024) (2024) — THRILLER.",A Indústria do Vício (2024) (2024)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2387220.mp4
 #EXTINF:0 type="video" tvg-name="Candidato Aloprado (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//rj33AtWqylfufwPXBMXrVi4N6rw.jpg" audio-track="por" description="Candidato Aloprado (2006) (2006) (2006) — THRILLER.",Candidato Aloprado (2006) (2006)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387209.mp4
@@ -224,7 +218,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387195.mp4
 #EXTINF:0 type="video" tvg-name="O Lenhador (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jlFErqRElbtfqdjnMB4L4X8Qcpz.jpg" audio-track="por" description="O Lenhador (2023) (2023) — THRILLER.",O Lenhador (2023)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387167.mp4
-#EXTINF:0 type="video" tvg-name="Até que A Morte Nos Separe (2023) (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//9914ih3TvooyVU0GA9BqtaJ4TbE.jpg" audio-track="por" description="Até que A Morte Nos Separe (2023) (1998) (2023) — THRILLER.",Até que A Morte Nos Separe (2023) (1998)
+#EXTINF:0 type="video" tvg-name="Até que A Morte Nos Separe (2023) (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//9914ih3TvooyVU0GA9BqtaJ4TbE.jpg" audio-track="por" description="Até que A Morte Nos Separe (2023) (1998) (1998) — THRILLER.",Até que A Morte Nos Separe (2023) (1998)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2387159.mp4
 #EXTINF:0 type="video" tvg-name="A Última Chamada (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//tBCH9EiXeIwXM9VzITuTT5wv6GZ.jpg" audio-track="por" description="A Última Chamada (2020) (2020) — THRILLER.",A Última Chamada (2020)
@@ -269,7 +263,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386756.mp4
 #EXTINF:0 type="video" tvg-name="PEREICLES (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jWBqTrLeabqRlrb2Psdt2kcRshH.jpg" audio-track="por" description="PEREICLES (2022) (2022) — THRILLER.",PEREICLES (2022)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2386751.mp4
-#EXTINF:0 type="video" tvg-name="Bia (2.0) (2018) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//d2vjkOoELKX4drgCiDps7sXKKRh.jpg" audio-track="por" description="Bia (2.0) (2018) (2025) (2018) — THRILLER.",Bia (2.0) (2018) (2025)
+#EXTINF:0 type="video" tvg-name="Bia (2.0) (2018) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//d2vjkOoELKX4drgCiDps7sXKKRh.jpg" audio-track="por" description="Bia (2.0) (2018) (2025) (2025) — THRILLER.",Bia (2.0) (2018) (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2386658.mp4
 #EXTINF:0 type="video" tvg-name="Fora de Controle (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//bNol5taOeUn4CwNMSo1R4vDwoVZ.jpg" audio-track="por" description="Fora de Controle (2025) (2025) (2025) — THRILLER.",Fora de Controle (2025) (2025)
@@ -332,9 +326,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2365399.mp4
 #EXTINF:0 type="video" tvg-name="Dark Blood (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//oAfT3B8efpfuQ65dqy7We3GvlH.jpg" audio-track="por" description="Dark Blood (2012) (2012) — THRILLER.",Dark Blood (2012)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2365398.mp4
-#EXTINF:0 type="video" tvg-name="Presos em um Crime (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//8cHcvKPWay62YPDXTqmB17C2Cvt.jpg" audio-track="por" description="Presos em um Crime (2025) (2025) — THRILLER.",Presos em um Crime (2025)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2365396.mp4
 #EXTINF:0 type="video" tvg-name="Mecânica das Sombras (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1fvGVddff72w8r5v08rMzmMuX2n.jpg" audio-track="por" description="Mecânica das Sombras (2016) (2016) — THRILLER.",Mecânica das Sombras (2016)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2365339.mp4
@@ -368,9 +359,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2341017.mp4
 #EXTINF:0 type="video" tvg-name="O Aniversário (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg" audio-track="por" description="O Aniversário (2025) (2025) — THRILLER.",O Aniversário (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2340822.mp4
-#EXTINF:0 type="video" tvg-name="Morte na Fronteira (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//w9968cIVdTwrlHMl3eGJo1zhAnQ.jpg" audio-track="por" description="Morte na Fronteira (2023) (2023) — THRILLER.",Morte na Fronteira (2023)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2334980.mp4
 #EXTINF:0 type="video" tvg-name="Chamada a Cobrar (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//xF3uoCkM9FLNfFNZpX8tuhdTeau.jpg" audio-track="por" description="Chamada a Cobrar (2012) (2012) — THRILLER.",Chamada a Cobrar (2012)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2334424.mp4
@@ -410,9 +398,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2328625.mp4
 #EXTINF:0 type="video" tvg-name="O Garoto Sombrio (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//2VuUTqIwxZ4hx7KeBGUEwbkgGGZ.jpg" audio-track="por" description="O Garoto Sombrio (2015) (2015) — THRILLER.",O Garoto Sombrio (2015)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2325822.mp4
-#EXTINF:0 type="video" tvg-name="Além do Dever (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9VQvX7a05FgDKAiSGg71MHTXsyF.jpg" audio-track="por" description="Além do Dever (2026) (2026) — THRILLER.",Além do Dever (2026)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2325364.mp4
 #EXTINF:0 type="video" tvg-name="Garota Desconhecida (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gCzBuPXsj8UUwqKJ3Q4IntzujCV.jpg" audio-track="por" description="Garota Desconhecida (2023) (2023) — THRILLER.",Garota Desconhecida (2023)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2325251.mp4
@@ -437,15 +422,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2070888.mp4
 #EXTINF:0 type="video" tvg-name="Medo Profundo - O Segundo Ataque (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mIzmRFJWjMiC0EgFu0kEjFFm221.jpg" audio-track="por" description="Medo Profundo - O Segundo Ataque (2019) (2019) — THRILLER.",Medo Profundo - O Segundo Ataque (2019)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2070887.mp4
-#EXTINF:0 type="video" tvg-name="A Caixa Azul (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//Ao8YIks0or4845Z1lXbINz7tMh8.jpg" audio-track="por" description="A Caixa Azul (2026) (2026) — THRILLER.",A Caixa Azul (2026)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2070886.mp4
 #EXTINF:0 type="video" tvg-name="This Is Not a Test (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//oZqxDDByIei1UVDgw7ZBXJCHHtI.jpg" audio-track="por" description="This Is Not a Test (2025) (2025) — THRILLER.",This Is Not a Test (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2070885.mp4
-#EXTINF:0 type="video" tvg-name="Rob1n: Inteligência Assassina (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//maWJacCZG07VixdUA5QhKJifp3o.jpg" audio-track="por" description="Rob1n: Inteligência Assassina (2025) (2025) — THRILLER.",Rob1n: Inteligência Assassina (2025)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2069367.mp4
 #EXTINF:0 type="video" tvg-name="Autópsia (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//3uT6SEESQiOCOw253qvO1t7W88O.jpg" audio-track="por" description="Autópsia (2008) (2008) — THRILLER.",Autópsia (2008)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2068764.mp4
@@ -473,9 +452,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2055780.mp4
 #EXTINF:0 type="video" tvg-name="O Caso dos Estrangeiros (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vKQU66LSt5nT9i86GS4whmW88fK.jpg" audio-track="por" description="O Caso dos Estrangeiros (2025) (2025) — THRILLER.",O Caso dos Estrangeiros (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2055694.mp4
-#EXTINF:0 type="video" tvg-name="A Cidade dos Sonhos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//lizYHlyDZIEcziPMBuwvd7ubii6.jpg" audio-track="por" description="A Cidade dos Sonhos (2024) (2024) — THRILLER.",A Cidade dos Sonhos (2024)
-#EXTGRP:THRILLER
-http://zzzip.lat:80/movie/65689527/29278256/2055581.mp4
 #EXTINF:0 type="video" tvg-name="Crimes de Guerra (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//2xRnBL1bgkSUTiFVyPfUmAqIlFE.jpg" audio-track="por" description="Crimes de Guerra (2022) (2022) — THRILLER.",Crimes de Guerra (2022)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/2055298.mp4
@@ -2201,7 +2177,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872583.mp4
 #EXTINF:0 type="video" tvg-name="Locke (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//tTREq5tTyYwmSLDRMhybJ82zXcX.jpg" audio-track="por" description="Locke (2014) (2014) — THRILLER.",Locke (2014)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872580.mp4
-#EXTINF:0 type="video" tvg-name="Rabia As Esposas Do Estado Islamico - 2025 (L) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hWKG6FhVvB8W0htqVVubr1KDcOC.jpg" audio-track="por" description="Rabia As Esposas Do Estado Islamico - 2025 (L) (2024) (2025) — THRILLER.",Rabia As Esposas Do Estado Islamico - 2025 (L) (2024)
+#EXTINF:0 type="video" tvg-name="Rabia As Esposas Do Estado Islamico - 2025 (L) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hWKG6FhVvB8W0htqVVubr1KDcOC.jpg" audio-track="por" description="Rabia As Esposas Do Estado Islamico - 2025 (L) (2024) (2024) — THRILLER.",Rabia As Esposas Do Estado Islamico - 2025 (L) (2024)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872577.mp4
 #EXTINF:0 type="video" tvg-name="Morra Amor - 2025 (L) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fROIhakCWyWX6Jb6Y4fF5fUoXM6.jpg" audio-track="por" description="Morra Amor - 2025 (L) (2025) (2025) — THRILLER.",Morra Amor - 2025 (L) (2025)
@@ -2279,13 +2255,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1872454.mp4
 #EXTINF:0 type="video" tvg-name="Parque das Almas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//xyc3dXjD6Kw53yHT4xVQLJoAV9L.jpg" audio-track="por" description="Parque das Almas (2022) (2022) — THRILLER.",Parque das Almas (2022)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872451.mp4
-#EXTINF:0 type="video" tvg-name="Oi, Sumido! (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lhirviQCJOitZSBiB5Ffrkd7DvT.jpg" audio-track="por" description="Sumido! (2025)' tvg-logo='https://image.tmdb.org/t/p/w500//lhirviQCJOitZSBiB5Ffrkd7DvT.jpg' group-title='THRILLER',Oi, Sumido! (2025) (2025) — THRILLER.",Sumido! (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lhirviQCJOitZSBiB5Ffrkd7DvT.jpg" group-title="THRILLER",Oi, Sumido! (2025)
+#EXTINF:0 type="video" tvg-name="Oi, Sumido! (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lhirviQCJOitZSBiB5Ffrkd7DvT.jpg" audio-track="por" description="Sumido! (2025) (2025) — THRILLER.",Sumido! (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872447.mp4
 #EXTINF:0 type="video" tvg-name="Agente C: Dupla Identidade (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//6nHREuklbu8xI9ByWQC5HeeEM3f.jpg" audio-track="por" description="Agente C: Dupla Identidade (2012) (2012) — THRILLER.",Agente C: Dupla Identidade (2012)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872443.mp4
-#EXTINF:0 type="video" tvg-name="Mate-a, se Conseguir (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1Llmpiw2I2YANddUZEgKwyeiwe6.jpg" audio-track="por" description="se Conseguir (2023)' tvg-logo='https://image.tmdb.org/t/p/w500//1Llmpiw2I2YANddUZEgKwyeiwe6.jpg' group-title='THRILLER',Mate-a, se Conseguir (2023) (2023) — THRILLER.",se Conseguir (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1Llmpiw2I2YANddUZEgKwyeiwe6.jpg" group-title="THRILLER",Mate-a, se Conseguir (2023)
+#EXTINF:0 type="video" tvg-name="Mate-a, se Conseguir (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1Llmpiw2I2YANddUZEgKwyeiwe6.jpg" audio-track="por" description="se Conseguir (2023) (2023) — THRILLER.",se Conseguir (2023)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872440.mp4
 #EXTINF:0 type="video" tvg-name="MK Ultra: Controlando Mentes (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//j5mkS7YagqaUgwzcnmdxOlXlERD.jpg" audio-track="por" description="MK Ultra: Controlando Mentes (2022) (2022) — THRILLER.",MK Ultra: Controlando Mentes (2022)
@@ -2480,7 +2456,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872176.mp4
 #EXTINF:0 type="video" tvg-name="O Gênio e o Monstro (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//yUwCjvZJBedTLJ6JQxHmyPEq24j.jpg" audio-track="por" description="O Gênio e o Monstro (2018) (2018) — THRILLER.",O Gênio e o Monstro (2018)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872172.mp4
-#EXTINF:0 type="video" tvg-name="1978 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ndJYJc7ZKk87dAg81XYvegEUR8o.jpg" audio-track="por" description="1978 (2025) (1978) — THRILLER.",1978 (2025)
+#EXTINF:0 type="video" tvg-name="1978 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ndJYJc7ZKk87dAg81XYvegEUR8o.jpg" audio-track="por" description="1978 (2025) (2025) — THRILLER.",1978 (2025)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1872166.mp4
 #EXTINF:0 type="video" tvg-name="Má Influência (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dKp87mqKqNygSNiQH4pMfIFAcyJ.jpg" audio-track="por" description="Má Influência (2025) (2025) — THRILLER.",Má Influência (2025)
@@ -2771,10 +2747,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1871788.mp4
 #EXTINF:0 type="video" tvg-name="Foxcatcher: Uma História Que Chocou o Mundo (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//bim6tB3N5xB7wXjanWPIV14Qq53.jpg" audio-track="por" description="Foxcatcher: Uma História Que Chocou o Mundo (2014) (2014) — THRILLER.",Foxcatcher: Uma História Que Chocou o Mundo (2014)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1871785.mp4
-#EXTINF:0 type="video" tvg-name="Adeus, Borboleta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//e0OJcPxS4vX3oUlWscl1zWq6lrS.jpg" audio-track="por" description="Borboleta (2021)' tvg-logo='https://image.tmdb.org/t/p/w500//e0OJcPxS4vX3oUlWscl1zWq6lrS.jpg' group-title='THRILLER',Adeus, Borboleta (2021) (2021) — THRILLER.",Borboleta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//e0OJcPxS4vX3oUlWscl1zWq6lrS.jpg" group-title="THRILLER",Adeus, Borboleta (2021)
+#EXTINF:0 type="video" tvg-name="Adeus, Borboleta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//e0OJcPxS4vX3oUlWscl1zWq6lrS.jpg" audio-track="por" description="Borboleta (2021) (2021) — THRILLER.",Borboleta (2021)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1871781.mp4
-#EXTINF:0 type="video" tvg-name="Divórcio em Família, por Tyler Perry (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hyyZPN2iqu9NgYf9sqcW7hgLQ8m.jpg" audio-track="por" description="por Tyler Perry (2024)' tvg-logo='https://image.tmdb.org/t/p/w500//hyyZPN2iqu9NgYf9sqcW7hgLQ8m.jpg' group-title='THRILLER',Divórcio em Família, por Tyler Perry (2024) (2024) — THRILLER.",por Tyler Perry (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hyyZPN2iqu9NgYf9sqcW7hgLQ8m.jpg" group-title="THRILLER",Divórcio em Família, por Tyler Perry (2024)
+#EXTINF:0 type="video" tvg-name="Divórcio em Família, por Tyler Perry (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hyyZPN2iqu9NgYf9sqcW7hgLQ8m.jpg" audio-track="por" description="por Tyler Perry (2024) (2024) — THRILLER.",por Tyler Perry (2024)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1871775.mp4
 #EXTINF:0 type="video" tvg-name="Aura (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//vPYbGxToFp0B9oDvKz1uHMi99z2.jpg" audio-track="por" description="Aura (2005) (2005) — THRILLER.",Aura (2005)
@@ -2957,7 +2933,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1871507.mp4
 #EXTINF:0 type="video" tvg-name="O Fim da Verdade (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//861XrLGrvZF9FpXvvEoeZRJ2fui.jpg" audio-track="por" description="O Fim da Verdade (2019) (2019) — THRILLER.",O Fim da Verdade (2019)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1871504.mp4
-#EXTINF:0 type="video" tvg-name="Luz, Câmera, Assassinato! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg" audio-track="por" description="Câmera, Assassinato! (2019)' tvg-logo='https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg' group-title='THRILLER',Luz, Câmera, Assassinato! (2019) (2019) — THRILLER.",Câmera, Assassinato! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg" group-title="THRILLER",Luz, Câmera, Assassinato! (2019)
+#EXTINF:0 type="video" tvg-name="Luz, Câmera, Assassinato! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg" audio-track="por" description="Assassinato! (2019) (2019) — THRILLER.",Assassinato! (2019)
 #EXTGRP:THRILLER
 http://zzzip.lat:80/movie/65689527/29278256/1871500.mp4
 #EXTINF:0 type="video" tvg-name="Criaturas do Farol (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4AB3bHhsNBpnhMDThJP6RI0tery.jpg" audio-track="por" description="Criaturas do Farol (2024) (2024) — THRILLER.",Criaturas do Farol (2024)

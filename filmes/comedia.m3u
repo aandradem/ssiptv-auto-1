@@ -68,7 +68,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2399199.mp4
 #EXTINF:0 type="video" tvg-name="Todos a Bordo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ymwEpKb4XnVdhdhDfKmR6EScxhu.jpg" audio-track="por" description="Todos a Bordo (2021) (2021) — COMÉDIA.",Todos a Bordo (2021)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2399197.mp4
-#EXTINF:0 type="video" tvg-name="Pronto, Falei! (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kWzBnmzfjbfYytlL6mjOf9kakBX.jpg" audio-track="por" description="Falei! (2021)' tvg-logo='https://image.tmdb.org/t/p/w500//kWzBnmzfjbfYytlL6mjOf9kakBX.jpg' group-title='COMÉDIA',Pronto, Falei! (2021) (2021) — COMÉDIA.",Falei! (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kWzBnmzfjbfYytlL6mjOf9kakBX.jpg" group-title="COMÉDIA",Pronto, Falei! (2021)
+#EXTINF:0 type="video" tvg-name="Pronto, Falei! (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kWzBnmzfjbfYytlL6mjOf9kakBX.jpg" audio-track="por" description="Falei! (2021) (2021) — COMÉDIA.",Falei! (2021)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2399188.mp4
 #EXTINF:0 type="video" tvg-name="Um Coração Separado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uH9TWsDi3gC4W3qcaSBqge0jmP0.jpg" audio-track="por" description="Um Coração Separado (2021) (2021) — COMÉDIA.",Um Coração Separado (2021)
@@ -131,16 +131,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2388001.mp4
 #EXTINF:0 type="video" tvg-name="Os Reis do Verão (2013) (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//54PoUXU8bMPSvp5qekvPTSSQpTE.jpg" audio-track="por" description="Os Reis do Verão (2013) (2013) (2013) — COMÉDIA.",Os Reis do Verão (2013) (2013)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387998.mp4
-#EXTINF:0 type="video" tvg-name="Atração Proibida (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//8u1TUgEJaUhEyeoz7tlwnEGjewX.jpg" audio-track="por" description="Atração Proibida (2024) (2024) — COMÉDIA.",Atração Proibida (2024)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2387984.mp4
 #EXTINF:0 type="video" tvg-name="La Boda de Valentina (2018) (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//sD6o09KA4KyxWvvB8rKn8bQuuD5.jpg" audio-track="por" description="La Boda de Valentina (2018) (2018) (2018) — COMÉDIA.",La Boda de Valentina (2018) (2018)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387964.mp4
 #EXTINF:0 type="video" tvg-name="Brás Cubas (1985) (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//b9X3lM3zmVrujoiVx3ERDB4ASwp.jpg" audio-track="por" description="Brás Cubas (1985) (1985) (1985) — COMÉDIA.",Brás Cubas (1985) (1985)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387959.mp4
-#EXTINF:0 type="video" tvg-name="Acorda, Leonard (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7W9GUzvqIv6qnWPynb8WfmEBKFJ.jpg" audio-track="por" description="Leonard (2022) (2022)' tvg-logo='https://image.tmdb.org/t/p/w500//7W9GUzvqIv6qnWPynb8WfmEBKFJ.jpg' group-title='COMÉDIA',Acorda, Leonard (2022) (2022) (2022) — COMÉDIA.",Leonard (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7W9GUzvqIv6qnWPynb8WfmEBKFJ.jpg" group-title="COMÉDIA",Acorda, Leonard (2022) (2022)
+#EXTINF:0 type="video" tvg-name="Acorda, Leonard (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7W9GUzvqIv6qnWPynb8WfmEBKFJ.jpg" audio-track="por" description="Leonard (2022) (2022) (2022) — COMÉDIA.",Leonard (2022) (2022)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387948.mp4
 #EXTINF:0 type="video" tvg-name="O Oposto do Sexo (1998) (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//e0rNtvIlcd8c0WChSsVC0W8Bvlf.jpg" audio-track="por" description="O Oposto do Sexo (1998) (1998) (1998) — COMÉDIA.",O Oposto do Sexo (1998) (1998)
@@ -152,7 +149,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387944.mp4
 #EXTINF:0 type="video" tvg-name="Amores Urbanos (2016) (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//erMKsqb5cL2VmUr9F9gJIz14hGM.jpg" audio-track="por" description="Amores Urbanos (2016) (2016) (2016) — COMÉDIA.",Amores Urbanos (2016) (2016)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387922.mp4
-#EXTINF:0 type="video" tvg-name="Queridos, Cresci! (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pQQVDyuNOoAzwRIxqLHlrtFi521.jpg" audio-track="por" description="Cresci! (2020) (2020)' tvg-logo='https://image.tmdb.org/t/p/w500//pQQVDyuNOoAzwRIxqLHlrtFi521.jpg' group-title='COMÉDIA',Queridos, Cresci! (2020) (2020) (2020) — COMÉDIA.",Cresci! (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pQQVDyuNOoAzwRIxqLHlrtFi521.jpg" group-title="COMÉDIA",Queridos, Cresci! (2020) (2020)
+#EXTINF:0 type="video" tvg-name="Queridos, Cresci! (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pQQVDyuNOoAzwRIxqLHlrtFi521.jpg" audio-track="por" description="Cresci! (2020) (2020) (2020) — COMÉDIA.",Cresci! (2020) (2020)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387912.mp4
 #EXTINF:0 type="video" tvg-name="O Patrulheiro 777 (1978) (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//x6uEMQnXZrYkPrAcs8mUgi5oEco.jpg" audio-track="por" description="O Patrulheiro 777 (1978) (1978) (1978) — COMÉDIA.",O Patrulheiro 777 (1978) (1978)
@@ -164,9 +161,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387900.mp4
 #EXTINF:0 type="video" tvg-name="Ferias do Barulho (2020)" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Ferias do Barulho (2020) (2020) — COMÉDIA.",Ferias do Barulho (2020)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387898.mp4
-#EXTINF:0 type="video" tvg-name="O Pior Verão de Nossas Vidas (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//rynWQgKyDtWPgU1hdyupLRXTppZ.jpg" audio-track="por" description="O Pior Verão de Nossas Vidas (2023) (2023) (2023) — COMÉDIA.",O Pior Verão de Nossas Vidas (2023) (2023)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2387887.mp4
 #EXTINF:0 type="video" tvg-name="O Extra de Condomínio (1962) (1962)" tvg-logo="https://image.tmdb.org/t/p/w500//JadBAQ33EhiUz52z3masUhFiUE.jpg" audio-track="por" description="O Extra de Condomínio (1962) (1962) (1962) — COMÉDIA.",O Extra de Condomínio (1962) (1962)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387880.mp4
@@ -257,7 +251,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387368.mp4
 #EXTINF:0 type="video" tvg-name="Showtime (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cQtSp7fpLjfeWCh3cekIPjcrrCW.jpg" audio-track="por" description="Showtime (2023) (2023) — COMÉDIA.",Showtime (2023)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387364.mp4
-#EXTINF:0 type="video" tvg-name="Morte, Vida e Sorte (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//o2D8XgaDioLmZJOCL42juSNi6Gn.jpg" audio-track="por" description="Vida e Sorte (2024) (2024)' tvg-logo='https://image.tmdb.org/t/p/w500//o2D8XgaDioLmZJOCL42juSNi6Gn.jpg' group-title='COMÉDIA',Morte, Vida e Sorte (2024) (2024) (2024) — COMÉDIA.",Vida e Sorte (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//o2D8XgaDioLmZJOCL42juSNi6Gn.jpg" group-title="COMÉDIA",Morte, Vida e Sorte (2024) (2024)
+#EXTINF:0 type="video" tvg-name="Morte, Vida e Sorte (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//o2D8XgaDioLmZJOCL42juSNi6Gn.jpg" audio-track="por" description="Vida e Sorte (2024) (2024) (2024) — COMÉDIA.",Vida e Sorte (2024) (2024)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387303.mp4
 #EXTINF:0 type="video" tvg-name="O Melhor está por vir (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nrrnTMzVohx2y2kDmVBNjmItUoW.jpg" audio-track="por" description="O Melhor está por vir (2023) (2023) — COMÉDIA.",O Melhor está por vir (2023)
@@ -287,7 +281,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387200.mp4
 #EXTINF:0 type="video" tvg-name="Os Sabores do Palácio (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//7si2Y7NBT1N3d8JIU6qPWCSYUIv.jpg" audio-track="por" description="Os Sabores do Palácio (2012) (2012) (2012) — COMÉDIA.",Os Sabores do Palácio (2012) (2012)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387181.mp4
-#EXTINF:0 type="video" tvg-name="A Primeira Missa ou Tristes Tropeços, Enganos e Urucum (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//2m4iFRAV3Vdk10yvmlsycY7dotm.jpg" audio-track="por" description="Enganos e Urucum (2014) (2014)' tvg-logo='https://image.tmdb.org/t/p/w500//2m4iFRAV3Vdk10yvmlsycY7dotm.jpg' group-title='COMÉDIA',A Primeira Missa ou Tristes Tropeços, Enganos e Urucum (2014) (2014) (2014) — COMÉDIA.",Enganos e Urucum (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//2m4iFRAV3Vdk10yvmlsycY7dotm.jpg" group-title="COMÉDIA",A Primeira Missa ou Tristes Tropeços, Enganos e Urucum (2014) (2014)
+#EXTINF:0 type="video" tvg-name="A Primeira Missa ou Tristes Tropeços, Enganos e Urucum (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//2m4iFRAV3Vdk10yvmlsycY7dotm.jpg" audio-track="por" description="Enganos e Urucum (2014) (2014) (2014) — COMÉDIA.",Enganos e Urucum (2014) (2014)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387150.mp4
 #EXTINF:0 type="video" tvg-name="Quem Chamou o Charlie? (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4c6jDBA2SVoPkfIjqzOOPpi348G.jpg" audio-track="por" description="Quem Chamou o Charlie? (2023) (2023) — COMÉDIA.",Quem Chamou o Charlie? (2023)
@@ -320,10 +314,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2387049.mp4
 #EXTINF:0 type="video" tvg-name="Regra de Três (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//4tHpSgSY4pVGnwjdcqnLzqVqwtl.jpg" audio-track="por" description="Regra de Três (2014) (2014) — COMÉDIA.",Regra de Três (2014)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2387021.mp4
+#EXTINF:0 type="video" tvg-name="Verona, Amores e Jogos de Verão (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nZfra58X0bWqBFUbXXCXWvkax7q.jpg" audio-track="por" description="Amores e Jogos de Verão (2025) (2025) (2025) — COMÉDIA.",Amores e Jogos de Verão (2025) (2025)
+#EXTGRP:COMÉDIA
+http://zzzip.lat:80/movie/65689527/29278256/2387016.mp4
 #EXTINF:0 type="video" tvg-name="Rir Para Não Chorar (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//t1w2nPplTRc12soJtzlB2G3DLZe.jpg" audio-track="por" description="Rir Para Não Chorar (2022) (2022) (2022) — COMÉDIA.",Rir Para Não Chorar (2022) (2022)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386963.mp4
-#EXTINF:0 type="video" tvg-name="Sobe e Desce (1959) (1956)" tvg-logo="https://image.tmdb.org/t/p/w500//hjrttmbT1HDErpNCpiwNjP8UH6P.jpg" audio-track="por" description="Sobe e Desce (1959) (1956) (1959) — COMÉDIA.",Sobe e Desce (1959) (1956)
+#EXTINF:0 type="video" tvg-name="Sobe e Desce (1959) (1956)" tvg-logo="https://image.tmdb.org/t/p/w500//hjrttmbT1HDErpNCpiwNjP8UH6P.jpg" audio-track="por" description="Sobe e Desce (1959) (1956) (1956) — COMÉDIA.",Sobe e Desce (1959) (1956)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386953.mp4
 #EXTINF:0 type="video" tvg-name="Xuxa Gêmeas (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//7FwRQwNekrNR4KOda90d6Xz5L5x.jpg" audio-track="por" description="Xuxa Gêmeas (2006) (2006) (2006) — COMÉDIA.",Xuxa Gêmeas (2006) (2006)
@@ -347,7 +344,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386863.mp4
 #EXTINF:0 type="video" tvg-name="Se Eu Fosse Deputado (1952) (1952)" tvg-logo="https://image.tmdb.org/t/p/w500//mXLSCmYjvmuNPoOeVaaj0WVM3jm.jpg" audio-track="por" description="Se Eu Fosse Deputado (1952) (1952) (1952) — COMÉDIA.",Se Eu Fosse Deputado (1952) (1952)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386861.mp4
-#EXTINF:0 type="video" tvg-name="Uma Mentirinha a Mais, Que Mal Que Faz? (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//odaMKuCirLucPXPc7srGLSrjrJs.jpg" audio-track="por" description="Que Mal Que Faz? (2017) (2017)' tvg-logo='https://image.tmdb.org/t/p/w500//odaMKuCirLucPXPc7srGLSrjrJs.jpg' group-title='COMÉDIA',Uma Mentirinha a Mais, Que Mal Que Faz? (2017) (2017) (2017) — COMÉDIA.",Que Mal Que Faz? (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//odaMKuCirLucPXPc7srGLSrjrJs.jpg" group-title="COMÉDIA",Uma Mentirinha a Mais, Que Mal Que Faz? (2017) (2017)
+#EXTINF:0 type="video" tvg-name="Uma Mentirinha a Mais, Que Mal Que Faz? (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//odaMKuCirLucPXPc7srGLSrjrJs.jpg" audio-track="por" description="Que Mal Que Faz? (2017) (2017) (2017) — COMÉDIA.",Que Mal Que Faz? (2017) (2017)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386852.mp4
 #EXTINF:0 type="video" tvg-name="Bombeiro Atômico (1952) (1952)" tvg-logo="https://image.tmdb.org/t/p/w500//5ctlkzKE9TyfmKd2JYnoFqyuzeS.jpg" audio-track="por" description="Bombeiro Atômico (1952) (1952) (1952) — COMÉDIA.",Bombeiro Atômico (1952) (1952)
@@ -428,10 +425,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386647.mp4
 #EXTINF:0 type="video" tvg-name="Coragem para Mudar (2018) (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//kOmU23OzVupsBd42LfK5qDHPrSL.jpg" audio-track="por" description="Coragem para Mudar (2018) (2018) (2018) — COMÉDIA.",Coragem para Mudar (2018) (2018)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386633.mp4
-#EXTINF:0 type="video" tvg-name="Tudo Sobre Você (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nDitEVJlnYWu0qgKEGHgFaVATyw.jpg" audio-track="por" description="Tudo Sobre Você (2025) (2025) — COMÉDIA.",Tudo Sobre Você (2025)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2386613.mp4
-#EXTINF:0 type="video" tvg-name="The Professor (1919)" tvg-logo="https://image.tmdb.org/t/p/w500//tFKtHDJQBKadOX5NY7enrZRbcee.jpg" audio-track="por" description="The Professor (1919) (1919) — COMÉDIA.",The Professor (1919)
+#EXTINF:0 type="video" tvg-name="The Professor (1919)" tvg-logo="https://image.tmdb.org/t/p/w500//tFKtHDJQBKadOX5NY7enrZRbcee.jpg" audio-track="por" description="The Professor (1919) — COMÉDIA.",The Professor (1919)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2386609.mp4
 #EXTINF:0 type="video" tvg-name="La Vie pour de vrai (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8dQUdw5QlbuektUaIfPRbPXpaHq.jpg" audio-track="por" description="La Vie pour de vrai (2023) (2023) (2023) — COMÉDIA.",La Vie pour de vrai (2023) (2023)
@@ -470,6 +464,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2381054.mp4
 #EXTINF:0 type="video" tvg-name="A Vida em um Pote de Vidro (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//aFY92LgAGqyx32tNPteOYH77ef.jpg" audio-track="por" description="A Vida em um Pote de Vidro (2022) (2022) — COMÉDIA.",A Vida em um Pote de Vidro (2022)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2381053.mp4
+#EXTINF:0 type="video" tvg-name="Corre, Mulher, Corre (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cezyHc2vZyV4uraFxPL0x47xkZp.jpg" audio-track="por" description="Corre (2021) (2021) — COMÉDIA.",Corre (2021)
+#EXTGRP:COMÉDIA
+http://zzzip.lat:80/movie/65689527/29278256/2381052.mp4
 #EXTINF:0 type="video" tvg-name="Si muore solo da vivi (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//nhnQK2GWvmM5MVFKPxeslyBdJ1b.jpg" audio-track="por" description="Si muore solo da vivi (2020) (2020) — COMÉDIA.",Si muore solo da vivi (2020)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2367661.mp4
@@ -539,7 +536,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2341567.mp4
 #EXTINF:0 type="video" tvg-name="O Trambique do Século (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//bN7b5tpRaW2dPjdLnC60Jq1Syt3.jpg" audio-track="por" description="O Trambique do Século (1996) (1996) — COMÉDIA.",O Trambique do Século (1996)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2341566.mp4
-#EXTINF:0 type="video" tvg-name="O Meu, O Seu, O Nosso Natal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" audio-track="por" description="O Seu, O Nosso Natal (2024)' tvg-logo='https://image.tmdb.org/t/p/w500//kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg' group-title='COMÉDIA',O Meu, O Seu, O Nosso Natal (2024) (2024) — COMÉDIA.",O Seu, O Nosso Natal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" group-title="COMÉDIA",O Meu, O Seu, O Nosso Natal (2024)
+#EXTINF:0 type="video" tvg-name="O Meu, O Seu, O Nosso Natal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" audio-track="por" description="O Nosso Natal (2024) (2024) — COMÉDIA.",O Nosso Natal (2024)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2340878.mp4
 #EXTINF:0 type="video" tvg-name="Copacabana Me Engana (1969)" tvg-logo="https://image.tmdb.org/t/p/w500//go1fKksbtB7oCyFYl9mBM0TGaQa.jpg" audio-track="por" description="Copacabana Me Engana (1969) (1969) — COMÉDIA.",Copacabana Me Engana (1969)
@@ -548,9 +545,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2340083.mp4
 #EXTINF:0 type="video" tvg-name="O Romance Morreu (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//qh6oz3RoKwTIqvcFLQ1dEqNWCCB.jpg" audio-track="por" description="O Romance Morreu (2018) (2018) — COMÉDIA.",O Romance Morreu (2018)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2338693.mp4
-#EXTINF:0 type="video" tvg-name="19 Outra Vez (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg" audio-track="por" description="19 Outra Vez (2024) (2024) — COMÉDIA.",19 Outra Vez (2024)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2338692.mp4
 #EXTINF:0 type="video" tvg-name="A Grande Encrenca (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//qbjiRdfBUGsVGisBk7HEzZfXzhe.jpg" audio-track="por" description="A Grande Encrenca (1983) (1983) — COMÉDIA.",A Grande Encrenca (1983)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2338001.mp4
@@ -563,7 +557,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2330919.mp4
 #EXTINF:0 type="video" tvg-name="Blue Mountain State: A Ascensão da Thadlândia (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//rZz8AmDvFqUY4tBcD69ou3OfiWx.jpg" audio-track="por" description="Blue Mountain State: A Ascensão da Thadlândia (2016) (2016) — COMÉDIA.",Blue Mountain State: A Ascensão da Thadlândia (2016)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2330918.mp4
-#EXTINF:0 type="video" tvg-name="Ninguém Merece, Frida (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1HLhSPjTcqaJgfWOMflkJKHuwn.jpg" audio-track="por" description="Frida (2016)' tvg-logo='https://image.tmdb.org/t/p/w500//1HLhSPjTcqaJgfWOMflkJKHuwn.jpg' group-title='COMÉDIA',Ninguém Merece, Frida (2016) (2016) — COMÉDIA.",Frida (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1HLhSPjTcqaJgfWOMflkJKHuwn.jpg" group-title="COMÉDIA",Ninguém Merece, Frida (2016)
+#EXTINF:0 type="video" tvg-name="Ninguém Merece, Frida (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1HLhSPjTcqaJgfWOMflkJKHuwn.jpg" audio-track="por" description="Frida (2016) (2016) — COMÉDIA.",Frida (2016)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2330459.mp4
 #EXTINF:0 type="video" tvg-name="Senhora Presidente (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//w4otILVAFN1Nu6ohiUjYYIQAFnx.jpg" audio-track="por" description="Senhora Presidente (2022) (2022) — COMÉDIA.",Senhora Presidente (2022)
@@ -587,12 +581,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2329710.mp4
 #EXTINF:0 type="video" tvg-name="O Homem do Sputnik (1959)" tvg-logo="https://image.tmdb.org/t/p/w500//fv4K5SgngOES106xB2awNqak7XD.jpg" audio-track="por" description="O Homem do Sputnik (1959) (1959) — COMÉDIA.",O Homem do Sputnik (1959)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2329087.mp4
-#EXTINF:0 type="video" tvg-name="Pra Quem Fica, Tchau (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//vEJAFkYUEISa5ZsXBx6d8Fbsv6v.jpg" audio-track="por" description="Tchau (1971)' tvg-logo='https://image.tmdb.org/t/p/w500//vEJAFkYUEISa5ZsXBx6d8Fbsv6v.jpg' group-title='COMÉDIA',Pra Quem Fica, Tchau (1971) (1971) — COMÉDIA.",Tchau (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//vEJAFkYUEISa5ZsXBx6d8Fbsv6v.jpg" group-title="COMÉDIA",Pra Quem Fica, Tchau (1971)
+#EXTINF:0 type="video" tvg-name="Pra Quem Fica, Tchau (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//vEJAFkYUEISa5ZsXBx6d8Fbsv6v.jpg" audio-track="por" description="Tchau (1971) (1971) — COMÉDIA.",Tchau (1971)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2329086.mp4
-#EXTINF:0 type="video" tvg-name="Um Simples Favor (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6hGBllrcPJMZsZ9rqbuDRkerKiH.jpg" audio-track="por" description="Um Simples Favor (2023) (2023) — COMÉDIA.",Um Simples Favor (2023)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2328045.mp4
 #EXTINF:0 type="video" tvg-name="As Massagistas Profissionais (1976)" tvg-logo="https://image.tmdb.org/t/p/w500//upXeBZEYtwiI74MB4cLrV1C6fv4.jpg" audio-track="por" description="As Massagistas Profissionais (1976) (1976) — COMÉDIA.",As Massagistas Profissionais (1976)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2328044.mp4
@@ -638,12 +629,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2325009.mp4
 #EXTINF:0 type="video" tvg-name="Quatro Mães (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2NDYExE6u4q0T1jMSCxeV4PFiI6.jpg" audio-track="por" description="Quatro Mães (2025) (2025) — COMÉDIA.",Quatro Mães (2025)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2323854.mp4
-#EXTINF:0 type="video" tvg-name="Uma Casa em Chamas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//o18Uhb60ePW7QcGOFNMcHeyIUkJ.jpg" audio-track="por" description="Uma Casa em Chamas (2024) (2024) — COMÉDIA.",Uma Casa em Chamas (2024)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2323635.mp4
-#EXTINF:0 type="video" tvg-name="Gary (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//qOOhoxvUDe7lWpPEeh0gFBYpjFe.jpg" audio-track="por" description="Gary (2026) (2026) — COMÉDIA.",Gary (2026)
-#EXTGRP:COMÉDIA
-http://zzzip.lat:80/movie/65689527/29278256/2071035.mp4
 #EXTINF:0 type="video" tvg-name="O Professor (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//smbX9NW2XI0Uo0fe5qJFnj0CL4T.jpg" audio-track="por" description="O Professor (2018) (2018) — COMÉDIA.",O Professor (2018)
 #EXTGRP:COMÉDIA
 http://zzzip.lat:80/movie/65689527/29278256/2070734.mp4
