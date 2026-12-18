@@ -23,12 +23,8 @@ jobs:
           SCRIPT="scripts/atualizar_lista.py"
           if [ ! -f "$SCRIPT" ]; then
             echo "::error::Arquivo obrigatorio nao encontrado: $SCRIPT (branch: ${GITHUB_REF_NAME:-desconhecida})"
-            echo "Arquivos na raiz do repositorio:"
             ls -la
-            echo "Arquivos em scripts/ (se existir):"
-            find scripts -maxdepth 3 -type f 2>/dev/null || echo "(pasta scripts nao encontrada)"
-            echo "Scripts Python encontrados no repositorio:"
-            find . -maxdepth 4 -name "*.py" -not -path "./.git/*" || true
+            find scripts -maxdepth 3 -type f 2>/dev/null || true
             exit 1
           fi
 
