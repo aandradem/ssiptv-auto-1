@@ -1,0 +1,33 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/lancamentos-2026.png" description="Destaques de 2026 (626).",Lançamentos 2026
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/lancamentos-2026.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-acervo-geral.png" description="🍿 Filmes: Acervo Geral (3825).",🍿 Filmes: Acervo Geral
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-acervo-geral.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-animacao.png" description="🍿 Filmes: Animação (1592).",🍿 Filmes: Animação
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-animacao.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-aventura.png" description="🍿 Filmes: Aventura (1026).",🍿 Filmes: Aventura
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-aventura.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-acao.png" description="🍿 Filmes: Ação (3532).",🍿 Filmes: Ação
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-acao.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-comedia.png" description="🍿 Filmes: Comédia (4524).",🍿 Filmes: Comédia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-comedia.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-crime-policial.png" description="🍿 Filmes: Crime / Policial (1041).",🍿 Filmes: Crime / Policial
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-crime-policial.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-documentario.png" description="🍿 Filmes: Documentário (1539).",🍿 Filmes: Documentário
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-documentario.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-drama.png" description="🍿 Filmes: Drama (6055).",🍿 Filmes: Drama
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-drama.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-familia.png" description="🍿 Filmes: Família (774).",🍿 Filmes: Família
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-familia.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-fantasia.png" description="🍿 Filmes: Fantasia (474).",🍿 Filmes: Fantasia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-fantasia.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-ficcao-cientifica.png" description="🍿 Filmes: Ficção Científica (800).",🍿 Filmes: Ficção Científica
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-ficcao-cientifica.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-guerra-historia.png" description="🍿 Filmes: Guerra / História (424).",🍿 Filmes: Guerra / História
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-guerra-historia.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-romance.png" description="🍿 Filmes: Romance (1332).",🍿 Filmes: Romance
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-romance.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-suspense.png" description="🍿 Filmes: Suspense (1730).",🍿 Filmes: Suspense
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-suspense.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/filmes-terror.png" description="🍿 Filmes: Terror (2987).",🍿 Filmes: Terror
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes/filmes-terror.m3u

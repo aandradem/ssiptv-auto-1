@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-id="575769" tvg-name="4x4" tvg-logo="https://wsrv.nl/?url=image.tmdb.org/t/p/w342/gMJwGghKysgj6qgcLAWJFhDjFBs.jpg" audio-track="por" description="4x4 (Dublado) — 🍿 Filmes: Suspense.",4x4 (Dublado)
+#EXTGRP:🍿 Filmes: Suspense
+http://aponteiecair.lat:80/movie/65689527/29278256/1873571.mp4
