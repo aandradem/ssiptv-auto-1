@@ -297,6 +297,34 @@ def processar_m3u(
         desc_ext = ""
 
 
+def gerar_niveis_ssiptv_se_possivel() -> None:
+    if not SAIDA_FINAL_M3U.exists() or SAIDA_FINAL_M3U.stat().st_size <= 2:
+        print("AVISO: lista_final.m3u vazia/inexistente; pulando geração de dist/ssiptv.", file=sys.stderr)
+        return
+
+    dist_dir = Path(os.getenv("DIST_SSIPTV_DIR", str(BASE_DIR / "dist" / "ssiptv")))
+    base_url = os.getenv(
+        "SSIPTV_BASE_URL",
+        "https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist",
+    ).rstrip("/")
+    capas_base = os.getenv(
+        "SSIPTV_CAPAS_BASE",
+        "https://image.tmdb.org/t/p/w500",
+    ).rstrip("/")
+
+    try:
+        from scripts.gerar_niveis_ssiptv import gerar_niveis
+    except ImportError:
+        from gerar_niveis_ssiptv import gerar_niveis
+
+    gerar_niveis(
+        entrada_m3u=str(SAIDA_FINAL_M3U),
+        saida_dir=str(dist_dir),
+        base_url=base_url,
+        capas_base=capas_base,
+    )
+
+
 def main() -> int:
     if not M3U_FONTE_URL and not M3U_RESERVA_URL:
         print("ERRO: defina M3U_FONTE_URL ou M3U_RESERVA_URL.", file=sys.stderr)
@@ -313,11 +341,12 @@ def main() -> int:
             print(f"AVISO: falha em {nome}: {exc}", file=sys.stderr)
 
     if not fontes:
-        if SAIDA_FINAL_M3U.exists() and SAIDA_FINAL_M3U.stat().st_size > 0:
+        if SAIDA_FINAL_M3U.exists() and SAIDA_FINAL_M3U.stat().st_size > 2:
             print(
-                "AVISO: fontes indisponíveis; mantendo listas anteriores.",
+                "AVISO: fontes indisponíveis; mantendo listas anteriores e regenerando dist/ssiptv.",
                 file=sys.stderr,
             )
+            gerar_niveis_ssiptv_se_possivel()
             return 0
         print("ERRO: nenhuma fonte disponível e sem lista anterior.", file=sys.stderr)
         return 1
@@ -342,27 +371,8 @@ def main() -> int:
         resumo_cats.append(f"{cat}={contagens.get(cat, 0)}({h})")
 
     salvar_cache(cache)
-    dist_dir = Path(os.getenv("DIST_SSIPTV_DIR", str(BASE_DIR / "dist" / "ssiptv")))
-    base_url = os.getenv(
-        "SSIPTV_BASE_URL",
-        "https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist",
-    ).rstrip("/")
-    capas_base = os.getenv(
-        "SSIPTV_CAPAS_BASE",
-        "https://image.tmdb.org/t/p/w500",
-    ).rstrip("/")
+    gerar_niveis_ssiptv_se_possivel()
 
-    try:
-        from scripts.gerar_niveis_ssiptv import gerar_niveis
-    except ImportError:
-        from gerar_niveis_ssiptv import gerar_niveis
-
-    gerar_niveis(
-        entrada_m3u=str(SAIDA_FINAL_M3U),
-        saida_dir=str(dist_dir),
-        base_url=base_url,
-        capas_base=capas_base,
-    )
     print(
         f"Concluído: total={len(vistos)} ({digest_final}) | "
         f"{' '.join(resumo_cats)} | TMDB novos: {contador_tmdb[0]}"
