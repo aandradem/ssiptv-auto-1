@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Castlevania S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/182GWr0iCfxi0T7a3vPBBSpVO6l.jpg" audio-track="por" description="Castlevania S01E01 — Infantil e Animação.",Castlevania S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2028816.mp4
+#EXTINF:0 type="video" tvg-name="Castlevania S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1qB1sg8rDFD3gzSuQyjBwjyL6jD.jpg" audio-track="por" description="Castlevania S01E02 — Infantil e Animação.",Castlevania S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2028817.mp4
+#EXTINF:0 type="video" tvg-name="Castlevania S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7kOqylr7KkSWlYY5EcSM7qE22vx.jpg" audio-track="por" description="Castlevania S01E03 — Infantil e Animação.",Castlevania S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2028818.mp4
+#EXTINF:0 type="video" tvg-name="Castlevania S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/e58Nqb7aJ57fiWQdewsKrEGmUgm.jpg" audio-track="por" description="Castlevania S01E04 — Infantil e Animação.",Castlevania S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2028819.mp4

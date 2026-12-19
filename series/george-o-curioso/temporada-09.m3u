@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E01" tvg-logo="https://image.tmdb.org/t/p/w300/j3cLhD6EClyQ5rWmlctSmPJYaqR.jpg" audio-track="por" description="George O Curioso S09E01 — Infantil e Animação.",George O Curioso S09E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980746.mp4
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E02" tvg-logo="https://image.tmdb.org/t/p/w300/4zeL6CP8Xj8XFyjvCV5xuyME8RN.jpg" audio-track="por" description="George O Curioso S09E02 — Infantil e Animação.",George O Curioso S09E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980747.mp4
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E03" tvg-logo="https://image.tmdb.org/t/p/w300/esBAmYAd5xyXgJ4VgLsdEyeNeOJ.jpg" audio-track="por" description="George O Curioso S09E03 — Infantil e Animação.",George O Curioso S09E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980748.mp4
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E04" tvg-logo="https://image.tmdb.org/t/p/w300/hAiZZqSAlgr5uBBOrpim61e1TR6.jpg" audio-track="por" description="George O Curioso S09E04 — Infantil e Animação.",George O Curioso S09E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980749.mp4
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E05" tvg-logo="https://image.tmdb.org/t/p/w300/uBMUw5aOmXcd31ysLp4pIwRpV2r.jpg" audio-track="por" description="George O Curioso S09E05 — Infantil e Animação.",George O Curioso S09E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980750.mp4
+#EXTINF:0 type="video" tvg-name="George O Curioso S09E06" tvg-logo="https://image.tmdb.org/t/p/w500//qgkt9EiauOcYUynGSgProcXqPPQ.jpg" audio-track="por" description="George O Curioso S09E06 — Infantil e Animação.",George O Curioso S09E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1980751.mp4

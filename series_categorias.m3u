@@ -1,0 +1,17 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" description="AMC+ (19 títulos).",AMC+
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/amc.m3u
+#EXTINF:0 type="playlist" description="APPLE TV+ (150 títulos).",APPLE TV+
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/apple-tv.m3u
+#EXTINF:0 type="playlist" description="Geral (1 títulos).",Geral
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/geral.m3u
+#EXTINF:0 type="playlist" description="Infantil e Animação (689 títulos).",Infantil e Animação
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/infantil-e-animacao.m3u
+#EXTINF:0 type="playlist" description="MISTÉRIO (1 títulos).",MISTÉRIO
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/misterio.m3u
+#EXTINF:0 type="playlist" description="NETFLIX (1253 títulos).",NETFLIX
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/netflix.m3u
+#EXTINF:0 type="playlist" description="PRIME VIDEO (787 títulos).",PRIME VIDEO
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/prime-video.m3u
+#EXTINF:0 type="playlist" description="THRILLER (1 títulos).",THRILLER
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/thriller.m3u

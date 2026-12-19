@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ijKoX9H5uRduLBOMqXLnraInJ1N.jpg" description="X-Men Serie Animada - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/x-men-serie-animada/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ijKoX9H5uRduLBOMqXLnraInJ1N.jpg" description="X-Men Serie Animada - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/x-men-serie-animada/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ijKoX9H5uRduLBOMqXLnraInJ1N.jpg" description="X-Men Serie Animada - Temporada 03 (19 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/x-men-serie-animada/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ijKoX9H5uRduLBOMqXLnraInJ1N.jpg" description="X-Men Serie Animada - Temporada 04 (17 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/x-men-serie-animada/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ijKoX9H5uRduLBOMqXLnraInJ1N.jpg" description="X-Men Serie Animada - Temporada 05 (14 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/x-men-serie-animada/temporada-05.m3u

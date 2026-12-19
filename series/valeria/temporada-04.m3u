@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Valéria S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/7JAHCBv2KSuP2MGU8gNLmZWsDOs.jpg" audio-track="por" description="Valéria S04E01 — NETFLIX.",Valéria S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981483.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/ov7V9lfjJoZV0SHoAtzxjIzMLxP.jpg" audio-track="por" description="Valéria S04E02 — NETFLIX.",Valéria S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981484.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/qrdPtAD1bhfYArct8sIs2zWeWqe.jpg" audio-track="por" description="Valéria S04E03 — NETFLIX.",Valéria S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981485.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/f6i3SX8m6d5fgsfPjz4x5wUNWhw.jpg" audio-track="por" description="Valéria S04E04 — NETFLIX.",Valéria S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981486.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/tDLC7nAUGzm2nfAy2c3SpyDLHtn.jpg" audio-track="por" description="Valéria S04E05 — NETFLIX.",Valéria S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981487.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/7tHUyiGbnbL1TnTyiqIfCMSKg2l.jpg" audio-track="por" description="Valéria S04E06 — NETFLIX.",Valéria S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981488.mp4

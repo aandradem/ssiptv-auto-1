@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Absentia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/AaJyEcU3IhI8HnGUg0DRTpVyWIc.jpg" audio-track="por" description="Absentia S01E01 — PRIME VIDEO.",Absentia S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025260.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rsOQ4X7FadE4twREANU7nfRKRxm.jpg" audio-track="por" description="Absentia S01E02 — PRIME VIDEO.",Absentia S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025261.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rYuOT5oN53MIKN2soEjhPEV0iT2.jpg" audio-track="por" description="Absentia S01E03 — PRIME VIDEO.",Absentia S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025262.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vSK9c3Hnu2Viq2LYG88Cbg6cVSO.jpg" audio-track="por" description="Absentia S01E04 — PRIME VIDEO.",Absentia S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025263.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/iLZp5hKLHeq454z8tgKQyjT5uAH.jpg" audio-track="por" description="Absentia S01E05 — PRIME VIDEO.",Absentia S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025264.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wFxpuAfuyxGVcIMZDz3vXdeqjwj.jpg" audio-track="por" description="Absentia S01E06 — PRIME VIDEO.",Absentia S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025265.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/t8UwbLWB9pwGz74IBPfNFsQ6dbY.jpg" audio-track="por" description="Absentia S01E07 — PRIME VIDEO.",Absentia S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025266.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/a4oPXsrKPh2xhxpTBOhyH0Rqxd3.jpg" audio-track="por" description="Absentia S01E08 — PRIME VIDEO.",Absentia S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025267.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/hNl6Yrp9CAjmUFPJ8A1O14MiFmm.jpg" audio-track="por" description="Absentia S01E09 — PRIME VIDEO.",Absentia S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025268.mp4
+#EXTINF:0 type="video" tvg-name="Absentia S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/iMLOGB1pau8bWQCfzoSBoaI92V7.jpg" audio-track="por" description="Absentia S01E10 — PRIME VIDEO.",Absentia S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2025269.mp4

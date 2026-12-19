@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/s9D1y5yl7mPs5470gOS8gNuAtLC.jpg" description="Garota de Fora - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/garota-de-fora/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/s9D1y5yl7mPs5470gOS8gNuAtLC.jpg" description="Garota de Fora - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/garota-de-fora/temporada-02.m3u

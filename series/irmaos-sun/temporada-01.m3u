@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/le8WAT4Xxvv2i3XBzghopVytNXR.jpg" audio-track="por" description="Irmaos Sun S01E01 — NETFLIX.",Irmaos Sun S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920777.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ezf85ddbNIBKN007q9FJXI1KXn2.jpg" audio-track="por" description="Irmaos Sun S01E02 — NETFLIX.",Irmaos Sun S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920778.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3eugBLyP1S6CO1n8aqtGSn80jIy.jpg" audio-track="por" description="Irmaos Sun S01E03 — NETFLIX.",Irmaos Sun S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920779.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sqT9zylNRXbxd6ioVNKWyIyeJFH.jpg" audio-track="por" description="Irmaos Sun S01E04 — NETFLIX.",Irmaos Sun S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920780.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2AJFML8PkXeIB51wKZIkAJZbNO1.jpg" audio-track="por" description="Irmaos Sun S01E05 — NETFLIX.",Irmaos Sun S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920781.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kD6lqps9m2zGTZJSX9JKtI1j7mP.jpg" audio-track="por" description="Irmaos Sun S01E06 — NETFLIX.",Irmaos Sun S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920782.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hvmcojENETXTbeVY1yuk8AqivgR.jpg" audio-track="por" description="Irmaos Sun S01E07 — NETFLIX.",Irmaos Sun S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920783.mp4
+#EXTINF:0 type="video" tvg-name="Irmaos Sun S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4Ov0AxByPUbNdDDZ9Oo2DcEror8.jpg" audio-track="por" description="Irmaos Sun S01E08 — NETFLIX.",Irmaos Sun S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920784.mp4

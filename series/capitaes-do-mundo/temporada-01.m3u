@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xEs4P46uMzUZF0hYdpQ9Kws4cTx.jpg" audio-track="por" description="Capitaes do Mundo S01E01 — NETFLIX.",Capitaes do Mundo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920789.mp4
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tST9MBjYWRZ3YRuUzgcXiPCvhuz.jpg" audio-track="por" description="Capitaes do Mundo S01E02 — NETFLIX.",Capitaes do Mundo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920790.mp4
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3A11ySyoUthaBK8AYVvgmqOx8zQ.jpg" audio-track="por" description="Capitaes do Mundo S01E03 — NETFLIX.",Capitaes do Mundo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920791.mp4
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oLZzvsoDxyhisxi6cyIW245Rdkx.jpg" audio-track="por" description="Capitaes do Mundo S01E04 — NETFLIX.",Capitaes do Mundo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920792.mp4
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6ltG1nDuMrTrpDhg3LROWWh4iKm.jpg" audio-track="por" description="Capitaes do Mundo S01E05 — NETFLIX.",Capitaes do Mundo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920793.mp4
+#EXTINF:0 type="video" tvg-name="Capitaes do Mundo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/t3v3FLCKMhcmiiJFIyAH37bT2ch.jpg" audio-track="por" description="Capitaes do Mundo S01E06 — NETFLIX.",Capitaes do Mundo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920794.mp4

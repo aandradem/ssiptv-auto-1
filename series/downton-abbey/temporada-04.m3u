@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/9JBYjIsywB9WlH5BEK5ubuYCgsx.jpg" audio-track="por" description="Downton Abbey S04E01 — NETFLIX.",Downton Abbey S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974403.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/7xqqEeTa47bUZLaPFrSCgATTbt3.jpg" audio-track="por" description="Downton Abbey S04E02 — NETFLIX.",Downton Abbey S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974404.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/5tiDS1aokDFKaQZKjJDOyqhORHp.jpg" audio-track="por" description="Downton Abbey S04E03 — NETFLIX.",Downton Abbey S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974405.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/kkHk0lxJ1PrKCxmrv91d0PuUIgU.jpg" audio-track="por" description="Downton Abbey S04E04 — NETFLIX.",Downton Abbey S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974406.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/eyUGgkq1ihjF2KQEnFMEF1jFJme.jpg" audio-track="por" description="Downton Abbey S04E05 — NETFLIX.",Downton Abbey S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974407.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/poc0vrGxflonBamgcKN4CZZczkq.jpg" audio-track="por" description="Downton Abbey S04E06 — NETFLIX.",Downton Abbey S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974408.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/jBBVyRmoxhetfZGU26KDHfgdZRd.jpg" audio-track="por" description="Downton Abbey S04E07 — NETFLIX.",Downton Abbey S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974409.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/bJ2PfFoIT516FyqnetMUImYXSb6.jpg" audio-track="por" description="Downton Abbey S04E08 — NETFLIX.",Downton Abbey S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974410.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E09" tvg-logo="https://image.tmdb.org/t/p/w500//7HgDYRYjym4BwbhKaqTQq771SKb.jpg" audio-track="por" description="Downton Abbey S04E09 — NETFLIX.",Downton Abbey S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974411.mp4
+#EXTINF:0 type="video" tvg-name="Downton Abbey S04E10" tvg-logo="https://image.tmdb.org/t/p/w500//7HgDYRYjym4BwbhKaqTQq771SKb.jpg" audio-track="por" description="Downton Abbey S04E10 — NETFLIX.",Downton Abbey S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1974412.mp4

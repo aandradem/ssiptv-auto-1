@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gweKFKSQR3p5gqry7EiPknW0VTc.jpg" audio-track="por" description="Wu Assassins S01E01 — NETFLIX.",Wu Assassins S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030545.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/8baXefScB7uZbibffuImB2gyDxE.jpg" audio-track="por" description="Wu Assassins S01E02 — NETFLIX.",Wu Assassins S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030546.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/w6Pt0l4Cy6GHuMYev3W8oNPzybV.jpg" audio-track="por" description="Wu Assassins S01E03 — NETFLIX.",Wu Assassins S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030547.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/goPgT5JMOVdWPD2AzXFkj4G9Ix4.jpg" audio-track="por" description="Wu Assassins S01E04 — NETFLIX.",Wu Assassins S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030548.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ry96bKtdL0HAkYhXFg9rM4BWkIA.jpg" audio-track="por" description="Wu Assassins S01E05 — NETFLIX.",Wu Assassins S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030549.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/aZgOFAp09oLD7sh1QaK4bUEUG0M.jpg" audio-track="por" description="Wu Assassins S01E06 — NETFLIX.",Wu Assassins S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030550.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7OOSfPnJVtDJNdWGnO4ybqiRH19.jpg" audio-track="por" description="Wu Assassins S01E07 — NETFLIX.",Wu Assassins S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030551.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/zATwnXweoIW8eTvU0PQliYuBEL7.jpg" audio-track="por" description="Wu Assassins S01E08 — NETFLIX.",Wu Assassins S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030552.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/j7p2trftqf1Ff4g5Ksx2fR1BwDh.jpg" audio-track="por" description="Wu Assassins S01E09 — NETFLIX.",Wu Assassins S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030553.mp4
+#EXTINF:0 type="video" tvg-name="Wu Assassins S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/h0xFI0S4bmWEkUBszuIRH2cr1uU.jpg" audio-track="por" description="Wu Assassins S01E10 — NETFLIX.",Wu Assassins S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030554.mp4

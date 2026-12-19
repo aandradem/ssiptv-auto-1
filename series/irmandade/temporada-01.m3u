@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Irmandade S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ftbUcslG9CFreUK3BaXAOyPPGxQ.jpg" audio-track="por" description="Irmandade S01E01 — NETFLIX.",Irmandade S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033710.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/swokihMGXPkrXcHgcHbpcdm7kXc.jpg" audio-track="por" description="Irmandade S01E02 — NETFLIX.",Irmandade S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033711.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ovWXJQYM4VUnMCGOq5NRMI3FkfS.jpg" audio-track="por" description="Irmandade S01E03 — NETFLIX.",Irmandade S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033712.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xE50pdy0K30pqSQkTWD2RkIHN29.jpg" audio-track="por" description="Irmandade S01E04 — NETFLIX.",Irmandade S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033713.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/o805zAYl2qqpGmwyZXos34LzoWY.jpg" audio-track="por" description="Irmandade S01E05 — NETFLIX.",Irmandade S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033714.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6p4LSkFzXjCNFiaHK8zPyIqJV0k.jpg" audio-track="por" description="Irmandade S01E06 — NETFLIX.",Irmandade S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033715.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/4V5w4vo3kWgYPM0pyXvfln1xmMH.jpg" audio-track="por" description="Irmandade S01E07 — NETFLIX.",Irmandade S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033716.mp4
+#EXTINF:0 type="video" tvg-name="Irmandade S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/syhZ5DDLIv8I1UJneEhlGjQgqzh.jpg" audio-track="por" description="Irmandade S01E08 — NETFLIX.",Irmandade S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033717.mp4

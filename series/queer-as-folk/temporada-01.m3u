@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yFGu4RddJl6rinzrOBO93iCwlLv.jpg" audio-track="por" description="Queer as Folk S01E01 — PRIME VIDEO.",Queer as Folk S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839715.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hjujIo1wjZAQV5gZkvkd1Nfss8k.jpg" audio-track="por" description="Queer as Folk S01E02 — PRIME VIDEO.",Queer as Folk S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839716.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/77qQASE2JHRGLZYiw6jIJXoT4HQ.jpg" audio-track="por" description="Queer as Folk S01E03 — PRIME VIDEO.",Queer as Folk S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839717.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/t9sHgEOtXXQjerw0HFchvddjUTg.jpg" audio-track="por" description="Queer as Folk S01E04 — PRIME VIDEO.",Queer as Folk S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839719.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dcMteP4S1Eg7jZXGBYp9b9oTPH.jpg" audio-track="por" description="Queer as Folk S01E05 — PRIME VIDEO.",Queer as Folk S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839720.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ty0AL9SLfZR4BJVwRG02rRFLOAW.jpg" audio-track="por" description="Queer as Folk S01E06 — PRIME VIDEO.",Queer as Folk S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839722.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/sOLRPYIZOidP6UhZZpTNW1Es39A.jpg" audio-track="por" description="Queer as Folk S01E07 — PRIME VIDEO.",Queer as Folk S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839723.mp4
+#EXTINF:0 type="video" tvg-name="Queer as Folk S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yN84V6e9LGjv9omxIdvfitWD9Vi.jpg" audio-track="por" description="Queer as Folk S01E08 — PRIME VIDEO.",Queer as Folk S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839725.mp4

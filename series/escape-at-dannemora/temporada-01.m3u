@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mh2hnh4w1VE9iaEecQVZyqj3B8m.jpg" audio-track="por" description="Escape at Dannemora S01E01 — NETFLIX.",Escape at Dannemora S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027285.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2fzlcaNoqPPbnoVpYHyOP3lMbvt.jpg" audio-track="por" description="Escape at Dannemora S01E02 — NETFLIX.",Escape at Dannemora S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027286.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1LXEizSCcULFPvqXfi2VVSxmyt5.jpg" audio-track="por" description="Escape at Dannemora S01E03 — NETFLIX.",Escape at Dannemora S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027287.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cij47uQVHEwqwFiMXNpl0jbPiVU.jpg" audio-track="por" description="Escape at Dannemora S01E04 — NETFLIX.",Escape at Dannemora S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027288.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qYFfzrs6425yifNof4Iqe3YzIe7.jpg" audio-track="por" description="Escape at Dannemora S01E05 — NETFLIX.",Escape at Dannemora S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027289.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2oBjBEdiPhSDTnD9X2pVlTuEVpO.jpg" audio-track="por" description="Escape at Dannemora S01E06 — NETFLIX.",Escape at Dannemora S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027290.mp4
+#EXTINF:0 type="video" tvg-name="Escape at Dannemora S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/g7DWFa5V8qFk4erXMznuwZH9TgT.jpg" audio-track="por" description="Escape at Dannemora S01E07 — NETFLIX.",Escape at Dannemora S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027291.mp4

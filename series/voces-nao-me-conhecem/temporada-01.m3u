@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vocês Não Me Conhecem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/PtcF9vPytKHMA1VPOjrjDzJybT.jpg" audio-track="por" description="Vocês Não Me Conhecem S01E01 — NETFLIX.",Vocês Não Me Conhecem S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925048.mp4
+#EXTINF:0 type="video" tvg-name="Vocês Não Me Conhecem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vBcmt63lVlA16HfS9dhfeqOIAbr.jpg" audio-track="por" description="Vocês Não Me Conhecem S01E02 — NETFLIX.",Vocês Não Me Conhecem S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925049.mp4
+#EXTINF:0 type="video" tvg-name="Vocês Não Me Conhecem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/muv8tUBFyHvsKvFT2j6qiC1qbOc.jpg" audio-track="por" description="Vocês Não Me Conhecem S01E03 — NETFLIX.",Vocês Não Me Conhecem S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925050.mp4
+#EXTINF:0 type="video" tvg-name="Vocês Não Me Conhecem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sKNuIj1gItyQpyWp3bYXSRx4LV1.jpg" audio-track="por" description="Vocês Não Me Conhecem S01E04 — NETFLIX.",Vocês Não Me Conhecem S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925051.mp4

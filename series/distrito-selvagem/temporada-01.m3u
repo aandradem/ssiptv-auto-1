@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xbDX9KQ0HYO9j22P5S0FVH7H4ao.jpg" audio-track="por" description="Distrito Selvagem S01E01 — NETFLIX.",Distrito Selvagem S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019917.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qO5xjzilSJIaOSgHnKeJrzBO6zY.jpg" audio-track="por" description="Distrito Selvagem S01E02 — NETFLIX.",Distrito Selvagem S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019918.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fx8lVKBt8KeaGFh0VrGi9zmXog0.jpg" audio-track="por" description="Distrito Selvagem S01E03 — NETFLIX.",Distrito Selvagem S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019919.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gPRn1HCPqwpR3Wg90AMh8qhJH5q.jpg" audio-track="por" description="Distrito Selvagem S01E04 — NETFLIX.",Distrito Selvagem S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019920.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/MnjPeBw1JDJolWaFHOrxVMP0tI.jpg" audio-track="por" description="Distrito Selvagem S01E05 — NETFLIX.",Distrito Selvagem S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019921.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/or2IFuT2RLwQEkz6l6HbVwifLiB.jpg" audio-track="por" description="Distrito Selvagem S01E06 — NETFLIX.",Distrito Selvagem S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019922.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/A0HBmWwqf4k5fmLTFjarwZcQwwr.jpg" audio-track="por" description="Distrito Selvagem S01E07 — NETFLIX.",Distrito Selvagem S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019923.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yaPcNbX5wKGhGfHYiALjcyX6Cm8.jpg" audio-track="por" description="Distrito Selvagem S01E08 — NETFLIX.",Distrito Selvagem S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019924.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/nppwFTnyYztANc8Pn5lcyi1JYng.jpg" audio-track="por" description="Distrito Selvagem S01E09 — NETFLIX.",Distrito Selvagem S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019925.mp4
+#EXTINF:0 type="video" tvg-name="Distrito Selvagem S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/nYclejvi6IyN9PSAdovL4AbPodf.jpg" audio-track="por" description="Distrito Selvagem S01E10 — NETFLIX.",Distrito Selvagem S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2019926.mp4

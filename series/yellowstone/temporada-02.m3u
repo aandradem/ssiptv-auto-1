@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/bIduIibBMONcfhadY4PyczM5SMV.jpg" audio-track="por" description="Yellowstone S02E01 — NETFLIX.",Yellowstone S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818609.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/c5SoDINMn36IMtl04l3BcPCLwOS.jpg" audio-track="por" description="Yellowstone S02E02 — NETFLIX.",Yellowstone S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818610.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/leeud6E82MArT6l8mTZ4DW5cMpu.jpg" audio-track="por" description="Yellowstone S02E03 — NETFLIX.",Yellowstone S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818612.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/733i5nXjoM7o17NzZ4hDX9JqGR6.jpg" audio-track="por" description="Yellowstone S02E04 — NETFLIX.",Yellowstone S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818613.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/rqUtVWoKCLbCkp0MhdKLCat3MMN.jpg" audio-track="por" description="Yellowstone S02E05 — NETFLIX.",Yellowstone S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818615.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/lnSFfjTds8EotsduCPfiFqIhFOo.jpg" audio-track="por" description="Yellowstone S02E06 — NETFLIX.",Yellowstone S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818616.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/ruHbcaww7N0WyzMsAZvqBWQpf2t.jpg" audio-track="por" description="Yellowstone S02E07 — NETFLIX.",Yellowstone S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818618.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/15Dp9HG797VqU69yjGS4mPWSz2y.jpg" audio-track="por" description="Yellowstone S02E08 — NETFLIX.",Yellowstone S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818619.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E09" tvg-logo="https://image.tmdb.org/t/p/w300/iF0MhALKhxmcMMMKVTGOj68vkqt.jpg" audio-track="por" description="Yellowstone S02E09 — NETFLIX.",Yellowstone S02E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818621.mp4
+#EXTINF:0 type="video" tvg-name="Yellowstone S02E10" tvg-logo="https://image.tmdb.org/t/p/w300/uyMpqbsXA2OIIQ7M6coNomzT0QZ.jpg" audio-track="por" description="Yellowstone S02E10 — NETFLIX.",Yellowstone S02E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1818622.mp4

@@ -1,0 +1,52 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 01 HD²" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 01 HD²
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774566.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 01 HD³" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 01 HD³
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774567.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 01 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 01 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774565.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 01 HD⁴" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 01 HD⁴
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774568.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 02 HD²" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 02 HD²
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774570.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 02 HD³" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 02 HD³
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774571.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 02 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 02 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774569.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 02 HD⁴" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 02 HD⁴
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774572.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 03 HD²" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 03 HD²
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774574.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 03 HD³" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 03 HD³
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774575.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 03 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 03 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774573.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 03 HD⁴" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 03 HD⁴
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774576.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 04 HD²" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 04 HD²
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774578.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 04 HD³" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 04 HD³
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774579.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 04 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 04 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774577.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 05 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 05 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774580.m3u8
+#EXTINF:0 type="stream" tvg-name="SPORTYNET 06 HD¹" tvg-logo="https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png" audio-track="por",SPORTYNET 06 HD¹
+#EXTGRP:SPORTYNET
+http://zzzip.lat:80/65689527/29278256/1774581.m3u8

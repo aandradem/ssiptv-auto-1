@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Catalogo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bHf4UCQeoJiPDVCpRwY3h2sZ7VH.jpg" audio-track="por" description="Catalogo S01E01 — NETFLIX.",Catalogo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915346.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/um19b7q4Yw5coXFVPKgoXXSjYgf.jpg" audio-track="por" description="Catalogo S01E02 — NETFLIX.",Catalogo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915347.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ntLr9xTDuyC3TyZprVabn6DBrU2.jpg" audio-track="por" description="Catalogo S01E03 — NETFLIX.",Catalogo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915348.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/12xpGlZDZHMm52nPCsvIUwM6wqr.jpg" audio-track="por" description="Catalogo S01E04 — NETFLIX.",Catalogo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915349.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/soyXi8A2pNJFouCHrJ5eBXdCSqG.jpg" audio-track="por" description="Catalogo S01E05 — NETFLIX.",Catalogo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915350.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/pRgXIHfcy2ROsU8MBuSaLDgBlzb.jpg" audio-track="por" description="Catalogo S01E06 — NETFLIX.",Catalogo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915351.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/o4xKTPiOueOsTIOogjzo4ieTRF0.jpg" audio-track="por" description="Catalogo S01E07 — NETFLIX.",Catalogo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915352.mp4
+#EXTINF:0 type="video" tvg-name="Catalogo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/byTdIvZoighHs0odWi95YYYTGzM.jpg" audio-track="por" description="Catalogo S01E08 — NETFLIX.",Catalogo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915353.mp4

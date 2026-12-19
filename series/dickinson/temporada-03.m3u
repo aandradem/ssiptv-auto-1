@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dickinson S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/mzkplUzKn63i0LkMCfEVNkkYtPv.jpg" audio-track="por" description="Dickinson S03E01 — APPLE TV+.",Dickinson S03E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069693.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/kNn9yvzkazHKGaXAQ2DvhC32gxV.jpg" audio-track="por" description="Dickinson S03E02 — APPLE TV+.",Dickinson S03E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069694.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/yFMvxwobv5rdtFQNA5sZtlcH17h.jpg" audio-track="por" description="Dickinson S03E03 — APPLE TV+.",Dickinson S03E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069695.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/aAO6CfMIkgTbauTRnCLuPtXzsmS.jpg" audio-track="por" description="Dickinson S03E04 — APPLE TV+.",Dickinson S03E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069696.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/phig6vlw9BwVACVTnBfEqJOYNy9.jpg" audio-track="por" description="Dickinson S03E05 — APPLE TV+.",Dickinson S03E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069697.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/5xZ6DYJNBRRcyZBaLYLZ4Oom3Tw.jpg" audio-track="por" description="Dickinson S03E06 — APPLE TV+.",Dickinson S03E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069698.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/5UbVt3wNDUv8Jj7kE5A2TbaX5gC.jpg" audio-track="por" description="Dickinson S03E07 — APPLE TV+.",Dickinson S03E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069699.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/tcHbmsgfgEa0KYQaUn8iB2zzN4o.jpg" audio-track="por" description="Dickinson S03E08 — APPLE TV+.",Dickinson S03E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069700.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/y3Fxv7ZF3dAArZNd9iEw2Iz983J.jpg" audio-track="por" description="Dickinson S03E09 — APPLE TV+.",Dickinson S03E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069701.mp4
+#EXTINF:0 type="video" tvg-name="Dickinson S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/54ZdazhQvbIKcbMlrNcZvewcIJA.jpg" audio-track="por" description="Dickinson S03E10 — APPLE TV+.",Dickinson S03E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2069702.mp4

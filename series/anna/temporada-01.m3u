@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Anna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qHx7cUvFlo8bysmBWK8aMEr5v7X.jpg" audio-track="por" description="Anna S01E01 — PRIME VIDEO.",Anna S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941188.mp4
+#EXTINF:0 type="video" tvg-name="Anna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/523v9xSHoCNMWef7aUD8DCT3Q4u.jpg" audio-track="por" description="Anna S01E02 — PRIME VIDEO.",Anna S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941189.mp4
+#EXTINF:0 type="video" tvg-name="Anna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ihCdg5Um4LYf7itwfJT5DxkFcdA.jpg" audio-track="por" description="Anna S01E03 — PRIME VIDEO.",Anna S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941190.mp4
+#EXTINF:0 type="video" tvg-name="Anna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/roBotyDDP0F1f66HaDSaLR010J7.jpg" audio-track="por" description="Anna S01E04 — PRIME VIDEO.",Anna S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941191.mp4
+#EXTINF:0 type="video" tvg-name="Anna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/drBcB2m6ArAB5QSXwWgH3uuLAbZ.jpg" audio-track="por" description="Anna S01E05 — PRIME VIDEO.",Anna S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941192.mp4
+#EXTINF:0 type="video" tvg-name="Anna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wU6nLTwafnUVgHCVNjvbXN1LzP3.jpg" audio-track="por" description="Anna S01E06 — PRIME VIDEO.",Anna S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1941193.mp4

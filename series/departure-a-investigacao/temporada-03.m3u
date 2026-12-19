@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/6Ek9dKeCaQdDgOVCoptXypMxMfu.jpg" audio-track="por" description="Departure: A Investigação S03E01 — NETFLIX.",Departure: A Investigação S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034063.mp4
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/dITqxQUgdPS3eNpPXlm1F4Epz5r.jpg" audio-track="por" description="Departure: A Investigação S03E02 — NETFLIX.",Departure: A Investigação S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034064.mp4
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/wk9ivtnIb5pp1VI5TBlBXcS8lS7.jpg" audio-track="por" description="Departure: A Investigação S03E03 — NETFLIX.",Departure: A Investigação S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034065.mp4
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/5KsyGMT4DHVqDjx4gsljjC2hgPs.jpg" audio-track="por" description="Departure: A Investigação S03E04 — NETFLIX.",Departure: A Investigação S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034066.mp4
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/1M3wF5Q7nDEVK8LHPb7NdHJuFmi.jpg" audio-track="por" description="Departure: A Investigação S03E05 — NETFLIX.",Departure: A Investigação S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034067.mp4
+#EXTINF:0 type="video" tvg-name="Departure: A Investigação S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/iHVgVFchmnGmkAZSsuXLdSvfKLB.jpg" audio-track="por" description="Departure: A Investigação S03E06 — NETFLIX.",Departure: A Investigação S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034068.mp4

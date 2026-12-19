@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Victoria Beckham S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/92GN55uYQ1XFzT7U2e4V5DQDbXw.jpg" audio-track="por" description="Victoria Beckham S01E01 — NETFLIX.",Victoria Beckham S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009804.mp4
+#EXTINF:0 type="video" tvg-name="Victoria Beckham S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ctQMARBuiFL5RukMcBJVtA00KpV.jpg" audio-track="por" description="Victoria Beckham S01E02 — NETFLIX.",Victoria Beckham S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009805.mp4
+#EXTINF:0 type="video" tvg-name="Victoria Beckham S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/uMJGk09fZoS7maGfqIxzsSPwNmH.jpg" audio-track="por" description="Victoria Beckham S01E03 — NETFLIX.",Victoria Beckham S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009806.mp4

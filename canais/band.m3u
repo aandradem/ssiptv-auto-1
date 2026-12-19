@@ -1,0 +1,97 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND ALAGOAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND ALAGOAS FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335099.m3u8
+#EXTINF:0 type="stream" tvg-id="BandBahia.br" tvg-name="BAND BA - BAHIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND BA - BAHIA FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/235997.m3u8
+#EXTINF:0 type="stream" tvg-id="BandBahia.br" tvg-name="BAND BA - BAHIA HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND BA - BAHIA HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/235998.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND BARRIGA VERDE SC FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND BARRIGA VERDE SC FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335101.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band" tvg-name="BAND CE - CEARÁ FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND CE - CEARÁ FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/235999.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band" tvg-name="BAND CE - CEARÁ HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND CE - CEARÁ HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236000.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND ES – BAND ESPÍRITO SANTO FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND ES – BAND ESPÍRITO SANTO FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335102.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND GOIÂNIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND GOIÂNIA FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335103.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND GOIÂNIA HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND GOIÂNIA HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335104.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-minas" tvg-name="BAND MG - MINAS GERAIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND MG - MINAS GERAIS FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236006.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-minas" tvg-name="BAND MG - MINAS GERAIS HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND MG - MINAS GERAIS HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236007.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND NORDESTE FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND NORDESTE FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335105.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND PA - RBA TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND PA - RBA TV FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236008.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND PA - RBA TV HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND PA - RBA TV HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236009.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND PAULISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND PAULISTA FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335106.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-rio-grande-do-sul-hd" tvg-name="BAND PR - CASCAVEL HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND PR - CASCAVEL HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/676638.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND PR FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND PR FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335107.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-rio" tvg-name="BAND RJ - RIO FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RJ - RIO FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236012.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-rio" tvg-name="BAND RJ - RIO HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RJ - RIO HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236013.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-natal-hd" tvg-name="BAND RN - NATAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RN - NATAL FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236014.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-natal-hd" tvg-name="BAND RN - NATAL HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RN - NATAL HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236015.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-rio-grande-do-sul-hd" tvg-name="BAND RS - RIO GRANDE DO SUL FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RS - RIO GRANDE DO SUL FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236016.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band-rio-grande-do-sul-hd" tvg-name="BAND RS - RIO GRANDE DO SUL HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND RS - RIO GRANDE DO SUL HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236017.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND SE - BAND SERGIPE HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SE - BAND SERGIPE HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335108.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND SJC FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SJC FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335109.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band" tvg-name="BAND SP - CAMPINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SP - CAMPINAS FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236019.m3u8
+#EXTINF:0 type="stream" tvg-id="br#band" tvg-name="BAND SP - CAMPINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SP - CAMPINAS HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236020.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND SP - SAO PAULO FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SP - SAO PAULO FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236021.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND SP - SAO PAULO HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SP - SAO PAULO HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236022.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND TO FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND TO FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335111.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND TRIBUNA RECIFE FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND TRIBUNA RECIFE FHD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335112.m3u8
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND TRIBUNA RECIFE HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND TRIBUNA RECIFE HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/2335113.m3u8

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Bosque S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oNptPArY09uxFsAWGnfqBcckJgk.jpg" audio-track="por" description="O Bosque S01E01 — NETFLIX.",O Bosque S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928515.mp4
+#EXTINF:0 type="video" tvg-name="O Bosque S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vBiotm6WV7uVQ0kjgD8Bz1G265o.jpg" audio-track="por" description="O Bosque S01E02 — NETFLIX.",O Bosque S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928516.mp4
+#EXTINF:0 type="video" tvg-name="O Bosque S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b8mKm00IknQjFGcLh7vCZ8xScjH.jpg" audio-track="por" description="O Bosque S01E03 — NETFLIX.",O Bosque S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928517.mp4
+#EXTINF:0 type="video" tvg-name="O Bosque S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kwBpJBMGh7ofyEVvvkqirBFvJMB.jpg" audio-track="por" description="O Bosque S01E04 — NETFLIX.",O Bosque S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928518.mp4
+#EXTINF:0 type="video" tvg-name="O Bosque S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/daGQyE1jHUGoAQWUlWpBM9au7KA.jpg" audio-track="por" description="O Bosque S01E05 — NETFLIX.",O Bosque S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928519.mp4
+#EXTINF:0 type="video" tvg-name="O Bosque S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wY5A0UOhpnOPJfudn58BN3dT1ld.jpg" audio-track="por" description="O Bosque S01E06 — NETFLIX.",O Bosque S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928520.mp4

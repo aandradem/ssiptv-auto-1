@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E01 — PRIME VIDEO.",Caravana das Drags S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828496.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E02 — PRIME VIDEO.",Caravana das Drags S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828498.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E03 — PRIME VIDEO.",Caravana das Drags S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828499.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E04 — PRIME VIDEO.",Caravana das Drags S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828501.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E05 — PRIME VIDEO.",Caravana das Drags S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828502.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E06 — PRIME VIDEO.",Caravana das Drags S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828504.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E07 — PRIME VIDEO.",Caravana das Drags S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828505.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E08 — PRIME VIDEO.",Caravana das Drags S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828507.mp4
+#EXTINF:0 type="video" tvg-name="Caravana das Drags S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//m6T9XRWzzQT502DanRkcIHekqiu.jpg" audio-track="por" description="Caravana das Drags S01E09 — PRIME VIDEO.",Caravana das Drags S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828508.mp4

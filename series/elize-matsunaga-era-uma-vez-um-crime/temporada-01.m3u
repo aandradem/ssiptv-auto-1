@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Elize Matsunaga: Era uma Vez um Crime S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1R11prSyQga8Mjb8kFrhgGXEBOt.jpg" audio-track="por" description="Elize Matsunaga: Era uma Vez um Crime S01E01 — NETFLIX.",Elize Matsunaga: Era uma Vez um Crime S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1862583.mp4
+#EXTINF:0 type="video" tvg-name="Elize Matsunaga: Era uma Vez um Crime S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2tME25scQGQs6BtlZOWuFXDsJNR.jpg" audio-track="por" description="Elize Matsunaga: Era uma Vez um Crime S01E02 — NETFLIX.",Elize Matsunaga: Era uma Vez um Crime S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1862585.mp4
+#EXTINF:0 type="video" tvg-name="Elize Matsunaga: Era uma Vez um Crime S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6hlaOv4X66ma5tP8GuPHV6k0WuK.jpg" audio-track="por" description="Elize Matsunaga: Era uma Vez um Crime S01E03 — NETFLIX.",Elize Matsunaga: Era uma Vez um Crime S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1862586.mp4
+#EXTINF:0 type="video" tvg-name="Elize Matsunaga: Era uma Vez um Crime S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jhjk98ziVOK71TsgPj8iLa1xFCa.jpg" audio-track="por" description="Elize Matsunaga: Era uma Vez um Crime S01E04 — NETFLIX.",Elize Matsunaga: Era uma Vez um Crime S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1862588.mp4

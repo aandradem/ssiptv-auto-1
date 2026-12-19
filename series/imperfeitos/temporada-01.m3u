@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/90B27uGdjZrrPBhcJwSwzABZyf9.jpg" audio-track="por" description="Imperfeitos S01E01 — NETFLIX.",Imperfeitos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924662.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jLgDx0bdpXPreV4J9MjTilXzEbQ.jpg" audio-track="por" description="Imperfeitos S01E02 — NETFLIX.",Imperfeitos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924663.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6fn0edRn1Nuzdzf1QRjyOoUk3kB.jpg" audio-track="por" description="Imperfeitos S01E03 — NETFLIX.",Imperfeitos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924664.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yHvXcs32qhULbVPZOru5rxVD33H.jpg" audio-track="por" description="Imperfeitos S01E04 — NETFLIX.",Imperfeitos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924665.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2E5qfZsoqyAUNDdqwXB5Y8RCdGd.jpg" audio-track="por" description="Imperfeitos S01E05 — NETFLIX.",Imperfeitos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924666.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/fcmGdCuu8giOFOrQElOnlJBasel.jpg" audio-track="por" description="Imperfeitos S01E06 — NETFLIX.",Imperfeitos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924667.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/8Qw6Bk9bY7vk69UCSeV5YUAwyGJ.jpg" audio-track="por" description="Imperfeitos S01E07 — NETFLIX.",Imperfeitos S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924668.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lbkg1TNp7x9IsiG4zt70fAUlPXL.jpg" audio-track="por" description="Imperfeitos S01E08 — NETFLIX.",Imperfeitos S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924669.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/6OowAPM2vWef3MkVtsgeXYw3G1Y.jpg" audio-track="por" description="Imperfeitos S01E09 — NETFLIX.",Imperfeitos S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924670.mp4
+#EXTINF:0 type="video" tvg-name="Imperfeitos S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/4pI9QJuQaz1P1L6BCn7YNINhF6O.jpg" audio-track="por" description="Imperfeitos S01E10 — NETFLIX.",Imperfeitos S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924671.mp4

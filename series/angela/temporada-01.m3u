@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Angela S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/m9VpM6Cd0S7VzNZWEuHTM3NohqN.jpg" audio-track="por" description="Angela S01E01 — NETFLIX.",Angela S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914444.mp4
+#EXTINF:0 type="video" tvg-name="Angela S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fPD6Owm9SxO8k8UOTFkRV4CTiem.jpg" audio-track="por" description="Angela S01E02 — NETFLIX.",Angela S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914445.mp4
+#EXTINF:0 type="video" tvg-name="Angela S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6ZC6z9vatpKXVxNYYadsOQR9pIO.jpg" audio-track="por" description="Angela S01E03 — NETFLIX.",Angela S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914446.mp4
+#EXTINF:0 type="video" tvg-name="Angela S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/u0jloa6sLUN3eDsOHsJkY5019sD.jpg" audio-track="por" description="Angela S01E04 — NETFLIX.",Angela S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914447.mp4
+#EXTINF:0 type="video" tvg-name="Angela S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/AnJXnZzPz4bFNW2QkDXgcdU9tPD.jpg" audio-track="por" description="Angela S01E05 — NETFLIX.",Angela S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914448.mp4
+#EXTINF:0 type="video" tvg-name="Angela S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6jPiGgTjvPQACAyM1ZbThdUX7H8.jpg" audio-track="por" description="Angela S01E06 — NETFLIX.",Angela S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914449.mp4

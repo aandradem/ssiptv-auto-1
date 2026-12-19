@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bLJpJsGa3dLTVYu0Oq3EjgWnMlx.jpg" audio-track="por" description="Rei dos Stonks S01E01 — NETFLIX.",Rei dos Stonks S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924967.mp4
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vmLlp04wnQQF120CP7jBRfHbDub.jpg" audio-track="por" description="Rei dos Stonks S01E02 — NETFLIX.",Rei dos Stonks S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924968.mp4
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2q7NnsspBru6tXv6zbyVFc504Wt.jpg" audio-track="por" description="Rei dos Stonks S01E03 — NETFLIX.",Rei dos Stonks S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924969.mp4
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sWyV9llDK2QE0e1yYLh9jPTL49E.jpg" audio-track="por" description="Rei dos Stonks S01E04 — NETFLIX.",Rei dos Stonks S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924970.mp4
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/8BJPQiYNKkHx5EFgUH3SUPGN7uA.jpg" audio-track="por" description="Rei dos Stonks S01E05 — NETFLIX.",Rei dos Stonks S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924971.mp4
+#EXTINF:0 type="video" tvg-name="Rei dos Stonks S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gT6Qohej63gr7m9nafoJ0QVg4DN.jpg" audio-track="por" description="Rei dos Stonks S01E06 — NETFLIX.",Rei dos Stonks S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924972.mp4

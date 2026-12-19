@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Outcast S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/h9vLvKxbGoBkYrGGu8aPopK0Zfd.jpg" audio-track="por" description="Outcast S01E01 — PRIME VIDEO.",Outcast S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038307.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gOShJtVaKJwYr9kMohlXrKR4Pnu.jpg" audio-track="por" description="Outcast S01E02 — PRIME VIDEO.",Outcast S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038308.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mBL3CD8ipSpdwVc2Fe4px0UPuly.jpg" audio-track="por" description="Outcast S01E03 — PRIME VIDEO.",Outcast S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038309.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bwaBwl04dNhroeL7pF6EfkFJTAa.jpg" audio-track="por" description="Outcast S01E04 — PRIME VIDEO.",Outcast S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038310.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/1MRD3ZqsDOIXaPQorzv8vcNzgH3.jpg" audio-track="por" description="Outcast S01E05 — PRIME VIDEO.",Outcast S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038311.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dOLO9uMOVcuw0bkI2ynW6JgWTf.jpg" audio-track="por" description="Outcast S01E06 — PRIME VIDEO.",Outcast S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038312.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ijhS2sJyRn8cUkf44TdVrXS0rft.jpg" audio-track="por" description="Outcast S01E07 — PRIME VIDEO.",Outcast S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038313.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/tncEn6PIyyI3wGnVQwXEK1M3ial.jpg" audio-track="por" description="Outcast S01E08 — PRIME VIDEO.",Outcast S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038314.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/zjinh8RVvPVLxDcmcIZWkYIe43u.jpg" audio-track="por" description="Outcast S01E09 — PRIME VIDEO.",Outcast S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038315.mp4
+#EXTINF:0 type="video" tvg-name="Outcast S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/fTaVhgIIkKiTXhWRjZlFhFGUsdM.jpg" audio-track="por" description="Outcast S01E10 — PRIME VIDEO.",Outcast S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2038316.mp4

@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Untold: Entre o Campo e o Crime S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/i6ibHnkZvH2HiQdA19Tf8dVQhCr.jpg" audio-track="por" description="Untold: Entre o Campo e o Crime S01E01 — NETFLIX.",Untold: Entre o Campo e o Crime S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921858.mp4
+#EXTINF:0 type="video" tvg-name="Untold: Entre o Campo e o Crime S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/aZk2L0k2GC0hl5U2riuHOvR4IWX.jpg" audio-track="por" description="Untold: Entre o Campo e o Crime S01E02 — NETFLIX.",Untold: Entre o Campo e o Crime S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921859.mp4
+#EXTINF:0 type="video" tvg-name="Untold: Entre o Campo e o Crime S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b2jffyHgowi0Ui0kFuWwhoVzvIo.jpg" audio-track="por" description="Untold: Entre o Campo e o Crime S01E03 — NETFLIX.",Untold: Entre o Campo e o Crime S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921860.mp4
+#EXTINF:0 type="video" tvg-name="Untold: Entre o Campo e o Crime S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/v5tmJioz84AfEc2eA0VCvImCucP.jpg" audio-track="por" description="Untold: Entre o Campo e o Crime S01E04 — NETFLIX.",Untold: Entre o Campo e o Crime S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921861.mp4

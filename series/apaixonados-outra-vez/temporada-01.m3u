@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/aiUWgGcZ2wryrLyjIjdA92IuS42.jpg" audio-track="por" description="Apaixonados Outra Vez S01E01 — NETFLIX.",Apaixonados Outra Vez S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923607.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/aCQAnq1BCgXh46IuKzYr4O5OEb8.jpg" audio-track="por" description="Apaixonados Outra Vez S01E02 — NETFLIX.",Apaixonados Outra Vez S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923608.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/s56HV6ZD11ynbev8mayOmKRwk8g.jpg" audio-track="por" description="Apaixonados Outra Vez S01E03 — NETFLIX.",Apaixonados Outra Vez S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923609.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yuHaux2kMAyB0Gg7cPd2K1mxnQv.jpg" audio-track="por" description="Apaixonados Outra Vez S01E04 — NETFLIX.",Apaixonados Outra Vez S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923610.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wCCQAzurT0AsQ4gCnliwMfvJF1P.jpg" audio-track="por" description="Apaixonados Outra Vez S01E05 — NETFLIX.",Apaixonados Outra Vez S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923611.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ioVIIGZjXhwNZZHZiIEyhCaX2CK.jpg" audio-track="por" description="Apaixonados Outra Vez S01E06 — NETFLIX.",Apaixonados Outra Vez S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923612.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/qf35WDodzyjTcWh5BRWPRiZvYqN.jpg" audio-track="por" description="Apaixonados Outra Vez S01E07 — NETFLIX.",Apaixonados Outra Vez S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923613.mp4
+#EXTINF:0 type="video" tvg-name="Apaixonados Outra Vez S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/boK3TVudTa6To2Uwp1uuiPERRrR.jpg" audio-track="por" description="Apaixonados Outra Vez S01E08 — NETFLIX.",Apaixonados Outra Vez S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923614.mp4

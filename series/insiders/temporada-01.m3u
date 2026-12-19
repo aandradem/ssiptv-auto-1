@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Insiders S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tGnryIXHVXFSWx7pq2geuEgKAAE.jpg" audio-track="por" description="Insiders S01E01 — NETFLIX.",Insiders S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925145.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/A2pKPY0oETE7W02YbCsOMeFSFl4.jpg" audio-track="por" description="Insiders S01E02 — NETFLIX.",Insiders S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925146.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vSk0jYRVREdXCnMAM9KcLtkYQRY.jpg" audio-track="por" description="Insiders S01E03 — NETFLIX.",Insiders S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925147.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kv6aaoMEkg76PifcXJcUCTiijCs.jpg" audio-track="por" description="Insiders S01E04 — NETFLIX.",Insiders S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925148.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3qv6azuADwJEX4WtJXNUjVExCZy.jpg" audio-track="por" description="Insiders S01E05 — NETFLIX.",Insiders S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925149.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lXslHlRkUlsgFr5ZVl9zhsvbrE9.jpg" audio-track="por" description="Insiders S01E06 — NETFLIX.",Insiders S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925150.mp4
+#EXTINF:0 type="video" tvg-name="Insiders S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hpo0iJKr55OT8OkuhNZGRXMvnt5.jpg" audio-track="por" description="Insiders S01E07 — NETFLIX.",Insiders S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925151.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ylTkeckpW3F6BuZMa4M8nwq0in.jpg" audio-track="por" description="Narco-Santos S01E01 — NETFLIX.",Narco-Santos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924646.mp4
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tNSjKGHkwhmcHFA3ML0AWjNR528.jpg" audio-track="por" description="Narco-Santos S01E02 — NETFLIX.",Narco-Santos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924647.mp4
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bFeksTY5qNCTgEZmCFXGH7Yshco.jpg" audio-track="por" description="Narco-Santos S01E03 — NETFLIX.",Narco-Santos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924648.mp4
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ggVuk4dMfAcD9dAve8FwCiC4MJe.jpg" audio-track="por" description="Narco-Santos S01E04 — NETFLIX.",Narco-Santos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924649.mp4
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vpreatWY2Re447L7P0eI5L02I1A.jpg" audio-track="por" description="Narco-Santos S01E05 — NETFLIX.",Narco-Santos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924650.mp4
+#EXTINF:0 type="video" tvg-name="Narco-Santos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/JTfX0yu36Kx2UGuoN1gJgcpVTk.jpg" audio-track="por" description="Narco-Santos S01E06 — NETFLIX.",Narco-Santos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924651.mp4

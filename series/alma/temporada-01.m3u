@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Alma S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8WDnw7WQXz4B6OTQTSgUSIpiA.jpg" audio-track="por" description="Alma S01E01 — NETFLIX.",Alma S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924732.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rne9aNLtMPGzQOnvmnTsv3tci4R.jpg" audio-track="por" description="Alma S01E02 — NETFLIX.",Alma S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924733.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vEzcXPfc2DMpByfYGCwhoEiqoMG.jpg" audio-track="por" description="Alma S01E03 — NETFLIX.",Alma S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924734.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ktrj1UwyIiPOOHDYra0AHMV2j1u.jpg" audio-track="por" description="Alma S01E04 — NETFLIX.",Alma S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924735.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/q72O3GtvsvlqMCxOHYIz083RmAz.jpg" audio-track="por" description="Alma S01E05 — NETFLIX.",Alma S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924736.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8prnWkGIIdq6qK7YpXalANFONt7.jpg" audio-track="por" description="Alma S01E06 — NETFLIX.",Alma S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924737.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/r8Cg1ggRstfc2t6nXcA8talAsV0.jpg" audio-track="por" description="Alma S01E07 — NETFLIX.",Alma S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924738.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/iwKnJtKIzHKida8u3LqJBqOkIg5.jpg" audio-track="por" description="Alma S01E08 — NETFLIX.",Alma S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924739.mp4
+#EXTINF:0 type="video" tvg-name="Alma S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/aOd4zxGrnZbZzyvtTxB9rBTCR7m.jpg" audio-track="por" description="Alma S01E09 — NETFLIX.",Alma S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924740.mp4

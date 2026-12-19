@@ -1,0 +1,112 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="DISNEY + 1 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 1 HD²
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603263.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 1 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 1 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603261.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 1 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 1 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603262.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 10 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 10 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773363.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 10 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 10 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1618935.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 11 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 11 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773364.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 12 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 12 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773365.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 13 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 13 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773366.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 2 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 2 HD²
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603260.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 2 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 2 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603265.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 2 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 2 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603264.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 3 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 3 HD²
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603266.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 3 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 3 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603267.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 3 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 3 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603259.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 4 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 4 HD²
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603268.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 4 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 4 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603258.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 4 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 4 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603257.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 5 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 5 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603270.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 5 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 5 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603269.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 6 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 6 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603272.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 6 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 6 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603271.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 7 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 7 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603274.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 7 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 7 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1603273.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 8 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 8 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773361.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 8 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 8 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1618933.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 9 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 9 HD³
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1773362.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY + 9 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY + 9 HD¹
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1618934.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 1 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 1 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774212.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 10 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 10 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774221.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 2 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 2 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774213.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 3 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 3 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774214.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 4 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 4 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774215.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 5 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 5 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774216.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 6 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 6 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774217.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 7 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 7 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774218.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 8 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 8 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774219.m3u8
+#EXTINF:0 type="stream" tvg-name="DISNEY+ 9 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" audio-track="por",DISNEY+ 9 HD⁴
+#EXTGRP:DISNEY+
+http://zzzip.lat:80/65689527/29278256/1774220.m3u8

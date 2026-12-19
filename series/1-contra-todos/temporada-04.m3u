@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E01 — NETFLIX.",1 Contra Todos S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947698.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E02 — NETFLIX.",1 Contra Todos S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947699.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E03 — NETFLIX.",1 Contra Todos S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947700.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E04 — NETFLIX.",1 Contra Todos S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947701.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E05 — NETFLIX.",1 Contra Todos S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947702.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E06 — NETFLIX.",1 Contra Todos S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947703.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E07 — NETFLIX.",1 Contra Todos S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947704.mp4
+#EXTINF:0 type="video" tvg-name="1 Contra Todos S04E08" tvg-logo="https://image.tmdb.org/t/p/w500//3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg" audio-track="por" description="1 Contra Todos S04E08 — NETFLIX.",1 Contra Todos S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1947705.mp4

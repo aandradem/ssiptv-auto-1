@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dQtjyeCKoSGsdfuBJa0M8f6ofyW.jpg" description="James May Nosso Homem no Japao - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/james-may-nosso-homem-no-japao/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dQtjyeCKoSGsdfuBJa0M8f6ofyW.jpg" description="James May Nosso Homem no Japao - Temporada 02 (6 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/james-may-nosso-homem-no-japao/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dQtjyeCKoSGsdfuBJa0M8f6ofyW.jpg" description="James May Nosso Homem no Japao - Temporada 03 (3 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/james-may-nosso-homem-no-japao/temporada-03.m3u

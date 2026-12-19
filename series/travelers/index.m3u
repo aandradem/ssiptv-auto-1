@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7LTFtTq3EVFimRDJQTSSDiE6dP4.jpg" description="Travelers - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/travelers/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7LTFtTq3EVFimRDJQTSSDiE6dP4.jpg" description="Travelers - Temporada 02 (12 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/travelers/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7LTFtTq3EVFimRDJQTSSDiE6dP4.jpg" description="Travelers - Temporada 03 (10 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/travelers/temporada-03.m3u

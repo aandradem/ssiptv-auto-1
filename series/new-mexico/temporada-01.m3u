@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/iNVHv1NSdpYadJdkbVfq37tyQVG.jpg" audio-track="por" description="New Mexico S01E01 — NETFLIX.",New Mexico S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038952.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4oe2CHnIAg5uSol8bVU7oazIbkr.jpg" audio-track="por" description="New Mexico S01E02 — NETFLIX.",New Mexico S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038953.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/5c3uJWjaw5sWrD3HD9PtRLR7rh6.jpg" audio-track="por" description="New Mexico S01E03 — NETFLIX.",New Mexico S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038954.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cfA4hwXSFdItYlSkCoulZc1bpvw.jpg" audio-track="por" description="New Mexico S01E04 — NETFLIX.",New Mexico S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038955.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5fIsyQHakCZUuJ4yDpYzpSESUuE.jpg" audio-track="por" description="New Mexico S01E05 — NETFLIX.",New Mexico S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038956.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rwn36ynPySQ5LRPcF5Xv2YO880Y.jpg" audio-track="por" description="New Mexico S01E06 — NETFLIX.",New Mexico S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038957.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/2JPTbSJUugsH857Wx2dB9Vljcli.jpg" audio-track="por" description="New Mexico S01E07 — NETFLIX.",New Mexico S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038958.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/2JvCTJkAzEcxwPlO3r3w48PHXSJ.jpg" audio-track="por" description="New Mexico S01E08 — NETFLIX.",New Mexico S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038959.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/gWjF8XGTj8wQILnIfGZGo7bFpVr.jpg" audio-track="por" description="New Mexico S01E09 — NETFLIX.",New Mexico S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038960.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/pDq5dUeNIpmzP4LWoOMDVobX7Fc.jpg" audio-track="por" description="New Mexico S01E10 — NETFLIX.",New Mexico S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038961.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/jxrlQuN7v6RvQN4Y5TbE27jMksb.jpg" audio-track="por" description="New Mexico S01E11 — NETFLIX.",New Mexico S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038962.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/wbwkVl0MteuAIHPckzT8qsxjmQd.jpg" audio-track="por" description="New Mexico S01E12 — NETFLIX.",New Mexico S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038963.mp4
+#EXTINF:0 type="video" tvg-name="Roswell, New Mexico S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/75JQWMV4CLP99BYi66bAU9oxIIL.jpg" audio-track="por" description="New Mexico S01E13 — NETFLIX.",New Mexico S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038964.mp4

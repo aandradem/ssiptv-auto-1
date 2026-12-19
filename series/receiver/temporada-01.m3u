@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Receiver S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7TzK8sgq4MC1aAroKpDpkWzEIYt.jpg" audio-track="por" description="Receiver S01E01 — NETFLIX.",Receiver S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919656.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yLAOVHpbu5cog55Z9U4ykEoibIp.jpg" audio-track="por" description="Receiver S01E02 — NETFLIX.",Receiver S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919657.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lr4Hve9Ss1wcAp8IisSfJ2r8Gjd.jpg" audio-track="por" description="Receiver S01E03 — NETFLIX.",Receiver S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919658.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nyOGCUExHFGk6j0tJpLUb8w05am.jpg" audio-track="por" description="Receiver S01E04 — NETFLIX.",Receiver S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919659.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/aN3Vlpjvj9znY2T51adQhvpyBr0.jpg" audio-track="por" description="Receiver S01E05 — NETFLIX.",Receiver S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919660.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1d7wHxvyel0w4V6dW8pMRP4LaVv.jpg" audio-track="por" description="Receiver S01E06 — NETFLIX.",Receiver S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919661.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bHGDktajhudAnCCiVGKrOob6nmR.jpg" audio-track="por" description="Receiver S01E07 — NETFLIX.",Receiver S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919662.mp4
+#EXTINF:0 type="video" tvg-name="Receiver S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6ZzpTffX04ivx2jvdhoX2ZJX2rv.jpg" audio-track="por" description="Receiver S01E08 — NETFLIX.",Receiver S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919663.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Valéria S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yC1pDIdxsi2dYiygGqGqSnFrFRw.jpg" audio-track="por" description="Valéria S01E01 — NETFLIX.",Valéria S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981459.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3Jrg6L40hfb8j8iJ7UMrT4yTwAR.jpg" audio-track="por" description="Valéria S01E02 — NETFLIX.",Valéria S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981460.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mtvu7rU3lGJhIXuoQkg3SiSjQvJ.jpg" audio-track="por" description="Valéria S01E03 — NETFLIX.",Valéria S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981461.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yUVPWwiRLbS6FZygb2rzrQoEsmY.jpg" audio-track="por" description="Valéria S01E04 — NETFLIX.",Valéria S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981462.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nVzwRPpK6e2LPeN1C65iA7HVHcs.jpg" audio-track="por" description="Valéria S01E05 — NETFLIX.",Valéria S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981463.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jMVyDTbJ7up0d9D0TFACCA9UDiH.jpg" audio-track="por" description="Valéria S01E06 — NETFLIX.",Valéria S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981464.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9brAlgdZnOWKaCUrJuUDY2oE2x2.jpg" audio-track="por" description="Valéria S01E07 — NETFLIX.",Valéria S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981465.mp4
+#EXTINF:0 type="video" tvg-name="Valéria S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lDA0Q9wk1X2udALpr8xeupZpOYP.jpg" audio-track="por" description="Valéria S01E08 — NETFLIX.",Valéria S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1981466.mp4

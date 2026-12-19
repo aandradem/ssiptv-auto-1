@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qgS2PNyojSHi1c9rPv4UoOf8Rau.jpg" audio-track="por" description="I Love That for You S01E01 — PRIME VIDEO.",I Love That for You S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839833.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3B1F0vhYH6QpRpTjPb2wVE9OfO4.jpg" audio-track="por" description="I Love That for You S01E02 — PRIME VIDEO.",I Love That for You S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839834.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tAs7BvosKtyFHHREZruuD2q957D.jpg" audio-track="por" description="I Love That for You S01E03 — PRIME VIDEO.",I Love That for You S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839836.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/n5CX3yljij5aq6J2dsOEBhIkcrX.jpg" audio-track="por" description="I Love That for You S01E04 — PRIME VIDEO.",I Love That for You S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839837.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/btCl7j3VyJQZ5JTtf10axrSyzrr.jpg" audio-track="por" description="I Love That for You S01E05 — PRIME VIDEO.",I Love That for You S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839839.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tyR4eyaMCSIvkuw7iyY3KCJrCMN.jpg" audio-track="por" description="I Love That for You S01E06 — PRIME VIDEO.",I Love That for You S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839840.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/qppNbz1xBXnmB7oys6Cw8Bkq62x.jpg" audio-track="por" description="I Love That for You S01E07 — PRIME VIDEO.",I Love That for You S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839842.mp4
+#EXTINF:0 type="video" tvg-name="I Love That for You S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/pEdSfC5bizRpbABWdjc2DpxZzbM.jpg" audio-track="por" description="I Love That for You S01E08 — PRIME VIDEO.",I Love That for You S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839843.mp4

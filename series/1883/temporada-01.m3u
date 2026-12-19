@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="1883 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xwGZylrUoMDnioy0DRmMnpY3WQf.jpg" audio-track="por" description="1883 S01E01 — NETFLIX.",1883 S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931141.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rdNWQjFESo9nqNZSAmlPVSDhloA.jpg" audio-track="por" description="1883 S01E02 — NETFLIX.",1883 S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931142.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vtvlsFhen064XrpWfQWecx9dw5e.jpg" audio-track="por" description="1883 S01E03 — NETFLIX.",1883 S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931143.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/j1TGBsRsHnI1mDh7aI2R12ztjus.jpg" audio-track="por" description="1883 S01E04 — NETFLIX.",1883 S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931144.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5QsxHkxXcktqunh40xJJfdnTvI5.jpg" audio-track="por" description="1883 S01E05 — NETFLIX.",1883 S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931145.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/4SUAp585VcBRhgKVQUfntCGtAel.jpg" audio-track="por" description="1883 S01E06 — NETFLIX.",1883 S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931146.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/vAiUtQqahU2TeUHyLA8Ub6A19Q0.jpg" audio-track="por" description="1883 S01E07 — NETFLIX.",1883 S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931147.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8qwNxHjRpMxVQkbx8sNNRTGwZXz.jpg" audio-track="por" description="1883 S01E08 — NETFLIX.",1883 S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931148.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/qrGX4NYc02lKroktWBSWFHFgpb9.jpg" audio-track="por" description="1883 S01E09 — NETFLIX.",1883 S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931149.mp4
+#EXTINF:0 type="video" tvg-name="1883 S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7p1scBDa5XyRjzhp4yBhFUEI6mo.jpg" audio-track="por" description="1883 S01E10 — NETFLIX.",1883 S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1931150.mp4

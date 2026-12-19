@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/aEQHj1iEyA6rQWrYHX5ea1f4Hep.jpg" audio-track="por" description="Beauty in Black S03E01 — NETFLIX.",Beauty in Black S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360331.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/AbxeXK2l8V4g09eQdM5JjpjVc6m.jpg" audio-track="por" description="Beauty in Black S03E02 — NETFLIX.",Beauty in Black S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360332.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/yZXlRJphW8j15Ho2WJppRH6u2RT.jpg" audio-track="por" description="Beauty in Black S03E03 — NETFLIX.",Beauty in Black S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360333.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/iGyl6FXDpQB7RyeZvYhtMQoWlN9.jpg" audio-track="por" description="Beauty in Black S03E04 — NETFLIX.",Beauty in Black S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360334.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/pySGBybKpqkVCTeotViVDu0cv23.jpg" audio-track="por" description="Beauty in Black S03E05 — NETFLIX.",Beauty in Black S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360335.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/dnJEpUc7QKmfCxRJoxStZQlAbMr.jpg" audio-track="por" description="Beauty in Black S03E06 — NETFLIX.",Beauty in Black S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360336.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/x5t7PbZL0BjRBl6p04kZQ7Vrv70.jpg" audio-track="por" description="Beauty in Black S03E07 — NETFLIX.",Beauty in Black S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360337.mp4
+#EXTINF:0 type="video" tvg-name="Beauty in Black S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/lKyvddKbucMLXFXwqqirBhhawLN.jpg" audio-track="por" description="Beauty in Black S03E08 — NETFLIX.",Beauty in Black S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2360338.mp4

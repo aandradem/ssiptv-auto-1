@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Duvida S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9noS7wWT3tT1B3UcAMptfSatn2s.jpg" audio-track="por" description="Duvida S01E01 — NETFLIX.",Duvida S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917923.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nhSPZe25kBBN6QBYQ7H7c8FVF9q.jpg" audio-track="por" description="Duvida S01E02 — NETFLIX.",Duvida S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917924.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6LZezJQsYFlvshRFVbuSqn5Guax.jpg" audio-track="por" description="Duvida S01E03 — NETFLIX.",Duvida S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917925.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3DozGnPzj6qMbBojBNh3NWWv1qK.jpg" audio-track="por" description="Duvida S01E04 — NETFLIX.",Duvida S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917926.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/esy8DKrG0qyeGZj4x3pF30CHRre.jpg" audio-track="por" description="Duvida S01E05 — NETFLIX.",Duvida S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917927.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg" audio-track="por" description="Duvida S01E06 — NETFLIX.",Duvida S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917928.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg" audio-track="por" description="Duvida S01E07 — NETFLIX.",Duvida S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917929.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg" audio-track="por" description="Duvida S01E08 — NETFLIX.",Duvida S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917930.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg" audio-track="por" description="Duvida S01E09 — NETFLIX.",Duvida S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917931.mp4
+#EXTINF:0 type="video" tvg-name="Duvida S01E10" tvg-logo="https://image.tmdb.org/t/p/w500//ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg" audio-track="por" description="Duvida S01E10 — NETFLIX.",Duvida S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917932.mp4

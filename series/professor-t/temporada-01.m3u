@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Professor T S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tjrgCYArw6gkj0lcKJZINF0AkYH.jpg" audio-track="por" description="Professor T S01E01 — PRIME VIDEO.",Professor T S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832651.mp4
+#EXTINF:0 type="video" tvg-name="Professor T S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lZT5SWDcsu0br498kudsdsXR5DZ.jpg" audio-track="por" description="Professor T S01E02 — PRIME VIDEO.",Professor T S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832652.mp4
+#EXTINF:0 type="video" tvg-name="Professor T S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6qAaXTCudBicnJgaI4UwxeL2pyQ.jpg" audio-track="por" description="Professor T S01E03 — PRIME VIDEO.",Professor T S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832654.mp4
+#EXTINF:0 type="video" tvg-name="Professor T S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/y0Ih6wkRiPLibzln2gsvorHV7sK.jpg" audio-track="por" description="Professor T S01E04 — PRIME VIDEO.",Professor T S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832655.mp4
+#EXTINF:0 type="video" tvg-name="Professor T S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2I81bcc8x7UApJOztDAbSx2PGDx.jpg" audio-track="por" description="Professor T S01E05 — PRIME VIDEO.",Professor T S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832657.mp4
+#EXTINF:0 type="video" tvg-name="Professor T S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qIJyXymf83NoFaBTznal9E0y5WI.jpg" audio-track="por" description="Professor T S01E06 — PRIME VIDEO.",Professor T S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832658.mp4

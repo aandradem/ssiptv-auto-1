@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kLxSzStPZwRVIeSp30MGJuZaoaH.jpg" description="Casamento as Cegas Reino Unido - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/casamento-as-cegas-reino-unido/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kLxSzStPZwRVIeSp30MGJuZaoaH.jpg" description="Casamento as Cegas Reino Unido - Temporada 02 (11 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/casamento-as-cegas-reino-unido/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kLxSzStPZwRVIeSp30MGJuZaoaH.jpg" description="Casamento as Cegas Reino Unido - Temporada 03 (11 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/casamento-as-cegas-reino-unido/temporada-03.m3u

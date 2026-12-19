@@ -1,0 +1,15 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 02 (15 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 03 (15 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 04 (15 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 05 (15 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 06 (15 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/oVgdgopgWhQml6RBUTHGSQBen8l.jpg" description="The Closer - Temporada 07 (21 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-closer/temporada-07.m3u

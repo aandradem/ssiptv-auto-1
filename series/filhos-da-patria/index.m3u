@@ -1,0 +1,3 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/b4txYVFXLo35ZanmZ03fxViT8Zr.jpg" description="Filhos da Pátria - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/filhos-da-patria/temporada-01.m3u

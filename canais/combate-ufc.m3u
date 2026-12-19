@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="Combate.br" tvg-name="COMBATE FHD" tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" audio-track="por",COMBATE FHD
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/438039.m3u8
+#EXTINF:0 type="stream" tvg-id="Combate.br" tvg-name="COMBATE HD" tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" audio-track="por",COMBATE HD
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/438041.m3u8
+#EXTINF:0 type="stream" tvg-id="Combate.br" tvg-name="COMBATE SD" tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" audio-track="por",COMBATE SD
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/438043.m3u8
+#EXTINF:0 type="stream" tvg-id="Combate.br" tvg-name="COMBATE UHD" tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" audio-track="por",COMBATE UHD
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/809181.m3u8
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="UFC PARAMOUNT+ 1 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",UFC PARAMOUNT+ 1 HD²
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/231169.m3u8
+#EXTINF:0 type="stream" tvg-name="UFC PARAMOUNT+ 1 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",UFC PARAMOUNT+ 1 HD³
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/1770966.m3u8
+#EXTINF:0 type="stream" tvg-id="PremiereClubes.br" tvg-name="UFC PARAMOUNT+ 1 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",UFC PARAMOUNT+ 1 HD¹
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/233137.m3u8
+#EXTINF:0 type="stream" tvg-name="UFC PARAMOUNT+ 1 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",UFC PARAMOUNT+ 1 HD⁴
+#EXTGRP:COMBATE | UFC
+http://zzzip.lat:80/65689527/29278256/1770967.m3u8

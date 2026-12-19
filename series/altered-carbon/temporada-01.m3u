@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ooALj7w7cSi0D1UAfDNdNivibHS.jpg" audio-track="por" description="Altered Carbon S01E01 — NETFLIX.",Altered Carbon S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930973.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sKM7kmn6Pr1675AcIYFn8zU2d9M.jpg" audio-track="por" description="Altered Carbon S01E02 — NETFLIX.",Altered Carbon S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930974.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/heQWICxovrpeEetPCXGcDnQpZr7.jpg" audio-track="por" description="Altered Carbon S01E03 — NETFLIX.",Altered Carbon S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930975.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sqPG3xMNYi6askFoWxtFVDoQB7w.jpg" audio-track="por" description="Altered Carbon S01E04 — NETFLIX.",Altered Carbon S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930976.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/pQJULBF5JCdE55f6sZuUUApo1Rt.jpg" audio-track="por" description="Altered Carbon S01E05 — NETFLIX.",Altered Carbon S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930977.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nkEzvd6jR7iZIovpcqokig9oE9B.jpg" audio-track="por" description="Altered Carbon S01E06 — NETFLIX.",Altered Carbon S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930978.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/gsBHQCPcsD9g1BkQvUjh2l07dUa.jpg" audio-track="por" description="Altered Carbon S01E07 — NETFLIX.",Altered Carbon S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930979.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/93bY0G7hSITGEPNaNcvUJjw7Vkk.jpg" audio-track="por" description="Altered Carbon S01E08 — NETFLIX.",Altered Carbon S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930980.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/mYD1rcB9V8qi0oq8Miw7B3Oza7H.jpg" audio-track="por" description="Altered Carbon S01E09 — NETFLIX.",Altered Carbon S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930981.mp4
+#EXTINF:0 type="video" tvg-name="Altered Carbon S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/tDI2aratBNeIiIok4SY6hOnqWBE.jpg" audio-track="por" description="Altered Carbon S01E10 — NETFLIX.",Altered Carbon S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1930982.mp4

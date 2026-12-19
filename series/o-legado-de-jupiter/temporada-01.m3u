@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fkLyxnI9pKsfUoABbrb5z8xtmJJ.jpg" audio-track="por" description="O Legado de Júpiter S01E01 — NETFLIX.",O Legado de Júpiter S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004108.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/7mp86HhN05qFj1FJ6EhMUJwjzqR.jpg" audio-track="por" description="O Legado de Júpiter S01E02 — NETFLIX.",O Legado de Júpiter S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004109.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/miskGgAVDWk3bfl6049OTcH4yyk.jpg" audio-track="por" description="O Legado de Júpiter S01E03 — NETFLIX.",O Legado de Júpiter S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004110.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zDiSZSb7Mq2oMJBEEXIqTzQtH9Y.jpg" audio-track="por" description="O Legado de Júpiter S01E04 — NETFLIX.",O Legado de Júpiter S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004111.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/daLuedUIJKNmQBjXBccU46XF1Do.jpg" audio-track="por" description="O Legado de Júpiter S01E05 — NETFLIX.",O Legado de Júpiter S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004112.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eFVODVGmnV9f4z3PkZHdjoBPhNM.jpg" audio-track="por" description="O Legado de Júpiter S01E06 — NETFLIX.",O Legado de Júpiter S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004113.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bN4kx98cYf8tI8sClq6evnCMcEf.jpg" audio-track="por" description="O Legado de Júpiter S01E07 — NETFLIX.",O Legado de Júpiter S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004114.mp4
+#EXTINF:0 type="video" tvg-name="O Legado de Júpiter S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/nsyd0XggnfX0STjJTTxth7zk6hk.jpg" audio-track="por" description="O Legado de Júpiter S01E08 — NETFLIX.",O Legado de Júpiter S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004115.mp4

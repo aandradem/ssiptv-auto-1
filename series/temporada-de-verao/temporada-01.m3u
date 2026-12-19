@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3mQRk2XyrI4rccZIYUglePdgdHJ.jpg" audio-track="por" description="Temporada de Verão S01E01 — NETFLIX.",Temporada de Verão S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925755.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xfBctQ0UXqmUHo7ebu0XL2JixeT.jpg" audio-track="por" description="Temporada de Verão S01E02 — NETFLIX.",Temporada de Verão S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925756.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fNpYjXy0y36MC63pfR14Mq2zGg.jpg" audio-track="por" description="Temporada de Verão S01E03 — NETFLIX.",Temporada de Verão S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925757.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3xvwyJv5kdCuXb5p9L8RjSWdTH7.jpg" audio-track="por" description="Temporada de Verão S01E04 — NETFLIX.",Temporada de Verão S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925758.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xczobaclD5YfcS4Ab4gwTYa8Xvv.jpg" audio-track="por" description="Temporada de Verão S01E05 — NETFLIX.",Temporada de Verão S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925759.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/shBJEjFssqNkkmVglwBEAUjyzJw.jpg" audio-track="por" description="Temporada de Verão S01E06 — NETFLIX.",Temporada de Verão S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925760.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/vNn5Zx9xGyM4vhoftTPBkNZBw4C.jpg" audio-track="por" description="Temporada de Verão S01E07 — NETFLIX.",Temporada de Verão S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925761.mp4
+#EXTINF:0 type="video" tvg-name="Temporada de Verão S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/t5MGQjOMTl0HgFZrR5SO16kPmJW.jpg" audio-track="por" description="Temporada de Verão S01E08 — NETFLIX.",Temporada de Verão S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925762.mp4

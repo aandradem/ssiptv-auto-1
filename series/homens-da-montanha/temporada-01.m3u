@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mOfYNSHUqmsICzeFOg7Kbo0EE1E.jpg" audio-track="por" description="Homens da Montanha S01E01 — PRIME VIDEO.",Homens da Montanha S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939437.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fzQoefZLEcix70EviogOHRBg2WZ.jpg" audio-track="por" description="Homens da Montanha S01E02 — PRIME VIDEO.",Homens da Montanha S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939438.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4JbyAFCLYgYuYK1pi0N2D42LS3.jpg" audio-track="por" description="Homens da Montanha S01E03 — PRIME VIDEO.",Homens da Montanha S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939439.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3AEwOq3mnBc7RZTzc9QabCz5Qux.jpg" audio-track="por" description="Homens da Montanha S01E04 — PRIME VIDEO.",Homens da Montanha S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939440.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/u7hvtk5o1xO0KU8nlG1eeYxvUVB.jpg" audio-track="por" description="Homens da Montanha S01E05 — PRIME VIDEO.",Homens da Montanha S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939441.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lRdFQoQPSWJ6d4BtMPjJEBHMJ1T.jpg" audio-track="por" description="Homens da Montanha S01E06 — PRIME VIDEO.",Homens da Montanha S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939442.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/sFvFitu652LOmDWd82ebxYQvHqo.jpg" audio-track="por" description="Homens da Montanha S01E07 — PRIME VIDEO.",Homens da Montanha S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939443.mp4
+#EXTINF:0 type="video" tvg-name="Homens da Montanha S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1s9FKLvbkfQfhiWpoNn89zbkf7e.jpg" audio-track="por" description="Homens da Montanha S01E08 — PRIME VIDEO.",Homens da Montanha S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939444.mp4

@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/g0EOzImDRDveeJU38vIC2SYwKFb.jpg" description="Girls Incarcerated - Temporada 01 (8 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/girls-incarcerated/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/g0EOzImDRDveeJU38vIC2SYwKFb.jpg" description="Girls Incarcerated - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/girls-incarcerated/temporada-02.m3u

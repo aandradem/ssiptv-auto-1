@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="La Révolution S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/elN9enMRWHd2kNwu9rO4EgATcbh.jpg" audio-track="por" description="La Révolution S01E01 — NETFLIX.",La Révolution S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006908.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vLSBz4VZebHsG1bb3GnCoZqJecq.jpg" audio-track="por" description="La Révolution S01E02 — NETFLIX.",La Révolution S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006909.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3tDRstxeF6zRN0ra8Z2kItQTyYZ.jpg" audio-track="por" description="La Révolution S01E03 — NETFLIX.",La Révolution S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006910.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/c39h1jp7htZg7va6SaNIsOZzeyx.jpg" audio-track="por" description="La Révolution S01E04 — NETFLIX.",La Révolution S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006911.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vys71j8UY2wP3dRtdNx757IHGzW.jpg" audio-track="por" description="La Révolution S01E05 — NETFLIX.",La Révolution S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006912.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/deB32K0jP8btqjufwO7lcfWZVNH.jpg" audio-track="por" description="La Révolution S01E06 — NETFLIX.",La Révolution S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006913.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jqu6Uudy4UlO9r3At84KYssKYk5.jpg" audio-track="por" description="La Révolution S01E07 — NETFLIX.",La Révolution S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006914.mp4
+#EXTINF:0 type="video" tvg-name="La Révolution S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/rUvvicvfdSPkLrwq5Vqlnz67h24.jpg" audio-track="por" description="La Révolution S01E08 — NETFLIX.",La Révolution S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006915.mp4

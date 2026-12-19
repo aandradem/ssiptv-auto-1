@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xbP7nuxPuSXU4GvyQikEDsPNyqF.jpg" audio-track="por" description="Padre Brown S01E01 — PRIME VIDEO.",Padre Brown S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911175.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/8g8BMkQzmqFkJXVkLqM0fO1dyIw.jpg" audio-track="por" description="Padre Brown S01E02 — PRIME VIDEO.",Padre Brown S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911176.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8sQEDv8YSEQr8oEdOoIyCmphNIm.jpg" audio-track="por" description="Padre Brown S01E03 — PRIME VIDEO.",Padre Brown S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911177.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fZBHVVg51pLlUkIRDXb3dYTL8aJ.jpg" audio-track="por" description="Padre Brown S01E04 — PRIME VIDEO.",Padre Brown S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911178.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/m6CNIJEOFaRFjIRI99RRFjOHxgK.jpg" audio-track="por" description="Padre Brown S01E05 — PRIME VIDEO.",Padre Brown S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911179.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/uho75qcS06L6KeLBxRfEN1BAMl5.jpg" audio-track="por" description="Padre Brown S01E06 — PRIME VIDEO.",Padre Brown S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911180.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yScRhBq3bivyqsp3K92nHGAZFNC.jpg" audio-track="por" description="Padre Brown S01E07 — PRIME VIDEO.",Padre Brown S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911181.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/78p4cquJZ1KUTgMwZJyLvODngCq.jpg" audio-track="por" description="Padre Brown S01E08 — PRIME VIDEO.",Padre Brown S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911182.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/xrEWS2hrLwqmLV5IqmWZSyHvann.jpg" audio-track="por" description="Padre Brown S01E09 — PRIME VIDEO.",Padre Brown S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911183.mp4
+#EXTINF:0 type="video" tvg-name="Padre Brown S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7KHGhjIWy1TtxLdB2tBIirBqhgB.jpg" audio-track="por" description="Padre Brown S01E10 — PRIME VIDEO.",Padre Brown S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1911184.mp4

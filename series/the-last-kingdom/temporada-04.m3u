@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/mEFBr6MjtbXVXqsl3AaQztpPfd4.jpg" audio-track="por" description="The Last Kingdom S04E01 — NETFLIX.",The Last Kingdom S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030717.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/29d1bJeUi1wEmQ5wlJUGovKyUR4.jpg" audio-track="por" description="The Last Kingdom S04E02 — NETFLIX.",The Last Kingdom S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030718.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/mjeYrM7SP0oF5irr0aK5FiWOKwO.jpg" audio-track="por" description="The Last Kingdom S04E03 — NETFLIX.",The Last Kingdom S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030719.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/O6hd1VhRjX7v8n0tkF3VSeR2Q3.jpg" audio-track="por" description="The Last Kingdom S04E04 — NETFLIX.",The Last Kingdom S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030720.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/xyhxTMkZqYTxse3ZuEAG8CypPqy.jpg" audio-track="por" description="The Last Kingdom S04E05 — NETFLIX.",The Last Kingdom S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030721.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/djhliTupngQEl4O95wYRhiMns4V.jpg" audio-track="por" description="The Last Kingdom S04E06 — NETFLIX.",The Last Kingdom S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030722.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/dgdNFAxieoj5lzfo8b7YCBgC4uG.jpg" audio-track="por" description="The Last Kingdom S04E07 — NETFLIX.",The Last Kingdom S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030723.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/vnj8jUuj2013kpTPT1AROZoyHjg.jpg" audio-track="por" description="The Last Kingdom S04E08 — NETFLIX.",The Last Kingdom S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030724.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/mP4Dw6tlbIkne2w2hqZsJFn24pU.jpg" audio-track="por" description="The Last Kingdom S04E09 — NETFLIX.",The Last Kingdom S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030725.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/pv8kwcF2bAyumzyLBVPCZLJTkmL.jpg" audio-track="por" description="The Last Kingdom S04E10 — NETFLIX.",The Last Kingdom S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030726.mp4

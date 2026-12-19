@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Killjoys S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/cpG2i1aEZ9rD3MoVIoLcwfYVYfE.jpg" audio-track="por" description="Killjoys S05E01 — PRIME VIDEO.",Killjoys S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2370311.mp4

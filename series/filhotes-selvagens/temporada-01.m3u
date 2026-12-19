@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7lJCJGXp0FeEjeIkEO9EyEJwnYz.jpg" audio-track="por" description="Filhotes Selvagens S01E01 — NETFLIX.",Filhotes Selvagens S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839471.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xKg5XjNHBKHehBOb0DTvZhwR6MM.jpg" audio-track="por" description="Filhotes Selvagens S01E02 — NETFLIX.",Filhotes Selvagens S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839473.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6BvggDP6TrzHnfRFQbnul5LMe8i.jpg" audio-track="por" description="Filhotes Selvagens S01E03 — NETFLIX.",Filhotes Selvagens S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839474.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zq77TAi3YMBaPp4SBhX4L7Rt5Rh.jpg" audio-track="por" description="Filhotes Selvagens S01E04 — NETFLIX.",Filhotes Selvagens S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839476.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/oSQuqd7iiGPrVfQ74WJvJYNkbuL.jpg" audio-track="por" description="Filhotes Selvagens S01E05 — NETFLIX.",Filhotes Selvagens S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839477.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jIin127V3Loln9ZqFFeVxXu8Cll.jpg" audio-track="por" description="Filhotes Selvagens S01E06 — NETFLIX.",Filhotes Selvagens S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839479.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/3dSxwRDZdrWuSaptZgbUqEH16CO.jpg" audio-track="por" description="Filhotes Selvagens S01E07 — NETFLIX.",Filhotes Selvagens S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839480.mp4
+#EXTINF:0 type="video" tvg-name="Filhotes Selvagens S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4RoDsLieGAHjlvyyUBJ1mWBxfMt.jpg" audio-track="por" description="Filhotes Selvagens S01E08 — NETFLIX.",Filhotes Selvagens S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1839482.mp4

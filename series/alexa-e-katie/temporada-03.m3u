@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/8fh4xngP085YqW2BPMb4RYWhBSU.jpg" audio-track="por" description="Alexa e Katie S03E01 — NETFLIX.",Alexa e Katie S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913983.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/hCLbXdVrNNg0hIdVrBBdsZFTj6h.jpg" audio-track="por" description="Alexa e Katie S03E02 — NETFLIX.",Alexa e Katie S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913984.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/jsqQt8YHohhC1xANYKahAvNrJXu.jpg" audio-track="por" description="Alexa e Katie S03E03 — NETFLIX.",Alexa e Katie S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913985.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/xV4ZF4lHzL4EMn5taPHDqoDjthu.jpg" audio-track="por" description="Alexa e Katie S03E04 — NETFLIX.",Alexa e Katie S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913986.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/anmIOyTLKi6SIKtYhJE9hUMf678.jpg" audio-track="por" description="Alexa e Katie S03E05 — NETFLIX.",Alexa e Katie S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913987.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/boXp3N21gw1e1f4qSw9xUsCyTxt.jpg" audio-track="por" description="Alexa e Katie S03E06 — NETFLIX.",Alexa e Katie S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913988.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/eeUeWEmQlaY6qQj6KGNh89GSrXO.jpg" audio-track="por" description="Alexa e Katie S03E07 — NETFLIX.",Alexa e Katie S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913989.mp4
+#EXTINF:0 type="video" tvg-name="Alexa e Katie S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/wushaXXT2KladStFOUIc6gtycMg.jpg" audio-track="por" description="Alexa e Katie S03E08 — NETFLIX.",Alexa e Katie S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1913990.mp4

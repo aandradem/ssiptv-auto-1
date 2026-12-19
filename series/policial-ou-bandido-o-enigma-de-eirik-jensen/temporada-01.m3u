@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Policial ou Bandido: O Enigma de Eirik Jensen S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/aeHdetG8cept4Mu621EeTwOSzlT.jpg" audio-track="por" description="Policial ou Bandido: O Enigma de Eirik Jensen S01E01 — NETFLIX.",Policial ou Bandido: O Enigma de Eirik Jensen S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925159.mp4
+#EXTINF:0 type="video" tvg-name="Policial ou Bandido: O Enigma de Eirik Jensen S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rDRxPGIUtwxodhbOvqEBposwArQ.jpg" audio-track="por" description="Policial ou Bandido: O Enigma de Eirik Jensen S01E02 — NETFLIX.",Policial ou Bandido: O Enigma de Eirik Jensen S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925160.mp4
+#EXTINF:0 type="video" tvg-name="Policial ou Bandido: O Enigma de Eirik Jensen S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/euqbfc8leJ9fKvpRmf5gIEO8qHD.jpg" audio-track="por" description="Policial ou Bandido: O Enigma de Eirik Jensen S01E03 — NETFLIX.",Policial ou Bandido: O Enigma de Eirik Jensen S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925161.mp4
+#EXTINF:0 type="video" tvg-name="Policial ou Bandido: O Enigma de Eirik Jensen S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x68QGO9pAeiEDg4hBEUbBk7NlNR.jpg" audio-track="por" description="Policial ou Bandido: O Enigma de Eirik Jensen S01E04 — NETFLIX.",Policial ou Bandido: O Enigma de Eirik Jensen S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925162.mp4

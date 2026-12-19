@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1qfxHIRKUtwZItTeslcBUlQCRtN.jpg" audio-track="por" description="Black Earth Rising S01E01 — NETFLIX.",Black Earth Rising S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025219.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3b8vh97w2ZPe0IL5K43uYkmQvnZ.jpg" audio-track="por" description="Black Earth Rising S01E02 — NETFLIX.",Black Earth Rising S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025220.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/IDT4hhQxV46sn28vKf2mQ6ERg9.jpg" audio-track="por" description="Black Earth Rising S01E03 — NETFLIX.",Black Earth Rising S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025221.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xrSDXG8aVTXjUHnPxI4rVPG4IR.jpg" audio-track="por" description="Black Earth Rising S01E04 — NETFLIX.",Black Earth Rising S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025222.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yPTyesh52kw9EsGUCxWL4kVpf9u.jpg" audio-track="por" description="Black Earth Rising S01E05 — NETFLIX.",Black Earth Rising S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025223.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/uUcwaZSKmO9NuVbduZWsQe5UaW8.jpg" audio-track="por" description="Black Earth Rising S01E06 — NETFLIX.",Black Earth Rising S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025224.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9EERspZSLk00qtBUwJpzFHitKEb.jpg" audio-track="por" description="Black Earth Rising S01E07 — NETFLIX.",Black Earth Rising S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025225.mp4
+#EXTINF:0 type="video" tvg-name="Black Earth Rising S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/uMc3UTJO3hLeFgmJuJHj9vR8jFn.jpg" audio-track="por" description="Black Earth Rising S01E08 — NETFLIX.",Black Earth Rising S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025226.mp4

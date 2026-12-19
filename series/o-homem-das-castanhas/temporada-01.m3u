@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gtEg68XW1X5r76TzWG3l2zlh9IX.jpg" audio-track="por" description="O Homem das Castanhas S01E01 — NETFLIX.",O Homem das Castanhas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926985.mp4
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6BFYCAzaw4HONXAqIWkNUUVTQbJ.jpg" audio-track="por" description="O Homem das Castanhas S01E02 — NETFLIX.",O Homem das Castanhas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926986.mp4
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bL20yd7hEfkdSzntsefHSpe89vr.jpg" audio-track="por" description="O Homem das Castanhas S01E03 — NETFLIX.",O Homem das Castanhas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926987.mp4
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/v4E1xiMv2n217SzDYPR5oxcmi1D.jpg" audio-track="por" description="O Homem das Castanhas S01E04 — NETFLIX.",O Homem das Castanhas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926988.mp4
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qqg908EB8bkaWLI8MxWKsv4xNDV.jpg" audio-track="por" description="O Homem das Castanhas S01E05 — NETFLIX.",O Homem das Castanhas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926989.mp4
+#EXTINF:0 type="video" tvg-name="O Homem das Castanhas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lcxEeGhCA8kBjNpuw4nSvdITB57.jpg" audio-track="por" description="O Homem das Castanhas S01E06 — NETFLIX.",O Homem das Castanhas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926990.mp4

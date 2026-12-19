@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/sGmUJQyU5cPWJy6WttdKNT2LoA2.jpg" audio-track="por" description="Unicornio Implacavel S01E01 — NETFLIX.",Unicornio Implacavel S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915992.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/92v8QijV6geur3JwA9cT9rQ0mXt.jpg" audio-track="por" description="Unicornio Implacavel S01E02 — NETFLIX.",Unicornio Implacavel S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915993.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6jSc0pxe9cZnc3y6jHLNxgsmoX9.jpg" audio-track="por" description="Unicornio Implacavel S01E03 — NETFLIX.",Unicornio Implacavel S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915994.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cw6WJnH8hChrgL9MryO7slQWZVX.jpg" audio-track="por" description="Unicornio Implacavel S01E04 — NETFLIX.",Unicornio Implacavel S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915995.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jzsDDzAuOlwpNGvP5SPAslKgMJ6.jpg" audio-track="por" description="Unicornio Implacavel S01E05 — NETFLIX.",Unicornio Implacavel S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915996.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/yTGKdmuEmnjVrrnOBtNNPQhBE1v.jpg" audio-track="por" description="Unicornio Implacavel S01E06 — NETFLIX.",Unicornio Implacavel S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915997.mp4
+#EXTINF:0 type="video" tvg-name="Unicornio Implacavel S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9Yrr0ivxmQI42n2TjlWjbCybLKS.jpg" audio-track="por" description="Unicornio Implacavel S01E07 — NETFLIX.",Unicornio Implacavel S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915998.mp4

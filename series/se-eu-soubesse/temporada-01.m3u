@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/AvApWZ2wpBKKbLSmMsVnO5L1WwA.jpg" audio-track="por" description="Se Eu Soubesse S01E01 — NETFLIX.",Se Eu Soubesse S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924255.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jywYGV9VO5ljV0NuhOvoPwWDFJN.jpg" audio-track="por" description="Se Eu Soubesse S01E02 — NETFLIX.",Se Eu Soubesse S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924256.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xkudmE9XfOf3xUbqRkPV8dsNQ2m.jpg" audio-track="por" description="Se Eu Soubesse S01E03 — NETFLIX.",Se Eu Soubesse S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924257.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/j7MVHi3DF1d3mNoKGHCfJtWBG1F.jpg" audio-track="por" description="Se Eu Soubesse S01E04 — NETFLIX.",Se Eu Soubesse S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924258.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/424r9uR1JChXR40OLE2jhQp24Za.jpg" audio-track="por" description="Se Eu Soubesse S01E05 — NETFLIX.",Se Eu Soubesse S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924259.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jzxd2wCTcqIZgx2H91oNC05P7FG.jpg" audio-track="por" description="Se Eu Soubesse S01E06 — NETFLIX.",Se Eu Soubesse S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924260.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pflmXjYoIB6oLjgCl70FTFZGfTF.jpg" audio-track="por" description="Se Eu Soubesse S01E07 — NETFLIX.",Se Eu Soubesse S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924261.mp4
+#EXTINF:0 type="video" tvg-name="Se Eu Soubesse S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/wFfPonlNcYJFcAQMChPbm0SS6DS.jpg" audio-track="por" description="Se Eu Soubesse S01E08 — NETFLIX.",Se Eu Soubesse S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924262.mp4

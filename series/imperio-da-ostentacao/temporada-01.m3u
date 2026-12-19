@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ArbZ1zTJAEQ8Jl0NgltT6qjXxNa.jpg" audio-track="por" description="Império da Ostentação S01E01 — NETFLIX.",Império da Ostentação S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024233.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kz6b1DI4HqCLCrQWl9lQxUqIP13.jpg" audio-track="por" description="Império da Ostentação S01E02 — NETFLIX.",Império da Ostentação S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024234.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mDHH8wfDHi7TDk434fIKD1FqcKb.jpg" audio-track="por" description="Império da Ostentação S01E03 — NETFLIX.",Império da Ostentação S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024235.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cPxzzp0RZubI64Ptt7ZHvMz9fks.jpg" audio-track="por" description="Império da Ostentação S01E04 — NETFLIX.",Império da Ostentação S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024236.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5Da0bWKoq2fTnDG3HPvES6N0C6b.jpg" audio-track="por" description="Império da Ostentação S01E05 — NETFLIX.",Império da Ostentação S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024237.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7kmb3jJwWvKSTCaw8gPPJ85m9LX.jpg" audio-track="por" description="Império da Ostentação S01E06 — NETFLIX.",Império da Ostentação S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024238.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/1JtMuzT34jhaoyHxt802d9Up6Ix.jpg" audio-track="por" description="Império da Ostentação S01E07 — NETFLIX.",Império da Ostentação S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024239.mp4
+#EXTINF:0 type="video" tvg-name="Império da Ostentação S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/mQVqBhsvSLguc9nGc4OTMVwFJEI.jpg" audio-track="por" description="Império da Ostentação S01E08 — NETFLIX.",Império da Ostentação S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024240.mp4

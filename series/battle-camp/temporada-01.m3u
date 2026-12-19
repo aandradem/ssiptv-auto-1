@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/50beRqkuxjvbjqVkxJdr5gYitdK.jpg" audio-track="por" description="Battle Camp S01E01 — NETFLIX.",Battle Camp S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916323.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/x9R07C430T8QNieaNR0870paPum.jpg" audio-track="por" description="Battle Camp S01E02 — NETFLIX.",Battle Camp S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916324.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aQvEv831kp7I1SkUgUsMIGzDh0l.jpg" audio-track="por" description="Battle Camp S01E03 — NETFLIX.",Battle Camp S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916325.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5pYEPCh9jp6OhlMIKiJLVsPtdjQ.jpg" audio-track="por" description="Battle Camp S01E04 — NETFLIX.",Battle Camp S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916326.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wnrMOVPhgeuuguL894P9DzfB6R2.jpg" audio-track="por" description="Battle Camp S01E05 — NETFLIX.",Battle Camp S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916327.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/823SjomfA6SqECcYZy506b7rmjT.jpg" audio-track="por" description="Battle Camp S01E06 — NETFLIX.",Battle Camp S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916328.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iEodqf9iVDEZlKvGRA09iSz9Iei.jpg" audio-track="por" description="Battle Camp S01E07 — NETFLIX.",Battle Camp S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916329.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8Z4Va48CHk2KQbs1PL28ELKCNQl.jpg" audio-track="por" description="Battle Camp S01E08 — NETFLIX.",Battle Camp S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916330.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/aZiXkR1xB8Kln83gmX8QdmRWMLn.jpg" audio-track="por" description="Battle Camp S01E09 — NETFLIX.",Battle Camp S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916331.mp4
+#EXTINF:0 type="video" tvg-name="Battle Camp S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/1B691FCVyK2s5iGd7SyAD5WPbPc.jpg" audio-track="por" description="Battle Camp S01E10 — NETFLIX.",Battle Camp S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916332.mp4

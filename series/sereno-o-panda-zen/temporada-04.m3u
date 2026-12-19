@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sereno: O Panda Zen S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/tyrI0BwJ047wy9djwmUzk4kC6Ic.jpg" audio-track="por" description="Sereno: O Panda Zen S04E01 — Infantil e Animação.",Sereno: O Panda Zen S04E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2413132.mp4
+#EXTINF:0 type="video" tvg-name="Sereno: O Panda Zen S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/eVyZHy0902AXkke3Dpms92Wo2M8.jpg" audio-track="por" description="Sereno: O Panda Zen S04E02 — Infantil e Animação.",Sereno: O Panda Zen S04E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2413135.mp4
+#EXTINF:0 type="video" tvg-name="Sereno: O Panda Zen S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/95fbhFLdsNi6UdH5cLMeLg2qMPf.jpg" audio-track="por" description="Sereno: O Panda Zen S04E03 — Infantil e Animação.",Sereno: O Panda Zen S04E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2413138.mp4
+#EXTINF:0 type="video" tvg-name="Sereno: O Panda Zen S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/9tQO7OOYE74MK32g3yiKJ7uYazP.jpg" audio-track="por" description="Sereno: O Panda Zen S04E04 — Infantil e Animação.",Sereno: O Panda Zen S04E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2413141.mp4
+#EXTINF:0 type="video" tvg-name="Sereno: O Panda Zen S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/jsCBGYT5Te24HBJkqvzdGnU132A.jpg" audio-track="por" description="Sereno: O Panda Zen S04E05 — Infantil e Animação.",Sereno: O Panda Zen S04E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2413144.mp4

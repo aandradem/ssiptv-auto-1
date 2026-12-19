@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tXzuiWlK9sEwp7HiaJSjy6Dz8aM.jpg" description="Harina - Temporada 01 (8 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/harina/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tXzuiWlK9sEwp7HiaJSjy6Dz8aM.jpg" description="Harina - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/harina/temporada-02.m3u

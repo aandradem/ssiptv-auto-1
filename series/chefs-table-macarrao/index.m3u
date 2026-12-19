@@ -1,0 +1,15 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 02 (6 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 03 (6 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 04 (4 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 05 (4 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 06 (4 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aCwplm9wjkqc6gi2O16O9AqjZpY.jpg" description="Chefs Table Macarrao - Temporada 07 (4 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chefs-table-macarrao/temporada-07.m3u

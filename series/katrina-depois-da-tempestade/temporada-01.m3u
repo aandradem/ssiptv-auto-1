@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Katrina Depois da Tempestade S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9fFAGNo9WxggpkdhTkzvHsR0Lyr.jpg" audio-track="por" description="Katrina Depois da Tempestade S01E01 — NETFLIX.",Katrina Depois da Tempestade S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914868.mp4
+#EXTINF:0 type="video" tvg-name="Katrina Depois da Tempestade S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3hrhhDzCKUZa8XJ8vmirXhuNWte.jpg" audio-track="por" description="Katrina Depois da Tempestade S01E02 — NETFLIX.",Katrina Depois da Tempestade S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914869.mp4
+#EXTINF:0 type="video" tvg-name="Katrina Depois da Tempestade S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ylNdfMIgQ9qY1wVH0TnyPpvd3ie.jpg" audio-track="por" description="Katrina Depois da Tempestade S01E03 — NETFLIX.",Katrina Depois da Tempestade S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914870.mp4

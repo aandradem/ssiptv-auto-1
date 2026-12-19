@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uOQCBlLmwWlv6W2Dv0isZ6vw6HF.jpg" audio-track="por" description="Anatomia de um Escândalo S01E01 — NETFLIX.",Anatomia de um Escândalo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925287.mp4
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uBxFR6TuiNGjeP8NQJCwB1jlKSv.jpg" audio-track="por" description="Anatomia de um Escândalo S01E02 — NETFLIX.",Anatomia de um Escândalo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925288.mp4
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6nQz7L7TzvYZhRsfBDJMbZqftGF.jpg" audio-track="por" description="Anatomia de um Escândalo S01E03 — NETFLIX.",Anatomia de um Escândalo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925289.mp4
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8x2XmRzUeCyEfFdSIzBEfjNInEx.jpg" audio-track="por" description="Anatomia de um Escândalo S01E04 — NETFLIX.",Anatomia de um Escândalo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925290.mp4
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5B7Pg1LSrKBQB1V75Ez9PCC66xA.jpg" audio-track="por" description="Anatomia de um Escândalo S01E05 — NETFLIX.",Anatomia de um Escândalo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925291.mp4
+#EXTINF:0 type="video" tvg-name="Anatomia de um Escândalo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/fW0b3qQjg8tWudB5sw4hAuk8OpZ.jpg" audio-track="por" description="Anatomia de um Escândalo S01E06 — NETFLIX.",Anatomia de um Escândalo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925292.mp4

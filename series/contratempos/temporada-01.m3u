@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Contratempos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/kPimPalHujOb1IOjLztMThNCdZg.jpg" audio-track="por" description="Contratempos S01E01 — PRIME VIDEO.",Contratempos S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839336.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lCSkqO2lPcklApL6jEq2bF6dCxC.jpg" audio-track="por" description="Contratempos S01E03 — PRIME VIDEO.",Contratempos S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839337.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/AiBMq2lspqAmmXkVceMnXkeC1Re.jpg" audio-track="por" description="Contratempos S01E04 — PRIME VIDEO.",Contratempos S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839339.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/b0VrfUdGd9iBvkyTRQZ2DGpW9zu.jpg" audio-track="por" description="Contratempos S01E05 — PRIME VIDEO.",Contratempos S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839340.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/abpAy9Y35aTXiGvTZRYQmJ270gi.jpg" audio-track="por" description="Contratempos S01E06 — PRIME VIDEO.",Contratempos S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839342.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/igVQZ7YLxgijJ1Xi6rysfHavX67.jpg" audio-track="por" description="Contratempos S01E07 — PRIME VIDEO.",Contratempos S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839343.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/nwaxo5bp0S5E0g30S0lmmJ1gYeX.jpg" audio-track="por" description="Contratempos S01E08 — PRIME VIDEO.",Contratempos S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839345.mp4
+#EXTINF:0 type="video" tvg-name="Contratempos S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//gKkxWhFa1g4AZSNjAWWwK9KoPhZ.jpg" audio-track="por" description="Contratempos S01E09 — PRIME VIDEO.",Contratempos S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1839346.mp4

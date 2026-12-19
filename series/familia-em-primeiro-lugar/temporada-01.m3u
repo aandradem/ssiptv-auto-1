@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8KNn3HdBcZkOsl61OJgFOfdFzrh.jpg" audio-track="por" description="Família em Primeiro Lugar S01E01 — NETFLIX.",Família em Primeiro Lugar S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923283.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lmm73ePxKMo9cdA0ziStHv5ZUlJ.jpg" audio-track="por" description="Família em Primeiro Lugar S01E02 — NETFLIX.",Família em Primeiro Lugar S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923284.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zLQW5RojkMrbTRiVieNarwfgl4g.jpg" audio-track="por" description="Família em Primeiro Lugar S01E03 — NETFLIX.",Família em Primeiro Lugar S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923285.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cbpF6BrSMO9tGz05tvoTigvlrBd.jpg" audio-track="por" description="Família em Primeiro Lugar S01E04 — NETFLIX.",Família em Primeiro Lugar S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923286.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zULm4IJLKTgvdn7SR64MKaDXGdk.jpg" audio-track="por" description="Família em Primeiro Lugar S01E05 — NETFLIX.",Família em Primeiro Lugar S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923287.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nb1ciX2IDBpgk4kf4fTGxLGZGuU.jpg" audio-track="por" description="Família em Primeiro Lugar S01E06 — NETFLIX.",Família em Primeiro Lugar S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923288.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7mifx8vLe7OJRGnv2omLGG4o74d.jpg" audio-track="por" description="Família em Primeiro Lugar S01E07 — NETFLIX.",Família em Primeiro Lugar S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923289.mp4
+#EXTINF:0 type="video" tvg-name="Família em Primeiro Lugar S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6Qwl743EcPQemsDyoZcxqeFOIaD.jpg" audio-track="por" description="Família em Primeiro Lugar S01E08 — NETFLIX.",Família em Primeiro Lugar S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923290.mp4

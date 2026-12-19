@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Um Planeta Perfeito S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6CamZ5AUTOVKl3Ez0U68mWxyN48.jpg" audio-track="por" description="Um Planeta Perfeito S01E01 — PRIME VIDEO.",Um Planeta Perfeito S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1854532.mp4
+#EXTINF:0 type="video" tvg-name="Um Planeta Perfeito S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kYY9vP7Kp7XNZonzKJbvWxvAqyw.jpg" audio-track="por" description="Um Planeta Perfeito S01E02 — PRIME VIDEO.",Um Planeta Perfeito S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1854534.mp4
+#EXTINF:0 type="video" tvg-name="Um Planeta Perfeito S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8VntFUlyjbBf1Q0k5GZEoqXLcYZ.jpg" audio-track="por" description="Um Planeta Perfeito S01E03 — PRIME VIDEO.",Um Planeta Perfeito S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1854535.mp4
+#EXTINF:0 type="video" tvg-name="Um Planeta Perfeito S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/19XObQpj50yWHM0LJ541vWG6iWR.jpg" audio-track="por" description="Um Planeta Perfeito S01E04 — PRIME VIDEO.",Um Planeta Perfeito S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1854537.mp4
+#EXTINF:0 type="video" tvg-name="Um Planeta Perfeito S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kRkRQMkb6K8sNqN7batxt3UoAPD.jpg" audio-track="por" description="Um Planeta Perfeito S01E05 — PRIME VIDEO.",Um Planeta Perfeito S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1854538.mp4

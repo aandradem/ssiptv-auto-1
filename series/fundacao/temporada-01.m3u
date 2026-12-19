@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fundação S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eYwAsUtxMxyGv1qJ9asMftaqjUE.jpg" audio-track="por" description="Fundação S01E01 — APPLE TV+.",Fundação S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948716.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uC0BRA2QgSKZnswPAdaw1u5UwWf.jpg" audio-track="por" description="Fundação S01E02 — APPLE TV+.",Fundação S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948717.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cU2elll7NKNGnXxmDPSFntlJnul.jpg" audio-track="por" description="Fundação S01E03 — APPLE TV+.",Fundação S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948718.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/k0sNoraOGogMPnzn68Ws973PtEN.jpg" audio-track="por" description="Fundação S01E04 — APPLE TV+.",Fundação S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948719.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dIjF3UqGq0Rqa0yJ6QpMQtpo3xu.jpg" audio-track="por" description="Fundação S01E05 — APPLE TV+.",Fundação S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948720.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/v7E6LyZoEgNwtCwS2l17Q0irFZf.jpg" audio-track="por" description="Fundação S01E06 — APPLE TV+.",Fundação S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948721.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/xFFvPC2E2pvItVpz6VHdSD8WxJ1.jpg" audio-track="por" description="Fundação S01E07 — APPLE TV+.",Fundação S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948722.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lTr4e8NpKN60X3fd24FAxiY32WB.jpg" audio-track="por" description="Fundação S01E08 — APPLE TV+.",Fundação S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948723.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/oB5uoHXfPIFeDkmfSrHL8SdxAAS.jpg" audio-track="por" description="Fundação S01E09 — APPLE TV+.",Fundação S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948724.mp4
+#EXTINF:0 type="video" tvg-name="Fundação S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/tJXAQitxYZ4QjghdgDJrKPsbJUx.jpg" audio-track="por" description="Fundação S01E10 — APPLE TV+.",Fundação S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948725.mp4

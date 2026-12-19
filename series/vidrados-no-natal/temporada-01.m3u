@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vidrados no Natal S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//fNrKfD2igYvN4nlW0yNACKqToHL.jpg" audio-track="por" description="Vidrados no Natal S01E01 — NETFLIX.",Vidrados no Natal S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926239.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados no Natal S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//fNrKfD2igYvN4nlW0yNACKqToHL.jpg" audio-track="por" description="Vidrados no Natal S01E02 — NETFLIX.",Vidrados no Natal S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926240.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados no Natal S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//fNrKfD2igYvN4nlW0yNACKqToHL.jpg" audio-track="por" description="Vidrados no Natal S01E03 — NETFLIX.",Vidrados no Natal S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926241.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados no Natal S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//fNrKfD2igYvN4nlW0yNACKqToHL.jpg" audio-track="por" description="Vidrados no Natal S01E04 — NETFLIX.",Vidrados no Natal S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926242.mp4

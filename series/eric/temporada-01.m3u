@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Eric S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yI3fE4QGvk7UC8UzidD2uF9hcVy.jpg" audio-track="por" description="Eric S01E01 — NETFLIX.",Eric S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920038.mp4
+#EXTINF:0 type="video" tvg-name="Eric S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/k1JnFXNOayiPwyTGXhVWxSEnWRj.jpg" audio-track="por" description="Eric S01E02 — NETFLIX.",Eric S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920039.mp4
+#EXTINF:0 type="video" tvg-name="Eric S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9dhHjoyC3o4tGSLjMtU5rZnw28y.jpg" audio-track="por" description="Eric S01E03 — NETFLIX.",Eric S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920040.mp4
+#EXTINF:0 type="video" tvg-name="Eric S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/imvCPQkF8f9b8fnqo437iwZ2fpN.jpg" audio-track="por" description="Eric S01E04 — NETFLIX.",Eric S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920041.mp4
+#EXTINF:0 type="video" tvg-name="Eric S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/aQgnjxntc3oYtKcRC9zrEPx2Hc3.jpg" audio-track="por" description="Eric S01E05 — NETFLIX.",Eric S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920042.mp4
+#EXTINF:0 type="video" tvg-name="Eric S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/fYl61UW4fb41rCr35x8kRnYJMmb.jpg" audio-track="por" description="Eric S01E06 — NETFLIX.",Eric S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920043.mp4

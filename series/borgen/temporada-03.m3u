@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Borgen S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/wpwmIRURyBFtswfLYk9i5qWoaAu.jpg" audio-track="por" description="Borgen S03E01 — NETFLIX.",Borgen S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025871.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/rbkil6r8PPDJelCdwmvq1SFs7j5.jpg" audio-track="por" description="Borgen S03E02 — NETFLIX.",Borgen S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025872.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/qV3EPGxSRQ71I35i19r9xPv5t2V.jpg" audio-track="por" description="Borgen S03E03 — NETFLIX.",Borgen S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025873.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/pdq7sjbsjMedPYnqUkDJNTpRtVm.jpg" audio-track="por" description="Borgen S03E04 — NETFLIX.",Borgen S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025874.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/aa60VFmvWpO22de5mm0v6wutgGU.jpg" audio-track="por" description="Borgen S03E05 — NETFLIX.",Borgen S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025875.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/3Yd1LZt9nlot3fwwPObePwzlHYD.jpg" audio-track="por" description="Borgen S03E06 — NETFLIX.",Borgen S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025876.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/kyxxWxJUniimge8tnYuV314dQxg.jpg" audio-track="por" description="Borgen S03E07 — NETFLIX.",Borgen S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025877.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/dsEqVOnG2RWpR4ex4zKHOypMyXd.jpg" audio-track="por" description="Borgen S03E08 — NETFLIX.",Borgen S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025878.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/43pASmtPRhvcgOFinI5mvMFlMVK.jpg" audio-track="por" description="Borgen S03E09 — NETFLIX.",Borgen S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025879.mp4
+#EXTINF:0 type="video" tvg-name="Borgen S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/bdSd7K3ny9ORXRDXtAu2QWgr3Oa.jpg" audio-track="por" description="Borgen S03E10 — NETFLIX.",Borgen S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025880.mp4

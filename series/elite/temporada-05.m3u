@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Elite S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/bYEYT3lCXCeGZPXcV2me7X0v4gY.jpg" audio-track="por" description="Elite S05E01 — NETFLIX.",Elite S05E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331539.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/uuVn3mst8Vbubyu6h8p79nnf433.jpg" audio-track="por" description="Elite S05E02 — NETFLIX.",Elite S05E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331540.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/x8tPXWIZaYBIb0tj4DJWPbg0qtP.jpg" audio-track="por" description="Elite S05E03 — NETFLIX.",Elite S05E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331541.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/sRjNJcda9xDw4urV8VuBi8N3mMN.jpg" audio-track="por" description="Elite S05E04 — NETFLIX.",Elite S05E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331542.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/4XDtr33bjKupGfeH9WzksqkTwfy.jpg" audio-track="por" description="Elite S05E05 — NETFLIX.",Elite S05E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331543.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/sWTkwWVgkMMsTk2dLczBCg2yNkJ.jpg" audio-track="por" description="Elite S05E06 — NETFLIX.",Elite S05E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331544.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/dmINJzUZy36cfn9hmjqUxTgGbM1.jpg" audio-track="por" description="Elite S05E07 — NETFLIX.",Elite S05E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331545.mp4
+#EXTINF:0 type="video" tvg-name="Elite S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/mKVycCiRy9JBUkBE7sjcQ2KnTRC.jpg" audio-track="por" description="Elite S05E08 — NETFLIX.",Elite S05E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2331546.mp4

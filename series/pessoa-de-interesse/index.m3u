@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftFa4VNDtGzOM9oJKDDWgFXee88.jpg" description="Pessoa de Interesse - Temporada 01 (23 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pessoa-de-interesse/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftFa4VNDtGzOM9oJKDDWgFXee88.jpg" description="Pessoa de Interesse - Temporada 02 (22 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pessoa-de-interesse/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftFa4VNDtGzOM9oJKDDWgFXee88.jpg" description="Pessoa de Interesse - Temporada 03 (23 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pessoa-de-interesse/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftFa4VNDtGzOM9oJKDDWgFXee88.jpg" description="Pessoa de Interesse - Temporada 04 (22 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pessoa-de-interesse/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftFa4VNDtGzOM9oJKDDWgFXee88.jpg" description="Pessoa de Interesse - Temporada 05 (13 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pessoa-de-interesse/temporada-05.m3u

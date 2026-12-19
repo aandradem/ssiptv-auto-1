@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/687o8DWHqEaiz1w7ye0EJaAPYFl.jpg" audio-track="por" description="Amor no Espectro: EUA S01E01 — NETFLIX.",Amor no Espectro: EUA S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964560.mp4
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rNJIwvqmpf6K6Z2M7Zwcvgs63QW.jpg" audio-track="por" description="Amor no Espectro: EUA S01E02 — NETFLIX.",Amor no Espectro: EUA S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964561.mp4
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vLNbizEAvlZdLbvUzKhje7u1CV3.jpg" audio-track="por" description="Amor no Espectro: EUA S01E03 — NETFLIX.",Amor no Espectro: EUA S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964562.mp4
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5zKWwEUy8nkffpmDAvGXo3joGB2.jpg" audio-track="por" description="Amor no Espectro: EUA S01E04 — NETFLIX.",Amor no Espectro: EUA S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964563.mp4
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/48jcUheYgMEsEwpAQIVXKJ9Vl9X.jpg" audio-track="por" description="Amor no Espectro: EUA S01E05 — NETFLIX.",Amor no Espectro: EUA S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964564.mp4
+#EXTINF:0 type="video" tvg-name="Amor no Espectro: EUA S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/le0psbZ9K6RAxopwtDXzPzZiRpu.jpg" audio-track="por" description="Amor no Espectro: EUA S01E06 — NETFLIX.",Amor no Espectro: EUA S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1964565.mp4

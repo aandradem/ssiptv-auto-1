@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1219lDUVoeFRchoUTpxCBrYWTaF.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E01 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826216.mp4
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lk78gOnzweyvNqQj8Hrr79sG7wU.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E02 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826217.mp4
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/89qJKEVokn9bQXWvLNB7si3tsE4.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E03 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826219.mp4
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wllaPw4eQAPgLXFsL3439ukbwxb.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E04 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826220.mp4
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xyil2rOfwA315X5zZn5dINIrTqd.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E05 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826222.mp4
+#EXTINF:0 type="video" tvg-name="A Terapia por Sebastian Fitzek S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2GbuW0sXEMSUj7YUE8D13b8bXTr.jpg" audio-track="por" description="A Terapia por Sebastian Fitzek S01E06 — PRIME VIDEO.",A Terapia por Sebastian Fitzek S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826223.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/zOWWItPquhqhxsvfmRYt29VGtB5.jpg" audio-track="por" description="Home Before Dark S01E01 — APPLE TV+.",Home Before Dark S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948907.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tDtsqShsht2ZIQ5f0zMQ7pIN6P9.jpg" audio-track="por" description="Home Before Dark S01E02 — APPLE TV+.",Home Before Dark S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948908.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jow0ffuFRr8lAMpG8cjyhBXs5KP.jpg" audio-track="por" description="Home Before Dark S01E03 — APPLE TV+.",Home Before Dark S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948909.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/A145hy0HJEmOh6FC7tPDAV9LTJB.jpg" audio-track="por" description="Home Before Dark S01E04 — APPLE TV+.",Home Before Dark S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948910.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dESO92VTgVXYXyMv58n0CuOxbOr.jpg" audio-track="por" description="Home Before Dark S01E05 — APPLE TV+.",Home Before Dark S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948911.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dgtPT9HdOMzYhhBjfcwHuy5AWTP.jpg" audio-track="por" description="Home Before Dark S01E06 — APPLE TV+.",Home Before Dark S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948912.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hgmqoYd6nmu9jRQM0kF56p9lfuK.jpg" audio-track="por" description="Home Before Dark S01E07 — APPLE TV+.",Home Before Dark S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948913.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yDIXCg1FtoOlu3q6CiJtswCFUGY.jpg" audio-track="por" description="Home Before Dark S01E08 — APPLE TV+.",Home Before Dark S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948914.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/o5H7DrIiOdXzrz4NKvVHKBWhzQR.jpg" audio-track="por" description="Home Before Dark S01E09 — APPLE TV+.",Home Before Dark S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948915.mp4
+#EXTINF:0 type="video" tvg-name="Home Before Dark S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/x1LtDBuEqqYAGyGxd3Ur7eXK1pf.jpg" audio-track="por" description="Home Before Dark S01E10 — APPLE TV+.",Home Before Dark S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948916.mp4

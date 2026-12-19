@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rvBwbpo8W6MK7x3A9tk8MSfxeR7.jpg" audio-track="por" description="The End of the F***ing World S01E01 — NETFLIX.",The End of the F***ing World S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928238.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kbzfiCUR91lwOnb7ZVotGwRV70J.jpg" audio-track="por" description="The End of the F***ing World S01E02 — NETFLIX.",The End of the F***ing World S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928239.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/nPgo8ry2R0cafU88qvKUZYDEg9b.jpg" audio-track="por" description="The End of the F***ing World S01E03 — NETFLIX.",The End of the F***ing World S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928240.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cD0dtQgiP0wWZjfUvKYqTbgmuzg.jpg" audio-track="por" description="The End of the F***ing World S01E04 — NETFLIX.",The End of the F***ing World S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928241.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qPtb0IZtE69fdLsmhePSECIqXFJ.jpg" audio-track="por" description="The End of the F***ing World S01E05 — NETFLIX.",The End of the F***ing World S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928242.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/vUOOHvbWVh8m2nZCr4hFDnFWBtM.jpg" audio-track="por" description="The End of the F***ing World S01E06 — NETFLIX.",The End of the F***ing World S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928243.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/sj4bVxoVdSE1qrQ2yqrBZhO9KuO.jpg" audio-track="por" description="The End of the F***ing World S01E07 — NETFLIX.",The End of the F***ing World S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928244.mp4
+#EXTINF:0 type="video" tvg-name="The End of the F***ing World S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6LtGAUpFpH7mFVU4uXnlSlF7a6E.jpg" audio-track="por" description="The End of the F***ing World S01E08 — NETFLIX.",The End of the F***ing World S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928245.mp4

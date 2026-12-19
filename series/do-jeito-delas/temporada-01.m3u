@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/QUL6EEA3RMwnCUeeTNsjLEJIta.jpg" audio-track="por" description="Do Jeito Delas S01E01 — NETFLIX.",Do Jeito Delas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924005.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/agoVsLBdYHIMiJKkC5woT4tMmO2.jpg" audio-track="por" description="Do Jeito Delas S01E02 — NETFLIX.",Do Jeito Delas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924006.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8Zfd5LnLNlBBFOI7ekVf9pYaTa2.jpg" audio-track="por" description="Do Jeito Delas S01E03 — NETFLIX.",Do Jeito Delas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924007.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mX7st1ZhP7h2lDQPNu3dgYHfILy.jpg" audio-track="por" description="Do Jeito Delas S01E04 — NETFLIX.",Do Jeito Delas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924008.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/phzFMi5YTv7vfXjMukN1myQ4bwI.jpg" audio-track="por" description="Do Jeito Delas S01E05 — NETFLIX.",Do Jeito Delas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924009.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/An0Mx7mboZl4TK4ojSMqdooOcda.jpg" audio-track="por" description="Do Jeito Delas S01E06 — NETFLIX.",Do Jeito Delas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924010.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7qfpKebFNMiAfBolcLTyiMdrbnj.jpg" audio-track="por" description="Do Jeito Delas S01E07 — NETFLIX.",Do Jeito Delas S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924011.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lhoh4U4pcozVYuS1vjOj5ZU7Efy.jpg" audio-track="por" description="Do Jeito Delas S01E08 — NETFLIX.",Do Jeito Delas S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924012.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/2XHHAzM3wk3irfujO1mjosKmAc8.jpg" audio-track="por" description="Do Jeito Delas S01E09 — NETFLIX.",Do Jeito Delas S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924013.mp4
+#EXTINF:0 type="video" tvg-name="Do Jeito Delas S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/sFiOR4WnszRHmV8TzwftyRsIuM0.jpg" audio-track="por" description="Do Jeito Delas S01E10 — NETFLIX.",Do Jeito Delas S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924014.mp4

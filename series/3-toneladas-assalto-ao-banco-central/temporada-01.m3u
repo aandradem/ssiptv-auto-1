@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="3 Toneladas: Assalto ao Banco Central S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/63Rlsoz0pF2Jt00KVFDdQC4vaZt.jpg" audio-track="por" description="3 Toneladas: Assalto ao Banco Central S01E01 — NETFLIX.",3 Toneladas: Assalto ao Banco Central S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056166.mp4
+#EXTINF:0 type="video" tvg-name="3 Toneladas: Assalto ao Banco Central S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vyOguLZE4gvtTdqbYSfrN8WuTYX.jpg" audio-track="por" description="3 Toneladas: Assalto ao Banco Central S01E02 — NETFLIX.",3 Toneladas: Assalto ao Banco Central S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056167.mp4
+#EXTINF:0 type="video" tvg-name="3 Toneladas: Assalto ao Banco Central S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bzDHZY2hwogSHOWrJuqCiryRjhW.jpg" audio-track="por" description="3 Toneladas: Assalto ao Banco Central S01E03 — NETFLIX.",3 Toneladas: Assalto ao Banco Central S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056168.mp4

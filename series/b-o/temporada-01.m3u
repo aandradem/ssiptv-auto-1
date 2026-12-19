@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="B.O. S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/GAwNfeB1EOaK1q8W3QOIcignes.jpg" audio-track="por" description="B.O. S01E01 — NETFLIX.",B.O. S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921716.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/axJQSk8P7Gr81Z7EhN3BUNXwx4W.jpg" audio-track="por" description="B.O. S01E02 — NETFLIX.",B.O. S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921717.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rnIYZ8hLoRplLylHgvvMk0cCYOP.jpg" audio-track="por" description="B.O. S01E03 — NETFLIX.",B.O. S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921718.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/826toPIf2pdWNiUqkVFZCFqqIlr.jpg" audio-track="por" description="B.O. S01E04 — NETFLIX.",B.O. S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921719.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dCUOVXEYSTRDuXtgcnu9c76opGi.jpg" audio-track="por" description="B.O. S01E05 — NETFLIX.",B.O. S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921720.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kzWSAxcwPrptt0dSU9veg9VuGwB.jpg" audio-track="por" description="B.O. S01E06 — NETFLIX.",B.O. S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921721.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/mI0YKOnMw5wVgQbvmHc1wYOAKo0.jpg" audio-track="por" description="B.O. S01E07 — NETFLIX.",B.O. S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921722.mp4
+#EXTINF:0 type="video" tvg-name="B.O. S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/46QgRTU9hjrzv3R2Oz5pfKQHasu.jpg" audio-track="por" description="B.O. S01E08 — NETFLIX.",B.O. S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921723.mp4

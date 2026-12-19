@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7L6mGXxk4VkhhcBhJseXXXXADLn.jpg" description="Terra de Gigantes - Temporada 01 (26 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/terra-de-gigantes/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7L6mGXxk4VkhhcBhJseXXXXADLn.jpg" description="Terra de Gigantes - Temporada 02 (25 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/terra-de-gigantes/temporada-02.m3u

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Tudors S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/w4XSM4tn4DppQgE80jfmLojab5T.jpg" audio-track="por" description="The Tudors S01E01 — PRIME VIDEO.",The Tudors S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950320.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/a1PJKNPmT8VBTqV3N7EHolvI5GQ.jpg" audio-track="por" description="The Tudors S01E02 — PRIME VIDEO.",The Tudors S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950321.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8VM4iAGCZvI9oZFDfOQqbuS2Up8.jpg" audio-track="por" description="The Tudors S01E03 — PRIME VIDEO.",The Tudors S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950322.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/AtKfYoMudXS99swKoGHSFPdHJoB.jpg" audio-track="por" description="The Tudors S01E04 — PRIME VIDEO.",The Tudors S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950323.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qXvDya9x8eVB67i3ik41K76BRwU.jpg" audio-track="por" description="The Tudors S01E05 — PRIME VIDEO.",The Tudors S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950324.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kwaoI3eBaWzA0ReutkZlt16KMTu.jpg" audio-track="por" description="The Tudors S01E06 — PRIME VIDEO.",The Tudors S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950325.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7ZZnRvtAMdT2kCIePyxCvWQmooo.jpg" audio-track="por" description="The Tudors S01E07 — PRIME VIDEO.",The Tudors S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950326.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gek38UErjbfBJnwCfH1x22Vr6da.jpg" audio-track="por" description="The Tudors S01E08 — PRIME VIDEO.",The Tudors S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950327.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/raUIyzFVZ18hZPcvSAHv47Iqc0g.jpg" audio-track="por" description="The Tudors S01E09 — PRIME VIDEO.",The Tudors S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950328.mp4
+#EXTINF:0 type="video" tvg-name="The Tudors S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/axVc2NKOcYuXNVJfpMCxMEw5mfh.jpg" audio-track="por" description="The Tudors S01E10 — PRIME VIDEO.",The Tudors S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1950329.mp4

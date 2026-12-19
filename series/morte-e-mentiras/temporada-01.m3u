@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ln7CsRS7kyJbu52BaJjlxryNvHd.jpg" audio-track="por" description="Morte e Mentiras S01E01 — NETFLIX.",Morte e Mentiras S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925052.mp4
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/58cFTEqWMC3t7pdjyCSMOyUSLxV.jpg" audio-track="por" description="Morte e Mentiras S01E02 — NETFLIX.",Morte e Mentiras S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925053.mp4
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2buwmsaa1t3aXNT1dAjOgTdKxWl.jpg" audio-track="por" description="Morte e Mentiras S01E03 — NETFLIX.",Morte e Mentiras S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925054.mp4
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1TRd9DF6jtJGATYyVqQPMOUpWFq.jpg" audio-track="por" description="Morte e Mentiras S01E04 — NETFLIX.",Morte e Mentiras S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925055.mp4
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/s1IRwAs5CmOiYbo2HAo5n7lgTyd.jpg" audio-track="por" description="Morte e Mentiras S01E05 — NETFLIX.",Morte e Mentiras S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925056.mp4
+#EXTINF:0 type="video" tvg-name="Terra de Ilusões: Internet, Morte e Mentiras S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/pKJMFl1sfP8MqobkNTLGVmXbW8F.jpg" audio-track="por" description="Morte e Mentiras S01E06 — NETFLIX.",Morte e Mentiras S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925057.mp4

@@ -1,0 +1,15 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 04 (8 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 05 (10 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 06 (13 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hOjITGT8X6pGxYimdCg8EHd5nNQ.jpg" description="Workin Moms - Temporada 07 (13 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/workin-moms/temporada-07.m3u

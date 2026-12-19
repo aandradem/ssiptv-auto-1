@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tremembe S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/azro3jT5PM516XxRCl88rEK9OEQ.jpg" audio-track="por" description="Tremembe S01E01 — PRIME VIDEO.",Tremembe S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2040972.mp4
+#EXTINF:0 type="video" tvg-name="Tremembe S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/moR285eXNHnvc1qKE92CsWlJRWV.jpg" audio-track="por" description="Tremembe S01E02 — PRIME VIDEO.",Tremembe S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2040973.mp4
+#EXTINF:0 type="video" tvg-name="Tremembe S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bLrvJPzk70ySIdqG1b9BCfdDvU8.jpg" audio-track="por" description="Tremembe S01E03 — PRIME VIDEO.",Tremembe S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2040974.mp4
+#EXTINF:0 type="video" tvg-name="Tremembe S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wXd8NGXbfxYUCEbC4khBDnHRqb9.jpg" audio-track="por" description="Tremembe S01E04 — PRIME VIDEO.",Tremembe S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2040975.mp4
+#EXTINF:0 type="video" tvg-name="Tremembe S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mvICAhbFLIQhfY6dyZoRUSrHVI2.jpg" audio-track="por" description="Tremembe S01E05 — PRIME VIDEO.",Tremembe S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2040976.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2oR4Acc6FfrrUzxhMyxaRs5djMZ.jpg" audio-track="por" description="Garoto Devora Universo S01E01 — NETFLIX.",Garoto Devora Universo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990663.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gMxaVbhqJR4gwtMasmrW5cbIldd.jpg" audio-track="por" description="Garoto Devora Universo S01E02 — NETFLIX.",Garoto Devora Universo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990664.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tT0T4MWSlAGpUA7kTTCDjhXK2Je.jpg" audio-track="por" description="Garoto Devora Universo S01E03 — NETFLIX.",Garoto Devora Universo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990665.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1fOtiF4j1udUuRTYU4Tqn8YIvz1.jpg" audio-track="por" description="Garoto Devora Universo S01E04 — NETFLIX.",Garoto Devora Universo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990666.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xVUw2orBr7fBV5TFh9fy8fCia1I.jpg" audio-track="por" description="Garoto Devora Universo S01E05 — NETFLIX.",Garoto Devora Universo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990667.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cJ4HwMTBia2bdYPKS9lrS4MoZyr.jpg" audio-track="por" description="Garoto Devora Universo S01E06 — NETFLIX.",Garoto Devora Universo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990668.mp4
+#EXTINF:0 type="video" tvg-name="Garoto Devora Universo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7E4lFzArm0vqMCgFfXXNZt46saK.jpg" audio-track="por" description="Garoto Devora Universo S01E07 — NETFLIX.",Garoto Devora Universo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990669.mp4

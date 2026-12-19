@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Onde Esta Amy Bradley S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/m2PWEvtvJvnWiqSlgm4XaY47TAc.jpg" audio-track="por" description="Onde Esta Amy Bradley S01E01 — NETFLIX.",Onde Esta Amy Bradley S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915354.mp4
+#EXTINF:0 type="video" tvg-name="Onde Esta Amy Bradley S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/f4ZZ4cucSXL986GjdrnZ4ZRvt6r.jpg" audio-track="por" description="Onde Esta Amy Bradley S01E02 — NETFLIX.",Onde Esta Amy Bradley S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915355.mp4
+#EXTINF:0 type="video" tvg-name="Onde Esta Amy Bradley S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ePfidK7fvwiWIy6gBdMwNJEm3ar.jpg" audio-track="por" description="Onde Esta Amy Bradley S01E03 — NETFLIX.",Onde Esta Amy Bradley S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915356.mp4

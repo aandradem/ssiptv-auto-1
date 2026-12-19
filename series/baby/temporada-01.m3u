@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Baby S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2DsTRnpor4XpmA92IMT3NNbgarp.jpg" audio-track="por" description="Baby S01E01 — NETFLIX.",Baby S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403489.mp4
+#EXTINF:0 type="video" tvg-name="Baby S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/x6ncqb7Am2T9ujYhsA0Rt9WZMxH.jpg" audio-track="por" description="Baby S01E02 — NETFLIX.",Baby S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403490.mp4
+#EXTINF:0 type="video" tvg-name="Baby S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/28TKRTWOOSHlqYKe26NSyQK6wNq.jpg" audio-track="por" description="Baby S01E03 — NETFLIX.",Baby S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403491.mp4
+#EXTINF:0 type="video" tvg-name="Baby S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/AegAYFKnpCpeXBNor91gDRsClLN.jpg" audio-track="por" description="Baby S01E04 — NETFLIX.",Baby S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403492.mp4
+#EXTINF:0 type="video" tvg-name="Baby S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gGAJMginES5LlFO1MhqnKnlfc2R.jpg" audio-track="por" description="Baby S01E05 — NETFLIX.",Baby S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403493.mp4
+#EXTINF:0 type="video" tvg-name="Baby S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/f9kQCi3ysTfkble12sa3YxGjIdH.jpg" audio-track="por" description="Baby S01E06 — NETFLIX.",Baby S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2403494.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Invencível S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/mbyuhbhBwLE18gMApOf6l7SoJI0.jpg" audio-track="por" description="Invencível S04E01 — Infantil e Animação.",Invencível S04E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2027673.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/eZljaDBUuBrKQjm0sRKfKorNFmk.jpg" audio-track="por" description="Invencível S04E02 — Infantil e Animação.",Invencível S04E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2027674.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/feqa4Ct3uOpMvwWfJkvQet6w1yP.jpg" audio-track="por" description="Invencível S04E03 — Infantil e Animação.",Invencível S04E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2027675.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/jAgbFn1AEBxgUksM1mHuaEBDmAS.jpg" audio-track="por" description="Invencível S04E04 — Infantil e Animação.",Invencível S04E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2052356.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/ub7F6sOGlVTyDiqIMQJyAGaMz7E.jpg" audio-track="por" description="Invencível S04E05 — Infantil e Animação.",Invencível S04E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2053545.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/mzWpAJk487mL9usmcRUd9b0axf4.jpg" audio-track="por" description="Invencível S04E06 — Infantil e Animação.",Invencível S04E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2054622.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/sLEh09so84nRctNKqGG8eSobEBb.jpg" audio-track="por" description="Invencível S04E07 — Infantil e Animação.",Invencível S04E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2055559.mp4
+#EXTINF:0 type="video" tvg-name="Invencível S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/a103TuPbdItnmw4d4yDFQngJywu.jpg" audio-track="por" description="Invencível S04E08 — Infantil e Animação.",Invencível S04E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2058573.mp4

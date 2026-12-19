@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yxCgqq8K8Ga3Pw2b6Oj5Pv5LQba.jpg" audio-track="por" description="O Maestro e o Mar S01E01 — NETFLIX.",O Maestro e o Mar S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857653.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/iEnbGzCCl5oRb88RCin66yxnDVu.jpg" audio-track="por" description="O Maestro e o Mar S01E02 — NETFLIX.",O Maestro e o Mar S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857655.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6GLLIIPiD1jQlvOBAOLVyVUaJZ3.jpg" audio-track="por" description="O Maestro e o Mar S01E03 — NETFLIX.",O Maestro e o Mar S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857656.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/eWF5DLddZuhkifMiMMpvP9CyxYz.jpg" audio-track="por" description="O Maestro e o Mar S01E04 — NETFLIX.",O Maestro e o Mar S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857657.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/LwCM4FZd8gsXHjCuAs9gzRJ38l.jpg" audio-track="por" description="O Maestro e o Mar S01E05 — NETFLIX.",O Maestro e o Mar S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857659.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/d4MPuWGB6d6NXuPHdbeCFFl1mMF.jpg" audio-track="por" description="O Maestro e o Mar S01E06 — NETFLIX.",O Maestro e o Mar S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857660.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dbgsLCSsZqk8TjK7CddsjhBZTIE.jpg" audio-track="por" description="O Maestro e o Mar S01E07 — NETFLIX.",O Maestro e o Mar S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857662.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lO8Lpm9HXBOogav9HJblwlyEurl.jpg" audio-track="por" description="O Maestro e o Mar S01E08 — NETFLIX.",O Maestro e o Mar S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857663.mp4
+#EXTINF:0 type="video" tvg-name="O Maestro e o Mar S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/lLMZvjbqZYPSEGkHdoj4NDzQ2oA.jpg" audio-track="por" description="O Maestro e o Mar S01E09 — NETFLIX.",O Maestro e o Mar S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857665.mp4

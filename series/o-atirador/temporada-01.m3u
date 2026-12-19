@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Atirador S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/auKqRBboIw7ZE1tZM1gBvHeBRrB.jpg" audio-track="por" description="O Atirador S01E01 — PRIME VIDEO.",O Atirador S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031166.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4owGJbfLYAm33rvFLU2NOgKjgRZ.jpg" audio-track="por" description="O Atirador S01E02 — PRIME VIDEO.",O Atirador S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031167.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1NOYoMZhBBFzcyYGCs9NmDaytyO.jpg" audio-track="por" description="O Atirador S01E03 — PRIME VIDEO.",O Atirador S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031168.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7C6XaTBZCnXEI07MooRifwCwRGN.jpg" audio-track="por" description="O Atirador S01E04 — PRIME VIDEO.",O Atirador S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031169.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lebxeI2N1Ou88KItFFeMM3uUBpF.jpg" audio-track="por" description="O Atirador S01E05 — PRIME VIDEO.",O Atirador S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031170.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sGqTMQyvnSGmz0jh8IiySOJ6CfR.jpg" audio-track="por" description="O Atirador S01E06 — PRIME VIDEO.",O Atirador S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031171.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/63WHwIxxSirDZRwkAnqzvwcpqYE.jpg" audio-track="por" description="O Atirador S01E07 — PRIME VIDEO.",O Atirador S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031172.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/ehU1OjynkyqdGltT6hLW0uUDkql.jpg" audio-track="por" description="O Atirador S01E08 — PRIME VIDEO.",O Atirador S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031173.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/g3luW6rqKqAX7aZGr6Krv0r3ZTv.jpg" audio-track="por" description="O Atirador S01E09 — PRIME VIDEO.",O Atirador S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031174.mp4
+#EXTINF:0 type="video" tvg-name="O Atirador S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/ofXucjixm82aKAL5UtymG2wWNek.jpg" audio-track="por" description="O Atirador S01E10 — PRIME VIDEO.",O Atirador S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031175.mp4

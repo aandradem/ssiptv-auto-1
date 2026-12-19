@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Heartland S17E01" tvg-logo="https://image.tmdb.org/t/p/w300/zvJMsKP2ns2EksLNzfHNzF8Hbqc.jpg" audio-track="por" description="Heartland S17E01 — PRIME VIDEO.",Heartland S17E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964513.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E02" tvg-logo="https://image.tmdb.org/t/p/w300/eIBhNcFnbU230II2UL0wpgwn4Ia.jpg" audio-track="por" description="Heartland S17E02 — PRIME VIDEO.",Heartland S17E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964514.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E03" tvg-logo="https://image.tmdb.org/t/p/w300/buHhWhxIuAXO88vytNfWJXIPksj.jpg" audio-track="por" description="Heartland S17E03 — PRIME VIDEO.",Heartland S17E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964515.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E04" tvg-logo="https://image.tmdb.org/t/p/w300/xxnfeg9HaChMgq050WU2JdvQmkc.jpg" audio-track="por" description="Heartland S17E04 — PRIME VIDEO.",Heartland S17E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964516.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E05" tvg-logo="https://image.tmdb.org/t/p/w300/yxVvrJkCbk5MUmjhAzp3In2MHxT.jpg" audio-track="por" description="Heartland S17E05 — PRIME VIDEO.",Heartland S17E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964517.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E06" tvg-logo="https://image.tmdb.org/t/p/w300/dAg0keM8TttcuoTU7tSp8IS8y86.jpg" audio-track="por" description="Heartland S17E06 — PRIME VIDEO.",Heartland S17E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964518.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E07" tvg-logo="https://image.tmdb.org/t/p/w300/2HRvTSHnfbnToWyOuwzLv8tVt0a.jpg" audio-track="por" description="Heartland S17E07 — PRIME VIDEO.",Heartland S17E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964519.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E08" tvg-logo="https://image.tmdb.org/t/p/w300/w5teVMii7jvJA9JdrLlE0DJby5I.jpg" audio-track="por" description="Heartland S17E08 — PRIME VIDEO.",Heartland S17E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964520.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E09" tvg-logo="https://image.tmdb.org/t/p/w300/hQ06ZySEpPOZibucRWrx5WQT6Uk.jpg" audio-track="por" description="Heartland S17E09 — PRIME VIDEO.",Heartland S17E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964521.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S17E10" tvg-logo="https://image.tmdb.org/t/p/w500//uc2gtWczT58BiAUJWFz9P5aZmNF.jpg" audio-track="por" description="Heartland S17E10 — PRIME VIDEO.",Heartland S17E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964522.mp4

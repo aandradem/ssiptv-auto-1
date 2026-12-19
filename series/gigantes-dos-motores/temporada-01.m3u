@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Gigantes dos Motores S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cAJmHLpHLYdgKVilHUeouZYLxob.jpg" audio-track="por" description="Gigantes dos Motores S01E01 — PRIME VIDEO.",Gigantes dos Motores S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004641.mp4
+#EXTINF:0 type="video" tvg-name="Gigantes dos Motores S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/YPnkxSrB3w4WWQidbZ6MRdTFzH.jpg" audio-track="por" description="Gigantes dos Motores S01E02 — PRIME VIDEO.",Gigantes dos Motores S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004642.mp4
+#EXTINF:0 type="video" tvg-name="Gigantes dos Motores S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/y08RGsJU6Os7eaO42I1D7QLnl54.jpg" audio-track="por" description="Gigantes dos Motores S01E03 — PRIME VIDEO.",Gigantes dos Motores S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004643.mp4

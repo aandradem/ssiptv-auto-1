@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2T9tCR6RCmbNlALcoVC0khmYXt6.jpg" audio-track="por" description="Caso de Polícia S01E01 — NETFLIX.",Caso de Polícia S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402843.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bnzqLMeU2ghWRcn2JK0PhCDPgp6.jpg" audio-track="por" description="Caso de Polícia S01E02 — NETFLIX.",Caso de Polícia S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402844.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/nnUFqw0a8HoSj7ebmiUBDno24kK.jpg" audio-track="por" description="Caso de Polícia S01E03 — NETFLIX.",Caso de Polícia S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402845.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/p1Q9rDMxM6DD0cK1R73frIJ3Nm5.jpg" audio-track="por" description="Caso de Polícia S01E04 — NETFLIX.",Caso de Polícia S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402846.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lUGnPOA3ZynBtG2khsDHlmFAQRV.jpg" audio-track="por" description="Caso de Polícia S01E05 — NETFLIX.",Caso de Polícia S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402847.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/v5z0fjnL1rS1m8wKsUUN78eygiz.jpg" audio-track="por" description="Caso de Polícia S01E06 — NETFLIX.",Caso de Polícia S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402848.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/8pj6IQXk0mYUHAvPhPdIaXit3NA.jpg" audio-track="por" description="Caso de Polícia S01E07 — NETFLIX.",Caso de Polícia S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402849.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/ez24DoxFBPt3qQwj785ON2DTWEN.jpg" audio-track="por" description="Caso de Polícia S01E08 — NETFLIX.",Caso de Polícia S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402850.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/tPkCdHPMsp3K3TmDpZDCxApELIm.jpg" audio-track="por" description="Caso de Polícia S01E09 — NETFLIX.",Caso de Polícia S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402851.mp4
+#EXTINF:0 type="video" tvg-name="Caso de Polícia S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/kW5Cl5tZKhxco1KCGfCLYvHJm2F.jpg" audio-track="por" description="Caso de Polícia S01E10 — NETFLIX.",Caso de Polícia S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402852.mp4

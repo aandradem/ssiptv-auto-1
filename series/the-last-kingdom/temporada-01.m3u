@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/c9SAjz8NgcCI4B3bztXGynATWfz.jpg" audio-track="por" description="The Last Kingdom S01E01 — NETFLIX.",The Last Kingdom S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030691.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/i82pcZPp098ck0A6QQjWdJO8piU.jpg" audio-track="por" description="The Last Kingdom S01E02 — NETFLIX.",The Last Kingdom S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030692.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dXrbbYOAgzKah4F9orzZiTljFGT.jpg" audio-track="por" description="The Last Kingdom S01E03 — NETFLIX.",The Last Kingdom S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030693.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6BWyCU5vLJfGpnGU1PjdRdKLtYF.jpg" audio-track="por" description="The Last Kingdom S01E04 — NETFLIX.",The Last Kingdom S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030694.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kZkcOW3RG5uU80JZfwZjoxPl7Ri.jpg" audio-track="por" description="The Last Kingdom S01E05 — NETFLIX.",The Last Kingdom S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030695.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nfojK4faxVBn4OGSgCaWjuQ1rvy.jpg" audio-track="por" description="The Last Kingdom S01E06 — NETFLIX.",The Last Kingdom S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030696.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/noHnRReEy2iVLMC962JER246E5Q.jpg" audio-track="por" description="The Last Kingdom S01E07 — NETFLIX.",The Last Kingdom S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030697.mp4
+#EXTINF:0 type="video" tvg-name="The Last Kingdom S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yNhw5exkc36bGdCWZWytzH4R0PR.jpg" audio-track="por" description="The Last Kingdom S01E08 — NETFLIX.",The Last Kingdom S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030698.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2f2oWTs5ZsP9qTFM5qAYuPiTaT2.jpg" audio-track="por" description="Barra Brava S01E01 — PRIME VIDEO.",Barra Brava S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828402.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ber4phMjsAFg8nBJHepJkXzj3gJ.jpg" audio-track="por" description="Barra Brava S01E02 — PRIME VIDEO.",Barra Brava S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828404.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/afRGthVSLIo4wnkIKmQUyyoDfz6.jpg" audio-track="por" description="Barra Brava S01E03 — PRIME VIDEO.",Barra Brava S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828405.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8kRe6uR5vRWcjKpsX1JgbbXqjY8.jpg" audio-track="por" description="Barra Brava S01E04 — PRIME VIDEO.",Barra Brava S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828407.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/onOHbq5PqLGISeCE1mP8w6nGKyT.jpg" audio-track="por" description="Barra Brava S01E05 — PRIME VIDEO.",Barra Brava S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828408.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/d4bthlsRrv4nPVCpBRWkq0oBVAB.jpg" audio-track="por" description="Barra Brava S01E06 — PRIME VIDEO.",Barra Brava S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828410.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6NSqYgDVprAa4hh9slpOwogdxFD.jpg" audio-track="por" description="Barra Brava S01E07 — PRIME VIDEO.",Barra Brava S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828411.mp4
+#EXTINF:0 type="video" tvg-name="Barra Brava S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/m2g2xFI4CtFMtlJjUhkGxgm5KAi.jpg" audio-track="por" description="Barra Brava S01E08 — PRIME VIDEO.",Barra Brava S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828413.mp4

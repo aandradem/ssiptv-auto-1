@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/56ou6vIsGEEp7lLK4VsUFPu67nR.jpg" audio-track="por" description="Mortos S.A. S01E01 — NETFLIX.",Mortos S.A. S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393838.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/56ou6vIsGEEp7lLK4VsUFPu67nR.jpg" audio-track="por" description="Mortos S.A. S01E02 — NETFLIX.",Mortos S.A. S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393841.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3JM4xoMsWhZxpXgh5t39dKjTg9C.jpg" audio-track="por" description="Mortos S.A. S01E03 — NETFLIX.",Mortos S.A. S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393844.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bmYDmc0FAe3pXDjHzy5RvvozIjl.jpg" audio-track="por" description="Mortos S.A. S01E04 — NETFLIX.",Mortos S.A. S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393847.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5J8HZ7oDz2mzDGKTn3wng5L5WBY.jpg" audio-track="por" description="Mortos S.A. S01E05 — NETFLIX.",Mortos S.A. S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393850.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5J8HZ7oDz2mzDGKTn3wng5L5WBY.jpg" audio-track="por" description="Mortos S.A. S01E06 — NETFLIX.",Mortos S.A. S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393853.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/h9bBOLJuYzZkNDY77V1ZQdUAFUI.jpg" audio-track="por" description="Mortos S.A. S01E07 — NETFLIX.",Mortos S.A. S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393856.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/iuTdf7YXoevVCxugcGPAuNFxar.jpg" audio-track="por" description="Mortos S.A. S01E08 — NETFLIX.",Mortos S.A. S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393857.mp4

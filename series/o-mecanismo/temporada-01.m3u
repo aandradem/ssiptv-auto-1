@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2mZYD5OjlyA2UMyMUsz2I5QYD48.jpg" audio-track="por" description="O Mecanismo S01E01 — PRIME VIDEO.",O Mecanismo S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967246.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kxt0cZL5JNbv5sAGmtM666vxlrP.jpg" audio-track="por" description="O Mecanismo S01E02 — PRIME VIDEO.",O Mecanismo S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967247.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/j6YygkziQnqHNQISUeZBRijsVQ5.jpg" audio-track="por" description="O Mecanismo S01E03 — PRIME VIDEO.",O Mecanismo S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967248.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4R82NGXsv1HPL7pbalFrLc6CtAL.jpg" audio-track="por" description="O Mecanismo S01E04 — PRIME VIDEO.",O Mecanismo S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967249.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/8aw2gSknkTAXWJX5Vr1xZ3V9wyi.jpg" audio-track="por" description="O Mecanismo S01E05 — PRIME VIDEO.",O Mecanismo S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967250.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/epDFYeT60H0i5v4ldaxxyYj29FG.jpg" audio-track="por" description="O Mecanismo S01E06 — PRIME VIDEO.",O Mecanismo S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967251.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rx7bFzRPhrOBZ6dAFnFITWaQxd5.jpg" audio-track="por" description="O Mecanismo S01E07 — PRIME VIDEO.",O Mecanismo S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967252.mp4
+#EXTINF:0 type="video" tvg-name="O Mecanismo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/nJ0vhlVzgLbLrntfHfi9M7qOzOc.jpg" audio-track="por" description="O Mecanismo S01E08 — PRIME VIDEO.",O Mecanismo S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1967253.mp4

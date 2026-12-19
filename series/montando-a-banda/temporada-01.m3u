@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3CoDLlS3IGAsGmB9O2B0GGmJjvi.jpg" audio-track="por" description="Montando a Banda S01E01 — NETFLIX.",Montando a Banda S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915192.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/m3TMK3b0GuUa16Dfg3fwUbS75Z2.jpg" audio-track="por" description="Montando a Banda S01E02 — NETFLIX.",Montando a Banda S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915193.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9oS18XpEYHDaXfPDHOzhlkISxFz.jpg" audio-track="por" description="Montando a Banda S01E03 — NETFLIX.",Montando a Banda S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915194.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/aUCClmTYyzFDrPAjhw2NzfrcPN0.jpg" audio-track="por" description="Montando a Banda S01E04 — NETFLIX.",Montando a Banda S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915195.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/uSiN9fyw07eyuDSE6U3IYH3VDAe.jpg" audio-track="por" description="Montando a Banda S01E05 — NETFLIX.",Montando a Banda S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915196.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/p2cx18I3a5lNFuEHQLXRbnopzYU.jpg" audio-track="por" description="Montando a Banda S01E06 — NETFLIX.",Montando a Banda S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915197.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/av4NYp14WrG6UwNL9YeLiDvnuoO.jpg" audio-track="por" description="Montando a Banda S01E07 — NETFLIX.",Montando a Banda S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915198.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6oyb6l88lV6D336CRCJYT2V5fWH.jpg" audio-track="por" description="Montando a Banda S01E08 — NETFLIX.",Montando a Banda S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915199.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/aVTWOry1eHtP3JVxoZPc3Fwc3rx.jpg" audio-track="por" description="Montando a Banda S01E09 — NETFLIX.",Montando a Banda S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915200.mp4
+#EXTINF:0 type="video" tvg-name="Montando a Banda S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/t6oYT2xUqwppIcti3Xy0BmEWkdV.jpg" audio-track="por" description="Montando a Banda S01E10 — NETFLIX.",Montando a Banda S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915201.mp4

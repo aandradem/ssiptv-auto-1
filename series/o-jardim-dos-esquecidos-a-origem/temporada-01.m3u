@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Jardim dos Esquecidos: A Origem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dG77ITv0oEw7hC2RMe1RpoHHRh7.jpg" audio-track="por" description="O Jardim dos Esquecidos: A Origem S01E01 — PRIME VIDEO.",O Jardim dos Esquecidos: A Origem S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1848786.mp4
+#EXTINF:0 type="video" tvg-name="O Jardim dos Esquecidos: A Origem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yOE3ZSewK79KhOXIeSIvtcYgmx7.jpg" audio-track="por" description="O Jardim dos Esquecidos: A Origem S01E02 — PRIME VIDEO.",O Jardim dos Esquecidos: A Origem S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1848788.mp4
+#EXTINF:0 type="video" tvg-name="O Jardim dos Esquecidos: A Origem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8VHixJZMPsgzK5Wmh11Wt7vf35R.jpg" audio-track="por" description="O Jardim dos Esquecidos: A Origem S01E03 — PRIME VIDEO.",O Jardim dos Esquecidos: A Origem S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1848789.mp4
+#EXTINF:0 type="video" tvg-name="O Jardim dos Esquecidos: A Origem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/47uoAfVOuFGzI3clUl7gnw4qe8r.jpg" audio-track="por" description="O Jardim dos Esquecidos: A Origem S01E04 — PRIME VIDEO.",O Jardim dos Esquecidos: A Origem S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1848790.mp4

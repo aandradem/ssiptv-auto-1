@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Kitz S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/r88sF4INWSiadthqydFXo9Yo92V.jpg" audio-track="por" description="Kitz S01E01 — NETFLIX.",Kitz S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926081.mp4
+#EXTINF:0 type="video" tvg-name="Kitz S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6n6WgLV0yOCQpbkZkC10pIO1ht5.jpg" audio-track="por" description="Kitz S01E02 — NETFLIX.",Kitz S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926082.mp4
+#EXTINF:0 type="video" tvg-name="Kitz S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mCFbpwxosItGqovvEV1VP9hTsGY.jpg" audio-track="por" description="Kitz S01E03 — NETFLIX.",Kitz S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926083.mp4
+#EXTINF:0 type="video" tvg-name="Kitz S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cnEgqlSqmggZB38y60wkqLPCNaC.jpg" audio-track="por" description="Kitz S01E04 — NETFLIX.",Kitz S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926084.mp4
+#EXTINF:0 type="video" tvg-name="Kitz S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qBCuW3qP1EJM79x72xfn0PeUdeF.jpg" audio-track="por" description="Kitz S01E05 — NETFLIX.",Kitz S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926085.mp4
+#EXTINF:0 type="video" tvg-name="Kitz S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/mSRO2gxLZfmHWV7xDdt6aZZP2KT.jpg" audio-track="por" description="Kitz S01E06 — NETFLIX.",Kitz S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926086.mp4

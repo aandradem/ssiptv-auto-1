@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Riviera S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/r3wskr0J0bHFbOlKrk1imkp1rju.jpg" audio-track="por" description="Riviera S03E01 — AMC+.",Riviera S03E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014436.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/pEc4scKWXhXfHCX8dxqO8PnAOB1.jpg" audio-track="por" description="Riviera S03E02 — AMC+.",Riviera S03E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014437.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/4W71DakcKmg5dPwmyuGcGETUtRL.jpg" audio-track="por" description="Riviera S03E03 — AMC+.",Riviera S03E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014438.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/5bMefepV7YKTN7TJnLEOHHmudRp.jpg" audio-track="por" description="Riviera S03E04 — AMC+.",Riviera S03E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014439.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/9UVhWMXApiUzNsuCit21wFrGwsy.jpg" audio-track="por" description="Riviera S03E05 — AMC+.",Riviera S03E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014440.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/yjxqXREy7XwUqHOdqKRGrwwtNbz.jpg" audio-track="por" description="Riviera S03E06 — AMC+.",Riviera S03E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014441.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/4pE7rpdi2DfYIHRlamaFPknXGz.jpg" audio-track="por" description="Riviera S03E07 — AMC+.",Riviera S03E07
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014442.mp4
+#EXTINF:0 type="video" tvg-name="Riviera S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/os9Edov0NJy7l39PV3LVGQdzkFQ.jpg" audio-track="por" description="Riviera S03E08 — AMC+.",Riviera S03E08
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2014443.mp4

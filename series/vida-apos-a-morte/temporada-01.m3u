@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/js2uOy5vmdkqawi0PLxnC75nIDJ.jpg" audio-track="por" description="Vida Após a Morte S01E01 — NETFLIX.",Vida Após a Morte S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029106.mp4
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1PYkxa723bwwWAPm7NCIiVbyUdq.jpg" audio-track="por" description="Vida Após a Morte S01E02 — NETFLIX.",Vida Após a Morte S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029107.mp4
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/k9IZOmRmikNxqmWMVB1vQ9eK0CW.jpg" audio-track="por" description="Vida Após a Morte S01E03 — NETFLIX.",Vida Após a Morte S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029108.mp4
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bdzIrsjbR1BK7rPr1dR0bwP0rVL.jpg" audio-track="por" description="Vida Após a Morte S01E04 — NETFLIX.",Vida Após a Morte S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029109.mp4
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kHFGuKfQzxiX0vDvyBTGnEYljeb.jpg" audio-track="por" description="Vida Após a Morte S01E05 — NETFLIX.",Vida Após a Morte S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029110.mp4
+#EXTINF:0 type="video" tvg-name="Vida Após a Morte S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/4r3NdVY9NV7Xn9hQGFXmNr9zG23.jpg" audio-track="por" description="Vida Após a Morte S01E06 — NETFLIX.",Vida Após a Morte S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029111.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/sB11qYVwVAERvtcOrsv6AIUoqqN.jpg" audio-track="por" description="O Cafetão S01E01 — PRIME VIDEO.",O Cafetão S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828972.mp4
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/22KQqjbIUO1G4G145jxKniwLkl6.jpg" audio-track="por" description="O Cafetão S01E02 — PRIME VIDEO.",O Cafetão S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828974.mp4
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rDgaCWm8gADiM8QCigrWC0EN0BC.jpg" audio-track="por" description="O Cafetão S01E03 — PRIME VIDEO.",O Cafetão S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828975.mp4
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qSIeg8aS349iIBXg3RncumSKRFD.jpg" audio-track="por" description="O Cafetão S01E04 — PRIME VIDEO.",O Cafetão S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828977.mp4
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wurhqEtycy7gEgmEa7Feqoz21Pw.jpg" audio-track="por" description="O Cafetão S01E05 — PRIME VIDEO.",O Cafetão S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828978.mp4
+#EXTINF:0 type="video" tvg-name="O Cafetão S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AuG32GQDHMJIaOR6vEzqVqbUBZz.jpg" audio-track="por" description="O Cafetão S01E06 — PRIME VIDEO.",O Cafetão S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828979.mp4

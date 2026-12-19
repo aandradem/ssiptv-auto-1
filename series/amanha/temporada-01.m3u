@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7qE33gav9n09juCs49qhiPaaBt7.jpg" audio-track="por" description="Amanhã! S01E01 — APPLE TV+.",Amanhã! S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839095.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rvTFq3ioih6lryoFAvehcQ3g9Gs.jpg" audio-track="por" description="Amanhã! S01E02 — APPLE TV+.",Amanhã! S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839096.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/eWKYD0slzEE3ftDxy5ZfpPJiRD9.jpg" audio-track="por" description="Amanhã! S01E03 — APPLE TV+.",Amanhã! S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839098.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4mGR5Y1XHJDjcgQlYsQyKzTR865.jpg" audio-track="por" description="Amanhã! S01E04 — APPLE TV+.",Amanhã! S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839099.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/g1ky1ixSnzd08DEMdUc82gRbzbJ.jpg" audio-track="por" description="Amanhã! S01E05 — APPLE TV+.",Amanhã! S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839101.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/aLSqv1xvvg3py89UQM3owXLob0Q.jpg" audio-track="por" description="Amanhã! S01E06 — APPLE TV+.",Amanhã! S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839102.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/lanKoG2mEAs0iL9Q6qsl8fm1bQE.jpg" audio-track="por" description="Amanhã! S01E07 — APPLE TV+.",Amanhã! S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839104.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gnRPYd1QIRF8rH0BDBBZbcysbfH.jpg" audio-track="por" description="Amanhã! S01E08 — APPLE TV+.",Amanhã! S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839105.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/5Y7RJN8XkOq2P7zsSE2chZODrEd.jpg" audio-track="por" description="Amanhã! S01E09 — APPLE TV+.",Amanhã! S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839107.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Amanhã! S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/2491O3lcN6wNqNTDFmW1j5F2gKi.jpg" audio-track="por" description="Amanhã! S01E10 — APPLE TV+.",Amanhã! S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839108.mp4

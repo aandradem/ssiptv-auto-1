@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/2JxCri29xSPtPdrrZBWtbehhClL.jpg" audio-track="por" description="Peaky Blinders S02E01 — NETFLIX.",Peaky Blinders S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392783.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E01" tvg-logo="https://image.tmdb.org/t/p/w1280/2JxCri29xSPtPdrrZBWtbehhClL.jpg" audio-track="por" description="Peaky Blinders S02E01 — NETFLIX.",Peaky Blinders S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337528.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/yQUuWCeTkuhZrXEKcEtMWisoCwO.jpg" audio-track="por" description="Peaky Blinders S02E02 — NETFLIX.",Peaky Blinders S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392789.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E02" tvg-logo="https://image.tmdb.org/t/p/w1280/yQUuWCeTkuhZrXEKcEtMWisoCwO.jpg" audio-track="por" description="Peaky Blinders S02E02 — NETFLIX.",Peaky Blinders S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337529.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/lGR1zCMvbBKb8A8LMnqQCeaXTUw.jpg" audio-track="por" description="Peaky Blinders S02E03 — NETFLIX.",Peaky Blinders S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392795.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E03" tvg-logo="https://image.tmdb.org/t/p/w1280/lGR1zCMvbBKb8A8LMnqQCeaXTUw.jpg" audio-track="por" description="Peaky Blinders S02E03 — NETFLIX.",Peaky Blinders S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337530.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/zYGvwuFcg5WdqqdR5px1xADc8bn.jpg" audio-track="por" description="Peaky Blinders S02E04 — NETFLIX.",Peaky Blinders S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392801.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E04" tvg-logo="https://image.tmdb.org/t/p/w1280/koaGMtpxFhBt2SdSzZlgT9kDAu4.jpg" audio-track="por" description="Peaky Blinders S02E04 — NETFLIX.",Peaky Blinders S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337531.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/b6Yhg94P1OvTWeOuvZkZ2v5Ct4t.jpg" audio-track="por" description="Peaky Blinders S02E05 — NETFLIX.",Peaky Blinders S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392807.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E05" tvg-logo="https://image.tmdb.org/t/p/w1280/b6Yhg94P1OvTWeOuvZkZ2v5Ct4t.jpg" audio-track="por" description="Peaky Blinders S02E05 — NETFLIX.",Peaky Blinders S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337532.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/rxEHqVvWCXLbNDfO1Z6S4r9pxHY.jpg" audio-track="por" description="Peaky Blinders S02E06 — NETFLIX.",Peaky Blinders S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392813.mp4
+#EXTINF:0 type="video" tvg-name="Peaky Blinders S02E06" tvg-logo="https://image.tmdb.org/t/p/w1280/ckwqV6rPamFxW8SHwAvIxuOcQzg.jpg" audio-track="por" description="Peaky Blinders S02E06 — NETFLIX.",Peaky Blinders S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2337533.mp4

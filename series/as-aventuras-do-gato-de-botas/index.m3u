@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ad6exSSGQ29YXBEKdHgpvmnGnB3.jpg" description="As Aventuras do Gato de Botas - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-aventuras-do-gato-de-botas/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ad6exSSGQ29YXBEKdHgpvmnGnB3.jpg" description="As Aventuras do Gato de Botas - Temporada 02 (11 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-aventuras-do-gato-de-botas/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ad6exSSGQ29YXBEKdHgpvmnGnB3.jpg" description="As Aventuras do Gato de Botas - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-aventuras-do-gato-de-botas/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ad6exSSGQ29YXBEKdHgpvmnGnB3.jpg" description="As Aventuras do Gato de Botas - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-aventuras-do-gato-de-botas/temporada-04.m3u

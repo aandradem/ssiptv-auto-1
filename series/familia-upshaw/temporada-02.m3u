@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/3lXrODPAa8jLaFrYw6RgUi4oawo.jpg" audio-track="por" description="Família Upshaw S02E01 — NETFLIX.",Família Upshaw S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021848.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/r2shZAclUjzKG16kAo5LT55Mwvv.jpg" audio-track="por" description="Família Upshaw S02E02 — NETFLIX.",Família Upshaw S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021849.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/vb12bfGpVIHqbv7bq4AEnMPExna.jpg" audio-track="por" description="Família Upshaw S02E03 — NETFLIX.",Família Upshaw S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021850.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/nHK2iK9fG6vvWYjt6WsIfwaMLN.jpg" audio-track="por" description="Família Upshaw S02E04 — NETFLIX.",Família Upshaw S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021851.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/6D3IOXozm68axA9gzHPwZPcGNIv.jpg" audio-track="por" description="Família Upshaw S02E05 — NETFLIX.",Família Upshaw S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021852.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/gbh720m6dCPky9ts2TSPQX39TI1.jpg" audio-track="por" description="Família Upshaw S02E06 — NETFLIX.",Família Upshaw S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021853.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/io6PAqAf6SRkJvI7z2x3OEfvsh1.jpg" audio-track="por" description="Família Upshaw S02E07 — NETFLIX.",Família Upshaw S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021854.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/aDj3K5caraUk88XCfEq8lJ8uGGZ.jpg" audio-track="por" description="Família Upshaw S02E08 — NETFLIX.",Família Upshaw S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021855.mp4

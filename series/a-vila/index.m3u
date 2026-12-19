@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l8HEsb5liJYr9Zr1CWF6BLiMHmt.jpg" description="A Vila - Temporada 01 (25 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-vila/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l8HEsb5liJYr9Zr1CWF6BLiMHmt.jpg" description="A Vila - Temporada 02 (20 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-vila/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l8HEsb5liJYr9Zr1CWF6BLiMHmt.jpg" description="A Vila - Temporada 03 (15 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-vila/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l8HEsb5liJYr9Zr1CWF6BLiMHmt.jpg" description="A Vila - Temporada 04 (15 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-vila/temporada-04.m3u

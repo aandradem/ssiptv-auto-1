@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E01" tvg-logo="https://image.tmdb.org/t/p/w300/miAvXGe36WWXMxcuVBJO5tNW9gL.jpg" audio-track="por" description="Chesapeake Shores S06E01 — NETFLIX.",Chesapeake Shores S06E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987857.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E02" tvg-logo="https://image.tmdb.org/t/p/w300/xBlcCw8fgFTIro61A1DeZEBt3tH.jpg" audio-track="por" description="Chesapeake Shores S06E02 — NETFLIX.",Chesapeake Shores S06E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987858.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E03" tvg-logo="https://image.tmdb.org/t/p/w300/x8ZodIx9dhsrPq8cgg5WjuCdWYO.jpg" audio-track="por" description="Chesapeake Shores S06E03 — NETFLIX.",Chesapeake Shores S06E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987859.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E04" tvg-logo="https://image.tmdb.org/t/p/w300/wvew2rxbSC3BjLOecXwDXaZRix6.jpg" audio-track="por" description="Chesapeake Shores S06E04 — NETFLIX.",Chesapeake Shores S06E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987860.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E05" tvg-logo="https://image.tmdb.org/t/p/w300/n477bjNzRtuGHvQUYdri1aCvbRy.jpg" audio-track="por" description="Chesapeake Shores S06E05 — NETFLIX.",Chesapeake Shores S06E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987861.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E06" tvg-logo="https://image.tmdb.org/t/p/w300/3rVlNNw5aR5OzjQrN2kzt3RKyM.jpg" audio-track="por" description="Chesapeake Shores S06E06 — NETFLIX.",Chesapeake Shores S06E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987862.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E07" tvg-logo="https://image.tmdb.org/t/p/w300/itrpGfpGZddYxTG7vZHbyaCodGA.jpg" audio-track="por" description="Chesapeake Shores S06E07 — NETFLIX.",Chesapeake Shores S06E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987863.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E08" tvg-logo="https://image.tmdb.org/t/p/w300/LCbzHIxskXptnJCSQcLqfOUT6I.jpg" audio-track="por" description="Chesapeake Shores S06E08 — NETFLIX.",Chesapeake Shores S06E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987864.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E09" tvg-logo="https://image.tmdb.org/t/p/w300/l8W1VnzE6ufuH5P0gcFHGkxXl92.jpg" audio-track="por" description="Chesapeake Shores S06E09 — NETFLIX.",Chesapeake Shores S06E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987865.mp4
+#EXTINF:0 type="video" tvg-name="Chesapeake Shores S06E10" tvg-logo="https://image.tmdb.org/t/p/w300/fHhx3dwQJHcktGk5YbYBpzvdTEv.jpg" audio-track="por" description="Chesapeake Shores S06E10 — NETFLIX.",Chesapeake Shores S06E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1987866.mp4

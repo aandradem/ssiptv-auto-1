@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yCLjQljbMc1ENThG1znltK1vHzN.jpg" audio-track="por" description="O Misterio de Midwich S01E01 — AMC+.",O Misterio de Midwich S01E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880850.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/b3Dgggmp6ZtNEQZX10Uay4czFv5.jpg" audio-track="por" description="O Misterio de Midwich S01E02 — AMC+.",O Misterio de Midwich S01E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880852.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wB0Lmgfcsrmg9wPHZoLucEstidK.jpg" audio-track="por" description="O Misterio de Midwich S01E03 — AMC+.",O Misterio de Midwich S01E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880853.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ujfKb9XZeb2cpdI6OA2439g4pbl.jpg" audio-track="por" description="O Misterio de Midwich S01E04 — AMC+.",O Misterio de Midwich S01E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880854.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hbbNlbFurO5fVbK2utUVkyz5JER.jpg" audio-track="por" description="O Misterio de Midwich S01E05 — AMC+.",O Misterio de Midwich S01E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880856.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7amq1pqwTV3oYbjTJY7tc1oYcdi.jpg" audio-track="por" description="O Misterio de Midwich S01E06 — AMC+.",O Misterio de Midwich S01E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880857.mp4
+#EXTINF:0 type="video" tvg-name="O Misterio de Midwich S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/laf65TjdpwtLTcnPB5iM2DbGyXt.jpg" audio-track="por" description="O Misterio de Midwich S01E07 — AMC+.",O Misterio de Midwich S01E07
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1880859.mp4

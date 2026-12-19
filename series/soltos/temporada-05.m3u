@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Soltos S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/vTk6RVRBK4MNvziUGp5ZAhTFyLf.jpg" audio-track="por" description="Soltos S05E01 — PRIME VIDEO.",Soltos S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916823.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/sJq2iPdbyczUfim0g1HVbAC1KDi.jpg" audio-track="por" description="Soltos S05E02 — PRIME VIDEO.",Soltos S05E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916824.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/y2a3VzlwMdUjXC6F2t1EWjm8UMO.jpg" audio-track="por" description="Soltos S05E03 — PRIME VIDEO.",Soltos S05E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916825.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/bEGnhIQ6QrFEL8enbpRxmZkgwRu.jpg" audio-track="por" description="Soltos S05E04 — PRIME VIDEO.",Soltos S05E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916826.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/z48TuRu22fWzwnj89cN3bqr8739.jpg" audio-track="por" description="Soltos S05E05 — PRIME VIDEO.",Soltos S05E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916827.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/brbO6SoBGusaaSKV3kVHTPzBZf3.jpg" audio-track="por" description="Soltos S05E06 — PRIME VIDEO.",Soltos S05E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916828.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/aUn79WHm8bizME4wwe0RI01hNzy.jpg" audio-track="por" description="Soltos S05E07 — PRIME VIDEO.",Soltos S05E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916829.mp4
+#EXTINF:0 type="video" tvg-name="Soltos S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" audio-track="por" description="Soltos S05E08 — PRIME VIDEO.",Soltos S05E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1916830.mp4

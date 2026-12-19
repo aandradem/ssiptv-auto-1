@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Young Royals S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8jUsbIeb7W42ZKfahVJVdheZnHP.jpg" audio-track="por" description="Young Royals S01E01 — NETFLIX.",Young Royals S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920275.mp4
+#EXTINF:0 type="video" tvg-name="Young Royals S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/77rvxHF7M1VVts8IOwn3uvfgj1j.jpg" audio-track="por" description="Young Royals S01E02 — NETFLIX.",Young Royals S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920276.mp4
+#EXTINF:0 type="video" tvg-name="Young Royals S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ymMgG4E9TM10Eq9MoOnNC40TBLd.jpg" audio-track="por" description="Young Royals S01E03 — NETFLIX.",Young Royals S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920277.mp4
+#EXTINF:0 type="video" tvg-name="Young Royals S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7h0dpR3bWzL1cPFFlHgl34dM1Po.jpg" audio-track="por" description="Young Royals S01E04 — NETFLIX.",Young Royals S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920278.mp4
+#EXTINF:0 type="video" tvg-name="Young Royals S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/8b3Ny3Xp3PspImPdndNjXDpyfgw.jpg" audio-track="por" description="Young Royals S01E05 — NETFLIX.",Young Royals S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920279.mp4
+#EXTINF:0 type="video" tvg-name="Young Royals S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2JqU37vNsr9BHHD8nCUiROO1Ixu.jpg" audio-track="por" description="Young Royals S01E06 — NETFLIX.",Young Royals S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920280.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vER9XjNwkqLESNNd8tUSWU8vWx1.jpg" audio-track="por" description="Boca a Boca S01E01 — NETFLIX.",Boca a Boca S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025963.mp4
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ilTx439f0Ksa8oxUYeJPzh0ShLq.jpg" audio-track="por" description="Boca a Boca S01E02 — NETFLIX.",Boca a Boca S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025964.mp4
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/nRzaPVgNHGupUfvXk1aeXUNLRNh.jpg" audio-track="por" description="Boca a Boca S01E03 — NETFLIX.",Boca a Boca S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025965.mp4
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wjt4Mxrxt45UWZTm0pJbigqMf7R.jpg" audio-track="por" description="Boca a Boca S01E04 — NETFLIX.",Boca a Boca S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025966.mp4
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3RkcqFVKhpkmiAxNESizUVEzwAd.jpg" audio-track="por" description="Boca a Boca S01E05 — NETFLIX.",Boca a Boca S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025967.mp4
+#EXTINF:0 type="video" tvg-name="Boca a Boca S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/92bFFcsvlDcndKVdoDg8IBR8Mu8.jpg" audio-track="por" description="Boca a Boca S01E06 — NETFLIX.",Boca a Boca S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025968.mp4

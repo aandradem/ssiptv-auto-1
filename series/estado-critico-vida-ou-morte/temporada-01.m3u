@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tQZH8tC9jw1ktaQdLstmn2b78AH.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E01 — NETFLIX.",Estado Critico Vida ou Morte S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915165.mp4
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pyEy8JwqXbUKBGxuDlt6P4zGVfS.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E02 — NETFLIX.",Estado Critico Vida ou Morte S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915166.mp4
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/36e0IEhwfUxpEYcqmZlblvWECHN.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E03 — NETFLIX.",Estado Critico Vida ou Morte S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915167.mp4
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/atVJStDX0LVTHqMygNGpPf9iRa2.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E04 — NETFLIX.",Estado Critico Vida ou Morte S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915168.mp4
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zcOpog9OU7Pz7MdvP2U8Fp9YIYY.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E05 — NETFLIX.",Estado Critico Vida ou Morte S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915169.mp4
+#EXTINF:0 type="video" tvg-name="Estado Critico Vida ou Morte S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6UMvaQew06yAFkYTsNHkk6OnIA.jpg" audio-track="por" description="Estado Critico Vida ou Morte S01E06 — NETFLIX.",Estado Critico Vida ou Morte S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915170.mp4

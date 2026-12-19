@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/scHQ50cy2yCMg1rC7kn6Ri2mmSy.jpg" audio-track="por" description="13 Reasons Why S04E01 — NETFLIX.",13 Reasons Why S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035073.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/cXjjWy6JGNkYBiBA3OPM2Quh8k8.jpg" audio-track="por" description="13 Reasons Why S04E02 — NETFLIX.",13 Reasons Why S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035074.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/z9Quu46lFKs4tubHgBitS3AXMU6.jpg" audio-track="por" description="13 Reasons Why S04E03 — NETFLIX.",13 Reasons Why S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035075.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/yNvt3qcsuBchs4tzwDL2ZBMCD62.jpg" audio-track="por" description="13 Reasons Why S04E04 — NETFLIX.",13 Reasons Why S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035076.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/agmoaWG8yrGesFMau5jPoKDZqlH.jpg" audio-track="por" description="13 Reasons Why S04E05 — NETFLIX.",13 Reasons Why S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035077.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/pJM6mjU5JpFTbM4m9LrxUOR1YZT.jpg" audio-track="por" description="13 Reasons Why S04E06 — NETFLIX.",13 Reasons Why S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035078.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/grFeKo3Dd6pxDy3Di40MIyn04Jk.jpg" audio-track="por" description="13 Reasons Why S04E07 — NETFLIX.",13 Reasons Why S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035079.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/xLyorMZrrMLDpdUcSbbmO4Gruxr.jpg" audio-track="por" description="13 Reasons Why S04E08 — NETFLIX.",13 Reasons Why S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035080.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/lLYm2MeLVOMwldofs8VJgfeEB3n.jpg" audio-track="por" description="13 Reasons Why S04E09 — NETFLIX.",13 Reasons Why S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035081.mp4
+#EXTINF:0 type="video" tvg-name="13 Reasons Why S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/ue0OuIfWX1b1i3sxlx9R2s3Pcav.jpg" audio-track="por" description="13 Reasons Why S04E10 — NETFLIX.",13 Reasons Why S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2035082.mp4

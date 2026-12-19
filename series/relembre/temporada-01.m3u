@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Relembre S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pKzd5uPuLY3kMJbMAODNV1KloKJ.jpg" audio-track="por" description="Relembre S01E01 — NETFLIX.",Relembre S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921140.mp4
+#EXTINF:0 type="video" tvg-name="Relembre S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vl13X7B3XSOl3kraU5SSotsyXU7.jpg" audio-track="por" description="Relembre S01E02 — NETFLIX.",Relembre S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921141.mp4
+#EXTINF:0 type="video" tvg-name="Relembre S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kkGLn9TmZ2iZaes1mvK7hsQX2zL.jpg" audio-track="por" description="Relembre S01E03 — NETFLIX.",Relembre S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921142.mp4
+#EXTINF:0 type="video" tvg-name="Relembre S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hVQ6tRElY501LRdCDhpGP59Kx0f.jpg" audio-track="por" description="Relembre S01E04 — NETFLIX.",Relembre S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921143.mp4
+#EXTINF:0 type="video" tvg-name="Relembre S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/oD9a3W6Vdbh8xUJhu8tvAvc4PY4.jpg" audio-track="por" description="Relembre S01E05 — NETFLIX.",Relembre S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921144.mp4

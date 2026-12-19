@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2KlXOX0Xt7JaSz1IsmehZ83qu0Z.jpg" audio-track="por" description="Snoopy e sua turma S01E01 — Infantil e Animação.",Snoopy e sua turma S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005081.mp4
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/33Vv66i12sRSBpBLvcqijLKrDn5.jpg" audio-track="por" description="Snoopy e sua turma S01E02 — Infantil e Animação.",Snoopy e sua turma S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005082.mp4
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/o4W828F5KFKP908XocQiFIMo8Qi.jpg" audio-track="por" description="Snoopy e sua turma S01E03 — Infantil e Animação.",Snoopy e sua turma S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005083.mp4
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uQ1WqcZ1gU0j0PgadLWbjyovcGx.jpg" audio-track="por" description="Snoopy e sua turma S01E04 — Infantil e Animação.",Snoopy e sua turma S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005084.mp4
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/r8fVYsFmoXAsb2I61lqp275APTY.jpg" audio-track="por" description="Snoopy e sua turma S01E05 — Infantil e Animação.",Snoopy e sua turma S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005085.mp4
+#EXTINF:0 type="video" tvg-name="Snoopy e sua turma S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AvS5sBgwBUG6YUQ8mIdmJYGpYkA.jpg" audio-track="por" description="Snoopy e sua turma S01E06 — Infantil e Animação.",Snoopy e sua turma S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2005086.mp4

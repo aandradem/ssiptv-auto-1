@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g43Hvc3RiIrtVPTx8bzacSDl0PM.jpg" audio-track="por" description="Querido Edward S01E01 — APPLE TV+.",Querido Edward S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839233.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/wIEWsE8ZfFAG2pd35TI1vJh8lmh.jpg" audio-track="por" description="Querido Edward S01E02 — APPLE TV+.",Querido Edward S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839235.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/qjaQjVpcRS0AANZCud9gQBzOCNo.jpg" audio-track="por" description="Querido Edward S01E03 — APPLE TV+.",Querido Edward S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839236.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/phYnxapVaYAcDnwWq3AccQujRtP.jpg" audio-track="por" description="Querido Edward S01E04 — APPLE TV+.",Querido Edward S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839238.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kg3ZIKn6CSNffNj7ELTDOt65nZe.jpg" audio-track="por" description="Querido Edward S01E05 — APPLE TV+.",Querido Edward S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839239.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wcbZPYuxmnTgnblt77V4zUvryt8.jpg" audio-track="por" description="Querido Edward S01E06 — APPLE TV+.",Querido Edward S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839241.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tUD6AnLSATcYE1gtsk987zru0qd.jpg" audio-track="por" description="Querido Edward S01E07 — APPLE TV+.",Querido Edward S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839242.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4jysp3pRZyYcCwqs9YvWQHt23ee.jpg" audio-track="por" description="Querido Edward S01E08 — APPLE TV+.",Querido Edward S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839243.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/asWlOwT3leLwYZokypA4G2ZDrKN.jpg" audio-track="por" description="Querido Edward S01E09 — APPLE TV+.",Querido Edward S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839245.mp4
+#EXTINF:0 type="video" tvg-name="Querido Edward S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/lglxIdBwtutrNl7FBPBJJo7Lsel.jpg" audio-track="por" description="Querido Edward S01E10 — APPLE TV+.",Querido Edward S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839246.mp4

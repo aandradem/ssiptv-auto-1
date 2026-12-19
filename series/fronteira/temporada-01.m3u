@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fronteira S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lscD8V93J93ID0xVApHtyUyqZup.jpg" audio-track="por" description="Fronteira S01E01 — NETFLIX.",Fronteira S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993213.mp4
+#EXTINF:0 type="video" tvg-name="Fronteira S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2SM1UwJkFPkcdQfiKOR8FVPP2jE.jpg" audio-track="por" description="Fronteira S01E02 — NETFLIX.",Fronteira S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993214.mp4
+#EXTINF:0 type="video" tvg-name="Fronteira S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/v2uD2iZtSQ1XWbV8xAhiMFRxuZv.jpg" audio-track="por" description="Fronteira S01E03 — NETFLIX.",Fronteira S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993215.mp4
+#EXTINF:0 type="video" tvg-name="Fronteira S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cwx3rcyd6dvHtzNbTYfQEmieGjP.jpg" audio-track="por" description="Fronteira S01E04 — NETFLIX.",Fronteira S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993216.mp4
+#EXTINF:0 type="video" tvg-name="Fronteira S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/XIN10A6IWNuWJG7aNozo231MSy.jpg" audio-track="por" description="Fronteira S01E05 — NETFLIX.",Fronteira S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993217.mp4
+#EXTINF:0 type="video" tvg-name="Fronteira S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xle1dztIgCGMeYg2p6oMrtK6jui.jpg" audio-track="por" description="Fronteira S01E06 — NETFLIX.",Fronteira S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1993218.mp4

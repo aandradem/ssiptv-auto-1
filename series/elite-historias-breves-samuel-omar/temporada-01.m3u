@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Élite Historias Breves: Samuel Omar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bm19PRxIbZg8gimsKdmXGhegXt4.jpg" audio-track="por" description="Élite Historias Breves: Samuel Omar S01E01 — NETFLIX.",Élite Historias Breves: Samuel Omar S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925272.mp4
+#EXTINF:0 type="video" tvg-name="Élite Historias Breves: Samuel Omar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/emSQygqmT17TqiJ3UrudEFuX6tZ.jpg" audio-track="por" description="Élite Historias Breves: Samuel Omar S01E02 — NETFLIX.",Élite Historias Breves: Samuel Omar S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925273.mp4
+#EXTINF:0 type="video" tvg-name="Élite Historias Breves: Samuel Omar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dRu2oYDieQtfGrrCJAhCFcRScVa.jpg" audio-track="por" description="Élite Historias Breves: Samuel Omar S01E03 — NETFLIX.",Élite Historias Breves: Samuel Omar S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925274.mp4

@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Banco Central sob Ataque S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dwEyGcpgCF0CVYioUVRqb304Pf0.jpg" audio-track="por" description="Banco Central sob Ataque S01E01 — NETFLIX.",Banco Central sob Ataque S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918253.mp4
+#EXTINF:0 type="video" tvg-name="Banco Central sob Ataque S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2Icl9zEy4yCBvkmHA0cp10MKO5s.jpg" audio-track="por" description="Banco Central sob Ataque S01E02 — NETFLIX.",Banco Central sob Ataque S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918254.mp4
+#EXTINF:0 type="video" tvg-name="Banco Central sob Ataque S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7cXm0NE4JT2ltmOF1raMkknjHTZ.jpg" audio-track="por" description="Banco Central sob Ataque S01E03 — NETFLIX.",Banco Central sob Ataque S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918255.mp4
+#EXTINF:0 type="video" tvg-name="Banco Central sob Ataque S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hnXkLrlp1iriYWF7EISDHclv1Dv.jpg" audio-track="por" description="Banco Central sob Ataque S01E04 — NETFLIX.",Banco Central sob Ataque S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918256.mp4
+#EXTINF:0 type="video" tvg-name="Banco Central sob Ataque S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/A9a9JUC52MkXAn8pRiic1BW8biF.jpg" audio-track="por" description="Banco Central sob Ataque S01E05 — NETFLIX.",Banco Central sob Ataque S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918257.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/lBggkOfVNxZDz94BaEluKmyO5eu.jpg" audio-track="por" description="Mortos S.A. S03E01 — NETFLIX.",Mortos S.A. S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393840.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/3del9VeGcvF4mKvgAFC3n7S5wlV.jpg" audio-track="por" description="Mortos S.A. S03E02 — NETFLIX.",Mortos S.A. S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393843.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/soOZ3CvdhKmrfVQnv7TMjO2yzYx.jpg" audio-track="por" description="Mortos S.A. S03E03 — NETFLIX.",Mortos S.A. S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393846.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/il9BdJQE56gn0vSamSDbPzsodaC.jpg" audio-track="por" description="Mortos S.A. S03E04 — NETFLIX.",Mortos S.A. S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393849.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/zxRoqA4MdQwHwetvtDsUF4jWftw.jpg" audio-track="por" description="Mortos S.A. S03E05 — NETFLIX.",Mortos S.A. S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393852.mp4
+#EXTINF:0 type="video" tvg-name="Mortos S.A. S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/gdfP0JfzBQMiXeZof0hgDHllpbJ.jpg" audio-track="por" description="Mortos S.A. S03E06 — NETFLIX.",Mortos S.A. S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393855.mp4

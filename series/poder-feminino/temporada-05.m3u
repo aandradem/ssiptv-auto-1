@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/3XojR7yWPnIcpzJv0pJAnesX5bQ.jpg" audio-track="por" description="Poder Feminino S05E01 — PRIME VIDEO.",Poder Feminino S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825212.mp4
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/uSa4EmKk10SR4jkWhjapGFTeez0.jpg" audio-track="por" description="Poder Feminino S05E02 — PRIME VIDEO.",Poder Feminino S05E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825214.mp4
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/2gMTEWr67RMsM30FHyokrTmImqk.jpg" audio-track="por" description="Poder Feminino S05E03 — PRIME VIDEO.",Poder Feminino S05E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825215.mp4
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/20IMrApLr7tJHuInYHbEZpnbSjc.jpg" audio-track="por" description="Poder Feminino S05E04 — PRIME VIDEO.",Poder Feminino S05E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825217.mp4
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/9uY35VVaP5WhHJi229XFvwrNjHN.jpg" audio-track="por" description="Poder Feminino S05E05 — PRIME VIDEO.",Poder Feminino S05E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825218.mp4
+#EXTINF:0 type="video" tvg-name="Poder Feminino S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/jEEM3Z00t9s5FBNwaRWimR8tX1V.jpg" audio-track="por" description="Poder Feminino S05E06 — PRIME VIDEO.",Poder Feminino S05E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825220.mp4

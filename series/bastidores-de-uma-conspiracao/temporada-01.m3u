@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jWrYOW1zwqoYZerPJKQNNIlREAv.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E01 — NETFLIX.",Bastidores de uma Conspiração S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990730.mp4
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zOPUWsWwBl9TPZgTGnMvoENQV1H.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E02 — NETFLIX.",Bastidores de uma Conspiração S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990731.mp4
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/iVnnh0yqU3n7KiS3kI1FQHLyJIH.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E03 — NETFLIX.",Bastidores de uma Conspiração S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990732.mp4
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uTpnaRTbw1rgpUzk322qay4skGa.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E04 — NETFLIX.",Bastidores de uma Conspiração S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990733.mp4
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/63ziBstLWvzTvMm4N3OWvxvgX3b.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E05 — NETFLIX.",Bastidores de uma Conspiração S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990734.mp4
+#EXTINF:0 type="video" tvg-name="Bastidores de uma Conspiração S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tHDaXcV6HVSZdiqoHsd7mqot9cy.jpg" audio-track="por" description="Bastidores de uma Conspiração S01E06 — NETFLIX.",Bastidores de uma Conspiração S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990735.mp4

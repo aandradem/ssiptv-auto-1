@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Garota Desaparecida do Vaticano S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fJxC1O5B5nd3DQL270XK7EYGPbv.jpg" audio-track="por" description="A Garota Desaparecida do Vaticano S01E01 — NETFLIX.",A Garota Desaparecida do Vaticano S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924392.mp4
+#EXTINF:0 type="video" tvg-name="A Garota Desaparecida do Vaticano S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/v3oiRVjl6ukvEIFTHxfxMz9I0mA.jpg" audio-track="por" description="A Garota Desaparecida do Vaticano S01E02 — NETFLIX.",A Garota Desaparecida do Vaticano S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924393.mp4
+#EXTINF:0 type="video" tvg-name="A Garota Desaparecida do Vaticano S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7jS7PjOcuOBMUJSO7R1nZ2fqD4.jpg" audio-track="por" description="A Garota Desaparecida do Vaticano S01E03 — NETFLIX.",A Garota Desaparecida do Vaticano S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924394.mp4
+#EXTINF:0 type="video" tvg-name="A Garota Desaparecida do Vaticano S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sITeHF0YTraA0JUFvlJumYC3TRO.jpg" audio-track="por" description="A Garota Desaparecida do Vaticano S01E04 — NETFLIX.",A Garota Desaparecida do Vaticano S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924395.mp4

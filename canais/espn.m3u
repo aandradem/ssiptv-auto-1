@@ -1,0 +1,73 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="ESPN 1 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",ESPN 1 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437918.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="ESPN 1 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",ESPN 1 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437920.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="ESPN 1 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",ESPN 1 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437922.m3u8
+#EXTINF:0 type="stream" tvg-id="br#espn-hd" tvg-name="ESPN 1 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",ESPN 1 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809195.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN2.br" tvg-name="ESPN 2 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" audio-track="por",ESPN 2 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437924.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN2.br" tvg-name="ESPN 2 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" audio-track="por",ESPN 2 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437926.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN2.br" tvg-name="ESPN 2 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" audio-track="por",ESPN 2 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437928.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN2.br" tvg-name="ESPN 2 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" audio-track="por",ESPN 2 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809197.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN3.br" tvg-name="ESPN 3 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" audio-track="por",ESPN 3 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437930.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN3.br" tvg-name="ESPN 3 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" audio-track="por",ESPN 3 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437932.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN3.br" tvg-name="ESPN 3 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" audio-track="por",ESPN 3 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437934.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN3.br" tvg-name="ESPN 3 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" audio-track="por",ESPN 3 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809198.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="ESPN 4 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",ESPN 4 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437936.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="ESPN 4 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",ESPN 4 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437938.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="ESPN 4 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",ESPN 4 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437940.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="ESPN 4 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",ESPN 4 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809199.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN5.br" tvg-name="ESPN 5 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_5_HD.png" audio-track="por",ESPN 5 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437942.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN5.br" tvg-name="ESPN 5 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_5_HD.png" audio-track="por",ESPN 5 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437944.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN5.br" tvg-name="ESPN 5 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_5_HD.png" audio-track="por",ESPN 5 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437946.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN5.br" tvg-name="ESPN 5 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_5_HD.png" audio-track="por",ESPN 5 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809282.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN6.br" tvg-name="ESPN 6 FHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_6_HD.png" audio-track="por",ESPN 6 FHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437948.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN6.br" tvg-name="ESPN 6 HD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_6_HD.png" audio-track="por",ESPN 6 HD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437950.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN6.br" tvg-name="ESPN 6 SD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_6_HD.png" audio-track="por",ESPN 6 SD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/437952.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN6.br" tvg-name="ESPN 6 UHD" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_6_HD.png" audio-track="por",ESPN 6 UHD
+#EXTGRP:ESPN
+http://zzzip.lat:80/65689527/29278256/809196.m3u8

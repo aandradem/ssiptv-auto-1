@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Você S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/63e82tgnU7MhusDbja3sRqy5n8L.jpg" audio-track="por" description="Você S04E01 — NETFLIX.",Você S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937689.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/y3JuEX08Fv38RyuSzDEBxchR5bL.jpg" audio-track="por" description="Você S04E02 — NETFLIX.",Você S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937690.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/leSo4Z4mDN3FJYTZGDDcO60duGx.jpg" audio-track="por" description="Você S04E03 — NETFLIX.",Você S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937691.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/qe5Gu0z6pgR4Ax8Nk2Z6rERlQXu.jpg" audio-track="por" description="Você S04E04 — NETFLIX.",Você S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937692.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/i7cnfq6R8evIPHyVpjqvHR8TRQP.jpg" audio-track="por" description="Você S04E05 — NETFLIX.",Você S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937693.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/q2ewUINdsvDEDecu1a7ZxVa5TLc.jpg" audio-track="por" description="Você S04E06 — NETFLIX.",Você S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937694.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/uK2NA8pdOP8AelcmIwfKVZ8H2jL.jpg" audio-track="por" description="Você S04E07 — NETFLIX.",Você S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937695.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/noCnQQrQwbRIplvwamkgOOOEpS.jpg" audio-track="por" description="Você S04E08 — NETFLIX.",Você S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937696.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/yYi3IMJbt03odl8xZApu0ZhiGoC.jpg" audio-track="por" description="Você S04E09 — NETFLIX.",Você S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937697.mp4
+#EXTINF:0 type="video" tvg-name="Você S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/97P972C9KAgjcfVh1YI7Ocbh9Wd.jpg" audio-track="por" description="Você S04E10 — NETFLIX.",Você S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1937698.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/w52pZghqCPl6pejxSpykHfycfPQ.jpg" audio-track="por" description="Drink Masters S01E01 — NETFLIX.",Drink Masters S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924283.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1qf5GxT52hJwW9RviJqii3daDGT.jpg" audio-track="por" description="Drink Masters S01E02 — NETFLIX.",Drink Masters S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924284.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fal86ljwWCPQIGsleX1M6TpdZmM.jpg" audio-track="por" description="Drink Masters S01E03 — NETFLIX.",Drink Masters S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924285.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qdVfEoTJLSdn0XxHHdTpXKAiGxr.jpg" audio-track="por" description="Drink Masters S01E04 — NETFLIX.",Drink Masters S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924286.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/f5ffMqmSvpg6A9hqMiR5kbJtYEV.jpg" audio-track="por" description="Drink Masters S01E05 — NETFLIX.",Drink Masters S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924287.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jznlDMgYxNuEbYQx2815RuFKqvX.jpg" audio-track="por" description="Drink Masters S01E06 — NETFLIX.",Drink Masters S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924288.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/zkoagUxj9jTBJTceCLLC6625lD6.jpg" audio-track="por" description="Drink Masters S01E07 — NETFLIX.",Drink Masters S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924289.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/odb7FOcJTM2cwfAFvoSRJJrnTzD.jpg" audio-track="por" description="Drink Masters S01E08 — NETFLIX.",Drink Masters S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924290.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/vXW7dvKapUCA8MfMToqBRDBaITU.jpg" audio-track="por" description="Drink Masters S01E09 — NETFLIX.",Drink Masters S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924291.mp4
+#EXTINF:0 type="video" tvg-name="Drink Masters S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/3gOqAp5PC0uU7nRv10yGwJOUxhY.jpg" audio-track="por" description="Drink Masters S01E10 — NETFLIX.",Drink Masters S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924292.mp4

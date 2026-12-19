@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/k3IiXp4GyZAZHh4moCPPHPNO4fC.jpg" audio-track="por" description="Corpo em Chamas S01E01 — NETFLIX.",Corpo em Chamas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921708.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3LylD96g0AnjsHPkt5An1xdnuYd.jpg" audio-track="por" description="Corpo em Chamas S01E02 — NETFLIX.",Corpo em Chamas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921709.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tjvCzLKo5C59PFp1tKVJSBcTVJ.jpg" audio-track="por" description="Corpo em Chamas S01E03 — NETFLIX.",Corpo em Chamas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921710.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x5IOHoFvnAJrcv3DSPNh61jHkaY.jpg" audio-track="por" description="Corpo em Chamas S01E04 — NETFLIX.",Corpo em Chamas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921711.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tJ6ZV2DJlt8AhqSNgw2WXTbSv7x.jpg" audio-track="por" description="Corpo em Chamas S01E05 — NETFLIX.",Corpo em Chamas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921712.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gfst13EJIGlbJ09fFNtxoQlQdOM.jpg" audio-track="por" description="Corpo em Chamas S01E06 — NETFLIX.",Corpo em Chamas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921713.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/aP6xIjhg4Y60kbGcg6bZJys7jRN.jpg" audio-track="por" description="Corpo em Chamas S01E07 — NETFLIX.",Corpo em Chamas S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921714.mp4
+#EXTINF:0 type="video" tvg-name="Corpo em Chamas S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/paMh9WMgWpvRit7A3a83pyeA4E2.jpg" audio-track="por" description="Corpo em Chamas S01E08 — NETFLIX.",Corpo em Chamas S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921715.mp4

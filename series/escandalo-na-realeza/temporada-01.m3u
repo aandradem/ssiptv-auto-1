@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Escandalo na Realeza S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/DnOxCqQlWFIUvzUHwlzhHYMRPL.jpg" audio-track="por" description="Escandalo na Realeza S01E01 — PRIME VIDEO.",Escandalo na Realeza S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822075.mp4
+#EXTINF:0 type="video" tvg-name="Escandalo na Realeza S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kfMng03BOfXEFg7EiFjyTqPnfDB.jpg" audio-track="por" description="Escandalo na Realeza S01E02 — PRIME VIDEO.",Escandalo na Realeza S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822076.mp4
+#EXTINF:0 type="video" tvg-name="Escandalo na Realeza S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4O9aNnczFZsIaD9F2UAFIvrw7yr.jpg" audio-track="por" description="Escandalo na Realeza S01E03 — PRIME VIDEO.",Escandalo na Realeza S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822078.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/LLA11omdJMR2fFSK37OyRarwyl.jpg" audio-track="por" description="The Morning Show S01E01 — APPLE TV+.",The Morning Show S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887093.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/35zwk4QrmD0kfqNkF5cX86WmPdK.jpg" audio-track="por" description="The Morning Show S01E02 — APPLE TV+.",The Morning Show S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887094.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aQnUtJyha1kNLZwtzkOZYZedh4Y.jpg" audio-track="por" description="The Morning Show S01E03 — APPLE TV+.",The Morning Show S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887096.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4cAbe8KbuvwXeiv4ZJxYfJFuHf1.jpg" audio-track="por" description="The Morning Show S01E04 — APPLE TV+.",The Morning Show S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887097.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7D2IPXDpqkZvb3jlB3NUlZX8DRc.jpg" audio-track="por" description="The Morning Show S01E05 — APPLE TV+.",The Morning Show S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887099.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zOWvzG2dEsbDe4Vpvyji8dypX1r.jpg" audio-track="por" description="The Morning Show S01E06 — APPLE TV+.",The Morning Show S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887100.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/vhLWMrEyI301YBXCe4su5gFAVUu.jpg" audio-track="por" description="The Morning Show S01E07 — APPLE TV+.",The Morning Show S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887101.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qdbToqS5m2pCXUKtH7jqtJmx8n7.jpg" audio-track="por" description="The Morning Show S01E08 — APPLE TV+.",The Morning Show S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887103.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/gO8stHiBwm3jn45OuQZVkpX7YK2.jpg" audio-track="por" description="The Morning Show S01E09 — APPLE TV+.",The Morning Show S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887104.mp4
+#EXTINF:0 type="video" tvg-name="The Morning Show S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/8mDAIuphLCPkUgxe1ZvAcQUa3Wb.jpg" audio-track="por" description="The Morning Show S01E10 — APPLE TV+.",The Morning Show S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887106.mp4

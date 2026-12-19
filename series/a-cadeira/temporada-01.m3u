@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xkINA0MI6kLcDgRvfkQaOXrx3Ir.jpg" audio-track="por" description="A Cadeira S01E01 — NETFLIX.",A Cadeira S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927139.mp4
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oP1UgJLoxMLMHTm41uq4LQwQBM7.jpg" audio-track="por" description="A Cadeira S01E02 — NETFLIX.",A Cadeira S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927140.mp4
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/x9awXgcRyDNrT3eKrQtgmMpIUmQ.jpg" audio-track="por" description="A Cadeira S01E03 — NETFLIX.",A Cadeira S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927141.mp4
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bVd4QG7lOOZwgZitIfatOJgAHrA.jpg" audio-track="por" description="A Cadeira S01E04 — NETFLIX.",A Cadeira S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927142.mp4
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/md9uukB7Uf3JbRml2PPO3I5EPCk.jpg" audio-track="por" description="A Cadeira S01E05 — NETFLIX.",A Cadeira S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927143.mp4
+#EXTINF:0 type="video" tvg-name="A Cadeira S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ks5X0fHhAFQPXQOESCqZWgFvtpe.jpg" audio-track="por" description="A Cadeira S01E06 — NETFLIX.",A Cadeira S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927144.mp4

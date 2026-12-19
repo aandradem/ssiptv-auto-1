@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sophie: Assassinato em West Cork S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gVA0LHTOD4FYsi46iQ4MpsUaO1R.jpg" audio-track="por" description="Sophie: Assassinato em West Cork S01E01 — NETFLIX.",Sophie: Assassinato em West Cork S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927308.mp4
+#EXTINF:0 type="video" tvg-name="Sophie: Assassinato em West Cork S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/o5oB8DY8xpJzEF5z8QiM5ZLDoMC.jpg" audio-track="por" description="Sophie: Assassinato em West Cork S01E02 — NETFLIX.",Sophie: Assassinato em West Cork S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927309.mp4
+#EXTINF:0 type="video" tvg-name="Sophie: Assassinato em West Cork S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sYwTLaU5e30ymvmZQ1dMCFSAMMa.jpg" audio-track="por" description="Sophie: Assassinato em West Cork S01E03 — NETFLIX.",Sophie: Assassinato em West Cork S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927310.mp4

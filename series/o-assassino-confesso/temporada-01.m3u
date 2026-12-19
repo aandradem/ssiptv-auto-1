@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Assassino Confesso S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1IWIC2WOakrOIAiDfXIHqzA8J4a.jpg" audio-track="por" description="O Assassino Confesso S01E01 — NETFLIX.",O Assassino Confesso S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026674.mp4
+#EXTINF:0 type="video" tvg-name="O Assassino Confesso S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zKAQtnW80XFwu6rZTo1yEFAKZfC.jpg" audio-track="por" description="O Assassino Confesso S01E02 — NETFLIX.",O Assassino Confesso S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026675.mp4
+#EXTINF:0 type="video" tvg-name="O Assassino Confesso S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aUoaDU0HkBcU9HqvqVp5HeUOtNT.jpg" audio-track="por" description="O Assassino Confesso S01E03 — NETFLIX.",O Assassino Confesso S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026676.mp4
+#EXTINF:0 type="video" tvg-name="O Assassino Confesso S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kebXWp8uBP5zseB33GBK4O7lSo0.jpg" audio-track="por" description="O Assassino Confesso S01E04 — NETFLIX.",O Assassino Confesso S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026677.mp4
+#EXTINF:0 type="video" tvg-name="O Assassino Confesso S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4gSwNsofYgKwvvgvz4DrgDIyvVr.jpg" audio-track="por" description="O Assassino Confesso S01E05 — NETFLIX.",O Assassino Confesso S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026678.mp4

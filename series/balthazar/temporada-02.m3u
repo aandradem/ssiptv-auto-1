@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Balthazar S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/8h3YCX5uSiYZ825sLWC2XrE0iM7.jpg" audio-track="por" description="Balthazar S02E01 — PRIME VIDEO.",Balthazar S02E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939725.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/43wOTX9uX4CtkvJGWCf2vBgTgme.jpg" audio-track="por" description="Balthazar S02E02 — PRIME VIDEO.",Balthazar S02E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939726.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/hFkDKZkNo09a0g36uUaVY3dqdpE.jpg" audio-track="por" description="Balthazar S02E03 — PRIME VIDEO.",Balthazar S02E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939727.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/heqm6uvtSZXt44dqrf3BtN1XVo7.jpg" audio-track="por" description="Balthazar S02E04 — PRIME VIDEO.",Balthazar S02E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939728.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/yvdww3xCR9bSLjV3mEiA1Zuyg9E.jpg" audio-track="por" description="Balthazar S02E05 — PRIME VIDEO.",Balthazar S02E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939729.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/laBsQxWK3fCuhUqUvA4uLNlRKz2.jpg" audio-track="por" description="Balthazar S02E06 — PRIME VIDEO.",Balthazar S02E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939730.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/j4wQ6Ccnk7FtU3ml99ngADGkSyb.jpg" audio-track="por" description="Balthazar S02E07 — PRIME VIDEO.",Balthazar S02E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939731.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/i3KJszDCoEzfkTQVl5Xr67qzitI.jpg" audio-track="por" description="Balthazar S02E08 — PRIME VIDEO.",Balthazar S02E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939732.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E09" tvg-logo="https://image.tmdb.org/t/p/w300/6C3ytGru76hUYwoZ2FsI2bNpXAp.jpg" audio-track="por" description="Balthazar S02E09 — PRIME VIDEO.",Balthazar S02E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939733.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S02E10" tvg-logo="https://image.tmdb.org/t/p/w300/6a1GlzyXBCTkEyy6neK9oHxu0Om.jpg" audio-track="por" description="Balthazar S02E10 — PRIME VIDEO.",Balthazar S02E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939734.mp4

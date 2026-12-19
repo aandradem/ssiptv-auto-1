@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Uma Morte em Vermelho S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bC9L5yd7iVetRsUTjgGilwnDxtZ.jpg" audio-track="por" description="Uma Morte em Vermelho S01E01 — NETFLIX.",Uma Morte em Vermelho S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025630.mp4
+#EXTINF:0 type="video" tvg-name="Uma Morte em Vermelho S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3UorP7ScKiPpA7ZMCJVDcdosW2l.jpg" audio-track="por" description="Uma Morte em Vermelho S01E02 — NETFLIX.",Uma Morte em Vermelho S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025631.mp4
+#EXTINF:0 type="video" tvg-name="Uma Morte em Vermelho S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wwBx8PaB46Jy9OSiuD8cwIJK710.jpg" audio-track="por" description="Uma Morte em Vermelho S01E03 — NETFLIX.",Uma Morte em Vermelho S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025632.mp4
+#EXTINF:0 type="video" tvg-name="Uma Morte em Vermelho S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9v3WruyAGvfewBUCFbVfyhxhiIX.jpg" audio-track="por" description="Uma Morte em Vermelho S01E04 — NETFLIX.",Uma Morte em Vermelho S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025633.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Maldade S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hf4dg2B3xs4s5CsB0nUUI8Xvhst.jpg" audio-track="por" description="Maldade S01E01 — PRIME VIDEO.",Maldade S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043772.mp4
+#EXTINF:0 type="video" tvg-name="Maldade S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fbZi9XXR8KgNVgMqUdAz8cSESg7.jpg" audio-track="por" description="Maldade S01E02 — PRIME VIDEO.",Maldade S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043773.mp4
+#EXTINF:0 type="video" tvg-name="Maldade S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/n0SesN1sY5pcZVWdQGY2MO3Hyut.jpg" audio-track="por" description="Maldade S01E03 — PRIME VIDEO.",Maldade S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043774.mp4
+#EXTINF:0 type="video" tvg-name="Maldade S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mxuweDuuURBbsCw2HhkcJGBpQei.jpg" audio-track="por" description="Maldade S01E04 — PRIME VIDEO.",Maldade S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043775.mp4
+#EXTINF:0 type="video" tvg-name="Maldade S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lvZqNOSynv1ZSWj14s1qIS6fRdY.jpg" audio-track="por" description="Maldade S01E05 — PRIME VIDEO.",Maldade S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043776.mp4
+#EXTINF:0 type="video" tvg-name="Maldade S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/utmaZKpqygVh7a4yrjKvgqYycNY.jpg" audio-track="por" description="Maldade S01E06 — PRIME VIDEO.",Maldade S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2043777.mp4

@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Criminal: Espanha S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8f61appKqJI72mJt2qGiF7LpluU.jpg" audio-track="por" description="Criminal: Espanha S01E01 — NETFLIX.",Criminal: Espanha S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023101.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: Espanha S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nqXDmWq8LxVQVH7FSATqDWdDn2o.jpg" audio-track="por" description="Criminal: Espanha S01E02 — NETFLIX.",Criminal: Espanha S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023102.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: Espanha S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wuWkNwNROPFrYI5h8mfG31yJToc.jpg" audio-track="por" description="Criminal: Espanha S01E03 — NETFLIX.",Criminal: Espanha S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023103.mp4

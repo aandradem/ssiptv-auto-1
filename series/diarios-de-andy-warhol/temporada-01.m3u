@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7Sc5tPgHE30XNUDbPiZWv5qd6zq.jpg" audio-track="por" description="Diários de Andy Warhol S01E01 — NETFLIX.",Diários de Andy Warhol S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925481.mp4
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fr63Hyk3Ql14tDDTwUblpWPvhBD.jpg" audio-track="por" description="Diários de Andy Warhol S01E02 — NETFLIX.",Diários de Andy Warhol S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925482.mp4
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vjNEosLwnXfUZEfYSLcmLPiD0HH.jpg" audio-track="por" description="Diários de Andy Warhol S01E03 — NETFLIX.",Diários de Andy Warhol S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925483.mp4
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8s1EQwcT9LOG8AaVZ7kMzZT3Etf.jpg" audio-track="por" description="Diários de Andy Warhol S01E04 — NETFLIX.",Diários de Andy Warhol S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925484.mp4
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/pnxmcJPx4k4YvKDIeY9o365pBhM.jpg" audio-track="por" description="Diários de Andy Warhol S01E05 — NETFLIX.",Diários de Andy Warhol S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925485.mp4
+#EXTINF:0 type="video" tvg-name="Diários de Andy Warhol S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/x8vBnZsm6kf8GRVHswpd6DQoo7n.jpg" audio-track="por" description="Diários de Andy Warhol S01E06 — NETFLIX.",Diários de Andy Warhol S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925486.mp4

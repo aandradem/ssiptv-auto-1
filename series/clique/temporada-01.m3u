@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Clique S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ob5qjlxH8gqK7HUCa0AD726bxkC.jpg" audio-track="por" description="Clique S01E01 — PRIME VIDEO.",Clique S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036892.mp4
+#EXTINF:0 type="video" tvg-name="Clique S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/urOjwYMcLjKeoJ5gDEuAJ2eJf19.jpg" audio-track="por" description="Clique S01E02 — PRIME VIDEO.",Clique S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036893.mp4
+#EXTINF:0 type="video" tvg-name="Clique S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9Du1EBOxxCbWEe7ziYmoAYdbA9a.jpg" audio-track="por" description="Clique S01E03 — PRIME VIDEO.",Clique S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036894.mp4
+#EXTINF:0 type="video" tvg-name="Clique S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6BXEZYC77Un5L2ABEhMCBIEgt2d.jpg" audio-track="por" description="Clique S01E04 — PRIME VIDEO.",Clique S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036895.mp4
+#EXTINF:0 type="video" tvg-name="Clique S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wXl5y8JWnGbkzp0eNzFwSnnpVcD.jpg" audio-track="por" description="Clique S01E05 — PRIME VIDEO.",Clique S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036896.mp4
+#EXTINF:0 type="video" tvg-name="Clique S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8D9ahZ9bI1vzq9WL4HGNQmL5mYW.jpg" audio-track="por" description="Clique S01E06 — PRIME VIDEO.",Clique S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036897.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9AHTIxGYIBmFxl33hffD2fQG3BR.jpg" audio-track="por" description="Outra Vida S01E01 — NETFLIX.",Outra Vida S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991079.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ol99mydGgGln1BIZ8KQzlNFVPyP.jpg" audio-track="por" description="Outra Vida S01E02 — NETFLIX.",Outra Vida S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991080.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dQ4X73EMsewC6qbt0zTTQdv0mSC.jpg" audio-track="por" description="Outra Vida S01E03 — NETFLIX.",Outra Vida S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991081.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/w7nf8QBcCUkf51khc8yDLrI5AQs.jpg" audio-track="por" description="Outra Vida S01E04 — NETFLIX.",Outra Vida S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991082.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ogswjFHPHYbOlMzBfvH8J2Eig6E.jpg" audio-track="por" description="Outra Vida S01E05 — NETFLIX.",Outra Vida S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991083.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/iDzeWtVxoec08OSTmxfkxpioZ9B.jpg" audio-track="por" description="Outra Vida S01E06 — NETFLIX.",Outra Vida S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991084.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/a5RvHgQCVwxjBhr8pa7liGsZJ9N.jpg" audio-track="por" description="Outra Vida S01E07 — NETFLIX.",Outra Vida S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991085.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1f3K0qpVzxn3pk8yTXyCGbdbxyf.jpg" audio-track="por" description="Outra Vida S01E08 — NETFLIX.",Outra Vida S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991086.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/4pDQyGrUas6wGZ8Pk6XAFCf9eQN.jpg" audio-track="por" description="Outra Vida S01E09 — NETFLIX.",Outra Vida S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991087.mp4
+#EXTINF:0 type="video" tvg-name="Outra Vida S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/v3vlMi1C5k8EhUmOQ4YlhxG4pUt.jpg" audio-track="por" description="Outra Vida S01E10 — NETFLIX.",Outra Vida S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991088.mp4

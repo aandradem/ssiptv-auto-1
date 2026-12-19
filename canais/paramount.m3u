@@ -1,0 +1,55 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 01 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 01 HD²
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774532.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 01 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 01 HD³
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774533.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 01 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 01 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774531.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 01 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 01 HD⁴
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774534.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 02 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 02 HD²
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774536.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 02 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 02 HD³
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774537.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 02 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 02 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774535.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 02 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 02 HD⁴
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774538.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 03 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 03 HD²
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774540.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 03 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 03 HD³
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774541.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 03 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 03 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774539.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 03 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 03 HD⁴
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774542.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 04 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 04 HD²
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774544.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 04 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 04 HD³
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774545.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 04 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 04 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774543.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 04 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 04 HD⁴
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774546.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 05 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 05 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774547.m3u8
+#EXTINF:0 type="stream" tvg-name="PARAMOUNT+ 06 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Paramount+_1.png" audio-track="por",PARAMOUNT+ 06 HD¹
+#EXTGRP:PARAMOUNT+
+http://zzzip.lat:80/65689527/29278256/1774548.m3u8

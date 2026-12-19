@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/n97iv8wyYGIPIlopX9Ac2XeLkHm.jpg" audio-track="por" description="Mr. Robot S04E01 — NETFLIX.",Mr. Robot S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852633.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/cS3HczysMAZ2FY2sR75eu5UIrQA.jpg" audio-track="por" description="Mr. Robot S04E02 — NETFLIX.",Mr. Robot S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852635.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/rqY41dxEhrP8eAadjXJP7yHRV20.jpg" audio-track="por" description="Mr. Robot S04E03 — NETFLIX.",Mr. Robot S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852636.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/wb8zbWEBtTlSpd0zvJhZ0qDWTXe.jpg" audio-track="por" description="Mr. Robot S04E04 — NETFLIX.",Mr. Robot S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852638.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/npveuBuAJ59XxBa63VJVwD3h8nC.jpg" audio-track="por" description="Mr. Robot S04E05 — NETFLIX.",Mr. Robot S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852639.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/g3E7JUyz5TmCKFZ6vsyatzZMEkD.jpg" audio-track="por" description="Mr. Robot S04E06 — NETFLIX.",Mr. Robot S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852640.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/gIOUQXw1dtnRRYTaPUUMDsSoL6m.jpg" audio-track="por" description="Mr. Robot S04E07 — NETFLIX.",Mr. Robot S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852642.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/7FLZfngpIrZ3noag2ugvyqbviqQ.jpg" audio-track="por" description="Mr. Robot S04E08 — NETFLIX.",Mr. Robot S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852643.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/zAMJXJ6tWtxOlXIIRD8HWwlcwTV.jpg" audio-track="por" description="Mr. Robot S04E09 — NETFLIX.",Mr. Robot S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852645.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/mzWSddXbEjxD5oGA4Lq2OLzdbOG.jpg" audio-track="por" description="Mr. Robot S04E10 — NETFLIX.",Mr. Robot S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852646.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E11" tvg-logo="https://image.tmdb.org/t/p/w300/vUmFuhEW9ZZnPvN8qIR1mpxsJCr.jpg" audio-track="por" description="Mr. Robot S04E11 — NETFLIX.",Mr. Robot S04E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852648.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E12" tvg-logo="https://image.tmdb.org/t/p/w300/dASAGrbEmsiGyzbtwgkq02NanlM.jpg" audio-track="por" description="Mr. Robot S04E12 — NETFLIX.",Mr. Robot S04E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852649.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Robot S04E13" tvg-logo="https://image.tmdb.org/t/p/w300/rnD5umHZG1DCJjEU1xbwM9Fne0G.jpg" audio-track="por" description="Mr. Robot S04E13 — NETFLIX.",Mr. Robot S04E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1852650.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/cSKnMdpjkbaFfzXyj62mzO8J5BS.jpg" audio-track="por" description="The Newsreader S03E01 — AMC+.",The Newsreader S03E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894572.mp4
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/rnVM9iYjzUnXHw0rH7wqJxksfvu.jpg" audio-track="por" description="The Newsreader S03E02 — AMC+.",The Newsreader S03E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894573.mp4
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/6CdbeAYyOUScrxsZ0I4h8uFBHD6.jpg" audio-track="por" description="The Newsreader S03E03 — AMC+.",The Newsreader S03E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894574.mp4
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/8gyltdKtkvKjJBHLwupvDASLz6R.jpg" audio-track="por" description="The Newsreader S03E04 — AMC+.",The Newsreader S03E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894575.mp4
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/j5gQ6jIKj3rugyE54Efzhl2jLm1.jpg" audio-track="por" description="The Newsreader S03E05 — AMC+.",The Newsreader S03E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894576.mp4
+#EXTINF:0 type="video" tvg-name="The Newsreader S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/2vHM94M2FnH6ZBsgHKmlcfEhJPj.jpg" audio-track="por" description="The Newsreader S03E06 — AMC+.",The Newsreader S03E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1894577.mp4

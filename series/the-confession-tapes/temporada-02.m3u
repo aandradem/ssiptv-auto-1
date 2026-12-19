@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Confession Tapes S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/sZ2vHcmfTBHZSsr3w5F40Hz0RyV.jpg" audio-track="por" description="The Confession Tapes S02E01 — NETFLIX.",The Confession Tapes S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2346520.mp4
+#EXTINF:0 type="video" tvg-name="The Confession Tapes S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/rajnBCP5pCSjIZG5rD1w7xZJEGW.jpg" audio-track="por" description="The Confession Tapes S02E02 — NETFLIX.",The Confession Tapes S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2346521.mp4
+#EXTINF:0 type="video" tvg-name="The Confession Tapes S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/eDutysAx6sgNwMyzrOwBHo4QGGl.jpg" audio-track="por" description="The Confession Tapes S02E03 — NETFLIX.",The Confession Tapes S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2346581.mp4
+#EXTINF:0 type="video" tvg-name="The Confession Tapes S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/qF9YQNpdQoW4qxi0jImyaP65UyX.jpg" audio-track="por" description="The Confession Tapes S02E04 — NETFLIX.",The Confession Tapes S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2346582.mp4

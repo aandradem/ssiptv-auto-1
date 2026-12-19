@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/o9AopK5QkpOmFoOzFNd621ZfsZy.jpg" audio-track="por" description="Pensamentos Impuros S01E01 — PRIME VIDEO.",Pensamentos Impuros S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012248.mp4
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mQzKGI8Sl2SWzez4JVhtteSrJhf.jpg" audio-track="por" description="Pensamentos Impuros S01E02 — PRIME VIDEO.",Pensamentos Impuros S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012249.mp4
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mWwUpUtRxTvCz572954qNkpzglF.jpg" audio-track="por" description="Pensamentos Impuros S01E03 — PRIME VIDEO.",Pensamentos Impuros S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012250.mp4
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/k97vxJ52keh0G3FKxNj62B5sZAq.jpg" audio-track="por" description="Pensamentos Impuros S01E04 — PRIME VIDEO.",Pensamentos Impuros S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012251.mp4
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/fWBfoofqHSGODZGMUpQ2YqH5jQI.jpg" audio-track="por" description="Pensamentos Impuros S01E05 — PRIME VIDEO.",Pensamentos Impuros S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012252.mp4
+#EXTINF:0 type="video" tvg-name="Pensamentos Impuros S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zxDxEbecmJ5vpnEEpZNjJEmwDIc.jpg" audio-track="por" description="Pensamentos Impuros S01E06 — PRIME VIDEO.",Pensamentos Impuros S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012253.mp4

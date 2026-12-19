@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pIYqAAQOwT4OOjXyAePkEf3zAKI.jpg" audio-track="por" description="Conte Tudo Para Mim S01E01 — PRIME VIDEO.",Conte Tudo Para Mim S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884657.mp4
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3My8i8cD1YwLKtH7jhYIsIdjNmG.jpg" audio-track="por" description="Conte Tudo Para Mim S01E02 — PRIME VIDEO.",Conte Tudo Para Mim S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884659.mp4
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tOzo6BLHHHKe4TkgQXmizLkOoge.jpg" audio-track="por" description="Conte Tudo Para Mim S01E03 — PRIME VIDEO.",Conte Tudo Para Mim S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884660.mp4
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/m6pNrweamN8C91bUxNqwNonT6zk.jpg" audio-track="por" description="Conte Tudo Para Mim S01E04 — PRIME VIDEO.",Conte Tudo Para Mim S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884662.mp4
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ghVPGljQ8FGIkAqGrntIRMHD4gE.jpg" audio-track="por" description="Conte Tudo Para Mim S01E05 — PRIME VIDEO.",Conte Tudo Para Mim S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884663.mp4
+#EXTINF:0 type="video" tvg-name="Conte Tudo Para Mim S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/48i89hZXtyl0TIC2cU8HKYusTcp.jpg" audio-track="por" description="Conte Tudo Para Mim S01E06 — PRIME VIDEO.",Conte Tudo Para Mim S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1884664.mp4

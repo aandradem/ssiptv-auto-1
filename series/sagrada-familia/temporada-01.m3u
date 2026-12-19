@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nsB60usOxtBnoloDpDCu7p2cEPx.jpg" audio-track="por" description="Sagrada Família S01E01 — NETFLIX.",Sagrada Família S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898495.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4YBC2lheyV5bHxrZ2RRAipAK5Wx.jpg" audio-track="por" description="Sagrada Família S01E02 — NETFLIX.",Sagrada Família S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898496.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/oDa8FB2cdyjrR568wfsMEuQHZqv.jpg" audio-track="por" description="Sagrada Família S01E03 — NETFLIX.",Sagrada Família S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898497.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xCij2uo7aOVgFt2aeUErfwSlatW.jpg" audio-track="por" description="Sagrada Família S01E04 — NETFLIX.",Sagrada Família S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898498.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zD2JYyiLJGXw9JiE6Q9XM3SQQUC.jpg" audio-track="por" description="Sagrada Família S01E05 — NETFLIX.",Sagrada Família S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898499.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/bHjYjb92S17SktrS6HIo9x3FQko.jpg" audio-track="por" description="Sagrada Família S01E06 — NETFLIX.",Sagrada Família S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898500.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/neHhtkkWDs8TNVEyJb1CXWjOuUx.jpg" audio-track="por" description="Sagrada Família S01E07 — NETFLIX.",Sagrada Família S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898501.mp4
+#EXTINF:0 type="video" tvg-name="Sagrada Família S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/q1EdNpd0y5eiWPDKy76OXhS2rf5.jpg" audio-track="por" description="Sagrada Família S01E08 — NETFLIX.",Sagrada Família S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898502.mp4

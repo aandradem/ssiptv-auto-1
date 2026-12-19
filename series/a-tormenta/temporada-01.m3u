@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dlFLBEQoV0ptRkKOSmB9yRvnvh4.jpg" audio-track="por" description="A Tormenta S01E01 — PRIME VIDEO.",A Tormenta S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819191.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qhjMVgI85h5195YCHhHoffH8r2X.jpg" audio-track="por" description="A Tormenta S01E02 — PRIME VIDEO.",A Tormenta S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819193.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/gXYIAMpO8pHUDpx86Yn675LKDOQ.jpg" audio-track="por" description="A Tormenta S01E03 — PRIME VIDEO.",A Tormenta S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819194.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1cDGUkCwsrzuuTZHF6ImiEq5ORL.jpg" audio-track="por" description="A Tormenta S01E04 — PRIME VIDEO.",A Tormenta S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819196.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qaRs2FSSRPKXaBTUHCNjVrzrf5L.jpg" audio-track="por" description="A Tormenta S01E05 — PRIME VIDEO.",A Tormenta S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819197.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zNc4o1yg2y6js3V4dErKr5On12L.jpg" audio-track="por" description="A Tormenta S01E06 — PRIME VIDEO.",A Tormenta S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819199.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//e5wPZE8JklDw88I30L9alIOw2LC.jpg" audio-track="por" description="A Tormenta S01E07 — PRIME VIDEO.",A Tormenta S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819200.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//e5wPZE8JklDw88I30L9alIOw2LC.jpg" audio-track="por" description="A Tormenta S01E08 — PRIME VIDEO.",A Tormenta S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819202.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//e5wPZE8JklDw88I30L9alIOw2LC.jpg" audio-track="por" description="A Tormenta S01E09 — PRIME VIDEO.",A Tormenta S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819203.mp4
+#EXTINF:0 type="video" tvg-name="A Tormenta S01E10" tvg-logo="https://image.tmdb.org/t/p/w500//e5wPZE8JklDw88I30L9alIOw2LC.jpg" audio-track="por" description="A Tormenta S01E10 — PRIME VIDEO.",A Tormenta S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819205.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Baptiste S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2BRpotVzycM1EGmmhcCB8t0LLKe.jpg" audio-track="por" description="Baptiste S01E01 — PRIME VIDEO.",Baptiste S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924925.mp4
+#EXTINF:0 type="video" tvg-name="Baptiste S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/iNuPJIc6w478umHPpl0iKWxqdcY.jpg" audio-track="por" description="Baptiste S01E02 — PRIME VIDEO.",Baptiste S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924926.mp4
+#EXTINF:0 type="video" tvg-name="Baptiste S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/5ghg4LWxtUEb8g3nD37YCfkMUNG.jpg" audio-track="por" description="Baptiste S01E03 — PRIME VIDEO.",Baptiste S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924927.mp4
+#EXTINF:0 type="video" tvg-name="Baptiste S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1b6Ex7sKzsne6dCoQhsff9MCHon.jpg" audio-track="por" description="Baptiste S01E04 — PRIME VIDEO.",Baptiste S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924928.mp4
+#EXTINF:0 type="video" tvg-name="Baptiste S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hCPWuG0SiYl0Z9vH9uUc3e5E4me.jpg" audio-track="por" description="Baptiste S01E05 — PRIME VIDEO.",Baptiste S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924929.mp4
+#EXTINF:0 type="video" tvg-name="Baptiste S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dNYXdvTlIqTA3Aq2hOp5VRQpdmJ.jpg" audio-track="por" description="Baptiste S01E06 — PRIME VIDEO.",Baptiste S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1924930.mp4

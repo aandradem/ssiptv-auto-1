@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/kf88vI6meL5sNadrLnItkqfNz2c.jpg" audio-track="por" description="Billy the Kid S01E01 — APPLE TV+.",Billy the Kid S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967470.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/AdcaUlQZwNWfodSa3nr6qQzUpBy.jpg" audio-track="por" description="Billy the Kid S01E02 — APPLE TV+.",Billy the Kid S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967471.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dY5D2saqhlBEYFfIVp0Ymngf6tO.jpg" audio-track="por" description="Billy the Kid S01E03 — APPLE TV+.",Billy the Kid S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967472.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xRvUEge7Z0eS3R40jhMBu4yZkxx.jpg" audio-track="por" description="Billy the Kid S01E04 — APPLE TV+.",Billy the Kid S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967473.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qbljeKBxjPXQylgJL9cxNVD7a0L.jpg" audio-track="por" description="Billy the Kid S01E05 — APPLE TV+.",Billy the Kid S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967474.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lu7cxFtgV3yFuMKKdtdQGtfKCin.jpg" audio-track="por" description="Billy the Kid S01E06 — APPLE TV+.",Billy the Kid S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967475.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/lUFHNoRhb3m5C3eGp0JGnHTT3jp.jpg" audio-track="por" description="Billy the Kid S01E07 — APPLE TV+.",Billy the Kid S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967476.mp4
+#EXTINF:0 type="video" tvg-name="Billy the Kid S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/jl2OP3GaWY0gQfwF2CR5uDmfo60.jpg" audio-track="por" description="Billy the Kid S01E08 — APPLE TV+.",Billy the Kid S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1967477.mp4

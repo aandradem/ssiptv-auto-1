@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3eeV9HPK0zx3SgQ24iXBamENFhm.jpg" audio-track="por" description="Criando Dion S01E01 — NETFLIX.",Criando Dion S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401084.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sN0hJk2b4LzmCseGZ5jW3GmJ1Vd.jpg" audio-track="por" description="Criando Dion S01E02 — NETFLIX.",Criando Dion S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401085.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b2Q359GwJh4wpkgpQRYZo5QPkAj.jpg" audio-track="por" description="Criando Dion S01E03 — NETFLIX.",Criando Dion S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401086.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pVmJpWIuhVs0trO7cBZNTeyVxjp.jpg" audio-track="por" description="Criando Dion S01E04 — NETFLIX.",Criando Dion S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401087.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yprIKT8NahKtQ8AVtTXicAAH6Kf.jpg" audio-track="por" description="Criando Dion S01E05 — NETFLIX.",Criando Dion S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401088.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/icX9QGP3BNxfG2511phsHxUe8cx.jpg" audio-track="por" description="Criando Dion S01E06 — NETFLIX.",Criando Dion S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401089.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/eLtVLJTGpSnojN4hFm4W9PDg4Gh.jpg" audio-track="por" description="Criando Dion S01E07 — NETFLIX.",Criando Dion S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401090.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lrLJNYAODgstRimrFYEgmyk8yjr.jpg" audio-track="por" description="Criando Dion S01E08 — NETFLIX.",Criando Dion S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401091.mp4
+#EXTINF:0 type="video" tvg-name="Criando Dion S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/2wworVlDoBzAjZ8i83ZWUG4LJIK.jpg" audio-track="por" description="Criando Dion S01E09 — NETFLIX.",Criando Dion S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401092.mp4

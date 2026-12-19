@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/e6W0PKTm0banmX1DYgsI11dJPjn.jpg" audio-track="por" description="Quase Feliz S01E01 — NETFLIX.",Quase Feliz S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965877.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6fj88QsoFiSN7mdboLwfe7MdI0C.jpg" audio-track="por" description="Quase Feliz S01E02 — NETFLIX.",Quase Feliz S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965878.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sHikk71KSHYL1ApL7KBDZ75MtTl.jpg" audio-track="por" description="Quase Feliz S01E03 — NETFLIX.",Quase Feliz S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965879.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oROqPnbFNJUxuIXQ7CLOW51MwaY.jpg" audio-track="por" description="Quase Feliz S01E04 — NETFLIX.",Quase Feliz S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965880.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gdRy82t3JH59AUANULCJT5YM3u0.jpg" audio-track="por" description="Quase Feliz S01E05 — NETFLIX.",Quase Feliz S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965881.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qvCVu7D0ezdfGbE6sPLLE7bDbbr.jpg" audio-track="por" description="Quase Feliz S01E06 — NETFLIX.",Quase Feliz S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965882.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/a0RYorzLGtY2gAG3boUIDj6Trtz.jpg" audio-track="por" description="Quase Feliz S01E07 — NETFLIX.",Quase Feliz S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965883.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/sDT26njVE3NtJlGa6vlMOGlJBCH.jpg" audio-track="por" description="Quase Feliz S01E08 — NETFLIX.",Quase Feliz S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965884.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/qBkYAxpH7ff6u2rwe6OUwSeW2TS.jpg" audio-track="por" description="Quase Feliz S01E09 — NETFLIX.",Quase Feliz S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965885.mp4
+#EXTINF:0 type="video" tvg-name="Quase Feliz S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/sJkhmfoRi7Deb3RsqWjnVBiF3E0.jpg" audio-track="por" description="Quase Feliz S01E10 — NETFLIX.",Quase Feliz S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965886.mp4

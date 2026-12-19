@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fKDEV0GU6e6vOXMSuEE5lSzQNXR.jpg" description="Animaniacs - Temporada 01 (77 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/animaniacs/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fKDEV0GU6e6vOXMSuEE5lSzQNXR.jpg" description="Animaniacs - Temporada 02 (36 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/animaniacs/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fKDEV0GU6e6vOXMSuEE5lSzQNXR.jpg" description="Animaniacs - Temporada 03 (19 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/animaniacs/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fKDEV0GU6e6vOXMSuEE5lSzQNXR.jpg" description="Animaniacs - Temporada 04 (9 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/animaniacs/temporada-04.m3u

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tYKKNykFn5VW75Mzu3faEsCOFRJ.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E01 — NETFLIX.",Seis Nacoes Acesso Total S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920500.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sCo880BUNVLGtZnMknZLi6witOo.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E02 — NETFLIX.",Seis Nacoes Acesso Total S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920501.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4NtAXkwk6B0jfJTspH1QeRnZrvV.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E03 — NETFLIX.",Seis Nacoes Acesso Total S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920502.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x5q0gGjfS4E6vImECeP5zW8RuCt.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E04 — NETFLIX.",Seis Nacoes Acesso Total S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920503.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cTv0o0qjipN2dN9eIVXgrTqLnQU.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E05 — NETFLIX.",Seis Nacoes Acesso Total S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920504.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2uuwMtYuhzigg8bKASA5mSFfsdJ.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E06 — NETFLIX.",Seis Nacoes Acesso Total S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920505.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dOG5iszMDWgSf89QcxUpy2CFEWP.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E07 — NETFLIX.",Seis Nacoes Acesso Total S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920506.mp4
+#EXTINF:0 type="video" tvg-name="Seis Nacoes Acesso Total S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3ecBS95z5r5zQrXjwZGjXHbN2ft.jpg" audio-track="por" description="Seis Nacoes Acesso Total S01E08 — NETFLIX.",Seis Nacoes Acesso Total S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920507.mp4

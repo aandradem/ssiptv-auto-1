@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Os Mais Procurados do Mundo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/t2v2PiX7Q4jMBgWcPTFY1pMtdOj.jpg" audio-track="por" description="Os Mais Procurados do Mundo S01E01 — NETFLIX.",Os Mais Procurados do Mundo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025923.mp4
+#EXTINF:0 type="video" tvg-name="Os Mais Procurados do Mundo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nXcxfGl2Z2yldp3ueW2sjYL5s1G.jpg" audio-track="por" description="Os Mais Procurados do Mundo S01E02 — NETFLIX.",Os Mais Procurados do Mundo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025924.mp4
+#EXTINF:0 type="video" tvg-name="Os Mais Procurados do Mundo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zQHuhRc8cYJ06qNNjyXtbtUD0bh.jpg" audio-track="por" description="Os Mais Procurados do Mundo S01E03 — NETFLIX.",Os Mais Procurados do Mundo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025925.mp4
+#EXTINF:0 type="video" tvg-name="Os Mais Procurados do Mundo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/13yZx51MQBghXOW0Ge7bKVtwvRi.jpg" audio-track="por" description="Os Mais Procurados do Mundo S01E04 — NETFLIX.",Os Mais Procurados do Mundo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025926.mp4
+#EXTINF:0 type="video" tvg-name="Os Mais Procurados do Mundo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/80jf3JQgRjxiW9jM5GTdlF7vihQ.jpg" audio-track="por" description="Os Mais Procurados do Mundo S01E05 — NETFLIX.",Os Mais Procurados do Mundo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025927.mp4

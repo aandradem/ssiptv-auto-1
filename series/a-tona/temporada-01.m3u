@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="À Tona S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1qp7nzPO9mZmHLqowmF2DLhwqy1.jpg" audio-track="por" description="À Tona S01E01 — NETFLIX.",À Tona S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925744.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/okrCzuBdgSgR0Q7PMCR6S3SoXf3.jpg" audio-track="por" description="À Tona S01E02 — NETFLIX.",À Tona S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925745.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/v4DZBi0wuYq6sTfc5iwWotEmDHR.jpg" audio-track="por" description="À Tona S01E03 — NETFLIX.",À Tona S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925746.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/desjcZNEHBygz1ShfIopgg3UuDR.jpg" audio-track="por" description="À Tona S01E04 — NETFLIX.",À Tona S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925747.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/djaCzdxePRjJKLfSo84TFfm1LsV.jpg" audio-track="por" description="À Tona S01E05 — NETFLIX.",À Tona S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925748.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rhDunTB2ciBTMjFscl1Tni1MkBT.jpg" audio-track="por" description="À Tona S01E06 — NETFLIX.",À Tona S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925749.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/sreCVzy0sNNYSkUFMKEyQUYsZag.jpg" audio-track="por" description="À Tona S01E07 — NETFLIX.",À Tona S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925750.mp4
+#EXTINF:0 type="video" tvg-name="À Tona S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8Q6Qu74ikarIe3shmVXkcbIb0Ro.jpg" audio-track="por" description="À Tona S01E08 — NETFLIX.",À Tona S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925751.mp4

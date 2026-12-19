@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="IZombie S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/jiAPF6r0CNyrq2Pjs3FU12cRLbb.jpg" audio-track="por" description="IZombie S05E01 — PRIME VIDEO.",IZombie S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024945.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/cI0XeewMsFB3uIVy1wwC64NHN28.jpg" audio-track="por" description="IZombie S05E02 — PRIME VIDEO.",IZombie S05E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024946.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/eQ4Rdq9hiomJ7pqGpURSoCuhUAa.jpg" audio-track="por" description="IZombie S05E03 — PRIME VIDEO.",IZombie S05E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024947.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/qwtJvQQraCH8Z9M9cWxHfcpmUFm.jpg" audio-track="por" description="IZombie S05E04 — PRIME VIDEO.",IZombie S05E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024948.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/f9umJSrN0aKDfqSxMTBXqfxtapP.jpg" audio-track="por" description="IZombie S05E05 — PRIME VIDEO.",IZombie S05E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024949.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/3TxVDQoVPCxx8y3y1VbtidWHp2D.jpg" audio-track="por" description="IZombie S05E06 — PRIME VIDEO.",IZombie S05E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024950.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/guNSWQ6VxmEmL0kQSJiATFQfkjk.jpg" audio-track="por" description="IZombie S05E07 — PRIME VIDEO.",IZombie S05E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024951.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/28N5Zmj1mJlIF6MUMPVKJYTitW6.jpg" audio-track="por" description="IZombie S05E08 — PRIME VIDEO.",IZombie S05E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024952.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E09" tvg-logo="https://image.tmdb.org/t/p/w300/fpWPUdi2yMD9mloCsMu4fQbChJk.jpg" audio-track="por" description="IZombie S05E09 — PRIME VIDEO.",IZombie S05E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024953.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E10" tvg-logo="https://image.tmdb.org/t/p/w300/gmTXmMms7btJuqFxaLlfE5GmdQX.jpg" audio-track="por" description="IZombie S05E10 — PRIME VIDEO.",IZombie S05E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024954.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E11" tvg-logo="https://image.tmdb.org/t/p/w300/3zO6SRzWNbe03imtrkAEHP7XQoh.jpg" audio-track="por" description="IZombie S05E11 — PRIME VIDEO.",IZombie S05E11
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024955.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E12" tvg-logo="https://image.tmdb.org/t/p/w300/AtQmAcguRM4CU2rX8VtVuURLs8T.jpg" audio-track="por" description="IZombie S05E12 — PRIME VIDEO.",IZombie S05E12
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024956.mp4
+#EXTINF:0 type="video" tvg-name="IZombie S05E13" tvg-logo="https://image.tmdb.org/t/p/w300/zmOO5Lp6rwg6D2IUD1NQWNKcjhH.jpg" audio-track="por" description="IZombie S05E13 — PRIME VIDEO.",IZombie S05E13
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024957.mp4

@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bChQyjEf1i9GfwhkG0NlUTn0txQ.jpg" description="a Primeira Fatia do Pão de Forma - A Série - Temporada 01 (26 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-primeira-fatia-do-pao-de-forma-a-serie/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bChQyjEf1i9GfwhkG0NlUTn0txQ.jpg" description="a Primeira Fatia do Pão de Forma - A Série - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-primeira-fatia-do-pao-de-forma-a-serie/temporada-02.m3u

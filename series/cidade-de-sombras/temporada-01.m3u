@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gYMxDXkrAm3PkvTl70OeBw0HtQz.jpg" audio-track="por" description="Cidade de Sombras S01E01 — NETFLIX.",Cidade de Sombras S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049030.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kd6D78GRdwujVfunkMRDNki3pEN.jpg" audio-track="por" description="Cidade de Sombras S01E02 — NETFLIX.",Cidade de Sombras S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049031.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/AqN1QPSXEgjgUe8KCZkPYGn8uTf.jpg" audio-track="por" description="Cidade de Sombras S01E03 — NETFLIX.",Cidade de Sombras S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049032.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/iEpkMaDfSAMPyBSR8ZiVieYx44e.jpg" audio-track="por" description="Cidade de Sombras S01E04 — NETFLIX.",Cidade de Sombras S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049033.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qTsMUREQqsAFJZWiD6QAW8TLs2e.jpg" audio-track="por" description="Cidade de Sombras S01E05 — NETFLIX.",Cidade de Sombras S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049034.mp4
+#EXTINF:0 type="video" tvg-name="Cidade de Sombras S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9ZxfPFZh34zbMA5HkLi9Arhy7jW.jpg" audio-track="por" description="Cidade de Sombras S01E06 — NETFLIX.",Cidade de Sombras S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049035.mp4

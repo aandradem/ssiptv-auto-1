@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Silo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rpZhJcWPpyLvPC5Vid61GD6JHVu.jpg" audio-track="por" description="Silo S01E01 — APPLE TV+.",Silo S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903919.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bRYHFClG8YkTJTy8fx73hgCd8Ac.jpg" audio-track="por" description="Silo S01E02 — APPLE TV+.",Silo S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903920.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8hQB4jxk9ydj55Mrl9sY95smV7.jpg" audio-track="por" description="Silo S01E03 — APPLE TV+.",Silo S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903921.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x3fMuXhTx5f91tQgjXNzopo5B5g.jpg" audio-track="por" description="Silo S01E04 — APPLE TV+.",Silo S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903922.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yzLUNo2jU82N5rdRG0xZ2A2ed79.jpg" audio-track="por" description="Silo S01E05 — APPLE TV+.",Silo S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903923.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/k5UxYAS4Xmcsn3GZdCklXGMIBMd.jpg" audio-track="por" description="Silo S01E06 — APPLE TV+.",Silo S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903924.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ukzV8BZbjlIU6WOKdoZqhHMg2yi.jpg" audio-track="por" description="Silo S01E07 — APPLE TV+.",Silo S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903925.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/sZaeOvZYS4evALQtm2wfC3eJxit.jpg" audio-track="por" description="Silo S01E08 — APPLE TV+.",Silo S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903926.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/mogTf95jiLdvSXwnjpQcIs6Wxh2.jpg" audio-track="por" description="Silo S01E09 — APPLE TV+.",Silo S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903927.mp4
+#EXTINF:0 type="video" tvg-name="Silo S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/qcqkEv0S8Re5V2UV9LFUWzHYyq3.jpg" audio-track="por" description="Silo S01E10 — APPLE TV+.",Silo S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1903928.mp4

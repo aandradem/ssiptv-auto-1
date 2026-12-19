@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hFVIOAXM95hSE9y5KUkB1YQib8K.jpg" audio-track="por" description="Tex Mex Motors S01E01 — NETFLIX.",Tex Mex Motors S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922415.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mljmC16xLRyI7K5SfgpokFwVSpf.jpg" audio-track="por" description="Tex Mex Motors S01E02 — NETFLIX.",Tex Mex Motors S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922416.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3DX9hE2kYsdBCbI0aEkB59nLPbX.jpg" audio-track="por" description="Tex Mex Motors S01E03 — NETFLIX.",Tex Mex Motors S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922417.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zfw1T1Z97U5w151BbpzJ6ZRyf16.jpg" audio-track="por" description="Tex Mex Motors S01E04 — NETFLIX.",Tex Mex Motors S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922418.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6g0rguAjVpRvAnfltEnJuIFJu6W.jpg" audio-track="por" description="Tex Mex Motors S01E05 — NETFLIX.",Tex Mex Motors S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922419.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6ZGAOBRzLSpSeXuRFmylODYKHJX.jpg" audio-track="por" description="Tex Mex Motors S01E06 — NETFLIX.",Tex Mex Motors S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922420.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dpYlgh1WN5vo5mLrY8oQtxmg6op.jpg" audio-track="por" description="Tex Mex Motors S01E07 — NETFLIX.",Tex Mex Motors S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922421.mp4
+#EXTINF:0 type="video" tvg-name="Tex Mex Motors S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/2DFbhbAJllBv2Xb7OcvSYv1PAwg.jpg" audio-track="por" description="Tex Mex Motors S01E08 — NETFLIX.",Tex Mex Motors S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922422.mp4

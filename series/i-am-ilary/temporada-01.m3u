@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="I Am Ilary S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/a1hTa9aXQEnzKcseswrC17wQ1PD.jpg" audio-track="por" description="I Am Ilary S01E01 — NETFLIX.",I Am Ilary S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917719.mp4
+#EXTINF:0 type="video" tvg-name="I Am Ilary S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bC9iI7icLsZtAc659aSQ9L0oRII.jpg" audio-track="por" description="I Am Ilary S01E02 — NETFLIX.",I Am Ilary S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917720.mp4
+#EXTINF:0 type="video" tvg-name="I Am Ilary S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ndb4dgydJLU7MMckzUxylkZlxAg.jpg" audio-track="por" description="I Am Ilary S01E03 — NETFLIX.",I Am Ilary S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917721.mp4
+#EXTINF:0 type="video" tvg-name="I Am Ilary S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cuaxBIwG62KYwFVstKjT2pWMY4s.jpg" audio-track="por" description="I Am Ilary S01E04 — NETFLIX.",I Am Ilary S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917722.mp4
+#EXTINF:0 type="video" tvg-name="I Am Ilary S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/1n9qDEb8aw0JwyauOjj78TqPCoq.jpg" audio-track="por" description="I Am Ilary S01E05 — NETFLIX.",I Am Ilary S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917723.mp4

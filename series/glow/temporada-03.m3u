@@ -1,0 +1,61 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="GLOW S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/kdmcdULr5RHdjBLzlXvne3efw56.jpg" audio-track="por" description="GLOW S03E01 — NETFLIX.",GLOW S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402196.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/xoSPoaprg6Auc20xPCPNsu5yX4E.jpg" audio-track="por" description="GLOW S03E01 — NETFLIX.",GLOW S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928350.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/fopKlQZv8T7O63OiHobNBB1L45s.jpg" audio-track="por" description="GLOW S03E02 — NETFLIX.",GLOW S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402197.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/an3SKmcyEwUfcY3MNqae4tksIse.jpg" audio-track="por" description="GLOW S03E02 — NETFLIX.",GLOW S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928351.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/pIq9PRWPIMqobcK8FIHvRWSrzYQ.jpg" audio-track="por" description="GLOW S03E03 — NETFLIX.",GLOW S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401325.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/7lEzPYdCKs0arq1MJG8onKjptP9.jpg" audio-track="por" description="GLOW S03E03 — NETFLIX.",GLOW S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928352.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/axANuoSFAJWam7GPd0dXWqg4zFx.jpg" audio-track="por" description="GLOW S03E04 — NETFLIX.",GLOW S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402198.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/52DEVug8oJI4glkVobFXZy2cWMv.jpg" audio-track="por" description="GLOW S03E04 — NETFLIX.",GLOW S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928353.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/6h0aVJlh1stYhq9Azls1Y4sthf4.jpg" audio-track="por" description="GLOW S03E05 — NETFLIX.",GLOW S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402199.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/WWzY8O04uoNNziDeMHUCYzZ3hZ.jpg" audio-track="por" description="GLOW S03E05 — NETFLIX.",GLOW S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928354.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/moQF0s7ERAAVS23lc19eJiDT8eD.jpg" audio-track="por" description="GLOW S03E06 — NETFLIX.",GLOW S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402200.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/fzMwgjKq5nZbJoeIWRTPsgKHG8X.jpg" audio-track="por" description="GLOW S03E06 — NETFLIX.",GLOW S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928355.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/imul1qjuwHp1Y3KdnCN2Tm9s872.jpg" audio-track="por" description="GLOW S03E07 — NETFLIX.",GLOW S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402201.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/8cNrbhxL6DzC8AgmGL1XcFVqG4q.jpg" audio-track="por" description="GLOW S03E07 — NETFLIX.",GLOW S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928356.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/dW51suVeryaLReLWaM8vqAerzsJ.jpg" audio-track="por" description="GLOW S03E08 — NETFLIX.",GLOW S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402202.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/4paJdPs33DBAHnY5rJewnwKfeO6.jpg" audio-track="por" description="GLOW S03E08 — NETFLIX.",GLOW S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928357.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/1IDuNIeKqu7ck4Mtut0N93kRFvb.jpg" audio-track="por" description="GLOW S03E09 — NETFLIX.",GLOW S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402203.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E09" tvg-logo="https://image.tmdb.org/t/p/w500//yEyKgJIvz0S0mniYB1qBtkstjSf.jpg" audio-track="por" description="GLOW S03E09 — NETFLIX.",GLOW S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928358.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/oNobx57LGXFnKiIqfbHX0Wwh00t.jpg" audio-track="por" description="GLOW S03E10 — NETFLIX.",GLOW S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402204.mp4
+#EXTINF:0 type="video" tvg-name="GLOW S03E10" tvg-logo="https://image.tmdb.org/t/p/w500//yEyKgJIvz0S0mniYB1qBtkstjSf.jpg" audio-track="por" description="GLOW S03E10 — NETFLIX.",GLOW S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928359.mp4

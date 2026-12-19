@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6e9b2GXCwcMOiRIXWRmNDYlKUy7.jpg" audio-track="por" description="Arremesso Final S01E01 — NETFLIX.",Arremesso Final S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024707.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2kBG6r5mdFPBN3u2o7MtN0mtq3C.jpg" audio-track="por" description="Arremesso Final S01E02 — NETFLIX.",Arremesso Final S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024708.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vwflQ2wkjgeUQ3hi6ILBbvzUJkl.jpg" audio-track="por" description="Arremesso Final S01E03 — NETFLIX.",Arremesso Final S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024709.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jkU996a7XUtNKF83QofDS9LdS2T.jpg" audio-track="por" description="Arremesso Final S01E04 — NETFLIX.",Arremesso Final S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024710.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4fUZv9vZQkUstNOvfHoMbEJ9Pu0.jpg" audio-track="por" description="Arremesso Final S01E05 — NETFLIX.",Arremesso Final S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024711.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3peX6Ko3d8X6Xlkkxr3LlPWsDTh.jpg" audio-track="por" description="Arremesso Final S01E06 — NETFLIX.",Arremesso Final S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024712.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9FaCJRx60SAOpg34I0b9JoH7otY.jpg" audio-track="por" description="Arremesso Final S01E07 — NETFLIX.",Arremesso Final S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024713.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/9GJRu7VgKAlaWFi1REW6saQDYvm.jpg" audio-track="por" description="Arremesso Final S01E08 — NETFLIX.",Arremesso Final S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024714.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/bucvhjHiZv1DXkKHcqJlUz3Ewoj.jpg" audio-track="por" description="Arremesso Final S01E09 — NETFLIX.",Arremesso Final S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024715.mp4
+#EXTINF:0 type="video" tvg-name="Arremesso Final S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/hXmDtA2sq1s0KJ4HP1AAwZUlzAW.jpg" audio-track="por" description="Arremesso Final S01E10 — NETFLIX.",Arremesso Final S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024716.mp4

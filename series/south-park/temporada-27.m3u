@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="South Park S27E01" tvg-logo="https://image.tmdb.org/t/p/w300/vNqPN3m4wbsZMAlQpr3y7DzrQ8J.jpg" audio-track="por" description="South Park S27E01 — Infantil e Animação.",South Park S27E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967236.mp4
+#EXTINF:0 type="video" tvg-name="South Park S27E02" tvg-logo="https://image.tmdb.org/t/p/w300/jbCV3I5zonEDSnRyDuhYs0Zvjzy.jpg" audio-track="por" description="South Park S27E02 — Infantil e Animação.",South Park S27E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967237.mp4
+#EXTINF:0 type="video" tvg-name="South Park S27E03" tvg-logo="https://image.tmdb.org/t/p/w300/9QMHnZ7HpA82GbEXgpO5yKNJCdx.jpg" audio-track="por" description="South Park S27E03 — Infantil e Animação.",South Park S27E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967238.mp4
+#EXTINF:0 type="video" tvg-name="South Park S27E04" tvg-logo="https://image.tmdb.org/t/p/w300/duN5FwI1GFF3z6i3CuamUH64vVC.jpg" audio-track="por" description="South Park S27E04 — Infantil e Animação.",South Park S27E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967239.mp4
+#EXTINF:0 type="video" tvg-name="South Park S27E05" tvg-logo="https://image.tmdb.org/t/p/w300/a2Bu07vny4PJQjpH73RU5WmQY37.jpg" audio-track="por" description="South Park S27E05 — Infantil e Animação.",South Park S27E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967240.mp4

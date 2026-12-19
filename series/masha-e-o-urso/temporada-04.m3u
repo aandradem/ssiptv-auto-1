@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Masha e o Urso S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/nvSi6WLJZ1PUyo20BSEXRhh632L.jpg" audio-track="por" description="Masha e o Urso S04E01 — Infantil e Animação.",Masha e o Urso S04E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1937332.mp4
+#EXTINF:0 type="video" tvg-name="Masha e o Urso S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/erKCHmOOWfXQk4ZlsWcX1TGrbBR.jpg" audio-track="por" description="Masha e o Urso S04E02 — Infantil e Animação.",Masha e o Urso S04E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1937333.mp4
+#EXTINF:0 type="video" tvg-name="Masha e o Urso S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/5p8x9T1vQ0TuDsarttNzjXdCatU.jpg" audio-track="por" description="Masha e o Urso S04E03 — Infantil e Animação.",Masha e o Urso S04E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1937334.mp4
+#EXTINF:0 type="video" tvg-name="Masha e o Urso S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/4uFzvojwYK7heH0qLVEeLJyQHui.jpg" audio-track="por" description="Masha e o Urso S04E04 — Infantil e Animação.",Masha e o Urso S04E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1937335.mp4

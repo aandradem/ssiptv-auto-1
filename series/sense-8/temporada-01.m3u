@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jkYFJXi3tXByIXRRRXcIN49yDEC.jpg" audio-track="por" description="Sense 8 S01E01 — NETFLIX.",Sense 8 S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026833.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9aqGXAVU23jI4mxMAKBJs6gd46J.jpg" audio-track="por" description="Sense 8 S01E02 — NETFLIX.",Sense 8 S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026834.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vbwqaNsxV0CDrA8kYCoSleil2C1.jpg" audio-track="por" description="Sense 8 S01E03 — NETFLIX.",Sense 8 S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026835.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fjICQLQbVsCVX6trq1wLcgEpZBT.jpg" audio-track="por" description="Sense 8 S01E04 — NETFLIX.",Sense 8 S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026836.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/oQyiFuXn7W2Z4lpB2yC7ogiuhnY.jpg" audio-track="por" description="Sense 8 S01E05 — NETFLIX.",Sense 8 S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026837.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6pudOGD2qZPnn98T7U4t9xmhtrV.jpg" audio-track="por" description="Sense 8 S01E06 — NETFLIX.",Sense 8 S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026838.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6cZCfsCYuVfxFH69LaW4FFQv9w0.jpg" audio-track="por" description="Sense 8 S01E07 — NETFLIX.",Sense 8 S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026839.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/7mYnY9PhZIUlarHbUBfozTEJ3TH.jpg" audio-track="por" description="Sense 8 S01E08 — NETFLIX.",Sense 8 S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026840.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/8xrPwmEEQOSNnTIjrdx1RkysyZ4.jpg" audio-track="por" description="Sense 8 S01E09 — NETFLIX.",Sense 8 S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026841.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/kcVASyaEdGvBDsxnkxfuqg91ywY.jpg" audio-track="por" description="Sense 8 S01E10 — NETFLIX.",Sense 8 S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026842.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/dAchHZwKAMy4RDp6GhSPJJDF8WM.jpg" audio-track="por" description="Sense 8 S01E11 — NETFLIX.",Sense 8 S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026843.mp4
+#EXTINF:0 type="video" tvg-name="Sense 8 S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/sP089JBueCpK0ZBWqqU3mSTWB5q.jpg" audio-track="por" description="Sense 8 S01E12 — NETFLIX.",Sense 8 S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026844.mp4

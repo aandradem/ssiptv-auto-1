@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jdvHPiGLlOIFvYQmDesats1kcjr.jpg" audio-track="por" description="Into The Badlands S01E01 — AMC+.",Into The Badlands S01E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016242.mp4
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ffp23IstUagPTbCEblRORyz2NRq.jpg" audio-track="por" description="Into The Badlands S01E02 — AMC+.",Into The Badlands S01E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016243.mp4
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/h1c9sl8aYK10BjOwIOg43Qn0yYa.jpg" audio-track="por" description="Into The Badlands S01E03 — AMC+.",Into The Badlands S01E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016244.mp4
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pgfAdQdz7ybztvQcyGEj5UXZs7U.jpg" audio-track="por" description="Into The Badlands S01E04 — AMC+.",Into The Badlands S01E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016245.mp4
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4VCxPxItVt2rTOhJuGzERhgy5Bw.jpg" audio-track="por" description="Into The Badlands S01E05 — AMC+.",Into The Badlands S01E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016246.mp4
+#EXTINF:0 type="video" tvg-name="Into The Badlands S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dPREyOEs3qBm0o4ZaH5K0T6f2Sk.jpg" audio-track="por" description="Into The Badlands S01E06 — AMC+.",Into The Badlands S01E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2016247.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Between S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oE4pz7g4cMaoipaV7SmIt8hm5WS.jpg" audio-track="por" description="Between S01E01 — NETFLIX.",Between S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071019.mp4
+#EXTINF:0 type="video" tvg-name="Between S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/e0rc3YBzJlfpVFmKJb1EqTdvSsb.jpg" audio-track="por" description="Between S01E02 — NETFLIX.",Between S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071020.mp4
+#EXTINF:0 type="video" tvg-name="Between S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9BC68qfOXFN8NpFAzRNdQ27PYFN.jpg" audio-track="por" description="Between S01E03 — NETFLIX.",Between S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071021.mp4
+#EXTINF:0 type="video" tvg-name="Between S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qzJvHv5B4jTij2NMEi4wfzWHtzu.jpg" audio-track="por" description="Between S01E04 — NETFLIX.",Between S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071022.mp4
+#EXTINF:0 type="video" tvg-name="Between S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tvrVaoInI9l48wONyb168L8cssz.jpg" audio-track="por" description="Between S01E05 — NETFLIX.",Between S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071023.mp4
+#EXTINF:0 type="video" tvg-name="Between S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/vvhZQNE5oUOnj0HFYrfcLcwvBdB.jpg" audio-track="por" description="Between S01E06 — NETFLIX.",Between S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2071024.mp4

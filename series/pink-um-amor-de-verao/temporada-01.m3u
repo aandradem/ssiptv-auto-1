@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pink Um Amor de Verao S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//hSdAQDtdaM2i0xLiNqxS010c8DZ.jpg" audio-track="por" description="Pink Um Amor de Verao S01E01 — PRIME VIDEO.",Pink Um Amor de Verao S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1947706.mp4
+#EXTINF:0 type="video" tvg-name="Pink Um Amor de Verao S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//hSdAQDtdaM2i0xLiNqxS010c8DZ.jpg" audio-track="por" description="Pink Um Amor de Verao S01E02 — PRIME VIDEO.",Pink Um Amor de Verao S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1947707.mp4
+#EXTINF:0 type="video" tvg-name="Pink Um Amor de Verao S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//hSdAQDtdaM2i0xLiNqxS010c8DZ.jpg" audio-track="por" description="Pink Um Amor de Verao S01E03 — PRIME VIDEO.",Pink Um Amor de Verao S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1947708.mp4
+#EXTINF:0 type="video" tvg-name="Pink Um Amor de Verao S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//hSdAQDtdaM2i0xLiNqxS010c8DZ.jpg" audio-track="por" description="Pink Um Amor de Verao S01E04 — PRIME VIDEO.",Pink Um Amor de Verao S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1947709.mp4

@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Nahir o Segredo de um Crime S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xor9Q9x7LMUWDJ6KktzFSLtM9DT.jpg" audio-track="por" description="Nahir o Segredo de um Crime S01E01 — PRIME VIDEO.",Nahir o Segredo de um Crime S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1885111.mp4
+#EXTINF:0 type="video" tvg-name="Nahir o Segredo de um Crime S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/dSKGScG7n9C7JDjDcVengiSBt42.jpg" audio-track="por" description="Nahir o Segredo de um Crime S01E02 — PRIME VIDEO.",Nahir o Segredo de um Crime S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1885113.mp4

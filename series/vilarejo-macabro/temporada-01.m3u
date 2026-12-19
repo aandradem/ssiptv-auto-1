@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mDX8YPhfrf2COoLzzuNyxn37Jav.jpg" audio-track="por" description="Vilarejo Macabro S01E01 — PRIME VIDEO.",Vilarejo Macabro S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825994.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oxNugFKu3HsIUbNtZ0zQr6YdxBn.jpg" audio-track="por" description="Vilarejo Macabro S01E02 — PRIME VIDEO.",Vilarejo Macabro S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825995.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xjKAntJjwdHiMsif6dwpjcvt3Do.jpg" audio-track="por" description="Vilarejo Macabro S01E03 — PRIME VIDEO.",Vilarejo Macabro S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825997.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ngCZrk6tnjB0Ze2l8AEBVgcmdNJ.jpg" audio-track="por" description="Vilarejo Macabro S01E04 — PRIME VIDEO.",Vilarejo Macabro S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825998.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/rn3FZkRnRVxfMIFnYLOLxt4YkSy.jpg" audio-track="por" description="Vilarejo Macabro S01E05 — PRIME VIDEO.",Vilarejo Macabro S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826000.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/oTaCl1Sh5xk57ATnU4RkOQ1VxPa.jpg" audio-track="por" description="Vilarejo Macabro S01E06 — PRIME VIDEO.",Vilarejo Macabro S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826001.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" audio-track="por" description="Vilarejo Macabro S01E07 — PRIME VIDEO.",Vilarejo Macabro S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335559.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" audio-track="por" description="Vilarejo Macabro S01E08 — PRIME VIDEO.",Vilarejo Macabro S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335560.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" audio-track="por" description="Vilarejo Macabro S01E09 — PRIME VIDEO.",Vilarejo Macabro S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335561.mp4
+#EXTINF:0 type="video" tvg-name="Vilarejo Macabro S01E10" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" audio-track="por" description="Vilarejo Macabro S01E10 — PRIME VIDEO.",Vilarejo Macabro S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335562.mp4

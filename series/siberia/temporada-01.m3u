@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Siberia S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E01 — PRIME VIDEO.",Siberia S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816952.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E02 — PRIME VIDEO.",Siberia S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816954.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E03 — PRIME VIDEO.",Siberia S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816955.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E04 — PRIME VIDEO.",Siberia S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816957.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E05 — PRIME VIDEO.",Siberia S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816958.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E06 — PRIME VIDEO.",Siberia S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816960.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E07 — PRIME VIDEO.",Siberia S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816961.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E08 — PRIME VIDEO.",Siberia S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816963.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E09 — PRIME VIDEO.",Siberia S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816964.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E10" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E10 — PRIME VIDEO.",Siberia S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816966.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E11" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E11 — PRIME VIDEO.",Siberia S01E11
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816967.mp4
+#EXTINF:0 type="video" tvg-name="Siberia S01E12" tvg-logo="https://image.tmdb.org/t/p/w500//xC89MsXewbmecgZLa1ZCKWskBK2.jpg" audio-track="por" description="Siberia S01E12 — PRIME VIDEO.",Siberia S01E12
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1816969.mp4

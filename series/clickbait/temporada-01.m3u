@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Clickbait S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8zpJrZL8YK0yGkFpm9dhvpQ8gxe.jpg" audio-track="por" description="Clickbait S01E01 — NETFLIX.",Clickbait S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885243.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/A22srNnR5Va86JeE3UZAFqHVL7z.jpg" audio-track="por" description="Clickbait S01E02 — NETFLIX.",Clickbait S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885244.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/n8FY71LkuIPdAVbEEeHcXsrvnax.jpg" audio-track="por" description="Clickbait S01E03 — NETFLIX.",Clickbait S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885246.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/dNIljOCJur1sLkr6zLRurWC2iYX.jpg" audio-track="por" description="Clickbait S01E04 — NETFLIX.",Clickbait S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885247.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jFTw96EccbRZXY1rcIaPzJzB49q.jpg" audio-track="por" description="Clickbait S01E05 — NETFLIX.",Clickbait S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885249.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/a3Z2DXJroPK2CLZfBcqTSWPrszJ.jpg" audio-track="por" description="Clickbait S01E06 — NETFLIX.",Clickbait S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885250.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ztROeEH5RnfBYC7e39XY0Ay4q5x.jpg" audio-track="por" description="Clickbait S01E07 — NETFLIX.",Clickbait S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885251.mp4
+#EXTINF:0 type="video" tvg-name="Clickbait S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/uEVKiECFWs4SiHO0alZUkS3WVbL.jpg" audio-track="por" description="Clickbait S01E08 — NETFLIX.",Clickbait S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1885253.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/sIlFFhwLB4FYk57J6lGTzqS9jJ5.jpg" audio-track="por" description="Colin em Preto e Branco S01E01 — NETFLIX.",Colin em Preto e Branco S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926713.mp4
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hzR7g22zvo7Mma6qsU9XwBG5I9G.jpg" audio-track="por" description="Colin em Preto e Branco S01E02 — NETFLIX.",Colin em Preto e Branco S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926714.mp4
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zvEuWFAg52OHvsDttulGCNPvntg.jpg" audio-track="por" description="Colin em Preto e Branco S01E03 — NETFLIX.",Colin em Preto e Branco S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926715.mp4
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ecrNLLmtesWwbzZJPn82qmuCG5B.jpg" audio-track="por" description="Colin em Preto e Branco S01E04 — NETFLIX.",Colin em Preto e Branco S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926716.mp4
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xtvyaxRp2l6wkV87XFIiQyr8QjP.jpg" audio-track="por" description="Colin em Preto e Branco S01E05 — NETFLIX.",Colin em Preto e Branco S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926717.mp4
+#EXTINF:0 type="video" tvg-name="Colin em Preto e Branco S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/yQudw9X6Ko59DgSb42bFoYtoQzg.jpg" audio-track="por" description="Colin em Preto e Branco S01E06 — NETFLIX.",Colin em Preto e Branco S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926718.mp4

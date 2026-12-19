@@ -1,0 +1,124 @@
+#EXTM3U size="Big" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Carlos Lacerda - A Voz que Abalou o Brasil (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5dRbWAcoeGWLAmL5reK9cGHpP14.jpg" audio-track="por" description="Carlos Lacerda - A Voz que Abalou o Brasil (2026) (2026) (2026) — LANÇAMENTO.",Carlos Lacerda - A Voz que Abalou o Brasil (2026) (2026)
+#EXTGRP:LANÇAMENTO
+http://zzzip.lat:80/movie/65689527/29278256/2386206.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/5dRbWAcoeGWLAmL5reK9cGHpP14.jpg" audio-track="por" description="Carlos Lacerda - A Voz que Abalou o Brasil (2026) (2026) (2026) — Geral.",Carlos Lacerda - A Voz que Abalou o Brasil (2026) (2026)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/2386800.mp4
+#EXTINF:0 type="video" tvg-name="Carlos Lacerda - A Voz que Abalou o Brasil 4K (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//5dRbWAcoeGWLAmL5reK9cGHpP14.jpg" audio-track="por" description="Carlos Lacerda - A Voz que Abalou o Brasil 4K (2026) (2026) (2026) — FILMES 4K.",Carlos Lacerda - A Voz que Abalou o Brasil 4K (2026) (2026)
+#EXTGRP:FILMES 4K
+http://zzzip.lat:80/movie/65689527/29278256/2386800.mp4
+#EXTINF:0 type="video" tvg-name="Carlos Lacerda A Voz que Abalou o Brasil (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5dRbWAcoeGWLAmL5reK9cGHpP14.jpg" audio-track="por" description="Carlos Lacerda A Voz que Abalou o Brasil (2026) (2026) — LANÇAMENTO.",Carlos Lacerda A Voz que Abalou o Brasil (2026)
+#EXTGRP:LANÇAMENTO
+http://zzzip.lat:80/movie/65689527/29278256/2381699.mp4
+#EXTINF:0 type="video" tvg-name="ImpunIdade: As consequências da lei da maioridade penal no Brasil 4K (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//9H0M1wGzToMqIrOMQNgotXPlTpB.jpg" audio-track="por" description="ImpunIdade: As consequências da lei da maioridade penal no Brasil 4K (2026) (2026) — LANÇAMENTO.",ImpunIdade: As consequências da lei da maioridade penal no Brasil 4K (2026)
+#EXTGRP:LANÇAMENTO
+http://zzzip.lat:80/movie/65689527/29278256/2052479.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/qILFLftThKcjhtVVdUqrbvMxQI.jpg" audio-track="por" description="O Brasil Evangélico (2026) (2026) (2026) — Geral.",O Brasil Evangélico (2026) (2026)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/2387926.mp4
+#EXTINF:0 type="video" tvg-name="O Brasil Evangélico 4K (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//qILFLftThKcjhtVVdUqrbvMxQI.jpg" audio-track="por" description="O Brasil Evangélico 4K (2026) (2026) (2026) — LANÇAMENTO.",O Brasil Evangélico 4K (2026) (2026)
+#EXTGRP:LANÇAMENTO
+http://zzzip.lat:80/movie/65689527/29278256/2387926.mp4
+#EXTINF:0 type="video" tvg-name="Som Brasil Apresenta (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//1ERGchVMEaTeTEQXwbEqmA8NgT4.jpg" audio-track="por" description="Som Brasil Apresenta (2026) (2026) — VARIADOS.",Som Brasil Apresenta (2026)
+#EXTGRP:VARIADOS
+http://zzzip.lat:80/movie/65689527/29278256/2387104.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/5J3pHjmnCyj1DpaeBsb0BNKOq2J.jpg" audio-track="por" description="Luiz Melodia - No Coração do Brasil (2025) (2025) — Geral.",Luiz Melodia - No Coração do Brasil (2025)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1865421.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/yztV6KSqEzTpWIkmML1MJU6tt9O.jpg" audio-track="por" description="O Brasil Que Não Houve - As Aventuras do Barão de Itararé no Reino de Getúlio Vargas (2025) (2025) — Geral.",O Brasil Que Não Houve - As Aventuras do Barão de Itararé no Reino de Getúlio Vargas (2025)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1865836.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/xdWwqMOqQ030Lqrwldb5e2QBGmL.jpg" audio-track="por" description="Armageddon: Os Carros Mais Rápidos Do Brasil (2024) (2024) — Geral.",Armageddon: Os Carros Mais Rápidos Do Brasil (2024)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864220.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/pzlAfhUqKWSa0JvkQuPXsduyTDz.jpg" audio-track="por" description="Brasiliana: O Musical Negro Que Apresentou o Brasil ao Mundo (2024) (2024) — Geral.",Brasiliana: O Musical Negro Que Apresentou o Brasil ao Mundo (2024)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864858.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/wNwgrnFdzPUdEBSjhOw7QIcQzfR.jpg" audio-track="por" description="Os Afro-Sambas: O Brasil de Baden e Vinícius (2024) (2024) — Geral.",Os Afro-Sambas: O Brasil de Baden e Vinícius (2024)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864252.mp4
+#EXTINF:0 type="video" tvg-name="Brasil Visto do Alto (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//lS2Im9AJhdd9EIuVE8ZWOs4UfnA.jpg" audio-track="por" description="Brasil Visto do Alto (2023) (2023) — DOCUMENTÁRIO.",Brasil Visto do Alto (2023)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/1866629.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/qRNPA0pjTNEZuLEuhF1CeOzpwWS.jpg" audio-track="por" description="Casamento às Cegas Brasil: Depois do Altar (2023) (2023) — Geral.",Casamento às Cegas Brasil: Depois do Altar (2023)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864824.mp4
+#EXTINF:0 type="video" tvg-name="Leopoldina  A Imperatriz do Brasil (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//o2V29kR9G2GmwqhOivgva8yWRBC.jpg" audio-track="por" description="Leopoldina A Imperatriz do Brasil (2023) (2023) — HISTÓRIA.",Leopoldina A Imperatriz do Brasil (2023)
+#EXTGRP:HISTÓRIA
+http://zzzip.lat:80/movie/65689527/29278256/1876559.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/3IbiDD9iZbeBxnaxT7p7qr92Z76.jpg" audio-track="por" description="Brasil 2002: Os Bastidores do Penta (2022) (2022) — Geral.",Brasil 2002: Os Bastidores do Penta (2022)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864180.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/jhqCxdztL9fDhETUJdWuBG4d2VL.jpg" audio-track="por" description="Brasil Azul (2022) (2022) — Geral.",Brasil Azul (2022)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864038.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/jhqCxdztL9fDhETUJdWuBG4d2VL.jpg" audio-track="por" description="Brasil Azul (2022) (2022) — Geral.",Brasil Azul (2022)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1852937.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/3HEADpGkr12fXev9TPsUDOQfttS.jpg" audio-track="por" description="Varig: A Caixa-Preta do Brasil (2022) (2022) — Geral.",Varig: A Caixa-Preta do Brasil (2022)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864244.mp4
+#EXTINF:0 type="video" tvg-name="O Apóstolo do Brasil - A Missão de São José de Anchieta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//bAb2oB0a9Ug2tU6UpjkvGPgd1Ol.jpg" audio-track="por" description="O Apóstolo do Brasil - A Missão de São José de Anchieta (2021) (2021) — DOCUMENTÁRIO.",O Apóstolo do Brasil - A Missão de São José de Anchieta (2021)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2367104.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/kERgnDxb4YXU0c6DDSWZiLmuHC1.jpg" audio-track="por" description="1964: O Brasil Entre Armas e Livros (2019) (2019) — Geral.",1964: O Brasil Entre Armas e Livros (2019)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864943.mp4
+#EXTINF:0 type="video" tvg-name="Hebe: A Estrela do Brasil (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//7meXcYx9Vlj8rKiuIFtYgPEOwNU.jpg" audio-track="por" description="Hebe: A Estrela do Brasil (2019) (2019) — HISTÓRIA.",Hebe: A Estrela do Brasil (2019)
+#EXTGRP:HISTÓRIA
+http://zzzip.lat:80/movie/65689527/29278256/1876235.mp4
+#EXTINF:0 type="video" tvg-name="Travessia Brasil-Haiti (2019) (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//6DWWEU6uNVjDCdDmVhFt0kv9A3W.jpg" audio-track="por" description="Travessia Brasil-Haiti (2019) (2019) (2019) — DOCUMENTÁRIO.",Travessia Brasil-Haiti (2019) (2019)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2387658.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/5rBKyjxMFQ1NTIfzGWgWNdMv7R0.jpg" audio-track="por" description="Aparecida do Brasil (2017) (2017) — Geral.",Aparecida do Brasil (2017)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1865608.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/fhhofkVgjeOhqs8oTA7FRbA1ek1.jpg" audio-track="por" description="Causando No Brasil (2017) (2017) — Geral.",Causando No Brasil (2017)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1811261.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/18sm0vCpbwET8Ag7FqORyeIKxbz.jpg" audio-track="por" description="Fátima no Brasil (2017) (2017) — Geral.",Fátima no Brasil (2017)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864691.mp4
+#EXTINF:0 type="video" tvg-name="BR 716 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//m6vjWUAlXWTcwmm4NBOTKzzvR1i.jpg" audio-track="por" description="BR 716 (2016) (2016) — DRAMA.",BR 716 (2016)
+#EXTGRP:DRAMA
+http://zzzip.lat:80/movie/65689527/29278256/2330516.mp4
+#EXTINF:0 type="video" tvg-name="Brasil S/A (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//3KJntVt2n1Up9pOHBRS08S0dKSA.jpg" audio-track="por" description="Brasil S/A (2016) (2016) — DOCUMENTÁRIO.",Brasil S/A (2016)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2332161.mp4
+#EXTINF:0 type="video" tvg-name="Chato O Rei do Brasil (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//fddTyLTLN7pHZAb9dIqGqQx2jAv.jpg" audio-track="por" description="Chato O Rei do Brasil (2015) (2015) — HISTÓRIA.",Chato O Rei do Brasil (2015)
+#EXTGRP:HISTÓRIA
+http://zzzip.lat:80/movie/65689527/29278256/1876596.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/sjHwFXdvnABSBKZQgZ4EniHVi42.jpg" audio-track="por" description="Machado do Brasil (2014) (2014) — Geral.",Machado do Brasil (2014)
+#EXTGRP:Geral
+http://zzzip.lat:80/movie/65689527/29278256/1864343.mp4
+#EXTINF:0 type="video" tvg-name="O Brasil na Batalha do Atlântico (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//99eFoVMdHXWAhTJnXTiAEvQcagx.jpg" audio-track="por" description="O Brasil na Batalha do Atlântico (2012) (2012) — DOCUMENTÁRIO.",O Brasil na Batalha do Atlântico (2012)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2055294.mp4
+#EXTINF:0 type="video" tvg-name="Segurança Nacional (2010) (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//b83xy3DnyjzobPOjux2uXzvFfw1.jpg" audio-track="por" description="Segurança Nacional (2010) (2010) (2010) — CRIME.",Segurança Nacional (2010) (2010)
+#EXTGRP:CRIME
+http://zzzip.lat:80/movie/65689527/29278256/2387479.mp4
+#EXTINF:0 type="video" tvg-name="O Dia em que o Brasil Esteve Aqui (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//pZyKSaMDBwC1rSaqs7ZpWapAU0v.jpg" audio-track="por" description="O Dia em que o Brasil Esteve Aqui (2006) (2006) (2006) — DOCUMENTÁRIO.",O Dia em que o Brasil Esteve Aqui (2006) (2006)
+#EXTGRP:DOCUMENTÁRIO
+http://zzzip.lat:80/movie/65689527/29278256/2387731.mp4
+#EXTINF:0 type="video" tvg-name="Seguranca Nacional (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//fohCWvMtnmp1EoEgS9N4eC0DYPE.jpg" audio-track="por" description="Seguranca Nacional (2003) (2003) — CRIME.",Seguranca Nacional (2003)
+#EXTGRP:CRIME
+http://zzzip.lat:80/movie/65689527/29278256/1880355.mp4
+#EXTINF:0 type="video" tvg-name="Medo Ponto Com Br (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//uUIwSSj1MN5XORs1GtrKZDk55fK.jpg" audio-track="por" description="Medo Ponto Com Br (2002) (2002) — CRIME.",Medo Ponto Com Br (2002)
+#EXTGRP:CRIME
+http://zzzip.lat:80/movie/65689527/29278256/1877262.mp4
+#EXTINF:0 type="video" tvg-name="Caramuru: A invenção do Brasil (2001) (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//ywgPZAD7rbzFvMOmhR7BtpIu1Yz.jpg" audio-track="por" description="Caramuru: A invenção do Brasil (2001) (2001) (2001) — HISTÓRIA.",Caramuru: A invenção do Brasil (2001) (2001)
+#EXTGRP:HISTÓRIA
+http://zzzip.lat:80/movie/65689527/29278256/2393699.mp4
+#EXTINF:0 type="video" tvg-name="Brasil (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//zk2PzO3aCW4uSpNNjST2tioduj.jpg" audio-track="por" description="Brasil (1981) (1981) — MÚSICA.",Brasil (1981)
+#EXTGRP:MÚSICA
+http://zzzip.lat:80/movie/65689527/29278256/2055969.mp4
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL FHD — FILMES E SÉRIES.",CANAL BRASIL FHD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438147.m3u8
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL HD — FILMES E SÉRIES.",CANAL BRASIL HD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438149.m3u8
+#EXTINF:0 type="video" tvg-id="br#canal-brasil-hd" tvg-name="CANAL BRASIL SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s" audio-track="por" description="CANAL BRASIL SD — FILMES E SÉRIES.",CANAL BRASIL SD
+#EXTGRP:FILMES E SÉRIES
+http://zzzip.lat:80/65689527/29278256/438151.m3u8

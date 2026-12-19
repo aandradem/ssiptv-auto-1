@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Brincando Com Fogo S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/qish0nMBU8TkCELKLwRphVxgtsG.jpg" audio-track="por" description="Brincando Com Fogo S04E01 — NETFLIX.",Brincando Com Fogo S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1985962.mp4
+#EXTINF:0 type="video" tvg-name="Brincando Com Fogo S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/cPtY9sFRSMifHmS2fCItCVqE2Mr.jpg" audio-track="por" description="Brincando Com Fogo S04E02 — NETFLIX.",Brincando Com Fogo S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1985963.mp4
+#EXTINF:0 type="video" tvg-name="Brincando Com Fogo S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/y6xdfl8yBg06bIgTq6AUMMsMans.jpg" audio-track="por" description="Brincando Com Fogo S04E03 — NETFLIX.",Brincando Com Fogo S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1985964.mp4
+#EXTINF:0 type="video" tvg-name="Brincando Com Fogo S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/nHNtoE3Grvpwsd5XXY39hUax2Ig.jpg" audio-track="por" description="Brincando Com Fogo S04E04 — NETFLIX.",Brincando Com Fogo S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1985965.mp4
+#EXTINF:0 type="video" tvg-name="Brincando Com Fogo S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/iNkkVA22wLQx7BqjEHK0HlQHipF.jpg" audio-track="por" description="Brincando Com Fogo S04E05 — NETFLIX.",Brincando Com Fogo S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1985966.mp4

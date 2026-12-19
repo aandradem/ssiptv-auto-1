@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qX6tye65SFXy9xEQOf7JtH3Pm2U.jpg" audio-track="por" description="Lua Negra S01E01 — NETFLIX.",Lua Negra S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056501.mp4
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/v1JuwP2Q0uZgreTmrkmVtELwof7.jpg" audio-track="por" description="Lua Negra S01E02 — NETFLIX.",Lua Negra S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056502.mp4
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/neJAsMPhj4ZyWAnx3daerUUb5ln.jpg" audio-track="por" description="Lua Negra S01E03 — NETFLIX.",Lua Negra S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056503.mp4
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qQQjZvAcJ5sUo8IZcfxD5c7JbN2.jpg" audio-track="por" description="Lua Negra S01E04 — NETFLIX.",Lua Negra S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056504.mp4
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2atzYrsiblIvlpeY9i0Q5bCFMXa.jpg" audio-track="por" description="Lua Negra S01E05 — NETFLIX.",Lua Negra S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056505.mp4
+#EXTINF:0 type="video" tvg-name="Lua Negra S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/95n77oF2wDGTys2787cTYMo71zI.jpg" audio-track="por" description="Lua Negra S01E06 — NETFLIX.",Lua Negra S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056506.mp4

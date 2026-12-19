@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Voo 370: O Avião que Desapareceu S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vx9Ylro3BDDzAUBxbFdHgNmtEH7.jpg" audio-track="por" description="Voo 370: O Avião que Desapareceu S01E01 — NETFLIX.",Voo 370: O Avião que Desapareceu S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923512.mp4
+#EXTINF:0 type="video" tvg-name="Voo 370: O Avião que Desapareceu S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fuWV3F7XNVrurq2lRFJSMrHVS3Y.jpg" audio-track="por" description="Voo 370: O Avião que Desapareceu S01E02 — NETFLIX.",Voo 370: O Avião que Desapareceu S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923513.mp4
+#EXTINF:0 type="video" tvg-name="Voo 370: O Avião que Desapareceu S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fSVpbTb2TbsSx5qoxYJ0VCzyXiv.jpg" audio-track="por" description="Voo 370: O Avião que Desapareceu S01E03 — NETFLIX.",Voo 370: O Avião que Desapareceu S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923514.mp4

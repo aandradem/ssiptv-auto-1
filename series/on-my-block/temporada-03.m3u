@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="On My Block S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/bvmErdcOwQ56uc2oxig3PhfSCof.jpg" audio-track="por" description="On My Block S03E01 — NETFLIX.",On My Block S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983867.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/i1YMhVWuD0jktlPUuTRKXkcMHyK.jpg" audio-track="por" description="On My Block S03E02 — NETFLIX.",On My Block S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983868.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/a4oI5Imn2hUwi1pYQGunAGAmLfd.jpg" audio-track="por" description="On My Block S03E03 — NETFLIX.",On My Block S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983869.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/kmuaVPthQeAXb10cNZq40SRzMZb.jpg" audio-track="por" description="On My Block S03E04 — NETFLIX.",On My Block S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983870.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/mUx1XdIhYKjYBOrMV9F4Z2p6cnt.jpg" audio-track="por" description="On My Block S03E05 — NETFLIX.",On My Block S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983871.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/d2vYLmd8nG45UFRQXFosGnMSfAP.jpg" audio-track="por" description="On My Block S03E06 — NETFLIX.",On My Block S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983872.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/4ZS0WtqqbFvbTEWhm8emFNkKzJx.jpg" audio-track="por" description="On My Block S03E07 — NETFLIX.",On My Block S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983873.mp4
+#EXTINF:0 type="video" tvg-name="On My Block S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/5R37du8GPB2aJJw4VZll9DgImTw.jpg" audio-track="por" description="On My Block S03E08 — NETFLIX.",On My Block S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983874.mp4

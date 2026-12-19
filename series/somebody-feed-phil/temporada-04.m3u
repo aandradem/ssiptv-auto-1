@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/qKLAIPcPISRd5tk24tX80qwkB5k.jpg" audio-track="por" description="Somebody Feed Phil S04E01 — NETFLIX.",Somebody Feed Phil S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018073.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/ipH4ymAMwy4y1qsL64zhXOSLqSb.jpg" audio-track="por" description="Somebody Feed Phil S04E02 — NETFLIX.",Somebody Feed Phil S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018074.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/v0VybldYfbD5Yq31nUObgwbz14I.jpg" audio-track="por" description="Somebody Feed Phil S04E03 — NETFLIX.",Somebody Feed Phil S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018075.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/v2EbhvNbGimUhLQewKwT7YPU1DI.jpg" audio-track="por" description="Somebody Feed Phil S04E04 — NETFLIX.",Somebody Feed Phil S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018076.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/w18GsQLeEWXmUcnU5krhmSQPp8n.jpg" audio-track="por" description="Somebody Feed Phil S04E05 — NETFLIX.",Somebody Feed Phil S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018077.mp4

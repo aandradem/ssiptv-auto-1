@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Periféricos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3caaU3kULSkYpnU88rVkzZJ1liG.jpg" audio-track="por" description="Periféricos S01E01 — PRIME VIDEO.",Periféricos S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829279.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qv39hOUjeV3cZK7QV3rwJtwPHRj.jpg" audio-track="por" description="Periféricos S01E02 — PRIME VIDEO.",Periféricos S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829280.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/AlJOv5HT77TVJ3XfP4yUZkFqy6v.jpg" audio-track="por" description="Periféricos S01E03 — PRIME VIDEO.",Periféricos S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829282.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wdQeBYdEWtsjOqrYlTazIGkcAdU.jpg" audio-track="por" description="Periféricos S01E04 — PRIME VIDEO.",Periféricos S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829283.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vFFi2g3hPPCEJs1W3xGFHCvlKQH.jpg" audio-track="por" description="Periféricos S01E05 — PRIME VIDEO.",Periféricos S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829285.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8n5RRQVN2aleqC7qdE4lqZZVVdo.jpg" audio-track="por" description="Periféricos S01E06 — PRIME VIDEO.",Periféricos S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829286.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/aO48aF3IfOd2VTNuEo8v0TC2pgY.jpg" audio-track="por" description="Periféricos S01E07 — PRIME VIDEO.",Periféricos S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829288.mp4
+#EXTINF:0 type="video" tvg-name="Periféricos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/eObAktMu4bwib4b0evnj4yhR0ZE.jpg" audio-track="por" description="Periféricos S01E08 — PRIME VIDEO.",Periféricos S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829289.mp4

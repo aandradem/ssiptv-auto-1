@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Safe S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lfZKT7hmQri7pvn1oH5aIviMlf2.jpg" audio-track="por" description="Safe S01E01 — NETFLIX.",Safe S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928552.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9fTmRgccfzgC66Ra0hu1kuHeQZb.jpg" audio-track="por" description="Safe S01E02 — NETFLIX.",Safe S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928553.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2PMH6qhf40GimCdVLYoOXx82Tra.jpg" audio-track="por" description="Safe S01E03 — NETFLIX.",Safe S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928554.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xMaJcV99iLaQyWsrW9uXuerJLG.jpg" audio-track="por" description="Safe S01E04 — NETFLIX.",Safe S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928555.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wzu6U8edl8ftH1rOQXsUpi9bB1u.jpg" audio-track="por" description="Safe S01E05 — NETFLIX.",Safe S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928556.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eRC5E2hQAPX9AVvPD6BJygUtZZe.jpg" audio-track="por" description="Safe S01E06 — NETFLIX.",Safe S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928557.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/a02ZFxni78ikj0ZMA0NEgZYzHSX.jpg" audio-track="por" description="Safe S01E07 — NETFLIX.",Safe S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928558.mp4
+#EXTINF:0 type="video" tvg-name="Safe S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xypZGCbKbGzzF2dmjjtqhgxnpH8.jpg" audio-track="por" description="Safe S01E08 — NETFLIX.",Safe S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928559.mp4

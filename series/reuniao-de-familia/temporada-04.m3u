@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E01 — NETFLIX.",Reunião de Família S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850365.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E02 — NETFLIX.",Reunião de Família S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850366.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E03 — NETFLIX.",Reunião de Família S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850368.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E04 — NETFLIX.",Reunião de Família S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850369.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E05 — NETFLIX.",Reunião de Família S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850371.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E06 — NETFLIX.",Reunião de Família S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850372.mp4
+#EXTINF:0 type="video" tvg-name="Reunião de Família S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//lkMzsV12DyyQDykBaxMDzo9ZwRx.jpg" audio-track="por" description="Reunião de Família S04E07 — NETFLIX.",Reunião de Família S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1850374.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vc0Q4g850WtyUztUPDTdQZI20av.jpg" audio-track="por" description="Terra Indomavel S01E01 — NETFLIX.",Terra Indomavel S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917724.mp4
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mTmWbzziLprFnvpHWYZDCd1qty5.jpg" audio-track="por" description="Terra Indomavel S01E02 — NETFLIX.",Terra Indomavel S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917725.mp4
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wtrefM12BXANus3sZOTSt0GGphZ.jpg" audio-track="por" description="Terra Indomavel S01E03 — NETFLIX.",Terra Indomavel S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917726.mp4
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/rYbmrGSSDeWqdgiSSwHNCSLYxG6.jpg" audio-track="por" description="Terra Indomavel S01E04 — NETFLIX.",Terra Indomavel S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917727.mp4
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/orIOZ2hWWWx4ElT3wL7jnzORRU0.jpg" audio-track="por" description="Terra Indomavel S01E05 — NETFLIX.",Terra Indomavel S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917728.mp4
+#EXTINF:0 type="video" tvg-name="Terra Indomavel S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ur3yBm2TC475elsfSBU02jv0pRc.jpg" audio-track="por" description="Terra Indomavel S01E06 — NETFLIX.",Terra Indomavel S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917729.mp4

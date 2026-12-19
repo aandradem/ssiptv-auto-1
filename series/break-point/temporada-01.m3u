@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Break Point S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1xJ9apYCjk6GLdiGzs4pZyh24fg.jpg" audio-track="por" description="Break Point S01E01 — NETFLIX.",Break Point S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920758.mp4
+#EXTINF:0 type="video" tvg-name="Break Point S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/v30LYf71y4ZsEXDrcBlnBJwg1.jpg" audio-track="por" description="Break Point S01E02 — NETFLIX.",Break Point S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920759.mp4
+#EXTINF:0 type="video" tvg-name="Break Point S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/5A59ImDhr8soHoDpyaMv0511i5K.jpg" audio-track="por" description="Break Point S01E03 — NETFLIX.",Break Point S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920760.mp4
+#EXTINF:0 type="video" tvg-name="Break Point S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8Z44k7lSP18yD1OPVBm8xqlHJO9.jpg" audio-track="por" description="Break Point S01E04 — NETFLIX.",Break Point S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920761.mp4
+#EXTINF:0 type="video" tvg-name="Break Point S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/uBtXZbsJDdMwUSdlDsov2Hby8xE.jpg" audio-track="por" description="Break Point S01E05 — NETFLIX.",Break Point S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920762.mp4

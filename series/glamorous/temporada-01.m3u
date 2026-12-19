@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Glamorous S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/z6SgAStnLzX7hswn4ZlePrnRc1n.jpg" audio-track="por" description="Glamorous S01E01 — NETFLIX.",Glamorous S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922397.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uN6xGG3BTg5PzdEpLOPaAafRC0j.jpg" audio-track="por" description="Glamorous S01E02 — NETFLIX.",Glamorous S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922398.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/p91BoujThRHznNt7P66dxw0BxPy.jpg" audio-track="por" description="Glamorous S01E03 — NETFLIX.",Glamorous S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922399.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hieEI36PrcCWztNVWa4LO6fVaHs.jpg" audio-track="por" description="Glamorous S01E04 — NETFLIX.",Glamorous S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922400.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6iHE7YBMAhs2mrKWi8BNPNFowT8.jpg" audio-track="por" description="Glamorous S01E05 — NETFLIX.",Glamorous S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922401.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/13SwpGe04NJxogbCx2klKpP2CoA.jpg" audio-track="por" description="Glamorous S01E06 — NETFLIX.",Glamorous S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922402.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fYbhWg8Ig8i0gkwGwprm7xtjo05.jpg" audio-track="por" description="Glamorous S01E07 — NETFLIX.",Glamorous S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922403.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/jDqFZytrl1LFA90GeN8X20r0ncw.jpg" audio-track="por" description="Glamorous S01E08 — NETFLIX.",Glamorous S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922404.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/mDB678FGDcsMAybFbYwzvUI4JhP.jpg" audio-track="por" description="Glamorous S01E09 — NETFLIX.",Glamorous S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922405.mp4
+#EXTINF:0 type="video" tvg-name="Glamorous S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/folCUhFbEG68DfZyoGvm9GmSTiy.jpg" audio-track="por" description="Glamorous S01E10 — NETFLIX.",Glamorous S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922406.mp4

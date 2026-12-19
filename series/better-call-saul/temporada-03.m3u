@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/gABmDo0yc5A9Rqpx7ebzvxMTTRg.jpg" audio-track="por" description="Better Call Saul S03E01 — NETFLIX.",Better Call Saul S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924797.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/buKhfwuOyXv5ZbZSlkWz0pR6Il5.jpg" audio-track="por" description="Better Call Saul S03E02 — NETFLIX.",Better Call Saul S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924798.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/gGm2dT0m297MGdFjcdBRRYVosF5.jpg" audio-track="por" description="Better Call Saul S03E03 — NETFLIX.",Better Call Saul S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924799.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/pFjMOyhgP8HCwkRG34ZD8C0VTDz.jpg" audio-track="por" description="Better Call Saul S03E04 — NETFLIX.",Better Call Saul S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924800.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/rsYlkD587vrj6fp1DToyQ9PpjJ6.jpg" audio-track="por" description="Better Call Saul S03E05 — NETFLIX.",Better Call Saul S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924801.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/lAEikpCAspgsGAaNpnbyxXHO6nj.jpg" audio-track="por" description="Better Call Saul S03E06 — NETFLIX.",Better Call Saul S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924802.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/jqVsNTUU6uhgjIpxzTgOa8U1teK.jpg" audio-track="por" description="Better Call Saul S03E07 — NETFLIX.",Better Call Saul S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924803.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/pnOBvxBuWqNNGrU36PU5xg2Np8t.jpg" audio-track="por" description="Better Call Saul S03E08 — NETFLIX.",Better Call Saul S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924804.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/1I5fgW7h62PsDmMGpThHJ0tSdg3.jpg" audio-track="por" description="Better Call Saul S03E09 — NETFLIX.",Better Call Saul S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924805.mp4
+#EXTINF:0 type="video" tvg-name="Better Call Saul S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/8UlFIL3uitcmfKTaEpK8f0WZMyS.jpg" audio-track="por" description="Better Call Saul S03E10 — NETFLIX.",Better Call Saul S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924806.mp4

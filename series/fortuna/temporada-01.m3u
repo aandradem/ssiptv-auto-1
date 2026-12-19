@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fortuna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g5NUKvROTkKWWPTRZqZ6u4F6yNk.jpg" audio-track="por" description="Fortuna S01E01 — APPLE TV+.",Fortuna S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965907.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/a4C4EwbDPzto8NnCgWCn5lz1HOI.jpg" audio-track="por" description="Fortuna S01E02 — APPLE TV+.",Fortuna S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965908.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bdhm4CC111Ay7WLXhjZEIwElfBe.jpg" audio-track="por" description="Fortuna S01E03 — APPLE TV+.",Fortuna S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965909.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wGb2gU12fNXNoW7uJ0qpynhIxSQ.jpg" audio-track="por" description="Fortuna S01E04 — APPLE TV+.",Fortuna S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965910.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/f7NquJbZLQCNKAITJuJjg7saLwo.jpg" audio-track="por" description="Fortuna S01E05 — APPLE TV+.",Fortuna S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965911.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rrgtdUpXfDP2LH7rrgp9ThbWNPq.jpg" audio-track="por" description="Fortuna S01E06 — APPLE TV+.",Fortuna S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965912.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/2CbZPEMqVqz8al6YGPUsTd8ox3H.jpg" audio-track="por" description="Fortuna S01E07 — APPLE TV+.",Fortuna S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965913.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/uIcdwxn7i2Rk0VYIYuNlUnBFraM.jpg" audio-track="por" description="Fortuna S01E08 — APPLE TV+.",Fortuna S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965914.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/oDZi1AD5hxHgLTx3kdfzzc0qVZP.jpg" audio-track="por" description="Fortuna S01E09 — APPLE TV+.",Fortuna S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965915.mp4
+#EXTINF:0 type="video" tvg-name="Fortuna S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/2WCAWEqVlQl7r5eoShyLC2ZejVY.jpg" audio-track="por" description="Fortuna S01E10 — APPLE TV+.",Fortuna S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1965916.mp4

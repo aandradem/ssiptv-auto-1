@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/biBod3UGXipsJXtGiigbIKM1kle.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E01 — NETFLIX.",O Reino Perdido dos Piratas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025151.mp4
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qv1HmwMzzWtkjbkefhD9fsgBLIQ.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E02 — NETFLIX.",O Reino Perdido dos Piratas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025152.mp4
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9dHH63EBSvYjDwdKaSpgcJ4DMx4.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E03 — NETFLIX.",O Reino Perdido dos Piratas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025153.mp4
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nw6huHKyFWGw7Zf519rWDTMvZ0k.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E04 — NETFLIX.",O Reino Perdido dos Piratas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025154.mp4
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/x1qIvuELNl45mBgPJHD5qimlWv8.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E05 — NETFLIX.",O Reino Perdido dos Piratas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025155.mp4
+#EXTINF:0 type="video" tvg-name="O Reino Perdido dos Piratas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/v7vBSiRhGXxbMLaXWIqilTbDwJV.jpg" audio-track="por" description="O Reino Perdido dos Piratas S01E06 — NETFLIX.",O Reino Perdido dos Piratas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025156.mp4

@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3u8OYs3DCvvKCRrmYa0pao4fPt4.jpg" description="Angry Birds: Summer Madness - Temporada 01 (16 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/angry-birds-summer-madness/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3u8OYs3DCvvKCRrmYa0pao4fPt4.jpg" description="Angry Birds: Summer Madness - Temporada 02 (16 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/angry-birds-summer-madness/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3u8OYs3DCvvKCRrmYa0pao4fPt4.jpg" description="Angry Birds: Summer Madness - Temporada 03 (4 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/angry-birds-summer-madness/temporada-03.m3u

@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Phillipe Caye Felipe S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/k9lDmwxkjFQEIYqoWTnSz1xYK3n.jpg" audio-track="por" description="Elite Histórias Breves: Phillipe Caye Felipe S01E01 — NETFLIX.",Elite Histórias Breves: Phillipe Caye Felipe S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925275.mp4
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Phillipe Caye Felipe S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4GV9QLWtJCRx0LdWgV28kmLuZE3.jpg" audio-track="por" description="Elite Histórias Breves: Phillipe Caye Felipe S01E02 — NETFLIX.",Elite Histórias Breves: Phillipe Caye Felipe S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925276.mp4
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Phillipe Caye Felipe S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6jba3jHnkHs6jAQ9yGushS29VJS.jpg" audio-track="por" description="Elite Histórias Breves: Phillipe Caye Felipe S01E03 — NETFLIX.",Elite Histórias Breves: Phillipe Caye Felipe S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925277.mp4

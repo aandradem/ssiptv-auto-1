@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Medusa S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dNZ0HB7F5po8QTcfFe06SwdBYRT.jpg" audio-track="por" description="Medusa S01E01 — NETFLIX.",Medusa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916546.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nMjCE7XTZeyzxH3O8fALxKX1SC7.jpg" audio-track="por" description="Medusa S01E02 — NETFLIX.",Medusa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916547.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jYvC8FiOI0rAfNGwKUfQaN34Msh.jpg" audio-track="por" description="Medusa S01E03 — NETFLIX.",Medusa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916548.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pDKiksD3FhMzVB8ga3B9mdaJdqq.jpg" audio-track="por" description="Medusa S01E04 — NETFLIX.",Medusa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916549.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/S24ZpcWToR6g0pkx3xDuNxHwx0.jpg" audio-track="por" description="Medusa S01E05 — NETFLIX.",Medusa S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916550.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/fLVLFqDqkyQdN47OAZqbS00Jz31.jpg" audio-track="por" description="Medusa S01E06 — NETFLIX.",Medusa S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916551.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/90JFOgHnjJffRGpJPXQ0WfnpLmo.jpg" audio-track="por" description="Medusa S01E07 — NETFLIX.",Medusa S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916552.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xO2AIjrHBysMmHoSWlPUCrWLTKS.jpg" audio-track="por" description="Medusa S01E08 — NETFLIX.",Medusa S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916553.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/br7r6OnkBf3m7i40105xooFZOES.jpg" audio-track="por" description="Medusa S01E09 — NETFLIX.",Medusa S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916554.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/cYZoizBxlysHcknvi04rwOBSJPA.jpg" audio-track="por" description="Medusa S01E10 — NETFLIX.",Medusa S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916555.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/3A8styCKa1PsSzepdLOfwyFG2NC.jpg" audio-track="por" description="Medusa S01E11 — NETFLIX.",Medusa S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916556.mp4
+#EXTINF:0 type="video" tvg-name="Medusa S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/siQbr9apeJObQNRKqo9Qqi4Xl2g.jpg" audio-track="por" description="Medusa S01E12 — NETFLIX.",Medusa S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916557.mp4

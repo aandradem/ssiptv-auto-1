@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/k1R9ULVDH4x0j3qTIv3lauLb73x.jpg" audio-track="por" description="Hemlock Grove S03E01 — PRIME VIDEO.",Hemlock Grove S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039326.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/ixr2ZIg0ubDs0TQRGeKAeBNOWFM.jpg" audio-track="por" description="Hemlock Grove S03E02 — PRIME VIDEO.",Hemlock Grove S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039327.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/l59Xl7rK2wlzQlTaArTAM6WHe8p.jpg" audio-track="por" description="Hemlock Grove S03E03 — PRIME VIDEO.",Hemlock Grove S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039328.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/rfKuBIwpy5Cx6VDkprwqZfO6Nvl.jpg" audio-track="por" description="Hemlock Grove S03E04 — PRIME VIDEO.",Hemlock Grove S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039329.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/4y77VpIwCIvdf7c65pYMXqs1wt5.jpg" audio-track="por" description="Hemlock Grove S03E05 — PRIME VIDEO.",Hemlock Grove S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039330.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/mDVIUXuc0Loi7KnwUWm5DSf9rb6.jpg" audio-track="por" description="Hemlock Grove S03E06 — PRIME VIDEO.",Hemlock Grove S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039331.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/2hViRKAGKp58rVdzaNwpbbRMg2q.jpg" audio-track="por" description="Hemlock Grove S03E07 — PRIME VIDEO.",Hemlock Grove S03E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039332.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/71Amed6TiE2JzhYEAsUeMz5b4Kh.jpg" audio-track="por" description="Hemlock Grove S03E08 — PRIME VIDEO.",Hemlock Grove S03E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039333.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/1FVMyywYDwlQvrRX0HuNvb9MCmI.jpg" audio-track="por" description="Hemlock Grove S03E09 — PRIME VIDEO.",Hemlock Grove S03E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039334.mp4
+#EXTINF:0 type="video" tvg-name="Hemlock Grove S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/2B2BZ6EAQmijn6LmoAZMOWQO7ys.jpg" audio-track="por" description="Hemlock Grove S03E10 — PRIME VIDEO.",Hemlock Grove S03E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2039335.mp4

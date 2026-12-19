@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Haven S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nKiKHNAimA5iQDyaLF3aYFud0qg.jpg" audio-track="por" description="Haven S01E01 — PRIME VIDEO.",Haven S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007046.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zfFj3B85benikXVkrpTvsB9wUG4.jpg" audio-track="por" description="Haven S01E02 — PRIME VIDEO.",Haven S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007047.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jLIH0oAt7XwPdii6DusB7s5rEgm.jpg" audio-track="por" description="Haven S01E03 — PRIME VIDEO.",Haven S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007048.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2NVJRlqpQ0b1UB7UAfoCFloNJaU.jpg" audio-track="por" description="Haven S01E04 — PRIME VIDEO.",Haven S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007049.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/doMtgXVh8yXKFiZoUy13ybvudzC.jpg" audio-track="por" description="Haven S01E05 — PRIME VIDEO.",Haven S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007050.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/52PU9PfLKCDkPmZXr1aSQhbNml4.jpg" audio-track="por" description="Haven S01E06 — PRIME VIDEO.",Haven S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007051.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yxSmo4InCodlSoIBxxgV3pTcgxR.jpg" audio-track="por" description="Haven S01E07 — PRIME VIDEO.",Haven S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007052.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/g1dEtMH1sr43zpK4SHKBMZm6gsl.jpg" audio-track="por" description="Haven S01E08 — PRIME VIDEO.",Haven S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007053.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/j6mjdaDamLgXZdBMOGKU3umZMBR.jpg" audio-track="por" description="Haven S01E09 — PRIME VIDEO.",Haven S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007054.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/ba7oJHCh52K24VFjXm6k26MRwXU.jpg" audio-track="por" description="Haven S01E10 — PRIME VIDEO.",Haven S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007055.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/qFBjKusNfZbAtQ6DCAn59vrCbZu.jpg" audio-track="por" description="Haven S01E11 — PRIME VIDEO.",Haven S01E11
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007056.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/15eKeirQXrOjK4oWjgbf1WzrrJw.jpg" audio-track="por" description="Haven S01E12 — PRIME VIDEO.",Haven S01E12
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007057.mp4
+#EXTINF:0 type="video" tvg-name="Haven S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/q7sTp2DgwVzmDaQBK1L1GTNFWSb.jpg" audio-track="por" description="Haven S01E13 — PRIME VIDEO.",Haven S01E13
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2007058.mp4

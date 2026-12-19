@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/75ZL9noVsRzONW5wQTWZmXp0lmO.jpg" audio-track="por" description="Alex Rider S01E01 — PRIME VIDEO.",Alex Rider S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024506.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/b4SPGIqkx7jUd1hViPGr2iuQorD.jpg" audio-track="por" description="Alex Rider S01E02 — PRIME VIDEO.",Alex Rider S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024507.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/u6sMhEH9P1xb9KAqmoX7XjEpTcN.jpg" audio-track="por" description="Alex Rider S01E03 — PRIME VIDEO.",Alex Rider S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024508.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ouJW70LQuKc3jMWyLwDpo2eXurV.jpg" audio-track="por" description="Alex Rider S01E04 — PRIME VIDEO.",Alex Rider S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024509.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/fWo9DCipTzpOnX3BPwP1SbI94Ss.jpg" audio-track="por" description="Alex Rider S01E05 — PRIME VIDEO.",Alex Rider S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024510.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zOK27oB1rX47dOsjjX0OatAIKW5.jpg" audio-track="por" description="Alex Rider S01E06 — PRIME VIDEO.",Alex Rider S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024511.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/1nMhHaWAzxjDldoBZTF9dcozwMl.jpg" audio-track="por" description="Alex Rider S01E07 — PRIME VIDEO.",Alex Rider S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024512.mp4
+#EXTINF:0 type="video" tvg-name="Alex Rider S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/jo1jGyZCALhMfCDK0GZm8pX6rx2.jpg" audio-track="por" description="Alex Rider S01E08 — PRIME VIDEO.",Alex Rider S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024513.mp4

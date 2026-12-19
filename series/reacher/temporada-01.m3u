@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Reacher S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/15xLLZN3LLAdvoiHnYL5DcXlsYu.jpg" audio-track="por" description="Reacher S01E01 — PRIME VIDEO.",Reacher S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819121.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4nfnpqWMX8dHI1bYZcdxLEvy2c9.jpg" audio-track="por" description="Reacher S01E02 — PRIME VIDEO.",Reacher S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819122.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6dgLq2bUlEBuXz5SPzr1Dn7UpML.jpg" audio-track="por" description="Reacher S01E03 — PRIME VIDEO.",Reacher S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819124.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8AgfxcL0WxcDCiTtanrKG9vGyug.jpg" audio-track="por" description="Reacher S01E04 — PRIME VIDEO.",Reacher S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819125.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yvSWomTB7uiVOov0iQXrlmek81l.jpg" audio-track="por" description="Reacher S01E05 — PRIME VIDEO.",Reacher S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819127.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3GT2msFS0C4KdEDeD9TR2NPOS1s.jpg" audio-track="por" description="Reacher S01E06 — PRIME VIDEO.",Reacher S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819128.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/i9z3J0xwImiuFhu5DQyYqnBxVDC.jpg" audio-track="por" description="Reacher S01E07 — PRIME VIDEO.",Reacher S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819130.mp4
+#EXTINF:0 type="video" tvg-name="Reacher S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8Pzg1MpVAAbyBGdfAUmRmfSmAWQ.jpg" audio-track="por" description="Reacher S01E08 — PRIME VIDEO.",Reacher S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819131.mp4

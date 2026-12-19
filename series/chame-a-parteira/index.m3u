@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b1p0nL00x563ACkcmGNIRP4ZnkA.jpg" description="Chame a Parteira - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chame-a-parteira/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b1p0nL00x563ACkcmGNIRP4ZnkA.jpg" description="Chame a Parteira - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chame-a-parteira/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b1p0nL00x563ACkcmGNIRP4ZnkA.jpg" description="Chame a Parteira - Temporada 03 (9 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chame-a-parteira/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b1p0nL00x563ACkcmGNIRP4ZnkA.jpg" description="Chame a Parteira - Temporada 04 (9 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chame-a-parteira/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b1p0nL00x563ACkcmGNIRP4ZnkA.jpg" description="Chame a Parteira - Temporada 05 (9 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chame-a-parteira/temporada-05.m3u

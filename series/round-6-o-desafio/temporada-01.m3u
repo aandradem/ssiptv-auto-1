@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uzRQDQTxljTFUJefhy1KxN9Fzkw.jpg" audio-track="por" description="Round 6 O Desafio S01E01 — NETFLIX.",Round 6 O Desafio S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920913.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zY9dIaXUvGM1v6uQbBrR7zmfKZK.jpg" audio-track="por" description="Round 6 O Desafio S01E02 — NETFLIX.",Round 6 O Desafio S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920914.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9tpy5iSw4A51n7aEJWiAUY1vdXI.jpg" audio-track="por" description="Round 6 O Desafio S01E03 — NETFLIX.",Round 6 O Desafio S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920915.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/m6dBTb4GHBPZ4gN8Un2IHyp6shk.jpg" audio-track="por" description="Round 6 O Desafio S01E04 — NETFLIX.",Round 6 O Desafio S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920916.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/oJQJD8r3bkJpjjsdMOrXUA4vNnq.jpg" audio-track="por" description="Round 6 O Desafio S01E05 — NETFLIX.",Round 6 O Desafio S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920917.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9lfss8wrg0PqhRnJcIq32d6FFZX.jpg" audio-track="por" description="Round 6 O Desafio S01E06 — NETFLIX.",Round 6 O Desafio S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920918.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bjP9MxfGFiWk4tpShFHr6nSun1E.jpg" audio-track="por" description="Round 6 O Desafio S01E07 — NETFLIX.",Round 6 O Desafio S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920919.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gzxgqvVaV1rQPzrLGsTa7hXOO11.jpg" audio-track="por" description="Round 6 O Desafio S01E08 — NETFLIX.",Round 6 O Desafio S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920920.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/dMM2aCNHJn3OlQm05WOHq063gy.jpg" audio-track="por" description="Round 6 O Desafio S01E09 — NETFLIX.",Round 6 O Desafio S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920921.mp4
+#EXTINF:0 type="video" tvg-name="Round 6 O Desafio S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/fNotkTJrg8iPA605ByXg8oNnwea.jpg" audio-track="por" description="Round 6 O Desafio S01E10 — NETFLIX.",Round 6 O Desafio S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920922.mp4

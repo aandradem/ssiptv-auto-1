@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qclF5f46uRXhVIdoVBVXncB1cLS.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E01 — NETFLIX.",Troia: A Queda de Uma Cidade S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991089.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/18WvVSgVf5CWVklsEWGB4BZRcS8.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E02 — NETFLIX.",Troia: A Queda de Uma Cidade S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991090.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/gPHqmiXjhp1NXevWhcfMZ4ZmHYf.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E03 — NETFLIX.",Troia: A Queda de Uma Cidade S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991091.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ppWvAQLlcpnylQ9bmVlPdU2CD0C.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E04 — NETFLIX.",Troia: A Queda de Uma Cidade S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991092.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yBjpjuoNuCackWcf8QFfBaxtwZw.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E05 — NETFLIX.",Troia: A Queda de Uma Cidade S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991093.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eJWWBGLgdpmBGfauF13g33unE4O.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E06 — NETFLIX.",Troia: A Queda de Uma Cidade S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991094.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/nKEiToaX479G4ydRXQOREpYLomU.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E07 — NETFLIX.",Troia: A Queda de Uma Cidade S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991095.mp4
+#EXTINF:0 type="video" tvg-name="Troia: A Queda de Uma Cidade S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/uWHrWda2CaSIHxyz49TCpUMgtEG.jpg" audio-track="por" description="Troia: A Queda de Uma Cidade S01E08 — NETFLIX.",Troia: A Queda de Uma Cidade S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1991096.mp4

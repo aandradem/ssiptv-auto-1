@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bosch S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/rofAlM84jcFOIxo0HzZwwVMzCwc.jpg" audio-track="por" description="Bosch S03E01 — PRIME VIDEO.",Bosch S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335065.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/6ObiYAux3skPcXNRFsPYmXZBlcP.jpg" audio-track="por" description="Bosch S03E02 — PRIME VIDEO.",Bosch S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335066.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/miu18SpDvalBH5rpLVIhzZMVjED.jpg" audio-track="por" description="Bosch S03E03 — PRIME VIDEO.",Bosch S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335067.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/sV7SOhCr2gfQENkn4PTefvtLuav.jpg" audio-track="por" description="Bosch S03E04 — PRIME VIDEO.",Bosch S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335068.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/3cyNNhbqxDeotJSjNpR9rG9GOmU.jpg" audio-track="por" description="Bosch S03E05 — PRIME VIDEO.",Bosch S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335069.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/3ueBWbb0ZIE5ESCIOwb7OcKroYT.jpg" audio-track="por" description="Bosch S03E06 — PRIME VIDEO.",Bosch S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335070.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/x7s75VXyLWUgGGAEwJV8n6ShXlH.jpg" audio-track="por" description="Bosch S03E07 — PRIME VIDEO.",Bosch S03E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335071.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/9cLIQarm2Hn5tiZ7FpRT5epN0xK.jpg" audio-track="por" description="Bosch S03E08 — PRIME VIDEO.",Bosch S03E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335072.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/dPxVsvqHEx3dvjTRq3hAIJ5moAO.jpg" audio-track="por" description="Bosch S03E09 — PRIME VIDEO.",Bosch S03E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335073.mp4
+#EXTINF:0 type="video" tvg-name="Bosch S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/oqz0nzxXOB0vMT55oYLC4tSrmYu.jpg" audio-track="por" description="Bosch S03E10 — PRIME VIDEO.",Bosch S03E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2335074.mp4

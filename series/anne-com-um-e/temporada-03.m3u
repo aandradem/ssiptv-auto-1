@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/fbBxgE0tMw0Nb7rPDV4SIR2jQwL.jpg" audio-track="por" description="Anne com um E S03E01 — NETFLIX.",Anne com um E S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861237.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/dtKGlsLAWF158ZLRVgEJCViJtag.jpg" audio-track="por" description="Anne com um E S03E02 — NETFLIX.",Anne com um E S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861239.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/adnAMbPhh4VFi9wSAw8o9IAdaEG.jpg" audio-track="por" description="Anne com um E S03E03 — NETFLIX.",Anne com um E S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861240.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/3FGjMNoZI110JLAWUkWjQMGGHzS.jpg" audio-track="por" description="Anne com um E S03E04 — NETFLIX.",Anne com um E S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861242.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/tu166RxQSYwHCovxAB5rF87LPX0.jpg" audio-track="por" description="Anne com um E S03E05 — NETFLIX.",Anne com um E S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861243.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/1wGmLopjz3Ue3Vt6MhcZCHcktnT.jpg" audio-track="por" description="Anne com um E S03E06 — NETFLIX.",Anne com um E S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861245.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/gjSVXQQ7WVNYF3985dHBuWdB735.jpg" audio-track="por" description="Anne com um E S03E07 — NETFLIX.",Anne com um E S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861246.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/2LJXTLqS0A47g7HrEAmba16Hbba.jpg" audio-track="por" description="Anne com um E S03E08 — NETFLIX.",Anne com um E S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861247.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/7oNkLRNeIeZW4aPFOGbzqpBjXr5.jpg" audio-track="por" description="Anne com um E S03E09 — NETFLIX.",Anne com um E S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861249.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/vD9TdKbzOZTFbqrlEu2JZZVtvDD.jpg" audio-track="por" description="Anne com um E S03E10 — NETFLIX.",Anne com um E S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861250.mp4

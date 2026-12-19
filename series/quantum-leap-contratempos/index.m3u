@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/99wauMTIHsAUVHSbc5TWBiE8e96.jpg" description="Quantum Leap: Contratempos - Temporada 01 (18 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/quantum-leap-contratempos/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/99wauMTIHsAUVHSbc5TWBiE8e96.jpg" description="Quantum Leap: Contratempos - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/quantum-leap-contratempos/temporada-02.m3u

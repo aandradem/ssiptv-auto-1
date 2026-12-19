@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9dACm4UlmiHK73Lyy1AfFvNRzxY.jpg" audio-track="por" description="O Poder e a Lei S01E01 — NETFLIX.",O Poder e a Lei S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824505.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zOIwp00TaHtiXBTPVfj4Z7hzhmz.jpg" audio-track="por" description="O Poder e a Lei S01E02 — NETFLIX.",O Poder e a Lei S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824507.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sosU3MTjEYFwsq3mvlXwrFMTmo4.jpg" audio-track="por" description="O Poder e a Lei S01E03 — NETFLIX.",O Poder e a Lei S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824508.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9tApK2x52dYXrck2CJStweyyfYs.jpg" audio-track="por" description="O Poder e a Lei S01E04 — NETFLIX.",O Poder e a Lei S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824510.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tXdojecJPEyYgCK7bxbRSF5k4TY.jpg" audio-track="por" description="O Poder e a Lei S01E05 — NETFLIX.",O Poder e a Lei S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824511.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/mKzdkFVtDxPCbWZQDTNMkbzxlea.jpg" audio-track="por" description="O Poder e a Lei S01E06 — NETFLIX.",O Poder e a Lei S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824513.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fRAOgrh1rqBdchEfFLWneL0eLxE.jpg" audio-track="por" description="O Poder e a Lei S01E07 — NETFLIX.",O Poder e a Lei S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824514.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3UBWmFpEw5kJF3025SXjz52W8Ov.jpg" audio-track="por" description="O Poder e a Lei S01E08 — NETFLIX.",O Poder e a Lei S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824515.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/fiij9OVKfVxBXSu5Cbrub7uSbiF.jpg" audio-track="por" description="O Poder e a Lei S01E09 — NETFLIX.",O Poder e a Lei S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824517.mp4
+#EXTINF:0 type="video" tvg-name="O Poder e a Lei S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/Ll13A3gC9ArftiGX7quyZPElWe.jpg" audio-track="por" description="O Poder e a Lei S01E10 — NETFLIX.",O Poder e a Lei S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1824518.mp4

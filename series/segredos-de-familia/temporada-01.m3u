@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" audio-track="por" description="Segredos de Familia S01E01 — PRIME VIDEO.",Segredos de Familia S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820515.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" audio-track="por" description="Segredos de Familia S01E02 — PRIME VIDEO.",Segredos de Familia S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820516.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1Qcfj915LuyUMJOYjgdPLDmon8C.jpg" audio-track="por" description="Segredos de Familia S01E03 — PRIME VIDEO.",Segredos de Familia S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820518.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ldaqA6OMYZ9HMwjKwdTHTNVTHvk.jpg" audio-track="por" description="Segredos de Familia S01E04 — PRIME VIDEO.",Segredos de Familia S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820519.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/g6oOY1FdWS0wQBCjBoodtgJl3FH.jpg" audio-track="por" description="Segredos de Familia S01E05 — PRIME VIDEO.",Segredos de Familia S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820521.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jQNtcd6WT9k4RmN5g0yDenKgfQm.jpg" audio-track="por" description="Segredos de Familia S01E06 — PRIME VIDEO.",Segredos de Familia S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820522.mp4
+#EXTINF:0 type="video" tvg-name="Segredos de Familia S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jTtQBqGCXFN73RKVq0mLN7ulj3Q.jpg" audio-track="por" description="Segredos de Familia S01E07 — PRIME VIDEO.",Segredos de Familia S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820524.mp4

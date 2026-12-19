@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Turista S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8OOp9vLiGZSQMoZa3r1vYyXSafy.jpg" audio-track="por" description="O Turista S01E01 — NETFLIX.",O Turista S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960328.mp4
+#EXTINF:0 type="video" tvg-name="O Turista S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rR1Fe65MjOIlPb9OD1OTwWUoOT9.jpg" audio-track="por" description="O Turista S01E02 — NETFLIX.",O Turista S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960329.mp4
+#EXTINF:0 type="video" tvg-name="O Turista S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hYZxU8sJqjEyfBSTxVMY7ltrd4E.jpg" audio-track="por" description="O Turista S01E03 — NETFLIX.",O Turista S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960330.mp4
+#EXTINF:0 type="video" tvg-name="O Turista S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ws8CGuJT5JsKSkodXgiLFmqtcuq.jpg" audio-track="por" description="O Turista S01E04 — NETFLIX.",O Turista S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960331.mp4
+#EXTINF:0 type="video" tvg-name="O Turista S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zFVtfKXgUUfjiX1NHLZPW83Z11T.jpg" audio-track="por" description="O Turista S01E05 — NETFLIX.",O Turista S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960332.mp4
+#EXTINF:0 type="video" tvg-name="O Turista S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/a1NUeT8EKSvHefwX0Jn06vYuMR6.jpg" audio-track="por" description="O Turista S01E06 — NETFLIX.",O Turista S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1960333.mp4

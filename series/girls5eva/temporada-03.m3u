@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/p79YWp6JiucwSv8vi4xCWG58e9Q.jpg" audio-track="por" description="Girls5eva S03E01 — NETFLIX.",Girls5eva S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978681.mp4
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/uJHk1aUtV84xXzlllGLWXLDVKeO.jpg" audio-track="por" description="Girls5eva S03E02 — NETFLIX.",Girls5eva S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978682.mp4
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/tC82Uxeyf8hvTjwVigxhxff6dia.jpg" audio-track="por" description="Girls5eva S03E03 — NETFLIX.",Girls5eva S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978683.mp4
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/4iP3v8zGjBfSiqtkwMR6esm3l8e.jpg" audio-track="por" description="Girls5eva S03E04 — NETFLIX.",Girls5eva S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978684.mp4
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/lmqQXUYQpJVGnNzhqdl8Kjr8KEp.jpg" audio-track="por" description="Girls5eva S03E05 — NETFLIX.",Girls5eva S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978685.mp4
+#EXTINF:0 type="video" tvg-name="Girls5eva S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/vdFLfTeLpZ6IQddZbmSvHcGViwd.jpg" audio-track="por" description="Girls5eva S03E06 — NETFLIX.",Girls5eva S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1978686.mp4

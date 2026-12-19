@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/suMe2e54RoTKUup0KnezZhoJXiy.jpg" audio-track="por" description="Pequenas Maravilhas S01E01 — APPLE TV+.",Pequenas Maravilhas S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987775.mp4
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xBKjZq0A2aB5Eb60vbxs7dfapWV.jpg" audio-track="por" description="Pequenas Maravilhas S01E02 — APPLE TV+.",Pequenas Maravilhas S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987776.mp4
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/11jAWtQhSb1rkQdBNJNJjgN5fCF.jpg" audio-track="por" description="Pequenas Maravilhas S01E03 — APPLE TV+.",Pequenas Maravilhas S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987777.mp4
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mgOlurppvThFIQEuDvAseC7YESf.jpg" audio-track="por" description="Pequenas Maravilhas S01E04 — APPLE TV+.",Pequenas Maravilhas S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987778.mp4
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/l6yec7OZM7kLJJBEyebqGZ5fPvl.jpg" audio-track="por" description="Pequenas Maravilhas S01E05 — APPLE TV+.",Pequenas Maravilhas S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987779.mp4
+#EXTINF:0 type="video" tvg-name="Pequenas Maravilhas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qELkPgI6Ee9HeKMPsYGB5wsiKQD.jpg" audio-track="por" description="Pequenas Maravilhas S01E06 — APPLE TV+.",Pequenas Maravilhas S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987780.mp4

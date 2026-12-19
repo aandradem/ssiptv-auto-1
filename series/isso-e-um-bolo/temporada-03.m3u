@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/gMEs8ovnGRIpsPEvhijE63NKAAs.jpg" audio-track="por" description="Isso é um Bolo? S03E01 — NETFLIX.",Isso é um Bolo? S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925435.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/kWJfTcykJwLqCXwZUq6P8WNaq6R.jpg" audio-track="por" description="Isso é um Bolo? S03E02 — NETFLIX.",Isso é um Bolo? S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925436.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/1b6IlHzrMsLEeu01BKQAJ2J7KEh.jpg" audio-track="por" description="Isso é um Bolo? S03E03 — NETFLIX.",Isso é um Bolo? S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925437.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/bl3BLTTU1L2x6XnEoxPopArdX5Q.jpg" audio-track="por" description="Isso é um Bolo? S03E04 — NETFLIX.",Isso é um Bolo? S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925438.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/fjAOlh0ji1czGh9DauD133wPyXD.jpg" audio-track="por" description="Isso é um Bolo? S03E05 — NETFLIX.",Isso é um Bolo? S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925439.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/lZJkpawfLXzUFp9Ohk6dAF89C0i.jpg" audio-track="por" description="Isso é um Bolo? S03E06 — NETFLIX.",Isso é um Bolo? S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925440.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/2vrljpR96KpVHpEHp404imDTvZ3.jpg" audio-track="por" description="Isso é um Bolo? S03E07 — NETFLIX.",Isso é um Bolo? S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925441.mp4
+#EXTINF:0 type="video" tvg-name="Isso é um Bolo? S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/2wsQ8bj53k4YupdWjvL8ibdZboY.jpg" audio-track="por" description="Isso é um Bolo? S03E08 — NETFLIX.",Isso é um Bolo? S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925442.mp4

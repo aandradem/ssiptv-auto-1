@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="UnREAL S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/76SZZScMZO7htBO1T3ZYHdDSdh3.jpg" audio-track="por" description="UnREAL S04E01 — PRIME VIDEO.",UnREAL S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036352.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/o7DxBlUuMdxPTXqnKhkxG5Ir9X6.jpg" audio-track="por" description="UnREAL S04E02 — PRIME VIDEO.",UnREAL S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036353.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/bSsms4aAeRTKXap7lqRFji3XilO.jpg" audio-track="por" description="UnREAL S04E03 — PRIME VIDEO.",UnREAL S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036354.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/qX1I0zuUK33PK43NolvO4EBSkGV.jpg" audio-track="por" description="UnREAL S04E04 — PRIME VIDEO.",UnREAL S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036355.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/32429sKKWTmawhCF6gEEXrwm7bH.jpg" audio-track="por" description="UnREAL S04E05 — PRIME VIDEO.",UnREAL S04E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036356.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/mMfAW3mDW7ggtgVHuIEu59YcfKO.jpg" audio-track="por" description="UnREAL S04E06 — PRIME VIDEO.",UnREAL S04E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036357.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/6Rn41dHCBfalann5K2wqBmB0fHW.jpg" audio-track="por" description="UnREAL S04E07 — PRIME VIDEO.",UnREAL S04E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036358.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/m87W6fl7xMO0w7566F6r7cjRAAq.jpg" audio-track="por" description="UnREAL S04E08 — PRIME VIDEO.",UnREAL S04E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036359.mp4

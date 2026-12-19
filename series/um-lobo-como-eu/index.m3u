@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fkNJ0L2GV1cbQKIzfy4kHB2h6Qo.jpg" description="Um Lobo como Eu - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/um-lobo-como-eu/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fkNJ0L2GV1cbQKIzfy4kHB2h6Qo.jpg" description="Um Lobo como Eu - Temporada 02 (7 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/um-lobo-como-eu/temporada-02.m3u

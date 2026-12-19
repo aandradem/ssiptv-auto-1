@@ -1,0 +1,49 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Manifest S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fFirzr3lHUjTXeACGIWmaahPydo.jpg" audio-track="por" description="Manifest S01E01 — NETFLIX.",Manifest S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017780.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9ceGj46UVmG8W9B4Z1oiiIew5w8.jpg" audio-track="por" description="Manifest S01E02 — NETFLIX.",Manifest S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017781.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kAeJOecCqgHHDHQEpNEunHqvjWE.jpg" audio-track="por" description="Manifest S01E03 — NETFLIX.",Manifest S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017782.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3R6zqVb4v3CWCQQmlagFIcLkqqV.jpg" audio-track="por" description="Manifest S01E04 — NETFLIX.",Manifest S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017783.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jpIl5X9JfUvLI01BTzxhx8qCcBJ.jpg" audio-track="por" description="Manifest S01E05 — NETFLIX.",Manifest S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017784.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6601H35PBPCj1bjSIaEeEAWNb2Y.jpg" audio-track="por" description="Manifest S01E06 — NETFLIX.",Manifest S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017785.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ij9lTHPmVwEaanF1ShN84YY3Z5d.jpg" audio-track="por" description="Manifest S01E07 — NETFLIX.",Manifest S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017786.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lUFk2TYXKPZKtbu8vxkYuHqDIFs.jpg" audio-track="por" description="Manifest S01E08 — NETFLIX.",Manifest S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017787.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/yGJKe1YRb4LeHNzZA20ZGObU6kq.jpg" audio-track="por" description="Manifest S01E09 — NETFLIX.",Manifest S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017788.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/zcFmv1Bc40p4mBDO493pHmPwpcx.jpg" audio-track="por" description="Manifest S01E10 — NETFLIX.",Manifest S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017789.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/6VXES8xwUwpf9ChX87dZP02byQR.jpg" audio-track="por" description="Manifest S01E11 — NETFLIX.",Manifest S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017790.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/psks21SgKAHUtaXadRKrrTifctQ.jpg" audio-track="por" description="Manifest S01E12 — NETFLIX.",Manifest S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017791.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/bdbSopVq0BbqfNuVO7S9BDEk0t4.jpg" audio-track="por" description="Manifest S01E13 — NETFLIX.",Manifest S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017792.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E14" tvg-logo="https://image.tmdb.org/t/p/w300/p14Ys9JzA4aYgM7yig7ynjILYkf.jpg" audio-track="por" description="Manifest S01E14 — NETFLIX.",Manifest S01E14
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017793.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E15" tvg-logo="https://image.tmdb.org/t/p/w300/sNdtzr6t3hNxt7tprgC8uD2cXzj.jpg" audio-track="por" description="Manifest S01E15 — NETFLIX.",Manifest S01E15
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017794.mp4
+#EXTINF:0 type="video" tvg-name="Manifest S01E16" tvg-logo="https://image.tmdb.org/t/p/w300/cVNgieayhYH35RVnNEYhw9EAwBW.jpg" audio-track="por" description="Manifest S01E16 — NETFLIX.",Manifest S01E16
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017795.mp4

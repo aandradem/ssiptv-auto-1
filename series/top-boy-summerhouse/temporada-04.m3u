@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E01 — NETFLIX.",Top Boy Summerhouse S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983541.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E02 — NETFLIX.",Top Boy Summerhouse S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983542.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E03 — NETFLIX.",Top Boy Summerhouse S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983543.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E04 — NETFLIX.",Top Boy Summerhouse S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983544.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E05 — NETFLIX.",Top Boy Summerhouse S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983545.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E06 — NETFLIX.",Top Boy Summerhouse S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983546.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E07 — NETFLIX.",Top Boy Summerhouse S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983547.mp4
+#EXTINF:0 type="video" tvg-name="Top Boy Summerhouse S04E08" tvg-logo="https://image.tmdb.org/t/p/w500//iBqgEMnbleoeLqdadlvBGDxVvKb.jpg" audio-track="por" description="Top Boy Summerhouse S04E08 — NETFLIX.",Top Boy Summerhouse S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983548.mp4

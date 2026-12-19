@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/37nHItHauzzWCcPCMM6KlvINf2h.jpg" audio-track="por" description="Bebês em Foco S01E01 — NETFLIX.",Bebês em Foco S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026429.mp4
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/93ZYjzKWe8mMZ8RKuABQlZGEMPX.jpg" audio-track="por" description="Bebês em Foco S01E02 — NETFLIX.",Bebês em Foco S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026430.mp4
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/d9jvACrJlFQ2vr4tn8xya1fUQQN.jpg" audio-track="por" description="Bebês em Foco S01E03 — NETFLIX.",Bebês em Foco S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026431.mp4
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3ZrhrgSdOj6r6o6jiyFhVgMEb1g.jpg" audio-track="por" description="Bebês em Foco S01E04 — NETFLIX.",Bebês em Foco S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026432.mp4
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/AoazB1WIxoj3hGBvGQez7ZzK4zK.jpg" audio-track="por" description="Bebês em Foco S01E05 — NETFLIX.",Bebês em Foco S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026433.mp4
+#EXTINF:0 type="video" tvg-name="Bebês em Foco S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/mjpGqrGnca4Fs4BE0pdXj69qyje.jpg" audio-track="por" description="Bebês em Foco S01E06 — NETFLIX.",Bebês em Foco S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026434.mp4

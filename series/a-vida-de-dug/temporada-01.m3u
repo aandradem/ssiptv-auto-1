@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Vida de Dug S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lksiSXfkhVkMgJ04kfFkUzXqcYP.jpg" audio-track="por" description="A Vida de Dug S01E01 — Infantil e Animação.",A Vida de Dug S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1862002.mp4
+#EXTINF:0 type="video" tvg-name="A Vida de Dug S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gS8Gsmn3aSI4nZjPcKgTrZOJd5E.jpg" audio-track="por" description="A Vida de Dug S01E02 — Infantil e Animação.",A Vida de Dug S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1862003.mp4
+#EXTINF:0 type="video" tvg-name="A Vida de Dug S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/z25T5QcktMdrK3QfX0P3W5wHoKO.jpg" audio-track="por" description="A Vida de Dug S01E03 — Infantil e Animação.",A Vida de Dug S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1862005.mp4
+#EXTINF:0 type="video" tvg-name="A Vida de Dug S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jULfvmjv3FTpdHAJp5kUlbM09Av.jpg" audio-track="por" description="A Vida de Dug S01E04 — Infantil e Animação.",A Vida de Dug S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1862006.mp4
+#EXTINF:0 type="video" tvg-name="A Vida de Dug S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lXcU9Cbler2kQu2nTytS1C8fHlw.jpg" audio-track="por" description="A Vida de Dug S01E05 — Infantil e Animação.",A Vida de Dug S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1862007.mp4
