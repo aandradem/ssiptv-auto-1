@@ -1,0 +1,59 @@
+#EXTM3U cache=5000
+#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",CARTOON NETWORK
+http://zzzip.lat:80/65689527/29278256/231451
+#EXTINF:-1 tvg-id="AnimalPlanet.br" tvg-logo="https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",ANIMAL PLANET
+http://zzzip.lat:80/65689527/29278256/231448
+#EXTINF:-1 tvg-id="AXN.br" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png",AXN
+http://zzzip.lat:80/65689527/29278256/231449
+#EXTINF:-1 tvg-id="BandSaoPaulo.br" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png",BAND SP
+http://zzzip.lat:80/65689527/29278256/231450
+#EXTINF:-1 tvg-id="br#cnn-brasil-1" tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",CNN BRASIL
+http://zzzip.lat:80/65689527/29278256/231452
+#EXTINF:-1 tvg-id="Combate.br" tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png",COMBATE
+http://zzzip.lat:80/65689527/29278256/231453
+#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",DISCOVERY CHANNEL
+http://zzzip.lat:80/65689527/29278256/231455
+#EXTINF:-1 tvg-id="DiscoveryHomeHealth.br" tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",DISCOVERY H&H
+http://zzzip.lat:80/65689527/29278256/231456
+#EXTINF:-1 tvg-id="DiscoveryTurbo.br" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png",DISCOVERY TURBO
+http://zzzip.lat:80/65689527/29278256/231457
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png",ESPN
+http://zzzip.lat:80/65689527/29278256/231459
+#EXTINF:-1 tvg-id="br#globo-news-hd" tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png",GLOBO NEWS
+http://zzzip.lat:80/65689527/29278256/231460
+#EXTINF:-1 tvg-id="br#globo-s-o-paulo-hd" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",GLOBO SP
+http://zzzip.lat:80/65689527/29278256/231461
+#EXTINF:-1 tvg-id="br#gnt-hd" tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png",GNT
+http://zzzip.lat:80/65689527/29278256/231462
+#EXTINF:-1 tvg-id="HBO.br" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a81c6c5-42ab-4756-b565-0f62812ab86a/diclqu1-292bf47b-1c8d-47a1-9a85-5e667a83821b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wYTgxYzZjNS00MmFiLTQ3NTYtYjU2NS0wZjYyODEyYWI4NmEvZGljbHF1MS0yOTJiZjQ3Yi0xYzhkLTQ3YTEtOWE4NS01ZTY2N2E4MzgyMWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OIanTwmrMI_tyUuW__YvSFDZeTD92aTGWr4aOqXoQ5o",HBO
+http://zzzip.lat:80/65689527/29278256/231490
+#EXTINF:-1 tvg-id="br#hgtv-hd" tvg-logo="https://img.onetv.plus/icones_channels/HGTV.png",HGTV
+http://zzzip.lat:80/65689527/29278256/674836
+#EXTINF:-1 tvg-id="JPNews.br" tvg-logo="https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",JOVEM PAN NEWS
+http://zzzip.lat:80/65689527/29278256/231463
+#EXTINF:-1 tvg-id="br#megapix-hd" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",MEGAPIX
+http://zzzip.lat:80/65689527/29278256/231465
+#EXTINF:-1 tvg-id="br#multishow-hd" tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",MULTISHOW
+http://zzzip.lat:80/65689527/29278256/231466
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",PREMIERE CLUBES
+http://zzzip.lat:80/65689527/29278256/231467
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",REDE TV
+http://zzzip.lat:80/65689527/29278256/671620
+#EXTINF:-1 tvg-id="br#sbt-s-o-paulo" tvg-logo="https://img.onetv.plus/icones_channels/SBT_Campinas.png",SBT SP
+http://zzzip.lat:80/65689527/29278256/231469
+#EXTINF:-1 tvg-id="br#sportv-hd" tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png",SPORTV
+http://zzzip.lat:80/65689527/29278256/231470
+#EXTINF:-1 tvg-id="br#telecine-action-hd" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png",TELECINE ACTION
+http://zzzip.lat:80/65689527/29278256/231471
+#EXTINF:-1 tvg-id="br#telecine-pipoca-hd" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png",TELECINE PIPOCA
+http://zzzip.lat:80/65689527/29278256/231472
+#EXTINF:-1 tvg-id="br#telecine-premium-hd" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",TELECINE PREMIUM
+http://zzzip.lat:80/65689527/29278256/231473
+#EXTINF:-1 tvg-id="br#tnt-hd" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png",TNT
+http://zzzip.lat:80/65689527/29278256/231474
+#EXTINF:-1 tvg-id="TNTSeries.br" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png",TNT SERIES
+http://zzzip.lat:80/65689527/29278256/231475
+#EXTINF:-1 tvg-id="UniversalTV.br" tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png",UNIVERSAL TV
+http://zzzip.lat:80/65689527/29278256/231476
+#EXTINF:-1 tvg-id="br#viva-hd" tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",VIVA
+http://zzzip.lat:80/65689527/29278256/231478
