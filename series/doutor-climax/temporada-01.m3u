@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jlQT845qIPa5ON2c9gTLqJRpUd9.jpg" audio-track="por" description="Doutor Climax S01E01 — NETFLIX.",Doutor Climax S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919992.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/A1Mn3I1iKIe59RfdWVrkD7I8QxA.jpg" audio-track="por" description="Doutor Climax S01E02 — NETFLIX.",Doutor Climax S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919993.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mLyvWiaAo6UCSM9TTBRdb7pKGvN.jpg" audio-track="por" description="Doutor Climax S01E03 — NETFLIX.",Doutor Climax S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919994.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/rbwStGWBWapaE9L5c3P89jOk3bK.jpg" audio-track="por" description="Doutor Climax S01E04 — NETFLIX.",Doutor Climax S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919995.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dV0UAgQvj0zn2aIF9LxuBAFSouG.jpg" audio-track="por" description="Doutor Climax S01E05 — NETFLIX.",Doutor Climax S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919996.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eSgB3oHuqsmCOZktopmIsSQO965.jpg" audio-track="por" description="Doutor Climax S01E06 — NETFLIX.",Doutor Climax S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919997.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/oDXkTKDV8n2vkm3GMIwP7Vs70t9.jpg" audio-track="por" description="Doutor Climax S01E07 — NETFLIX.",Doutor Climax S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919998.mp4
+#EXTINF:0 type="video" tvg-name="Doutor Climax S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/bKYcnbc8iMddyBQgSeAR8Sss9x.jpg" audio-track="por" description="Doutor Climax S01E08 — NETFLIX.",Doutor Climax S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919999.mp4

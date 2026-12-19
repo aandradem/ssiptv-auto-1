@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Witcher S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/ihhPrHJhamp5iGu6LACWMzTT94r.jpg" audio-track="por" description="The Witcher S04E01 — NETFLIX.",The Witcher S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886326.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/ciupzVmgLZ1RLvQQklgxSNmUANY.jpg" audio-track="por" description="The Witcher S04E02 — NETFLIX.",The Witcher S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886327.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/vFD8IIbPT6xeNZVeajxLeHrybOu.jpg" audio-track="por" description="The Witcher S04E03 — NETFLIX.",The Witcher S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886328.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/yTKE8PmQy4lm1gHgobnoxIGq3WK.jpg" audio-track="por" description="The Witcher S04E04 — NETFLIX.",The Witcher S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886330.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/3W2bfQn2grrCaXUVsC88ACH6Ana.jpg" audio-track="por" description="The Witcher S04E05 — NETFLIX.",The Witcher S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886331.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/v48IboEhWLnMYUkwwsbIYXtz6tI.jpg" audio-track="por" description="The Witcher S04E06 — NETFLIX.",The Witcher S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886333.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/4I1DRflZglLFDZxlwjH5qIIIsIz.jpg" audio-track="por" description="The Witcher S04E07 — NETFLIX.",The Witcher S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886334.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/ypXmVKO23UsMycxgkKgTfmJisKv.jpg" audio-track="por" description="The Witcher S04E08 — NETFLIX.",The Witcher S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886335.mp4

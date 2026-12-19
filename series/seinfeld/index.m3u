@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 01 (5 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 02 (12 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 03 (23 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 04 (23 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 05 (22 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 06 (24 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 07 (24 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-07.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 08 (22 ep).",Temporada 08
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-08.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eYxgFMhFfoz742lfOCgLFROg5iT.jpg" description="Seinfeld - Temporada 09 (22 ep).",Temporada 09
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/seinfeld/temporada-09.m3u

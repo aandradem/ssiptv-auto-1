@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/380iNmvwSBFMk6SbhlQTZ00gaKi.jpg" audio-track="por" description="Imperio de Amsterda S01E01 — NETFLIX.",Imperio de Amsterda S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041287.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3ecAITf6QIAxee5RpgAQzZY8e79.jpg" audio-track="por" description="Imperio de Amsterda S01E02 — NETFLIX.",Imperio de Amsterda S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041288.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vfxJiidgcQqoSFhnjQD4ahOf3Iy.jpg" audio-track="por" description="Imperio de Amsterda S01E03 — NETFLIX.",Imperio de Amsterda S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041289.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4YoV3c3SlU7vMJKcFZPOrWJULCW.jpg" audio-track="por" description="Imperio de Amsterda S01E04 — NETFLIX.",Imperio de Amsterda S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041290.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gmzvm4FQodw9dAK14vWvNFpkoNx.jpg" audio-track="por" description="Imperio de Amsterda S01E05 — NETFLIX.",Imperio de Amsterda S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041291.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7gHEOFqOiMh0ZXgjUnWjGcxSlrE.jpg" audio-track="por" description="Imperio de Amsterda S01E06 — NETFLIX.",Imperio de Amsterda S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041292.mp4
+#EXTINF:0 type="video" tvg-name="Imperio de Amsterda S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/94qKAY33UBzrPNxJEpGrhVagT5G.jpg" audio-track="por" description="Imperio de Amsterda S01E07 — NETFLIX.",Imperio de Amsterda S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041293.mp4

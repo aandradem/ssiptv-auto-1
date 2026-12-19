@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Omar Ander Alexis S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fmibWqpuBRNfAPDlzZ7AmUcFVyk.jpg" audio-track="por" description="Elite Histórias Breves: Omar Ander Alexis S01E01 — NETFLIX.",Elite Histórias Breves: Omar Ander Alexis S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925281.mp4
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Omar Ander Alexis S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/40wlqqqsUMcvyYQ7JdErR7qz46W.jpg" audio-track="por" description="Elite Histórias Breves: Omar Ander Alexis S01E02 — NETFLIX.",Elite Histórias Breves: Omar Ander Alexis S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925282.mp4
+#EXTINF:0 type="video" tvg-name="Elite Histórias Breves: Omar Ander Alexis S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kqPbsjm39RRCu1vQGyKjjNfZY5y.jpg" audio-track="por" description="Elite Histórias Breves: Omar Ander Alexis S01E03 — NETFLIX.",Elite Histórias Breves: Omar Ander Alexis S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925283.mp4

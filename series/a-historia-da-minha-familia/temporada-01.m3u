@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mwsonUqaUOjwDfRAuNaHLMUTY41.jpg" audio-track="por" description="A Historia da Minha Familia S01E01 — NETFLIX.",A Historia da Minha Familia S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916674.mp4
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/154ijh02Kevo479CsCIoWjCsmcC.jpg" audio-track="por" description="A Historia da Minha Familia S01E02 — NETFLIX.",A Historia da Minha Familia S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916675.mp4
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b7x9AVaRTuaWYkGFT1QlIero6rn.jpg" audio-track="por" description="A Historia da Minha Familia S01E03 — NETFLIX.",A Historia da Minha Familia S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916676.mp4
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hhJTqxwZfN9yiEE2cVSi08M8sVP.jpg" audio-track="por" description="A Historia da Minha Familia S01E04 — NETFLIX.",A Historia da Minha Familia S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916677.mp4
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ihmCOGzIgLb5cWTi3KbV37OzwRx.jpg" audio-track="por" description="A Historia da Minha Familia S01E05 — NETFLIX.",A Historia da Minha Familia S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916678.mp4
+#EXTINF:0 type="video" tvg-name="A Historia da Minha Familia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sqSodKNWNiDEpYzoIhduw4IpeL1.jpg" audio-track="por" description="A Historia da Minha Familia S01E06 — NETFLIX.",A Historia da Minha Familia S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916679.mp4

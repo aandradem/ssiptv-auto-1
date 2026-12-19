@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Lucifer S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uYSkeGzyZMWl7jSFiWuPhN54edb.jpg" audio-track="por" description="Lucifer S01E01 — NETFLIX.",Lucifer S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049675.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vD4kugm8aVaxHQojb6afhQpB0w0.jpg" audio-track="por" description="Lucifer S01E02 — NETFLIX.",Lucifer S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049676.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/eTRQGrNXhg3t1Z3dhNLOsGxomxm.jpg" audio-track="por" description="Lucifer S01E03 — NETFLIX.",Lucifer S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049677.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jT6UcjnRP1MH8zUf0zL7NFGqhNQ.jpg" audio-track="por" description="Lucifer S01E04 — NETFLIX.",Lucifer S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049678.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nrRGeYit3Tvr2NocDmKEA5bH9sz.jpg" audio-track="por" description="Lucifer S01E05 — NETFLIX.",Lucifer S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049679.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/iCPIYG06s4rEUAffTI7D1xuVPvy.jpg" audio-track="por" description="Lucifer S01E06 — NETFLIX.",Lucifer S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049680.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/3QkYv78ZlxYf54sLO71xYnoqzMr.jpg" audio-track="por" description="Lucifer S01E07 — NETFLIX.",Lucifer S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049681.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/kCvPxVQ0OLyQG7VwPOzHTHGsbKV.jpg" audio-track="por" description="Lucifer S01E08 — NETFLIX.",Lucifer S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049682.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/guWoA5SLNMVMo6J3vaZSMIEGyXh.jpg" audio-track="por" description="Lucifer S01E09 — NETFLIX.",Lucifer S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049683.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/aqCLf3sbEvGQfLlKg1cYccu1hYK.jpg" audio-track="por" description="Lucifer S01E10 — NETFLIX.",Lucifer S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049684.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/m0EeNM6XyMb2gMKF1b6vyFoaTND.jpg" audio-track="por" description="Lucifer S01E11 — NETFLIX.",Lucifer S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049685.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/jycEjP6R7cd23FasOdNp61d8Xk1.jpg" audio-track="por" description="Lucifer S01E12 — NETFLIX.",Lucifer S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049686.mp4
+#EXTINF:0 type="video" tvg-name="Lucifer S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/fUOlgpJgR9GBHBvLqad0zZUk0aO.jpg" audio-track="por" description="Lucifer S01E13 — NETFLIX.",Lucifer S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049687.mp4

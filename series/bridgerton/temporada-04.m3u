@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/ah0YzFOqNyV30NCNB4J28nOcQrk.jpg" audio-track="por" description="Bridgerton S04E01 — NETFLIX.",Bridgerton S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051185.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/3hKA2X2L57TumgyB4i2V0kGZXlv.jpg" audio-track="por" description="Bridgerton S04E02 — NETFLIX.",Bridgerton S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051186.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/qjti2AILHdS2P32hbRctnS6OSc4.jpg" audio-track="por" description="Bridgerton S04E03 — NETFLIX.",Bridgerton S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051187.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/tSVuLe4MBxvvNk2Rj5pfuueKb2P.jpg" audio-track="por" description="Bridgerton S04E04 — NETFLIX.",Bridgerton S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051188.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/sFPrb2472j3yIVVaYUhIhCBS5Oy.jpg" audio-track="por" description="Bridgerton S04E05 — NETFLIX.",Bridgerton S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051189.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/vqQauwCllT0qTbNWkck9LqsxSic.jpg" audio-track="por" description="Bridgerton S04E06 — NETFLIX.",Bridgerton S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051190.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/rPaPjMtIjaTwqrDAxiV4iIJwbzU.jpg" audio-track="por" description="Bridgerton S04E07 — NETFLIX.",Bridgerton S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051191.mp4
+#EXTINF:0 type="video" tvg-name="Bridgerton S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/izkPxH9s0WeKoG8q97JcFwbudxc.jpg" audio-track="por" description="Bridgerton S04E08 — NETFLIX.",Bridgerton S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2051192.mp4

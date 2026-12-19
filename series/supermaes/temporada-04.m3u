@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Supermães S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/uUPHZnD2Xk21R06N8V3hIeW8OCg.jpg" audio-track="por" description="Supermães S04E01 — NETFLIX.",Supermães S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391156.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/mGWmS0OwnnqIoKbgrRpo9YCdDtC.jpg" audio-track="por" description="Supermães S04E02 — NETFLIX.",Supermães S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391163.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/szaejy7M4vX4DdXhtMTCvUcpwvc.jpg" audio-track="por" description="Supermães S04E03 — NETFLIX.",Supermães S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391170.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/1wfoNmjFiWELV0X6HKKxVsOQHR1.jpg" audio-track="por" description="Supermães S04E04 — NETFLIX.",Supermães S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391177.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/qBpI4MwpXTmPGwFNYkav31bp3xr.jpg" audio-track="por" description="Supermães S04E05 — NETFLIX.",Supermães S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391184.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/cVExz47xwdHOveQj3dgD2DegOWy.jpg" audio-track="por" description="Supermães S04E06 — NETFLIX.",Supermães S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391191.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/ppMojCn6ksSqjqwlXUICURsxZaH.jpg" audio-track="por" description="Supermães S04E07 — NETFLIX.",Supermães S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391198.mp4
+#EXTINF:0 type="video" tvg-name="Supermães S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/fW6wtCb4b1SsSpSqjALYZ4xtytp.jpg" audio-track="por" description="Supermães S04E08 — NETFLIX.",Supermães S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2391205.mp4

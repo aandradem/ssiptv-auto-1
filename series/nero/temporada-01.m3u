@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Nero S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3uUP0ot0JgJyFpaNBT5Lawi9YWf.jpg" audio-track="por" description="Nero S01E01 — NETFLIX.",Nero S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008892.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pnGPuShuE6jLhEszI7cx7MKAWlp.jpg" audio-track="por" description="Nero S01E02 — NETFLIX.",Nero S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008893.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7475hKlaKZNQSGKbeQ7oS92W6Bz.jpg" audio-track="por" description="Nero S01E03 — NETFLIX.",Nero S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008894.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/z4MFymmN1IFhKSPq4irFFccNLtk.jpg" audio-track="por" description="Nero S01E04 — NETFLIX.",Nero S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008895.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/rCXEzhwcKmp8NjuCil3vhXpw11z.jpg" audio-track="por" description="Nero S01E05 — NETFLIX.",Nero S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008896.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9SV7JBqQnUP3YRwFAYojnmOBqCb.jpg" audio-track="por" description="Nero S01E06 — NETFLIX.",Nero S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008897.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/qYxxki4NIwqQeOKTXcjKy90GOdR.jpg" audio-track="por" description="Nero S01E07 — NETFLIX.",Nero S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008898.mp4
+#EXTINF:0 type="video" tvg-name="Nero S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qTvD5NblOGyobVNF5HwksEED7H0.jpg" audio-track="por" description="Nero S01E08 — NETFLIX.",Nero S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2008899.mp4

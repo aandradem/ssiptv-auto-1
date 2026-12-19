@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="American Vandal S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/rPV8cgkFj13JGZ5MboOtxIQpKc6.jpg" audio-track="por" description="American Vandal S02E01 — NETFLIX.",American Vandal S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041897.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/cZmG6RrkhUJzJePtQPiHxceQJZB.jpg" audio-track="por" description="American Vandal S02E02 — NETFLIX.",American Vandal S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041898.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/x82dsowBznCvHKGYPeFSO6Z9rzK.jpg" audio-track="por" description="American Vandal S02E03 — NETFLIX.",American Vandal S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041899.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/eqpnJibOfLRuPSSqe3Ng4h8YJVf.jpg" audio-track="por" description="American Vandal S02E04 — NETFLIX.",American Vandal S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041900.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/ouFsTrfG7aOvtHxMkbQWUMoyzer.jpg" audio-track="por" description="American Vandal S02E05 — NETFLIX.",American Vandal S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041901.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/c9sLRx5kypI0bvMvurp5WzzfOOs.jpg" audio-track="por" description="American Vandal S02E06 — NETFLIX.",American Vandal S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041902.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/lw2PpPOsgFL3Cr12bFqGnasJRje.jpg" audio-track="por" description="American Vandal S02E07 — NETFLIX.",American Vandal S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041903.mp4
+#EXTINF:0 type="video" tvg-name="American Vandal S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/dpCyVOAMO6P8EGW63YgV85YUHBf.jpg" audio-track="por" description="American Vandal S02E08 — NETFLIX.",American Vandal S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041904.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9CvJgI0kwRWVFTgHKz5KqDLTSpF.jpg" audio-track="por" description="Transatlântico S01E01 — NETFLIX.",Transatlântico S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922854.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ixRZkUwyRv4yJUd4B2ParqHzzJU.jpg" audio-track="por" description="Transatlântico S01E02 — NETFLIX.",Transatlântico S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922855.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zkUbCOAJ8qtzYFDbVv9naFPqT3l.jpg" audio-track="por" description="Transatlântico S01E03 — NETFLIX.",Transatlântico S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922856.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5yicTZ6uNtQcf753zek1GDRKT7C.jpg" audio-track="por" description="Transatlântico S01E04 — NETFLIX.",Transatlântico S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922857.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mQqKw0oLVKRjZH4IiyZueztSwYU.jpg" audio-track="por" description="Transatlântico S01E05 — NETFLIX.",Transatlântico S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922858.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/s7Vj8g3UY6N85jrmUe46cRQARib.jpg" audio-track="por" description="Transatlântico S01E06 — NETFLIX.",Transatlântico S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922859.mp4
+#EXTINF:0 type="video" tvg-name="Transatlântico S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/5i3UgTKPrMD1EGVmRjbJ5aeE66Q.jpg" audio-track="por" description="Transatlântico S01E07 — NETFLIX.",Transatlântico S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922860.mp4

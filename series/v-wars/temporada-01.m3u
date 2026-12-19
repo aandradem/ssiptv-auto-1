@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="V Wars S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bhB1COabsDGkD6nA9camwyMWTzg.jpg" audio-track="por" description="V Wars S01E01 — NETFLIX.",V Wars S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030425.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fAP44TpNknqJ7L6sGSTcOjapHuB.jpg" audio-track="por" description="V Wars S01E02 — NETFLIX.",V Wars S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030426.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yS5d5zIS0bL83tQRMYrLhHZhabU.jpg" audio-track="por" description="V Wars S01E03 — NETFLIX.",V Wars S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030427.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zcpYC2oDPrJj5UcG4vF8ykf5jkI.jpg" audio-track="por" description="V Wars S01E04 — NETFLIX.",V Wars S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030428.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ppqo2CWzeHUCHB1oa9Us5ePFW05.jpg" audio-track="por" description="V Wars S01E05 — NETFLIX.",V Wars S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030429.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3qb0m1hkVyDyhkKa5mok6WPqONo.jpg" audio-track="por" description="V Wars S01E06 — NETFLIX.",V Wars S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030430.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/mO4dfcORhi7U6Mc5vsmI0tNbUsZ.jpg" audio-track="por" description="V Wars S01E07 — NETFLIX.",V Wars S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030431.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/mAQAqjkY9cy0qofuZeQjYsp4V8M.jpg" audio-track="por" description="V Wars S01E08 — NETFLIX.",V Wars S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030432.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/c0jUqCpxLo0DWUoAeOXnVuxCkBN.jpg" audio-track="por" description="V Wars S01E09 — NETFLIX.",V Wars S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030433.mp4
+#EXTINF:0 type="video" tvg-name="V Wars S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/6Ij1Lox1cQOrekeqTdsIBDzqheg.jpg" audio-track="por" description="V Wars S01E10 — NETFLIX.",V Wars S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030434.mp4

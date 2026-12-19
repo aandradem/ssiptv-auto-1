@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Provas Suspeitas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/r89eJVB9tHSbnhJiGwGn9BbzTc2.jpg" audio-track="por" description="Provas Suspeitas S01E01 — NETFLIX.",Provas Suspeitas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928408.mp4
+#EXTINF:0 type="video" tvg-name="Provas Suspeitas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nW4LwPxhmtqLpsaz9CBysZVxzU9.jpg" audio-track="por" description="Provas Suspeitas S01E02 — NETFLIX.",Provas Suspeitas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928409.mp4
+#EXTINF:0 type="video" tvg-name="Provas Suspeitas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/blL9LvF2T11z2o9siK8t52C4cmg.jpg" audio-track="por" description="Provas Suspeitas S01E03 — NETFLIX.",Provas Suspeitas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928410.mp4
+#EXTINF:0 type="video" tvg-name="Provas Suspeitas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/t7CY5Yo6opmqKwurn25znzGUlMG.jpg" audio-track="por" description="Provas Suspeitas S01E04 — NETFLIX.",Provas Suspeitas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928411.mp4

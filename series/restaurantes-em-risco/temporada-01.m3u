@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ccM3otjMRwvfJqKpy0pebwVQf7d.jpg" audio-track="por" description="Restaurantes em Risco S01E01 — NETFLIX.",Restaurantes em Risco S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026417.mp4
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/8m2bGpcUUoWSoiEg59BKiYONuzT.jpg" audio-track="por" description="Restaurantes em Risco S01E02 — NETFLIX.",Restaurantes em Risco S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026418.mp4
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/e0GnEyAn3pNmCaM6lJQUv3xHPaA.jpg" audio-track="por" description="Restaurantes em Risco S01E03 — NETFLIX.",Restaurantes em Risco S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026419.mp4
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yDhlcbqXYGwFMVtPj9Hgy0Q83rv.jpg" audio-track="por" description="Restaurantes em Risco S01E04 — NETFLIX.",Restaurantes em Risco S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026420.mp4
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/s3OkiKi4R1Mmz0QLPYUhSALhrAU.jpg" audio-track="por" description="Restaurantes em Risco S01E05 — NETFLIX.",Restaurantes em Risco S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026421.mp4
+#EXTINF:0 type="video" tvg-name="Restaurantes em Risco S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/p7YJoWxKz5jELILMqsAV41mVrWr.jpg" audio-track="por" description="Restaurantes em Risco S01E06 — NETFLIX.",Restaurantes em Risco S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026422.mp4

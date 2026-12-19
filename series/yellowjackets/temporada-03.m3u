@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/hm1wUcFBAXdkjP3qa7stvIM6uiV.jpg" audio-track="por" description="Yellowjackets S03E01 — NETFLIX.",Yellowjackets S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891284.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/sBjGuCBnWc8TvZjxXNC6sR7GEMA.jpg" audio-track="por" description="Yellowjackets S03E02 — NETFLIX.",Yellowjackets S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891286.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/mTdEEpwHFWIuK2Xi6JUX5ftvtH.jpg" audio-track="por" description="Yellowjackets S03E03 — NETFLIX.",Yellowjackets S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891287.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/7Ij98IfaE51ujEt4fuf6v06tgnW.jpg" audio-track="por" description="Yellowjackets S03E04 — NETFLIX.",Yellowjackets S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891288.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/wNrxzi1fNYOut7yiBRzTupYcIVq.jpg" audio-track="por" description="Yellowjackets S03E05 — NETFLIX.",Yellowjackets S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891290.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/lStAjOJYexlJQ1IvLCG0WiVbVOC.jpg" audio-track="por" description="Yellowjackets S03E06 — NETFLIX.",Yellowjackets S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891291.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/qSuBClT5gUUWQHwFzI3xDgW6Uhw.jpg" audio-track="por" description="Yellowjackets S03E07 — NETFLIX.",Yellowjackets S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891293.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/1xL0A5DveIX1iWpR4tbABBeW4Td.jpg" audio-track="por" description="Yellowjackets S03E08 — NETFLIX.",Yellowjackets S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891294.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/jyH3UR7iksHpvh8XQFaiGgQOY7M.jpg" audio-track="por" description="Yellowjackets S03E09 — NETFLIX.",Yellowjackets S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891295.mp4
+#EXTINF:0 type="video" tvg-name="Yellowjackets S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/bx10gBsPuBNwdDAlt4MoqpQVNfC.jpg" audio-track="por" description="Yellowjackets S03E10 — NETFLIX.",Yellowjackets S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1891297.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eoLzhoY0TM35IsiT35EIPWAGrfs.jpg" audio-track="por" description="Sete Segundos S01E01 — NETFLIX.",Sete Segundos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920085.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3dpcjJrr3NhERqcUuUi3LNKzeNE.jpg" audio-track="por" description="Sete Segundos S01E02 — NETFLIX.",Sete Segundos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920086.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/r11mWi8xI4CbyH5D619tot8lXoV.jpg" audio-track="por" description="Sete Segundos S01E03 — NETFLIX.",Sete Segundos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920087.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1o54g683IeSsnOKLWh9lVvbgbTJ.jpg" audio-track="por" description="Sete Segundos S01E04 — NETFLIX.",Sete Segundos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920088.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/pNeJkE2wAxyk6D3i0aWF2ydF1B1.jpg" audio-track="por" description="Sete Segundos S01E05 — NETFLIX.",Sete Segundos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920089.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ktfSCRSvXJNM4tZsHgOcTsRsJkZ.jpg" audio-track="por" description="Sete Segundos S01E06 — NETFLIX.",Sete Segundos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920090.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jvXbrFc0rYnpPWj6UeFBblN8Fs0.jpg" audio-track="por" description="Sete Segundos S01E07 — NETFLIX.",Sete Segundos S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920091.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gQJKdwtnJMdyVbZ0raWUgVOIUUH.jpg" audio-track="por" description="Sete Segundos S01E08 — NETFLIX.",Sete Segundos S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920092.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/cIF3xtTWtCYQ4A795mlVpS1JEa.jpg" audio-track="por" description="Sete Segundos S01E09 — NETFLIX.",Sete Segundos S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920093.mp4
+#EXTINF:0 type="video" tvg-name="Sete Segundos S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/6G2Bau3xLs2TEb2rHPqEFnZy5iJ.jpg" audio-track="por" description="Sete Segundos S01E10 — NETFLIX.",Sete Segundos S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920094.mp4

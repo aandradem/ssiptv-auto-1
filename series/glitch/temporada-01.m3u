@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Glitch S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cWVDYshnwrhhvwlhSs8YFosbkvC.jpg" audio-track="por" description="Glitch S01E01 — NETFLIX.",Glitch S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001975.mp4
+#EXTINF:0 type="video" tvg-name="Glitch S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jwDC1TDcf8WxXYdprL8Vq74Vc2j.jpg" audio-track="por" description="Glitch S01E02 — NETFLIX.",Glitch S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001976.mp4
+#EXTINF:0 type="video" tvg-name="Glitch S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ee4F9bXHZAzpCjcBRrHrhBg1xQy.jpg" audio-track="por" description="Glitch S01E03 — NETFLIX.",Glitch S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001977.mp4
+#EXTINF:0 type="video" tvg-name="Glitch S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/auBmamPzR8xBP9chD2DKhi9YX3e.jpg" audio-track="por" description="Glitch S01E04 — NETFLIX.",Glitch S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001978.mp4
+#EXTINF:0 type="video" tvg-name="Glitch S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nhMwHAKtYJBHxMcitsQCALNn2Xr.jpg" audio-track="por" description="Glitch S01E05 — NETFLIX.",Glitch S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001979.mp4
+#EXTINF:0 type="video" tvg-name="Glitch S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gLj6f7JWjRWiViK86mitNvA6zLv.jpg" audio-track="por" description="Glitch S01E06 — NETFLIX.",Glitch S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2001980.mp4

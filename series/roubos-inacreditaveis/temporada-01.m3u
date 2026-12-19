@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hCK8jvCLg8KKPGaji8DpLeTmMgU.jpg" audio-track="por" description="Roubos Inacreditáveis S01E01 — NETFLIX.",Roubos Inacreditáveis S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943842.mp4
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/AjrBOWH5YF9hg7XpAO8njok1UKn.jpg" audio-track="por" description="Roubos Inacreditáveis S01E02 — NETFLIX.",Roubos Inacreditáveis S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943843.mp4
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/twrS9ZoUNrNOLguG4j2nYnvGBUh.jpg" audio-track="por" description="Roubos Inacreditáveis S01E03 — NETFLIX.",Roubos Inacreditáveis S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943844.mp4
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oYx4osDTTVlHxJ3RXiAJDBxhsVv.jpg" audio-track="por" description="Roubos Inacreditáveis S01E04 — NETFLIX.",Roubos Inacreditáveis S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943845.mp4
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vPDft9KRMkHJ3ZLH0kwH4alRs0O.jpg" audio-track="por" description="Roubos Inacreditáveis S01E05 — NETFLIX.",Roubos Inacreditáveis S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943846.mp4
+#EXTINF:0 type="video" tvg-name="Roubos Inacreditáveis S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1WiH7h5zKRQAJREMCVrjzKYWhdC.jpg" audio-track="por" description="Roubos Inacreditáveis S01E06 — NETFLIX.",Roubos Inacreditáveis S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1943847.mp4

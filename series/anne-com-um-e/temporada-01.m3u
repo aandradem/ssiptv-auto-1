@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2C6MSA0WsqPTgXkegKLgwyeIgyZ.jpg" audio-track="por" description="Anne com um E S01E01 — NETFLIX.",Anne com um E S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861213.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ypBsgIGhNghsZqnpfXPjlxfb4KT.jpg" audio-track="por" description="Anne com um E S01E02 — NETFLIX.",Anne com um E S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861214.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/feaRga1LSObIFShcESijkAJLPBL.jpg" audio-track="por" description="Anne com um E S01E03 — NETFLIX.",Anne com um E S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861216.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mhO76rU2iVILiMiRWEvPYmMVgsJ.jpg" audio-track="por" description="Anne com um E S01E04 — NETFLIX.",Anne com um E S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861217.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zLMKsszinTCpMjSHjLhl35rHFu8.jpg" audio-track="por" description="Anne com um E S01E05 — NETFLIX.",Anne com um E S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861219.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/iLsOYjPyhl2aVp6w7t7AG9Y829G.jpg" audio-track="por" description="Anne com um E S01E06 — NETFLIX.",Anne com um E S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861220.mp4
+#EXTINF:0 type="video" tvg-name="Anne com um E S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yJwVXeWTd7Ao9X0sdgc8ri64khh.jpg" audio-track="por" description="Anne com um E S01E07 — NETFLIX.",Anne com um E S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1861222.mp4

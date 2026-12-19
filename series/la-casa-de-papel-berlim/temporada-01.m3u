@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rjkaWHVvvXIxkQ4Jm3PDT9HLSjk.jpg" audio-track="por" description="La Casa de Papel Berlim S01E01 — NETFLIX.",La Casa de Papel Berlim S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920803.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4vwzm16cr1aoYPvlASK2GG8fdN7.jpg" audio-track="por" description="La Casa de Papel Berlim S01E02 — NETFLIX.",La Casa de Papel Berlim S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920804.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kJD7AoFi3emKdKhKBrmaH1ojOWS.jpg" audio-track="por" description="La Casa de Papel Berlim S01E03 — NETFLIX.",La Casa de Papel Berlim S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920805.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wcryBUC7D2dyvmjnCqT88xqR9MC.jpg" audio-track="por" description="La Casa de Papel Berlim S01E04 — NETFLIX.",La Casa de Papel Berlim S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920806.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/60C9lziQTE8dmcMaXQp5aliIEcF.jpg" audio-track="por" description="La Casa de Papel Berlim S01E05 — NETFLIX.",La Casa de Papel Berlim S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920807.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7PRft55BYvFb9m5UoPYFHna4lj4.jpg" audio-track="por" description="La Casa de Papel Berlim S01E06 — NETFLIX.",La Casa de Papel Berlim S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920808.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jRHipXWQVrioum3F1s6rBFj3grR.jpg" audio-track="por" description="La Casa de Papel Berlim S01E07 — NETFLIX.",La Casa de Papel Berlim S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920809.mp4
+#EXTINF:0 type="video" tvg-name="La Casa de Papel Berlim S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qwIzme74gTl91SO4OtA4VLgXFm2.jpg" audio-track="por" description="La Casa de Papel Berlim S01E08 — NETFLIX.",La Casa de Papel Berlim S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920810.mp4

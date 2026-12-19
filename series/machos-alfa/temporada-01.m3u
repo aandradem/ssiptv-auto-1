@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rDzF072vJO44CXKIatfYPiTYCib.jpg" audio-track="por" description="Machos Alfa S01E01 — NETFLIX.",Machos Alfa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898680.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/s5AcC8YqzEevKeYndGBo4bEwm1E.jpg" audio-track="por" description="Machos Alfa S01E02 — NETFLIX.",Machos Alfa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898681.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hq6EdK7WSpWiIAzLalofg8aHsO0.jpg" audio-track="por" description="Machos Alfa S01E03 — NETFLIX.",Machos Alfa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898682.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5jNj0KQ1z5KjAdw9lHDReWFUF2J.jpg" audio-track="por" description="Machos Alfa S01E04 — NETFLIX.",Machos Alfa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898683.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/has9LeociaS7L9xALr3Fp3U2vsO.jpg" audio-track="por" description="Machos Alfa S01E05 — NETFLIX.",Machos Alfa S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898684.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/bBkC9BzG0T3tXSgQ95GZa6Czig3.jpg" audio-track="por" description="Machos Alfa S01E06 — NETFLIX.",Machos Alfa S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898685.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rSjjCpLpxogN9uoN8ia6Wv8bdD9.jpg" audio-track="por" description="Machos Alfa S01E07 — NETFLIX.",Machos Alfa S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898686.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xCGx6ZbU1vi9xXmbYPp9RIxXTvj.jpg" audio-track="por" description="Machos Alfa S01E08 — NETFLIX.",Machos Alfa S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898687.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/hZQrN7gkodPtrFS1LlS69Z3L11r.jpg" audio-track="por" description="Machos Alfa S01E09 — NETFLIX.",Machos Alfa S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898688.mp4
+#EXTINF:0 type="video" tvg-name="Machos Alfa S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/9HJlXMoPXpQDRnK7PTY0gOUa0Sf.jpg" audio-track="por" description="Machos Alfa S01E10 — NETFLIX.",Machos Alfa S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1898689.mp4

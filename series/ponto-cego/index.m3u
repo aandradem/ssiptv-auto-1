@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg" description="Ponto Cego - Temporada 01 (23 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ponto-cego/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg" description="Ponto Cego - Temporada 02 (22 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ponto-cego/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg" description="Ponto Cego - Temporada 03 (22 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ponto-cego/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg" description="Ponto Cego - Temporada 04 (22 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ponto-cego/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg" description="Ponto Cego - Temporada 05 (11 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ponto-cego/temporada-05.m3u

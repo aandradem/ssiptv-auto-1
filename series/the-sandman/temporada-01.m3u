@@ -1,0 +1,34 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Sandman S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xzmpOdpN1wpdKK2kaJmBidMpUL9.jpg" audio-track="por" description="The Sandman S01E01 — NETFLIX.",The Sandman S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859567.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/i1uLLs0Z9AzXTkYrRoWZQTfFCEp.jpg" audio-track="por" description="The Sandman S01E02 — NETFLIX.",The Sandman S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859569.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/c2NipAl5AJn1mZ2n1u6XUQ2gcz4.jpg" audio-track="por" description="The Sandman S01E03 — NETFLIX.",The Sandman S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859570.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2wBRe3shmk6lwJvwIQuN8PfB2tV.jpg" audio-track="por" description="The Sandman S01E04 — NETFLIX.",The Sandman S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859571.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/1srp7lHS239WfXw0gSBllYw8mCx.jpg" audio-track="por" description="The Sandman S01E05 — NETFLIX.",The Sandman S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859573.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/aKekIXd1a6HfgT46kuKco0apV0n.jpg" audio-track="por" description="The Sandman S01E06 — NETFLIX.",The Sandman S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859574.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ckMg5eK20e65czJCfPGJgtyg63H.jpg" audio-track="por" description="The Sandman S01E07 — NETFLIX.",The Sandman S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859576.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xGE5htx5TTbTrRFasgxJpZm8dSA.jpg" audio-track="por" description="The Sandman S01E08 — NETFLIX.",The Sandman S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859577.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/m95ZlPULJoinfXNwMmdbckIXvTz.jpg" audio-track="por" description="The Sandman S01E09 — NETFLIX.",The Sandman S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859578.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/b4UgJQr2Ov2Mg8HZQP4K90xjNBh.jpg" audio-track="por" description="The Sandman S01E10 — NETFLIX.",The Sandman S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859580.mp4
+#EXTINF:0 type="video" tvg-name="The Sandman S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/vWzr1iaBqOW1G8PiESdcxSrNWku.jpg" audio-track="por" description="The Sandman S01E11 — NETFLIX.",The Sandman S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859581.mp4

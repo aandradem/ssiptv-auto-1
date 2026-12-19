@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Adoração S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ouog3Z8Wg9suxjhcpqN2t8Pi7es.jpg" audio-track="por" description="Adoração S01E01 — NETFLIX.",Adoração S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392949.mp4
+#EXTINF:0 type="video" tvg-name="Adoração S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2R04USSUptHL8ztcdxo7pf8B1sT.jpg" audio-track="por" description="Adoração S01E02 — NETFLIX.",Adoração S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392950.mp4
+#EXTINF:0 type="video" tvg-name="Adoração S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wDq08TR74sJSPvmQcRKtCXY7rvi.jpg" audio-track="por" description="Adoração S01E03 — NETFLIX.",Adoração S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392951.mp4
+#EXTINF:0 type="video" tvg-name="Adoração S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wDZm0MrtUS39ltv0U6ZH2YyVlFu.jpg" audio-track="por" description="Adoração S01E04 — NETFLIX.",Adoração S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392952.mp4
+#EXTINF:0 type="video" tvg-name="Adoração S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lPesGM3QoyXd9olwKhNTKSSt9j3.jpg" audio-track="por" description="Adoração S01E05 — NETFLIX.",Adoração S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392953.mp4
+#EXTINF:0 type="video" tvg-name="Adoração S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/13zRafF1UcyX6V9ALqkfM3linKI.jpg" audio-track="por" description="Adoração S01E06 — NETFLIX.",Adoração S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392954.mp4

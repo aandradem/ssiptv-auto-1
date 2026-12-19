@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/uMyIiM2G7racNP3H1U7ahFt6Uyo.jpg" audio-track="por" description="A Diplomata S04E01 — NETFLIX.",A Diplomata S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383816.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/8SPmr1m2QUHXTal9Py50XFCXJk7.jpg" audio-track="por" description="A Diplomata S04E02 — NETFLIX.",A Diplomata S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383817.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/5mDM9EYQJW8rLlG357kBWqXYyjt.jpg" audio-track="por" description="A Diplomata S04E03 — NETFLIX.",A Diplomata S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383818.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/df14btWyy1pSzlXGZLYuFJzXUY5.jpg" audio-track="por" description="A Diplomata S04E04 — NETFLIX.",A Diplomata S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383819.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/4Rbe6T74ggfH08aKMBYnuuAOLDc.jpg" audio-track="por" description="A Diplomata S04E05 — NETFLIX.",A Diplomata S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383820.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/xN7LcCxGD5aVG4jzLLfRz1DXtd.jpg" audio-track="por" description="A Diplomata S04E06 — NETFLIX.",A Diplomata S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383821.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/zfT5ga0b1RFk9hXZAd3LgMCngHF.jpg" audio-track="por" description="A Diplomata S04E07 — NETFLIX.",A Diplomata S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383822.mp4
+#EXTINF:0 type="video" tvg-name="A Diplomata S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/4IlMSRBx7MIbnYDIWL1hRW6m9ze.jpg" audio-track="por" description="A Diplomata S04E08 — NETFLIX.",A Diplomata S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2383823.mp4

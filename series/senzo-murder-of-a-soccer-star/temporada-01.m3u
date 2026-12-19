@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Senzo: Murder of a Soccer Star S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cCQXwxwdbP7rHlDjFWXsxDjV2Sw.jpg" audio-track="por" description="Senzo: Murder of a Soccer Star S01E01 — NETFLIX.",Senzo: Murder of a Soccer Star S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925293.mp4
+#EXTINF:0 type="video" tvg-name="Senzo: Murder of a Soccer Star S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hT9qjcr5rgyNEUuiGr8pX8czwYE.jpg" audio-track="por" description="Senzo: Murder of a Soccer Star S01E02 — NETFLIX.",Senzo: Murder of a Soccer Star S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925294.mp4
+#EXTINF:0 type="video" tvg-name="Senzo: Murder of a Soccer Star S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/p22rpebkwwtPvfBR5In9rz7n3aU.jpg" audio-track="por" description="Senzo: Murder of a Soccer Star S01E03 — NETFLIX.",Senzo: Murder of a Soccer Star S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925295.mp4
+#EXTINF:0 type="video" tvg-name="Senzo: Murder of a Soccer Star S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/phvXY5T1hk0m48pwSb7SBknxqhe.jpg" audio-track="por" description="Senzo: Murder of a Soccer Star S01E04 — NETFLIX.",Senzo: Murder of a Soccer Star S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925296.mp4
+#EXTINF:0 type="video" tvg-name="Senzo: Murder of a Soccer Star S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/a0x5lATYEHppLPOpG8BvPraxjj2.jpg" audio-track="por" description="Senzo: Murder of a Soccer Star S01E05 — NETFLIX.",Senzo: Murder of a Soccer Star S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925297.mp4

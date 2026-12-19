@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rUvaOJC5yMe6QS3XmkYvg0qlgGz.jpg" audio-track="por" description="The Goop Lab S01E01 — NETFLIX.",The Goop Lab S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026508.mp4
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4VBLLNAbShT3WFm5EopBo31IcNe.jpg" audio-track="por" description="The Goop Lab S01E02 — NETFLIX.",The Goop Lab S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026509.mp4
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6xZ9kOiAfoTmT7rYbBHSag2D3ws.jpg" audio-track="por" description="The Goop Lab S01E03 — NETFLIX.",The Goop Lab S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026510.mp4
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7DuhifiqwvXBhOr9JChKg25NjqD.jpg" audio-track="por" description="The Goop Lab S01E04 — NETFLIX.",The Goop Lab S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026511.mp4
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ArlP8cLrzfJfaybvn8Jnsu2ncmg.jpg" audio-track="por" description="The Goop Lab S01E05 — NETFLIX.",The Goop Lab S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026512.mp4
+#EXTINF:0 type="video" tvg-name="The Goop Lab S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3TO3kXwFJl3WJjszvA2zbdYuFh0.jpg" audio-track="por" description="The Goop Lab S01E06 — NETFLIX.",The Goop Lab S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026513.mp4

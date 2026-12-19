@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Diablero S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/wMzlRaiwd8Wrz6BvxmcK7We8kIM.jpg" audio-track="por" description="Diablero S01E01 — NETFLIX.",Diablero S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966861.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4WJHgJiCLysZwcHMGkVt9cNz4O.jpg" audio-track="por" description="Diablero S01E02 — NETFLIX.",Diablero S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966862.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/A1TU2IiMtkdaukrfa0si8R25MXf.jpg" audio-track="por" description="Diablero S01E03 — NETFLIX.",Diablero S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966863.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vpG138oW7YmhNKZZbmsN3AZKCbP.jpg" audio-track="por" description="Diablero S01E04 — NETFLIX.",Diablero S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966864.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/h93UhD43U1AfPBrvCYNQ7KTNNtH.jpg" audio-track="por" description="Diablero S01E05 — NETFLIX.",Diablero S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966865.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/m4G2trvdsA7CZdd46m1iISk47HS.jpg" audio-track="por" description="Diablero S01E06 — NETFLIX.",Diablero S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966866.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7bJxpPmzMF7fgw7mrch15hqN3CA.jpg" audio-track="por" description="Diablero S01E07 — NETFLIX.",Diablero S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966867.mp4
+#EXTINF:0 type="video" tvg-name="Diablero S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/b9JAtzGdzaHtUX3kmSJyUsK5cf7.jpg" audio-track="por" description="Diablero S01E08 — NETFLIX.",Diablero S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1966868.mp4

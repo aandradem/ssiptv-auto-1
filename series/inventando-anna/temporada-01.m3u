@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5rHRdQ3NNAXIyhrXUD09DvbMBwJ.jpg" audio-track="por" description="Inventando Anna S01E01 — NETFLIX.",Inventando Anna S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925671.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oliQaN3YpCGQCY5oXCT5nbVAH3c.jpg" audio-track="por" description="Inventando Anna S01E02 — NETFLIX.",Inventando Anna S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925672.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zmoNhA7GnDANS4aglWIKSit2huJ.jpg" audio-track="por" description="Inventando Anna S01E03 — NETFLIX.",Inventando Anna S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925673.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3GAkb0Yofea8x8glK9oQyvER4TE.jpg" audio-track="por" description="Inventando Anna S01E04 — NETFLIX.",Inventando Anna S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925674.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qkjYOVVhUUW9HSnmzHRQd1xwEb3.jpg" audio-track="por" description="Inventando Anna S01E05 — NETFLIX.",Inventando Anna S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925675.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zG4j9w0spJKSKEa10ihnp2AZomy.jpg" audio-track="por" description="Inventando Anna S01E06 — NETFLIX.",Inventando Anna S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925676.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/4wipoC2eNpjEpiCAouLDm4JaNG9.jpg" audio-track="por" description="Inventando Anna S01E07 — NETFLIX.",Inventando Anna S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925677.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/vfdtjqoCi3MsTgEgu64LdFB9YB5.jpg" audio-track="por" description="Inventando Anna S01E08 — NETFLIX.",Inventando Anna S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925678.mp4
+#EXTINF:0 type="video" tvg-name="Inventando Anna S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/i4TbkgOfqFqTsZWQHushNz3x3J8.jpg" audio-track="por" description="Inventando Anna S01E09 — NETFLIX.",Inventando Anna S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925679.mp4

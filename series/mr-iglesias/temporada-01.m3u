@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2VZ7pI9fsnUgND2uF1yxZ3bRccM.jpg" audio-track="por" description="Mr. Iglesias S01E01 — NETFLIX.",Mr. Iglesias S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928412.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zKX5Nlxi6wcj7lnLHPJYitqCc25.jpg" audio-track="por" description="Mr. Iglesias S01E02 — NETFLIX.",Mr. Iglesias S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928413.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ghtFuhcuVYKCika208FsFhN7Up4.jpg" audio-track="por" description="Mr. Iglesias S01E03 — NETFLIX.",Mr. Iglesias S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928414.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vnuOMR6EBe8WqxA1hRHdTuvmfKJ.jpg" audio-track="por" description="Mr. Iglesias S01E04 — NETFLIX.",Mr. Iglesias S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928415.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/pPtlW8f2t8dXNpxlBSNZX25gHJC.jpg" audio-track="por" description="Mr. Iglesias S01E05 — NETFLIX.",Mr. Iglesias S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928416.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/uzYTBGw0kCSlC6aaU7J9P5pZcWJ.jpg" audio-track="por" description="Mr. Iglesias S01E06 — NETFLIX.",Mr. Iglesias S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928417.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/5ThEp2MRbTU41vojChkMLx9AY7I.jpg" audio-track="por" description="Mr. Iglesias S01E07 — NETFLIX.",Mr. Iglesias S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928418.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/cwgmVGpKFErfBHEbvzjPayWfrt1.jpg" audio-track="por" description="Mr. Iglesias S01E08 — NETFLIX.",Mr. Iglesias S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928419.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/33Kv9KvVYIdzNmmPqIIIS2R2sSF.jpg" audio-track="por" description="Mr. Iglesias S01E09 — NETFLIX.",Mr. Iglesias S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928420.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Iglesias S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/yCEjCUIrCpFLG71qOcG7sAbHAxf.jpg" audio-track="por" description="Mr. Iglesias S01E10 — NETFLIX.",Mr. Iglesias S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928421.mp4

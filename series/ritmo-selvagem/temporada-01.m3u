@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vyMiUE3QRvGL5KGMj0TQSoTJc4O.jpg" audio-track="por" description="Ritmo Selvagem S01E01 — NETFLIX.",Ritmo Selvagem S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925533.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pElHOQ2cy5oDukyPEgBNQRZjJ1E.jpg" audio-track="por" description="Ritmo Selvagem S01E02 — NETFLIX.",Ritmo Selvagem S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925534.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yzdtwdvkYBRKKaPpMkXQskE1TD9.jpg" audio-track="por" description="Ritmo Selvagem S01E03 — NETFLIX.",Ritmo Selvagem S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925535.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6R2WTrjwiwxTC2v1Ed6cPe4YFB8.jpg" audio-track="por" description="Ritmo Selvagem S01E04 — NETFLIX.",Ritmo Selvagem S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925536.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gUu12DECwlkAAIF2JbFZVV0oqtX.jpg" audio-track="por" description="Ritmo Selvagem S01E05 — NETFLIX.",Ritmo Selvagem S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925537.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7yZqC48DgkIuefxpyqspUaWSjqX.jpg" audio-track="por" description="Ritmo Selvagem S01E06 — NETFLIX.",Ritmo Selvagem S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925538.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/n1nrPOP1qQmT0nr3fDZOkmPtqla.jpg" audio-track="por" description="Ritmo Selvagem S01E07 — NETFLIX.",Ritmo Selvagem S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925539.mp4
+#EXTINF:0 type="video" tvg-name="Ritmo Selvagem S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/dTaGY0nlIKAkBDlTSMtUDrYAQby.jpg" audio-track="por" description="Ritmo Selvagem S01E08 — NETFLIX.",Ritmo Selvagem S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925540.mp4

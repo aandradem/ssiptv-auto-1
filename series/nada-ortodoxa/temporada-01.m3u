@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Nada Ortodoxa S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4pSGAENiV7xCOfsIFoi3KJBafAv.jpg" audio-track="por" description="Nada Ortodoxa S01E01 — NETFLIX.",Nada Ortodoxa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021662.mp4
+#EXTINF:0 type="video" tvg-name="Nada Ortodoxa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oUuZVPTlb2TgfbH7dVkLJ1xTiIM.jpg" audio-track="por" description="Nada Ortodoxa S01E02 — NETFLIX.",Nada Ortodoxa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021663.mp4
+#EXTINF:0 type="video" tvg-name="Nada Ortodoxa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8UuuDLUWxK00005Lbuv56UCWmAu.jpg" audio-track="por" description="Nada Ortodoxa S01E03 — NETFLIX.",Nada Ortodoxa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021664.mp4
+#EXTINF:0 type="video" tvg-name="Nada Ortodoxa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yIuXIZkT1uRus3wcVSIVYMUIDPJ.jpg" audio-track="por" description="Nada Ortodoxa S01E04 — NETFLIX.",Nada Ortodoxa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021665.mp4

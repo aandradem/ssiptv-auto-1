@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Arranjo de Natal S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/kBrNYtZF9DITVzajwYrPOP16hpG.jpg" audio-track="por" description="Arranjo de Natal S01E01 — NETFLIX.",Arranjo de Natal S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926637.mp4
+#EXTINF:0 type="video" tvg-name="Arranjo de Natal S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/iDxYTllBG2ANjFmVlqOG2Lnt4Ge.jpg" audio-track="por" description="Arranjo de Natal S01E02 — NETFLIX.",Arranjo de Natal S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926638.mp4
+#EXTINF:0 type="video" tvg-name="Arranjo de Natal S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cRrNpBXagJsnHYm4Ym4hYpk4rZT.jpg" audio-track="por" description="Arranjo de Natal S01E03 — NETFLIX.",Arranjo de Natal S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926639.mp4

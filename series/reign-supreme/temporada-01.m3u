@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pVnbQr1kOaRJwu3l8cDNQB8ncXn.jpg" audio-track="por" description="Reign Supreme S01E01 — NETFLIX.",Reign Supreme S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924154.mp4
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/alFbDGRvePXoUh2R5Lgmq2aqXt5.jpg" audio-track="por" description="Reign Supreme S01E02 — NETFLIX.",Reign Supreme S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924155.mp4
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lsXBNfP5n507ffFdOL8Cffq6fKn.jpg" audio-track="por" description="Reign Supreme S01E03 — NETFLIX.",Reign Supreme S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924156.mp4
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pMtXELDhVj34isqZN1BOKs3M3y5.jpg" audio-track="por" description="Reign Supreme S01E04 — NETFLIX.",Reign Supreme S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924157.mp4
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9Wo1dFBzsBu5SbFqhi9PbTO5vEU.jpg" audio-track="por" description="Reign Supreme S01E05 — NETFLIX.",Reign Supreme S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924158.mp4
+#EXTINF:0 type="video" tvg-name="Reign Supreme S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2tZF5C0axG43CSdhHbzCJSAyHmW.jpg" audio-track="por" description="Reign Supreme S01E06 — NETFLIX.",Reign Supreme S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924159.mp4

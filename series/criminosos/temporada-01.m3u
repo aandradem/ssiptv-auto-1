@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Criminosos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7G4UTtxN7aTjChHRAJMAbI34lts.jpg" audio-track="por" description="Criminosos S01E01 — NETFLIX.",Criminosos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920249.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qpCWyoUcCXTbWH3jGnyH9cwXX5L.jpg" audio-track="por" description="Criminosos S01E02 — NETFLIX.",Criminosos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920250.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/iUlTZbIV3hGb8m4YNOrekxVXVml.jpg" audio-track="por" description="Criminosos S01E03 — NETFLIX.",Criminosos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920251.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zpeQVQYPqDJ8NW5oU7YT7eLgXzD.jpg" audio-track="por" description="Criminosos S01E04 — NETFLIX.",Criminosos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920252.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/frgs71CRd8pZio5n2fRMwwMIDgr.jpg" audio-track="por" description="Criminosos S01E05 — NETFLIX.",Criminosos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920253.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xIYVTgBbZxl1sxElckYQU4NTIdb.jpg" audio-track="por" description="Criminosos S01E06 — NETFLIX.",Criminosos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920254.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kRMwVZyXFqp5J2linSye73aifjo.jpg" audio-track="por" description="Criminosos S01E07 — NETFLIX.",Criminosos S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920255.mp4
+#EXTINF:0 type="video" tvg-name="Criminosos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/z3EY8iIZcc0TQf1zntKGLIYfFnq.jpg" audio-track="por" description="Criminosos S01E08 — NETFLIX.",Criminosos S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920256.mp4

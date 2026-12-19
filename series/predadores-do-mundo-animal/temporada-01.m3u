@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Predadores do Mundo Animal S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ayMA4Bl9V3yF82k4nA3oawjSpQS.jpg" audio-track="por" description="Predadores do Mundo Animal S01E01 — NETFLIX.",Predadores do Mundo Animal S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921677.mp4
+#EXTINF:0 type="video" tvg-name="Predadores do Mundo Animal S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/wKbxS7V5NQoVsOmtId9lRp3z0MP.jpg" audio-track="por" description="Predadores do Mundo Animal S01E02 — NETFLIX.",Predadores do Mundo Animal S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921678.mp4
+#EXTINF:0 type="video" tvg-name="Predadores do Mundo Animal S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/k06t8ElPBJuHtocH48n7mMSkshb.jpg" audio-track="por" description="Predadores do Mundo Animal S01E03 — NETFLIX.",Predadores do Mundo Animal S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921679.mp4
+#EXTINF:0 type="video" tvg-name="Predadores do Mundo Animal S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mEKdE19X850e61f2zHKL82kjNGC.jpg" audio-track="por" description="Predadores do Mundo Animal S01E04 — NETFLIX.",Predadores do Mundo Animal S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921680.mp4
+#EXTINF:0 type="video" tvg-name="Predadores do Mundo Animal S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5mSHwPwN9Yf0b5TdggnHmJ6XtqG.jpg" audio-track="por" description="Predadores do Mundo Animal S01E05 — NETFLIX.",Predadores do Mundo Animal S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921681.mp4

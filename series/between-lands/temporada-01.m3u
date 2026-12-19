@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Between Lands S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rkUjYIlcKSxmYNsTzyUG8JrvsQK.jpg" audio-track="por" description="Between Lands S01E01 — NETFLIX.",Between Lands S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919726.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hglPKmSe3MggglqBQHF1WHuADqD.jpg" audio-track="por" description="Between Lands S01E02 — NETFLIX.",Between Lands S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919727.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/FN5iUw9sjgeE4BJ2gSNCcHIkQ6.jpg" audio-track="por" description="Between Lands S01E03 — NETFLIX.",Between Lands S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919728.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7kNlZBBQREoKPR9hdNSRmuuiVYR.jpg" audio-track="por" description="Between Lands S01E04 — NETFLIX.",Between Lands S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919729.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/y85hummgaIUsrqJ0EwaLNatrmd8.jpg" audio-track="por" description="Between Lands S01E05 — NETFLIX.",Between Lands S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919730.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/hRvPLQwRaditZqcEPFhS31GwKYN.jpg" audio-track="por" description="Between Lands S01E06 — NETFLIX.",Between Lands S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919731.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/46buhK9DEfH8j35PeTHj7sRlib0.jpg" audio-track="por" description="Between Lands S01E07 — NETFLIX.",Between Lands S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919732.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6S5VZW2FAq0Rck6mVSS3i06hYeo.jpg" audio-track="por" description="Between Lands S01E08 — NETFLIX.",Between Lands S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919733.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/jalUmY2Ou4eAZ3CdCUEcoaC6pWX.jpg" audio-track="por" description="Between Lands S01E09 — NETFLIX.",Between Lands S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919734.mp4
+#EXTINF:0 type="video" tvg-name="Between Lands S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/kY88EByRKf0sAjpBWqEM8tAtykM.jpg" audio-track="por" description="Between Lands S01E10 — NETFLIX.",Between Lands S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919735.mp4

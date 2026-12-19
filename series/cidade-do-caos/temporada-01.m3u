@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3rX5U5lkgP5kYw1gPze0FH47uWj.jpg" audio-track="por" description="Cidade do Caos S01E01 — NETFLIX.",Cidade do Caos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923860.mp4
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ssHLK4SEycDRZlbr4SN4CGqq6Gh.jpg" audio-track="por" description="Cidade do Caos S01E02 — NETFLIX.",Cidade do Caos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923861.mp4
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2M73jfm88CNseXJXGPnxrts0Cqp.jpg" audio-track="por" description="Cidade do Caos S01E03 — NETFLIX.",Cidade do Caos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923862.mp4
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5b0oLb54E2zEDqUVxpsczbwT1jo.jpg" audio-track="por" description="Cidade do Caos S01E04 — NETFLIX.",Cidade do Caos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923863.mp4
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ktbK7DCiVlL0mI47YY8H01rat2s.jpg" audio-track="por" description="Cidade do Caos S01E05 — NETFLIX.",Cidade do Caos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923864.mp4
+#EXTINF:0 type="video" tvg-name="Cidade do Caos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/e9qkznOyx4JLwcCtlQ36XCSrN3v.jpg" audio-track="por" description="Cidade do Caos S01E06 — NETFLIX.",Cidade do Caos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923865.mp4

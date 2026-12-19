@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vM4noAp4Jp2KUmdl8AFnGIbzQtF.jpg" audio-track="por" description="Perfil Falso S01E01 — NETFLIX.",Perfil Falso S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917620.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/c36ZuT8AqfJhld1Mjv7xy704uWu.jpg" audio-track="por" description="Perfil Falso S01E02 — NETFLIX.",Perfil Falso S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917621.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/pLCPLYpaoFm6POsJFN4o2xUMHD6.jpg" audio-track="por" description="Perfil Falso S01E03 — NETFLIX.",Perfil Falso S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917622.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zkbCzctXtPN8x4mrqtc8RsyNNnQ.jpg" audio-track="por" description="Perfil Falso S01E04 — NETFLIX.",Perfil Falso S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917623.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5f71Ahz4ijKKNheXvbmMDWxSCZP.jpg" audio-track="por" description="Perfil Falso S01E05 — NETFLIX.",Perfil Falso S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917624.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kR5NOem3izL8eoNKNqKLI7T8k8z.jpg" audio-track="por" description="Perfil Falso S01E06 — NETFLIX.",Perfil Falso S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917625.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/nHNBoJ0yGeQwcbLYRA7UXebWGvR.jpg" audio-track="por" description="Perfil Falso S01E07 — NETFLIX.",Perfil Falso S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917626.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/7khncJ7Gk72oiUJoedTcuT0A3oh.jpg" audio-track="por" description="Perfil Falso S01E08 — NETFLIX.",Perfil Falso S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917627.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/v3n3QkgfDDxr9XUC31U8SciSplx.jpg" audio-track="por" description="Perfil Falso S01E09 — NETFLIX.",Perfil Falso S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917628.mp4
+#EXTINF:0 type="video" tvg-name="Perfil Falso S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/iTmWGeymPzP8CJhN5IlX3JKTOEA.jpg" audio-track="por" description="Perfil Falso S01E10 — NETFLIX.",Perfil Falso S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917629.mp4

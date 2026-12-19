@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/9B8cyNCeAbyquLNRxCViPpCw6nd.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E01 — NETFLIX.",Dinheiro Fácil: A Série S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004590.mp4
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/knDIvKYkp4iVawSP6KknTNWJjE2.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E02 — NETFLIX.",Dinheiro Fácil: A Série S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004591.mp4
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/h2ySWbts3fv2L0hULZhjDwDkCCN.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E03 — NETFLIX.",Dinheiro Fácil: A Série S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004592.mp4
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/840zvtYXKY8xMLiFzoweGVhCALL.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E04 — NETFLIX.",Dinheiro Fácil: A Série S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004593.mp4
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/1d0j1mOI0lXIUOuiqS3wKec1WO4.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E05 — NETFLIX.",Dinheiro Fácil: A Série S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004594.mp4
+#EXTINF:0 type="video" tvg-name="Dinheiro Fácil: A Série S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/7uNwUNAMBuuXwwndAkuOdmVerm3.jpg" audio-track="por" description="Dinheiro Fácil: A Série S02E06 — NETFLIX.",Dinheiro Fácil: A Série S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004595.mp4

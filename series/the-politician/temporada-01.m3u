@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Politician S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jfQP8Sqe4D5o8znpwHmnNey70Y5.jpg" audio-track="por" description="The Politician S01E01 — NETFLIX.",The Politician S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029785.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/t7F7Emo40ZZ4vhEbu89xWbPbIcP.jpg" audio-track="por" description="The Politician S01E02 — NETFLIX.",The Politician S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029786.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jl3HAIilCoc37TgMC4Njimdzyf.jpg" audio-track="por" description="The Politician S01E03 — NETFLIX.",The Politician S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029787.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xNoLpRAJM8bI8JKayMNSikOHQIx.jpg" audio-track="por" description="The Politician S01E04 — NETFLIX.",The Politician S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029788.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mh0OlOEbliyN2X9juKR35SMyuyj.jpg" audio-track="por" description="The Politician S01E05 — NETFLIX.",The Politician S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029789.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8eDxMQrt9O4kAsGkJhOpuDjCLid.jpg" audio-track="por" description="The Politician S01E06 — NETFLIX.",The Politician S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029790.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kfRXlNZipIDWVbJFGV9Lcj7SQjX.jpg" audio-track="por" description="The Politician S01E07 — NETFLIX.",The Politician S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029791.mp4
+#EXTINF:0 type="video" tvg-name="The Politician S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/zo1HaQj54n3KJERk2LxbMTrqgPb.jpg" audio-track="por" description="The Politician S01E08 — NETFLIX.",The Politician S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029792.mp4

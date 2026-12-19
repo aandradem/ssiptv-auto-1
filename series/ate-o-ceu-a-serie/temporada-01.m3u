@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4QxmchkYq8a9OzksDaFcnPWF80P.jpg" audio-track="por" description="Até o Céu: A Série S01E01 — NETFLIX.",Até o Céu: A Série S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923321.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sox4gTEa6nAmy5MxQMktlJqZGHB.jpg" audio-track="por" description="Até o Céu: A Série S01E02 — NETFLIX.",Até o Céu: A Série S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923322.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/svI0Ro3auZP2AVhruq6X4L0Cecq.jpg" audio-track="por" description="Até o Céu: A Série S01E03 — NETFLIX.",Até o Céu: A Série S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923323.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/aiNvXDHzlj8dKpiMg5rzneFmfbM.jpg" audio-track="por" description="Até o Céu: A Série S01E04 — NETFLIX.",Até o Céu: A Série S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923324.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2KtzWNPtHgs25koD6adZLJ0Zoyi.jpg" audio-track="por" description="Até o Céu: A Série S01E05 — NETFLIX.",Até o Céu: A Série S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923325.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2RA3XvDF0mWUEr8HSRSaC9i8bqb.jpg" audio-track="por" description="Até o Céu: A Série S01E06 — NETFLIX.",Até o Céu: A Série S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923326.mp4
+#EXTINF:0 type="video" tvg-name="Até o Céu: A Série S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fqdAXYI1RKgnH3Tk9lrwd7gXV31.jpg" audio-track="por" description="Até o Céu: A Série S01E07 — NETFLIX.",Até o Céu: A Série S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923327.mp4

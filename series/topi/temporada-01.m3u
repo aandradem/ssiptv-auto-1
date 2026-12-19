@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Topi S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cE4wGNamikffM2G0aGiEdy1JFOE.jpg" audio-track="por" description="Topi S01E01 — NETFLIX.",Topi S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1944063.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/s9HUw36X2hNpycLgperEQ5hidkP.jpg" audio-track="por" description="Pit Stop S01E01 — NETFLIX.",Pit Stop S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029063.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/y6UVMYkJln9SZfM4noxaEvqaJMP.jpg" audio-track="por" description="Pit Stop S01E02 — NETFLIX.",Pit Stop S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029064.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aXyUEN3iLXWpxv62LfzhS4AQ4p9.jpg" audio-track="por" description="Pit Stop S01E03 — NETFLIX.",Pit Stop S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029065.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/n4KyRNyqTPhmHMhDG1oIOUES0cm.jpg" audio-track="por" description="Pit Stop S01E04 — NETFLIX.",Pit Stop S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029066.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ikVhwCNFoPnSPLQlsq8TkeaMWUs.jpg" audio-track="por" description="Pit Stop S01E05 — NETFLIX.",Pit Stop S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029067.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/d8oU7kmsjx12EtYIz0G1pdYE7fk.jpg" audio-track="por" description="Pit Stop S01E06 — NETFLIX.",Pit Stop S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029068.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/zOWizfA26APXTWwRYikjCGKAEb6.jpg" audio-track="por" description="Pit Stop S01E07 — NETFLIX.",Pit Stop S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029069.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/aRXrqUXu5d97yJCn1F6OsUHcHVK.jpg" audio-track="por" description="Pit Stop S01E08 — NETFLIX.",Pit Stop S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029070.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/yYEGPTlMyjHwMYelcR0eMmIUR3U.jpg" audio-track="por" description="Pit Stop S01E09 — NETFLIX.",Pit Stop S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029071.mp4
+#EXTINF:0 type="video" tvg-name="Pit Stop S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/uB231CsEYM94PIO98xTGNxcfWuV.jpg" audio-track="por" description="Pit Stop S01E10 — NETFLIX.",Pit Stop S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029072.mp4

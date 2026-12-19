@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ez1tfoXG4NlSk8tropHdfsV1zjf.jpg" audio-track="por" description="Amor Traicoeiro S01E01 — NETFLIX.",Amor Traicoeiro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918591.mp4
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4zr6sEKlr2kXVbv5JaGV6Oj9D41.jpg" audio-track="por" description="Amor Traicoeiro S01E02 — NETFLIX.",Amor Traicoeiro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918592.mp4
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tbnFNIRMsNrfp9XNG2fOD0TxQS4.jpg" audio-track="por" description="Amor Traicoeiro S01E03 — NETFLIX.",Amor Traicoeiro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918593.mp4
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uL0kcmGDTzLyDp2S6pIDfoKe1ZC.jpg" audio-track="por" description="Amor Traicoeiro S01E04 — NETFLIX.",Amor Traicoeiro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918594.mp4
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vZWsVaPz4Ljb37RlInResOJJevZ.jpg" audio-track="por" description="Amor Traicoeiro S01E05 — NETFLIX.",Amor Traicoeiro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918595.mp4
+#EXTINF:0 type="video" tvg-name="Amor Traicoeiro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qBEB3HBqqdzqSynP4c0MaNJzYmz.jpg" audio-track="por" description="Amor Traicoeiro S01E06 — NETFLIX.",Amor Traicoeiro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918596.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E01" tvg-logo="https://image.tmdb.org/t/p/w300/oXlRUa6JHvC6D3SKL2tnIkIGvkp.jpg" audio-track="por" description="Somebody Feed Phil S08E01 — NETFLIX.",Somebody Feed Phil S08E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018097.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E02" tvg-logo="https://image.tmdb.org/t/p/w300/97rkdPSbgjGmu93dr96oLLgWEn2.jpg" audio-track="por" description="Somebody Feed Phil S08E02 — NETFLIX.",Somebody Feed Phil S08E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018098.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E03" tvg-logo="https://image.tmdb.org/t/p/w300/vNWBxJmtNqMGH5BQjLhZ0do0dlQ.jpg" audio-track="por" description="Somebody Feed Phil S08E03 — NETFLIX.",Somebody Feed Phil S08E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018099.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E04" tvg-logo="https://image.tmdb.org/t/p/w300/nsdspHaFMkHttdKFmT30HNZVglw.jpg" audio-track="por" description="Somebody Feed Phil S08E04 — NETFLIX.",Somebody Feed Phil S08E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018100.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E05" tvg-logo="https://image.tmdb.org/t/p/w300/o5sTTYIMNtAt7mlX6jzgMmdjzaE.jpg" audio-track="por" description="Somebody Feed Phil S08E05 — NETFLIX.",Somebody Feed Phil S08E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018101.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E06" tvg-logo="https://image.tmdb.org/t/p/w300/vaw1z5kZ1fVwm2hGcvkMVAM8Yj6.jpg" audio-track="por" description="Somebody Feed Phil S08E06 — NETFLIX.",Somebody Feed Phil S08E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018102.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E07" tvg-logo="https://image.tmdb.org/t/p/w300/pdYdOMJHbUEreuSLKCwvXfRzJLK.jpg" audio-track="por" description="Somebody Feed Phil S08E07 — NETFLIX.",Somebody Feed Phil S08E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018103.mp4
+#EXTINF:0 type="video" tvg-name="Somebody Feed Phil S08E08" tvg-logo="https://image.tmdb.org/t/p/w300/nU4s7k8T0SjuXp78GSvYRN2RpDO.jpg" audio-track="por" description="Somebody Feed Phil S08E08 — NETFLIX.",Somebody Feed Phil S08E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2018104.mp4

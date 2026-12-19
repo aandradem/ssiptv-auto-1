@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Senna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hCeF3A4RPa5O3F0hIxs9PaAu8EV.jpg" audio-track="por" description="Senna S01E01 — NETFLIX.",Senna S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917983.mp4
+#EXTINF:0 type="video" tvg-name="Senna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/XojH7NRLvZEQVmmKDGVX7421XQ.jpg" audio-track="por" description="Senna S01E02 — NETFLIX.",Senna S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917984.mp4
+#EXTINF:0 type="video" tvg-name="Senna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/n8ntLGwDGEHjeq7hVA6kiiX2FjF.jpg" audio-track="por" description="Senna S01E03 — NETFLIX.",Senna S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917985.mp4
+#EXTINF:0 type="video" tvg-name="Senna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zuQ90Vq1ylY89u90XhqLUzB2dTN.jpg" audio-track="por" description="Senna S01E04 — NETFLIX.",Senna S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917986.mp4
+#EXTINF:0 type="video" tvg-name="Senna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2yuxJGrKSBO5gmDgkkyvhUqvUjP.jpg" audio-track="por" description="Senna S01E05 — NETFLIX.",Senna S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917987.mp4
+#EXTINF:0 type="video" tvg-name="Senna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5oLqeR1vScPjsHEOjYslRLlXgbx.jpg" audio-track="por" description="Senna S01E06 — NETFLIX.",Senna S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917988.mp4

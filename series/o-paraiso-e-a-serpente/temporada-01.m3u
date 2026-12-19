@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pg4LVoUmJk1rIamdvFUAcIl4SEV.jpg" audio-track="por" description="O Paraíso e a Serpente S01E01 — NETFLIX.",O Paraíso e a Serpente S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004126.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/af1kLQlh5UWf0OzSmz9n2HYxV1F.jpg" audio-track="por" description="O Paraíso e a Serpente S01E02 — NETFLIX.",O Paraíso e a Serpente S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004127.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mu0CFPwXvLk2eOnsLGuifs082h8.jpg" audio-track="por" description="O Paraíso e a Serpente S01E03 — NETFLIX.",O Paraíso e a Serpente S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004128.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/i2og18ZJw5xIjGNHmVo9ETDUh4P.jpg" audio-track="por" description="O Paraíso e a Serpente S01E04 — NETFLIX.",O Paraíso e a Serpente S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004129.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/fncUVpTiszutnPkRUiay8ZK46q2.jpg" audio-track="por" description="O Paraíso e a Serpente S01E05 — NETFLIX.",O Paraíso e a Serpente S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004130.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rCh2XDvMIrwAShIAC6BtEuN6B80.jpg" audio-track="por" description="O Paraíso e a Serpente S01E06 — NETFLIX.",O Paraíso e a Serpente S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004131.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pTmMkkgELp33xvijgyXwZ5tLOYH.jpg" audio-track="por" description="O Paraíso e a Serpente S01E07 — NETFLIX.",O Paraíso e a Serpente S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004132.mp4
+#EXTINF:0 type="video" tvg-name="O Paraíso e a Serpente S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/y3bDyXRspoXwT1jOQciXSzHLLWM.jpg" audio-track="por" description="O Paraíso e a Serpente S01E08 — NETFLIX.",O Paraíso e a Serpente S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004133.mp4

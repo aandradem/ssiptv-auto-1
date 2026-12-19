@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//okYu24m3j0GqI8yxdaIhSRpKu51.jpg" audio-track="por" description="Selling Tampa S01E01 — NETFLIX.",Selling Tampa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926107.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/aowZcKgbv25g5d86UfPgVbuEaSS.jpg" audio-track="por" description="Selling Tampa S01E02 — NETFLIX.",Selling Tampa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926108.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/oaeXPYzitw4W0oXFrwLMfbBXHtu.jpg" audio-track="por" description="Selling Tampa S01E03 — NETFLIX.",Selling Tampa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926109.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bB8cmRGg44O0B7DjkWSEL76g5Dz.jpg" audio-track="por" description="Selling Tampa S01E04 — NETFLIX.",Selling Tampa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926110.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//okYu24m3j0GqI8yxdaIhSRpKu51.jpg" audio-track="por" description="Selling Tampa S01E05 — NETFLIX.",Selling Tampa S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926111.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//okYu24m3j0GqI8yxdaIhSRpKu51.jpg" audio-track="por" description="Selling Tampa S01E06 — NETFLIX.",Selling Tampa S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926112.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iDzCRiyKLF3xV0jMaLqRxjwxpBC.jpg" audio-track="por" description="Selling Tampa S01E07 — NETFLIX.",Selling Tampa S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926113.mp4
+#EXTINF:0 type="video" tvg-name="Selling Tampa S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/fjwialCx9wPSaGKf38J0nXmiUeC.jpg" audio-track="por" description="Selling Tampa S01E08 — NETFLIX.",Selling Tampa S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1926114.mp4

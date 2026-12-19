@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Godless S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vnDfbezBAk2cWcg9bo04lbPyhwU.jpg" audio-track="por" description="Godless S01E01 — NETFLIX.",Godless S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928464.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/j4hhML0IS2qaGsz5XbTlrz1dy24.jpg" audio-track="por" description="Godless S01E02 — NETFLIX.",Godless S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928465.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hN6bcOnlEeNXC8rEWSWaTQvCPHM.jpg" audio-track="por" description="Godless S01E03 — NETFLIX.",Godless S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928466.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9JOQCUVOnA74Xh4WSspT7SfdtrW.jpg" audio-track="por" description="Godless S01E04 — NETFLIX.",Godless S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928467.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/66Ulx9C6SMGgsugi38ZOAF0WGA7.jpg" audio-track="por" description="Godless S01E05 — NETFLIX.",Godless S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928468.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xRc7sS4kK0HRpq9aiDInCAtki5S.jpg" audio-track="por" description="Godless S01E06 — NETFLIX.",Godless S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928469.mp4
+#EXTINF:0 type="video" tvg-name="Godless S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/1uHjeOrFWscWfJBWZzt4ulV7wei.jpg" audio-track="por" description="Godless S01E07 — NETFLIX.",Godless S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928470.mp4

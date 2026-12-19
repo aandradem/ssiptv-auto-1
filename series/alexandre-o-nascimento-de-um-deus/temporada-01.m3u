@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8ggU521zEDKqtMy3w4kBxzmHEwW.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E01 — NETFLIX.",Alexandre O Nascimento de um Deus S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920436.mp4
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/s2uCEersZ6Y7wp3aMlwPzXdVXMC.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E02 — NETFLIX.",Alexandre O Nascimento de um Deus S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920437.mp4
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/uMaCfp08LuV06gbOgZUgRVvnZBL.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E03 — NETFLIX.",Alexandre O Nascimento de um Deus S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920438.mp4
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/benART9WCJIzT9x5n5I1k6UG87P.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E04 — NETFLIX.",Alexandre O Nascimento de um Deus S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920439.mp4
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5PFtTSP1z4ajN2ARY8pVNkHc5Gp.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E05 — NETFLIX.",Alexandre O Nascimento de um Deus S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920440.mp4
+#EXTINF:0 type="video" tvg-name="Alexandre O Nascimento de um Deus S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/fFNzMkkd1M8bqVSc7Smq2OHF7Ub.jpg" audio-track="por" description="Alexandre O Nascimento de um Deus S01E06 — NETFLIX.",Alexandre O Nascimento de um Deus S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920441.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Chambers S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6l2RblZIIqVoGFHU0V2gYHvHxSg.jpg" audio-track="por" description="Chambers S01E01 — NETFLIX.",Chambers S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402004.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sIRdriQqE1HRLl7MJlIMnRhaNNf.jpg" audio-track="por" description="Chambers S01E02 — NETFLIX.",Chambers S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402005.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/r1RRujIL6zUevja37dzAVgwyxJ4.jpg" audio-track="por" description="Chambers S01E03 — NETFLIX.",Chambers S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402006.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/iDRtAByS1ILE0t9EviT4a4orHYD.jpg" audio-track="por" description="Chambers S01E04 — NETFLIX.",Chambers S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402007.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eGtGuLx8ZXAbxWOw7bP9YoyJ2hm.jpg" audio-track="por" description="Chambers S01E05 — NETFLIX.",Chambers S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402008.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xGxoW8XqhuavCJgqo5i0hJtl6nd.jpg" audio-track="por" description="Chambers S01E06 — NETFLIX.",Chambers S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402009.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rZAdoY0HYxfhVvBrpOsgb5Kumbn.jpg" audio-track="por" description="Chambers S01E07 — NETFLIX.",Chambers S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402010.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qhxbzCd3bJ79n7v0oz25aaGPQVH.jpg" audio-track="por" description="Chambers S01E08 — NETFLIX.",Chambers S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402011.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/71wpSPsXrIacDPN3zgr74wK7DRZ.jpg" audio-track="por" description="Chambers S01E09 — NETFLIX.",Chambers S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402012.mp4
+#EXTINF:0 type="video" tvg-name="Chambers S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/oRvWhoqn0xN5PwfI3IbZIbFJon2.jpg" audio-track="por" description="Chambers S01E10 — NETFLIX.",Chambers S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402013.mp4

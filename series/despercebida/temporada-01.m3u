@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Despercebida S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5O80FUkR8q0igcJMHvvDWCLtFLC.jpg" audio-track="por" description="Despercebida S01E01 — NETFLIX.",Despercebida S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855676.mp4
+#EXTINF:0 type="video" tvg-name="Despercebida S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oZVQ4DrybgaiiB5znk1d3Q9RsF7.jpg" audio-track="por" description="Despercebida S01E02 — NETFLIX.",Despercebida S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855678.mp4
+#EXTINF:0 type="video" tvg-name="Despercebida S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cBJKHqqnMjv4VZIc8c3KZDKzQH5.jpg" audio-track="por" description="Despercebida S01E03 — NETFLIX.",Despercebida S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855679.mp4
+#EXTINF:0 type="video" tvg-name="Despercebida S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fs5NsTIC5THeiYIC6fuOyczfUwb.jpg" audio-track="por" description="Despercebida S01E04 — NETFLIX.",Despercebida S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855680.mp4
+#EXTINF:0 type="video" tvg-name="Despercebida S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/bgE2bbSYN5QC8AiZ6OFjuh7cL0W.jpg" audio-track="por" description="Despercebida S01E05 — NETFLIX.",Despercebida S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855682.mp4
+#EXTINF:0 type="video" tvg-name="Despercebida S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eF3Vlb2sNrx4mzqtY5ZGGLzmIdG.jpg" audio-track="por" description="Despercebida S01E06 — NETFLIX.",Despercebida S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1855683.mp4

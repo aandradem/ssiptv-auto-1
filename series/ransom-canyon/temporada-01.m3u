@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dLnJMJUbuUJjWAm1MhQjt5GhbHz.jpg" audio-track="por" description="Ransom Canyon S01E01 — NETFLIX.",Ransom Canyon S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006965.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kq5FJBVY8Orvg6xjxzWUrG49ju2.jpg" audio-track="por" description="Ransom Canyon S01E02 — NETFLIX.",Ransom Canyon S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006966.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lzH72MYK9V7S4GwmlqNRk2UL2qX.jpg" audio-track="por" description="Ransom Canyon S01E03 — NETFLIX.",Ransom Canyon S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006967.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8AlB0GpLNfkW5OMFtRj06i7LsSh.jpg" audio-track="por" description="Ransom Canyon S01E04 — NETFLIX.",Ransom Canyon S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006968.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2GfiKJXVazt6iGfA1t2sjEKYApS.jpg" audio-track="por" description="Ransom Canyon S01E05 — NETFLIX.",Ransom Canyon S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006969.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/bhbPcJOIW69wXJ2u6Lqgvca5lGe.jpg" audio-track="por" description="Ransom Canyon S01E06 — NETFLIX.",Ransom Canyon S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006970.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tsJVsWw1kGhDVCcDAzA96WLgYhu.jpg" audio-track="por" description="Ransom Canyon S01E07 — NETFLIX.",Ransom Canyon S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006971.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/hxUQgGiutk1qrSZmevZN1CRUEbk.jpg" audio-track="por" description="Ransom Canyon S01E08 — NETFLIX.",Ransom Canyon S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006972.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/aUwp41ewSLdoHcS7RNcSX7tFEtf.jpg" audio-track="por" description="Ransom Canyon S01E09 — NETFLIX.",Ransom Canyon S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006973.mp4
+#EXTINF:0 type="video" tvg-name="Ransom Canyon S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/uOE8jOJjplfxKEMQQpFLy9Pvj6s.jpg" audio-track="por" description="Ransom Canyon S01E10 — NETFLIX.",Ransom Canyon S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2006974.mp4

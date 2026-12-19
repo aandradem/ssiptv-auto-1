@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fchxrULvZSFl2UAKgpHAgk53yoG.jpg" audio-track="por" description="A Garota na Fita S01E01 — NETFLIX.",A Garota na Fita S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938194.mp4
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gOsm3kFgD3FmzzeWCrxZ8HyQNOv.jpg" audio-track="por" description="A Garota na Fita S01E02 — NETFLIX.",A Garota na Fita S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938195.mp4
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1Zu9hSOj8lnKMZkxtiJFUAqmMk8.jpg" audio-track="por" description="A Garota na Fita S01E03 — NETFLIX.",A Garota na Fita S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938196.mp4
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nbsCgEmZ9l5hvxn12Z3vF8NEdir.jpg" audio-track="por" description="A Garota na Fita S01E04 — NETFLIX.",A Garota na Fita S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938197.mp4
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6PQDrkdgyyPOkNi4IMgxl65ARTP.jpg" audio-track="por" description="A Garota na Fita S01E05 — NETFLIX.",A Garota na Fita S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938198.mp4
+#EXTINF:0 type="video" tvg-name="A Garota na Fita S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8tjtrzQCrYEOBTFWagpURMTKlHL.jpg" audio-track="por" description="A Garota na Fita S01E06 — NETFLIX.",A Garota na Fita S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1938199.mp4

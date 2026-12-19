@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Santo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g6CceLsyHn029wcCtNK4rHmywcM.jpg" audio-track="por" description="Santo S01E01 — NETFLIX.",Santo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924622.mp4
+#EXTINF:0 type="video" tvg-name="Santo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zc3nwSFBI8F8yjYUHEdyrdNjkEB.jpg" audio-track="por" description="Santo S01E02 — NETFLIX.",Santo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924623.mp4
+#EXTINF:0 type="video" tvg-name="Santo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rK6rOgMWHHvhIGgBizCNEkOz3Bc.jpg" audio-track="por" description="Santo S01E03 — NETFLIX.",Santo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924624.mp4
+#EXTINF:0 type="video" tvg-name="Santo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gNM6qsfUs4fmh6kVl6cMptMNeBH.jpg" audio-track="por" description="Santo S01E04 — NETFLIX.",Santo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924625.mp4
+#EXTINF:0 type="video" tvg-name="Santo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vvrRNzuztWeNFVBTZ5QtCMn51LY.jpg" audio-track="por" description="Santo S01E05 — NETFLIX.",Santo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924626.mp4
+#EXTINF:0 type="video" tvg-name="Santo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2cvLXj6J1UADFKswUtP0o1JFXvl.jpg" audio-track="por" description="Santo S01E06 — NETFLIX.",Santo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924627.mp4

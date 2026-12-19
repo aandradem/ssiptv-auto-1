@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5pO2paTD28Bko3Xbn830mcDWDpf.jpg" audio-track="por" description="Labirinto do Medo S01E01 — NETFLIX.",Labirinto do Medo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025075.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/a9Qf5PGLXXHubuNNc78zLqGgON1.jpg" audio-track="por" description="Labirinto do Medo S01E02 — NETFLIX.",Labirinto do Medo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025076.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/666zwFjxjqZx8N98XdSe2QueA5O.jpg" audio-track="por" description="Labirinto do Medo S01E03 — NETFLIX.",Labirinto do Medo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025077.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/62pzaIrzJsN8LUKYeVBOR4pPOqk.jpg" audio-track="por" description="Labirinto do Medo S01E04 — NETFLIX.",Labirinto do Medo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025078.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4SCVXi2LY6BSnqMxnYGzvrV8opQ.jpg" audio-track="por" description="Labirinto do Medo S01E05 — NETFLIX.",Labirinto do Medo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025079.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1NcMlXRFZaPJqJVW0q299g0SF64.jpg" audio-track="por" description="Labirinto do Medo S01E06 — NETFLIX.",Labirinto do Medo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025080.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/gLcK8ZeLftLpXb0pjw7Sbe2w20v.jpg" audio-track="por" description="Labirinto do Medo S01E07 — NETFLIX.",Labirinto do Medo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025081.mp4
+#EXTINF:0 type="video" tvg-name="Labirinto do Medo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4YpvLao2z33c6Rww4qfGB1uMKmH.jpg" audio-track="por" description="Labirinto do Medo S01E08 — NETFLIX.",Labirinto do Medo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025082.mp4

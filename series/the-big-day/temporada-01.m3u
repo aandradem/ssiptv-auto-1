@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Big Day S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6YutYLWxXtX8A9zcTm3LA7ZKNOq.jpg" audio-track="por" description="The Big Day S01E01 — NETFLIX.",The Big Day S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1817746.mp4
+#EXTINF:0 type="video" tvg-name="The Big Day S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fErPakhdHEn2Hkra8fEUo8Dy2fl.jpg" audio-track="por" description="The Big Day S01E02 — NETFLIX.",The Big Day S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1817747.mp4
+#EXTINF:0 type="video" tvg-name="The Big Day S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/eabNZX9BOmXHiICV9XZHDY7Xxgf.jpg" audio-track="por" description="The Big Day S01E03 — NETFLIX.",The Big Day S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1817749.mp4

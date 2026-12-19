@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="WWE Surreal S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/jhpK4x3dKVOXuc6asb7E7ryUbwH.jpg" audio-track="por" description="WWE Surreal S03E01 — NETFLIX.",WWE Surreal S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2342306.mp4
+#EXTINF:0 type="video" tvg-name="WWE Surreal S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/nO09gueI08vIgfhMKzbXkTuMPIi.jpg" audio-track="por" description="WWE Surreal S03E02 — NETFLIX.",WWE Surreal S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2342307.mp4
+#EXTINF:0 type="video" tvg-name="WWE Surreal S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/y3rVx2RpEc9jzDm2hhCEzoItrHQ.jpg" audio-track="por" description="WWE Surreal S03E03 — NETFLIX.",WWE Surreal S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2342308.mp4
+#EXTINF:0 type="video" tvg-name="WWE Surreal S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/ekSHdW3KRL5Mfcup13Q9BizJA1A.jpg" audio-track="por" description="WWE Surreal S03E04 — NETFLIX.",WWE Surreal S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2342309.mp4
+#EXTINF:0 type="video" tvg-name="WWE Surreal S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/vYQ6cYTYGDjsKU8h4wplmOMWLEj.jpg" audio-track="por" description="WWE Surreal S03E05 — NETFLIX.",WWE Surreal S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2342310.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cheer S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/o47An8GCDRN8KXdV9CvtYg8r3EH.jpg" audio-track="por" description="Cheer S01E01 — NETFLIX.",Cheer S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401102.mp4
+#EXTINF:0 type="video" tvg-name="Cheer S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zbdlWGsTFgB5l0fQ4uJv3RdeNZc.jpg" audio-track="por" description="Cheer S01E02 — NETFLIX.",Cheer S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401103.mp4
+#EXTINF:0 type="video" tvg-name="Cheer S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bZHe1yA7P2kR1oU0R3w51xq1p8C.jpg" audio-track="por" description="Cheer S01E03 — NETFLIX.",Cheer S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401104.mp4
+#EXTINF:0 type="video" tvg-name="Cheer S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/o9TSeNgCIExUyJdBMLpNR6a7NHB.jpg" audio-track="por" description="Cheer S01E04 — NETFLIX.",Cheer S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401105.mp4
+#EXTINF:0 type="video" tvg-name="Cheer S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cjF2CohzmKMNq2tGta0FgkqE1GM.jpg" audio-track="por" description="Cheer S01E05 — NETFLIX.",Cheer S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401106.mp4
+#EXTINF:0 type="video" tvg-name="Cheer S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2iTcPmr2cTtdheXlhbnG5MfxJdm.jpg" audio-track="por" description="Cheer S01E06 — NETFLIX.",Cheer S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401107.mp4

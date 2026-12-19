@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Virgin River S06E01" tvg-logo="https://image.tmdb.org/t/p/w300/uoy96dQ7QSctOSMKq1962mYqXJJ.jpg" audio-track="por" description="Virgin River S06E01 — NETFLIX.",Virgin River S06E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039135.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E02" tvg-logo="https://image.tmdb.org/t/p/w300/fKPa0G5RQJUBEjh0ah1YXxvkMtw.jpg" audio-track="por" description="Virgin River S06E02 — NETFLIX.",Virgin River S06E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039136.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E03" tvg-logo="https://image.tmdb.org/t/p/w300/eHUFPXKW1gA3cROOnBhgndBFqe0.jpg" audio-track="por" description="Virgin River S06E03 — NETFLIX.",Virgin River S06E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039137.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E04" tvg-logo="https://image.tmdb.org/t/p/w300/4mhqaMKqwiTWd70zGwrssRYhJ9g.jpg" audio-track="por" description="Virgin River S06E04 — NETFLIX.",Virgin River S06E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039138.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E05" tvg-logo="https://image.tmdb.org/t/p/w300/9cUrezXbInSc1JVd2vLeVKRipb8.jpg" audio-track="por" description="Virgin River S06E05 — NETFLIX.",Virgin River S06E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039139.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E06" tvg-logo="https://image.tmdb.org/t/p/w300/aN3seaLjDPBN44wb1DaMjH5gkZI.jpg" audio-track="por" description="Virgin River S06E06 — NETFLIX.",Virgin River S06E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039140.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E07" tvg-logo="https://image.tmdb.org/t/p/w300/1YBRx57f2Jd02WNQ7x7PYYLsQ7W.jpg" audio-track="por" description="Virgin River S06E07 — NETFLIX.",Virgin River S06E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039141.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E08" tvg-logo="https://image.tmdb.org/t/p/w300/4vIGk4loWAQPB7fCxlbsWqLyRM2.jpg" audio-track="por" description="Virgin River S06E08 — NETFLIX.",Virgin River S06E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039142.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E09" tvg-logo="https://image.tmdb.org/t/p/w300/hLijrJNd5pOaCZt87ofDPOZq213.jpg" audio-track="por" description="Virgin River S06E09 — NETFLIX.",Virgin River S06E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039143.mp4
+#EXTINF:0 type="video" tvg-name="Virgin River S06E10" tvg-logo="https://image.tmdb.org/t/p/w300/9E5kM3NuHZWxkpROd5fySL85sLW.jpg" audio-track="por" description="Virgin River S06E10 — NETFLIX.",Virgin River S06E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2039144.mp4

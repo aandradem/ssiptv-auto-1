@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pepsi, Cadê Meu Avião? S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9CMyzUj8GwfjIDBwnb8MsiDXzjZ.jpg" audio-track="por" description="Cadê Meu Avião? S01E01 — NETFLIX.",Cadê Meu Avião? S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924160.mp4
+#EXTINF:0 type="video" tvg-name="Pepsi, Cadê Meu Avião? S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4UlIYx9jMn3juY0O1dA6NfLEH1v.jpg" audio-track="por" description="Cadê Meu Avião? S01E02 — NETFLIX.",Cadê Meu Avião? S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924161.mp4
+#EXTINF:0 type="video" tvg-name="Pepsi, Cadê Meu Avião? S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jS42IKNbmKkfwcw6kolQO8jwNSh.jpg" audio-track="por" description="Cadê Meu Avião? S01E03 — NETFLIX.",Cadê Meu Avião? S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924162.mp4
+#EXTINF:0 type="video" tvg-name="Pepsi, Cadê Meu Avião? S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/69noAzoOw0QtGCFyvlhdklcVRDV.jpg" audio-track="por" description="Cadê Meu Avião? S01E04 — NETFLIX.",Cadê Meu Avião? S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924163.mp4

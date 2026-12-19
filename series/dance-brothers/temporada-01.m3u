@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/c5eJeXfhjKSWhsAXt2EhC7TGmhY.jpg" audio-track="por" description="Dance Brothers S01E01 — NETFLIX.",Dance Brothers S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922773.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rNhQe6XFHosASjVk2Pis2IAELHS.jpg" audio-track="por" description="Dance Brothers S01E02 — NETFLIX.",Dance Brothers S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922774.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6k3Rx2oDjrQHxbTSCuq4p2Ik5lY.jpg" audio-track="por" description="Dance Brothers S01E03 — NETFLIX.",Dance Brothers S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922775.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7kZWm9mdz0dC3sAEQSJ5551PdtJ.jpg" audio-track="por" description="Dance Brothers S01E04 — NETFLIX.",Dance Brothers S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922776.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/arPQolMZJqhwSQtwbqN6orKVn74.jpg" audio-track="por" description="Dance Brothers S01E05 — NETFLIX.",Dance Brothers S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922777.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gdsj01EQjFm2HMWYGAafaxDHp4z.jpg" audio-track="por" description="Dance Brothers S01E06 — NETFLIX.",Dance Brothers S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922778.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/M6IcNCW3WOB3AeQvFPyvl2r412.jpg" audio-track="por" description="Dance Brothers S01E07 — NETFLIX.",Dance Brothers S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922779.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6rJYE05C1L6ZTPO9YllqdOMwEST.jpg" audio-track="por" description="Dance Brothers S01E08 — NETFLIX.",Dance Brothers S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922780.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/lxZX0h6aV9kEWGt1cYX0jwtyxnv.jpg" audio-track="por" description="Dance Brothers S01E09 — NETFLIX.",Dance Brothers S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922781.mp4
+#EXTINF:0 type="video" tvg-name="Dance Brothers S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/oIhRoaUQbxt3DqzGDERNs1f5n2s.jpg" audio-track="por" description="Dance Brothers S01E10 — NETFLIX.",Dance Brothers S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922782.mp4

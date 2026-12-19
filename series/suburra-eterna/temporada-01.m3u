@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yjIHli05DXCkYGHAa5OKCyMLFjQ.jpg" audio-track="por" description="Suburra Eterna S01E01 — NETFLIX.",Suburra Eterna S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921132.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9hfrXW4wir1mq42Eht7MWgQfrrt.jpg" audio-track="por" description="Suburra Eterna S01E02 — NETFLIX.",Suburra Eterna S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921133.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jbTPPZ0PCXT2TQ3DsJnNZPLhi4y.jpg" audio-track="por" description="Suburra Eterna S01E03 — NETFLIX.",Suburra Eterna S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921134.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8UA08OoaRoMWuO6TxFuckwhJG4J.jpg" audio-track="por" description="Suburra Eterna S01E04 — NETFLIX.",Suburra Eterna S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921135.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3SMVWb20TJ53MLlPRYqRxPkEgVi.jpg" audio-track="por" description="Suburra Eterna S01E05 — NETFLIX.",Suburra Eterna S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921136.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jM0YuOa0ofRFGh47MGYEbmxSebf.jpg" audio-track="por" description="Suburra Eterna S01E06 — NETFLIX.",Suburra Eterna S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921137.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hkz6ldKwElieE2kLcOwX5SjmJHp.jpg" audio-track="por" description="Suburra Eterna S01E07 — NETFLIX.",Suburra Eterna S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921138.mp4
+#EXTINF:0 type="video" tvg-name="Suburra Eterna S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/n5lijcsUY1ovsy66oyd2IKcNLPe.jpg" audio-track="por" description="Suburra Eterna S01E08 — NETFLIX.",Suburra Eterna S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921139.mp4

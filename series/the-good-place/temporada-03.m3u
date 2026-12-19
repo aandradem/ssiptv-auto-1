@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Good Place S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/cl3H4VT6ri5Ix1vWxCssxkawhOt.jpg" audio-track="por" description="The Good Place S03E01 — NETFLIX.",The Good Place S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027884.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/31N0SpfWWVpGH08veYfZHfPnYv5.jpg" audio-track="por" description="The Good Place S03E02 — NETFLIX.",The Good Place S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027885.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/ptPi80i5BW9jFP8Kn8pF9QUOu8.jpg" audio-track="por" description="The Good Place S03E03 — NETFLIX.",The Good Place S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027886.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/7SUvvfW1H6mH6we7gqDaBOJ0HcS.jpg" audio-track="por" description="The Good Place S03E04 — NETFLIX.",The Good Place S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027887.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/aTbRxc4vyndZ0iWmfkpuCNBrxXt.jpg" audio-track="por" description="The Good Place S03E05 — NETFLIX.",The Good Place S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027888.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/zdAb4qbhYPUlvytfgrCz99Zgxfb.jpg" audio-track="por" description="The Good Place S03E06 — NETFLIX.",The Good Place S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027889.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/gq9qlHyPHRwvdYLQZTqQCikMYIA.jpg" audio-track="por" description="The Good Place S03E07 — NETFLIX.",The Good Place S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027890.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/7wZBtiIlcTPekf3KiyKn1wwD6DQ.jpg" audio-track="por" description="The Good Place S03E08 — NETFLIX.",The Good Place S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027891.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/rk12MyPochXyQodyFOpp0kCiuMQ.jpg" audio-track="por" description="The Good Place S03E09 — NETFLIX.",The Good Place S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027892.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/uZVj0avvvdvln5i4HrTtuJF3uTV.jpg" audio-track="por" description="The Good Place S03E10 — NETFLIX.",The Good Place S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027893.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E11" tvg-logo="https://image.tmdb.org/t/p/w300/zRTXVX0TIDm3n4IdSlKc8gPyZMb.jpg" audio-track="por" description="The Good Place S03E11 — NETFLIX.",The Good Place S03E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027894.mp4
+#EXTINF:0 type="video" tvg-name="The Good Place S03E12" tvg-logo="https://image.tmdb.org/t/p/w300/v1fLZGrxH8xaFQhpKPjXhntro7N.jpg" audio-track="por" description="The Good Place S03E12 — NETFLIX.",The Good Place S03E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2027895.mp4

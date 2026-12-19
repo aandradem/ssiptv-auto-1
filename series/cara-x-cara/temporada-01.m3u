@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bvXafNMUHlprYp15XbiGxhOYKkW.jpg" audio-track="por" description="Cara x Cara S01E01 — NETFLIX.",Cara x Cara S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401108.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/g1f9g7tKZaWlOCTx6jQ4k5pcm9h.jpg" audio-track="por" description="Cara x Cara S01E02 — NETFLIX.",Cara x Cara S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401109.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9WfeHbbBJnT5kVZ6wwOfIvJXXjY.jpg" audio-track="por" description="Cara x Cara S01E03 — NETFLIX.",Cara x Cara S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401110.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ohIhN9wTBw8qy8zX1qDLu3BV5DO.jpg" audio-track="por" description="Cara x Cara S01E04 — NETFLIX.",Cara x Cara S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401111.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/umgQTvejgXDOd6NtcJsFVWe2wlm.jpg" audio-track="por" description="Cara x Cara S01E05 — NETFLIX.",Cara x Cara S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401112.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/bxvaosYd6gn79cUkOhJ2hMoCuIp.jpg" audio-track="por" description="Cara x Cara S01E06 — NETFLIX.",Cara x Cara S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401113.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9BeiZoWx7rvZ0z2S6IOA1PXoI66.jpg" audio-track="por" description="Cara x Cara S01E07 — NETFLIX.",Cara x Cara S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401114.mp4
+#EXTINF:0 type="video" tvg-name="Cara x Cara S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/soYfhczIxxsXpvjdmzuESNSnuOy.jpg" audio-track="por" description="Cara x Cara S01E08 — NETFLIX.",Cara x Cara S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401115.mp4

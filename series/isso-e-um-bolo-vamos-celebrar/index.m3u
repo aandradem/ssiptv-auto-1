@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eClfkE0ZBknvo6c1xcuNTbXU64y.jpg" description="Isso e um Bolo Vamos Celebrar - Temporada 01 (4 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/isso-e-um-bolo-vamos-celebrar/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eClfkE0ZBknvo6c1xcuNTbXU64y.jpg" description="Isso e um Bolo Vamos Celebrar - Temporada 02 (3 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/isso-e-um-bolo-vamos-celebrar/temporada-02.m3u

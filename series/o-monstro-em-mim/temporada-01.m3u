@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/sDZnAzc00xKvv462IcpMeEMrF1P.jpg" audio-track="por" description="O Monstro em Mim S01E01 — NETFLIX.",O Monstro em Mim S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044150.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/r2aDfbL26zVfyKeXboefokDnr4F.jpg" audio-track="por" description="O Monstro em Mim S01E02 — NETFLIX.",O Monstro em Mim S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044151.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lyWiaPrYU1H8kMOgzPKNMtWxyEk.jpg" audio-track="por" description="O Monstro em Mim S01E03 — NETFLIX.",O Monstro em Mim S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044152.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2Bq7c5r4oOfWZqpkXPpgMs1BOZR.jpg" audio-track="por" description="O Monstro em Mim S01E04 — NETFLIX.",O Monstro em Mim S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044153.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9uKIxNpYgNNxXUA6Z7MaNoyvRgP.jpg" audio-track="por" description="O Monstro em Mim S01E05 — NETFLIX.",O Monstro em Mim S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044154.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gXUJP32jobzKDjvPMP6gh8ReFcP.jpg" audio-track="por" description="O Monstro em Mim S01E06 — NETFLIX.",O Monstro em Mim S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044155.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rpuz5WxE8qSnrCNlhAbl0phgOOE.jpg" audio-track="por" description="O Monstro em Mim S01E07 — NETFLIX.",O Monstro em Mim S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044156.mp4
+#EXTINF:0 type="video" tvg-name="O Monstro em Mim S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/vUYVc5gqvIEJpjUlMEXKHIvFqXj.jpg" audio-track="por" description="O Monstro em Mim S01E08 — NETFLIX.",O Monstro em Mim S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044157.mp4

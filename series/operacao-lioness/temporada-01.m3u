@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nmQp2GT1T2mK4YoLWcMl1FsoZC.jpg" audio-track="por" description="Operação: Lioness S01E01 — NETFLIX.",Operação: Lioness S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973658.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/efD2aug7QpeGYkz7gIK5OVjWVU8.jpg" audio-track="por" description="Operação: Lioness S01E02 — NETFLIX.",Operação: Lioness S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973659.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aCl27BO3UUJwEoEQruZsZnidlkC.jpg" audio-track="por" description="Operação: Lioness S01E03 — NETFLIX.",Operação: Lioness S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973660.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kJS9ycUt3hzBahLcrFhNxp76wAp.jpg" audio-track="por" description="Operação: Lioness S01E04 — NETFLIX.",Operação: Lioness S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973661.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/sh4bjty4YACVogQUOVWbZCUVA15.jpg" audio-track="por" description="Operação: Lioness S01E05 — NETFLIX.",Operação: Lioness S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973662.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jIEF60suH4Cg7iZEC0ze7b7pKBk.jpg" audio-track="por" description="Operação: Lioness S01E06 — NETFLIX.",Operação: Lioness S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973663.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/v7IY9eLPc2c9N0MYSppFTO7COZk.jpg" audio-track="por" description="Operação: Lioness S01E07 — NETFLIX.",Operação: Lioness S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973664.mp4
+#EXTINF:0 type="video" tvg-name="Operação: Lioness S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3ndiiSM8sWMclfS123YaVIBOtsw.jpg" audio-track="por" description="Operação: Lioness S01E08 — NETFLIX.",Operação: Lioness S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1973665.mp4

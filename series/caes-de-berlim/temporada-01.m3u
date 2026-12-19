@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/myC25ca7M15j7v9SHLs9RObGqFA.jpg" audio-track="por" description="Cães de Berlim S01E01 — NETFLIX.",Cães de Berlim S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402779.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kk7VTBzAGemtd6pIfYKhCEJvRG9.jpg" audio-track="por" description="Cães de Berlim S01E02 — NETFLIX.",Cães de Berlim S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402780.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7pKtyC8t5PjzvFhCo4jwlGhNqgc.jpg" audio-track="por" description="Cães de Berlim S01E03 — NETFLIX.",Cães de Berlim S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402781.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/h0bxUqn2oNdxrqN6sXmZEpaDr06.jpg" audio-track="por" description="Cães de Berlim S01E04 — NETFLIX.",Cães de Berlim S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402782.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/841iwNc86saxE7OBI32zi8TSHaH.jpg" audio-track="por" description="Cães de Berlim S01E05 — NETFLIX.",Cães de Berlim S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402783.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zC7dZAnEkndvuGjr1vvj3SRBhzl.jpg" audio-track="por" description="Cães de Berlim S01E06 — NETFLIX.",Cães de Berlim S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402784.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iJt71wi9iOio1lcUkUjqdNkNfdY.jpg" audio-track="por" description="Cães de Berlim S01E07 — NETFLIX.",Cães de Berlim S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402785.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/Dw2otrMXUYowQq1E8CzRbC3r.jpg" audio-track="por" description="Cães de Berlim S01E08 — NETFLIX.",Cães de Berlim S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402786.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/xxdDz7lU4AQjBcsT5gMuviXlwwI.jpg" audio-track="por" description="Cães de Berlim S01E09 — NETFLIX.",Cães de Berlim S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402787.mp4
+#EXTINF:0 type="video" tvg-name="Cães de Berlim S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7QhEjjUdet1Oorr284vPf1J0JiZ.jpg" audio-track="por" description="Cães de Berlim S01E10 — NETFLIX.",Cães de Berlim S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2402788.mp4

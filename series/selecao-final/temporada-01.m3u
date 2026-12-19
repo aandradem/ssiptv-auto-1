@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qTIZvJYrrcXFQRq88LRkcsKUstv.jpg" audio-track="por" description="Selecao Final S01E01 — NETFLIX.",Selecao Final S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914969.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lykwEnLA7CP1Rt15W4yjYn3wvUn.jpg" audio-track="por" description="Selecao Final S01E02 — NETFLIX.",Selecao Final S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914970.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/41l6lLpihsLXiEZL7YLNUgSESZ.jpg" audio-track="por" description="Selecao Final S01E03 — NETFLIX.",Selecao Final S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914971.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oa4H1rt6IWtpQvrK9xBT07GY7Yk.jpg" audio-track="por" description="Selecao Final S01E04 — NETFLIX.",Selecao Final S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914972.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lT84nnlLfbOGmGy3YcoWczhwZip.jpg" audio-track="por" description="Selecao Final S01E05 — NETFLIX.",Selecao Final S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914973.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dhkTp8rfF1Xzwg5Nx4GbhaNffkr.jpg" audio-track="por" description="Selecao Final S01E06 — NETFLIX.",Selecao Final S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914974.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ugE4LvQmlQglY2ucE1KWzihln09.jpg" audio-track="por" description="Selecao Final S01E07 — NETFLIX.",Selecao Final S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914975.mp4
+#EXTINF:0 type="video" tvg-name="Selecao Final S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6cdV5IVjMBbfwtaaN4J9AYj7Jr8.jpg" audio-track="por" description="Selecao Final S01E08 — NETFLIX.",Selecao Final S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914976.mp4

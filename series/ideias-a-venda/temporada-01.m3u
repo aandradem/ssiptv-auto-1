@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/a7rvAW4Y77TTaet2XW0V5IXpCa2.jpg" audio-track="por" description="Ideias à Venda S01E01 — NETFLIX.",Ideias à Venda S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925680.mp4
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uIA3v8zseYh0i7UCwyMt8VspscM.jpg" audio-track="por" description="Ideias à Venda S01E02 — NETFLIX.",Ideias à Venda S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925681.mp4
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bxHL5WiUj9z541Jijizqpi8ENhh.jpg" audio-track="por" description="Ideias à Venda S01E03 — NETFLIX.",Ideias à Venda S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925682.mp4
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x8LI9O5PWd4Zm69dDL1BElRwH3n.jpg" audio-track="por" description="Ideias à Venda S01E04 — NETFLIX.",Ideias à Venda S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925683.mp4
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4R0Eawmsi0e7cEKKdor8P2pKxh1.jpg" audio-track="por" description="Ideias à Venda S01E05 — NETFLIX.",Ideias à Venda S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925684.mp4
+#EXTINF:0 type="video" tvg-name="Ideias à Venda S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lkxJJ26IT8enmmxV0lO0PNHzss8.jpg" audio-track="por" description="Ideias à Venda S01E06 — NETFLIX.",Ideias à Venda S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925685.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/iFF1YkxN8Ime7xObsyTPnuy0Hn9.jpg" audio-track="por" description="Diamantes Brutos S01E01 — NETFLIX.",Diamantes Brutos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922838.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/45KpNbDFxMnnxTzA9KBTnyDANKC.jpg" audio-track="por" description="Diamantes Brutos S01E02 — NETFLIX.",Diamantes Brutos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922839.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/o3UWNQz1nnI1NycZq85K2PwCzY5.jpg" audio-track="por" description="Diamantes Brutos S01E03 — NETFLIX.",Diamantes Brutos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922840.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/usKjf2hQ2CKQeiQkVcnbus4tIFr.jpg" audio-track="por" description="Diamantes Brutos S01E04 — NETFLIX.",Diamantes Brutos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922841.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4NMpKfeItgvzuNgR8T7kGPyLcoG.jpg" audio-track="por" description="Diamantes Brutos S01E05 — NETFLIX.",Diamantes Brutos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922842.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dgahZbqBnscoMumD9FqDgkEsPaK.jpg" audio-track="por" description="Diamantes Brutos S01E06 — NETFLIX.",Diamantes Brutos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922843.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7Xi1j006LApEiwj6yKmGFy7WjZb.jpg" audio-track="por" description="Diamantes Brutos S01E07 — NETFLIX.",Diamantes Brutos S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922844.mp4
+#EXTINF:0 type="video" tvg-name="Diamantes Brutos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/i1bZfS7oiek8nOCpoSN57V6lR1v.jpg" audio-track="por" description="Diamantes Brutos S01E08 — NETFLIX.",Diamantes Brutos S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922845.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="White Lines S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/zKftCQS43ddSpuPwdh3Tbw71vaw.jpg" audio-track="por" description="White Lines S01E01 — NETFLIX.",White Lines S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017067.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/CHS75bhUy0KknhZscsh1nMK5VN.jpg" audio-track="por" description="White Lines S01E02 — NETFLIX.",White Lines S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017068.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/qb6xmUX17ZAI7256spaFaW9p1vj.jpg" audio-track="por" description="White Lines S01E03 — NETFLIX.",White Lines S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017069.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fbVL0jARaOQJBp9b5jJ9R3kZ4tu.jpg" audio-track="por" description="White Lines S01E04 — NETFLIX.",White Lines S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017070.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qvOtkSEiPvjcaWme18yb6QaQBye.jpg" audio-track="por" description="White Lines S01E05 — NETFLIX.",White Lines S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017071.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/o5qvJps5RvMSUouAcaFAwVr5Bid.jpg" audio-track="por" description="White Lines S01E06 — NETFLIX.",White Lines S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017072.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/uO3X7G5vnPVUbEHN4PkCKqrEikm.jpg" audio-track="por" description="White Lines S01E07 — NETFLIX.",White Lines S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017073.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/d0sdgvyuwBs8yxCy20dj4bWJ0Ym.jpg" audio-track="por" description="White Lines S01E08 — NETFLIX.",White Lines S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017074.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/iuh3ZKeQawRwMr7Gpxqm72rkGat.jpg" audio-track="por" description="White Lines S01E09 — NETFLIX.",White Lines S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017075.mp4
+#EXTINF:0 type="video" tvg-name="White Lines S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/jIsRwVq1RL41GZV06mPVaJj68iy.jpg" audio-track="por" description="White Lines S01E10 — NETFLIX.",White Lines S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2017076.mp4

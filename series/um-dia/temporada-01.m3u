@@ -1,0 +1,43 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Um Dia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1EvCd9C2hjRFBNOuRJJ3QlWXdiu.jpg" audio-track="por" description="Um Dia S01E01 — NETFLIX.",Um Dia S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389458.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cW1jzVfCOuwvXjUbnfnktMpFh6x.jpg" audio-track="por" description="Um Dia S01E02 — NETFLIX.",Um Dia S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389459.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jJDgSeDJ2aDQgi7HI19vTjwwfTU.jpg" audio-track="por" description="Um Dia S01E03 — NETFLIX.",Um Dia S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389460.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cwQdM99mpBAaL3NdBec6MVaxCBv.jpg" audio-track="por" description="Um Dia S01E04 — NETFLIX.",Um Dia S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389461.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/40yNDXbFE7p7BOYS3Wj1xVUEeug.jpg" audio-track="por" description="Um Dia S01E05 — NETFLIX.",Um Dia S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389462.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/pImJ56ZlUIfUicoxJef4OFnJFPN.jpg" audio-track="por" description="Um Dia S01E06 — NETFLIX.",Um Dia S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389463.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/l4VFWg5gLWqOx46Qt6XSBT8WWrl.jpg" audio-track="por" description="Um Dia S01E07 — NETFLIX.",Um Dia S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389464.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/fyJ4XN3rcLnUufmBamxFKGY087H.jpg" audio-track="por" description="Um Dia S01E08 — NETFLIX.",Um Dia S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389465.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/tPljN0rHJTU2e8hj8UDavV1jsnz.jpg" audio-track="por" description="Um Dia S01E09 — NETFLIX.",Um Dia S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389466.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/WRNXpG5ywfc4toGNySIxYXHUvm.jpg" audio-track="por" description="Um Dia S01E10 — NETFLIX.",Um Dia S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389467.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/pRVF7olO9PFw1JjtzMGVbRvP48P.jpg" audio-track="por" description="Um Dia S01E11 — NETFLIX.",Um Dia S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389468.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/7uUAvTg8zd8Q57WeO5XE3K3W9HQ.jpg" audio-track="por" description="Um Dia S01E12 — NETFLIX.",Um Dia S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389469.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/wHlzsW4dpuhdmGKoPKHtoQZRtYE.jpg" audio-track="por" description="Um Dia S01E13 — NETFLIX.",Um Dia S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389470.mp4
+#EXTINF:0 type="video" tvg-name="Um Dia S01E14" tvg-logo="https://image.tmdb.org/t/p/w300/rENGz6QcH56EVah01YXpgizyBGC.jpg" audio-track="por" description="Um Dia S01E14 — NETFLIX.",Um Dia S01E14
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2389471.mp4

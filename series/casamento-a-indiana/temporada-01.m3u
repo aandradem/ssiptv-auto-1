@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pa0Tu0CwCBF6QBpqaT0aFAwTOYz.jpg" audio-track="por" description="Casamento à Indiana S01E01 — NETFLIX.",Casamento à Indiana S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400177.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/prKzOYMWEWYNExUbUsdCxRhK657.jpg" audio-track="por" description="Casamento à Indiana S01E02 — NETFLIX.",Casamento à Indiana S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400178.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7ksYxINcg9GtZgBvH8WnTJIImT1.jpg" audio-track="por" description="Casamento à Indiana S01E03 — NETFLIX.",Casamento à Indiana S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400179.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zIxIqCv0S2I1nx41RAHsmo17K19.jpg" audio-track="por" description="Casamento à Indiana S01E04 — NETFLIX.",Casamento à Indiana S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400180.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kkUKxO08SA6glf18kEkCSwunzve.jpg" audio-track="por" description="Casamento à Indiana S01E05 — NETFLIX.",Casamento à Indiana S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400181.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wBMg57NMRl6HXhJIicqM003EBT9.jpg" audio-track="por" description="Casamento à Indiana S01E06 — NETFLIX.",Casamento à Indiana S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400182.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/8wr1UQ059q8im5jkAxjm71uFxHA.jpg" audio-track="por" description="Casamento à Indiana S01E07 — NETFLIX.",Casamento à Indiana S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400183.mp4
+#EXTINF:0 type="video" tvg-name="Casamento à Indiana S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/dvP8X50GNFnLB2zLqGCn4JM0fUK.jpg" audio-track="por" description="Casamento à Indiana S01E08 — NETFLIX.",Casamento à Indiana S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400184.mp4

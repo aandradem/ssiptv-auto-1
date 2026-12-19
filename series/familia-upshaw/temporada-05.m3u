@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/ppchIxnRYG4WiAPd7fvTKuD1hk4.jpg" audio-track="por" description="Família Upshaw S05E01 — NETFLIX.",Família Upshaw S05E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021870.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/vXfH7Q93HGciGXKk1yGLoHezQkM.jpg" audio-track="por" description="Família Upshaw S05E02 — NETFLIX.",Família Upshaw S05E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021871.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/2HyChO4rMMpbuzmXxpiqyHJMOcs.jpg" audio-track="por" description="Família Upshaw S05E03 — NETFLIX.",Família Upshaw S05E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021872.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/n8qr9HOuwVMM5b87RTpYKDOoIoO.jpg" audio-track="por" description="Família Upshaw S05E04 — NETFLIX.",Família Upshaw S05E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021873.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/iy1iIyZCffSrVLf4Er8V1I3qhcY.jpg" audio-track="por" description="Família Upshaw S05E05 — NETFLIX.",Família Upshaw S05E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021874.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/4rZ540DiWnMtsFZfWtdoRhmWIrN.jpg" audio-track="por" description="Família Upshaw S05E06 — NETFLIX.",Família Upshaw S05E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021875.mp4

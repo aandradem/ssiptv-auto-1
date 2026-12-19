@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1p8Rqrsxql5dt27FEqVunlb3nI6.jpg" audio-track="por" description="Alto Mar S01E01 — NETFLIX.",Alto Mar S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928254.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hZ6pb3Mzu48t4bLN3jQZWwgBmnW.jpg" audio-track="por" description="Alto Mar S01E02 — NETFLIX.",Alto Mar S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928255.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/k2fyrWrfbIColwH9Amq3tOphpQA.jpg" audio-track="por" description="Alto Mar S01E03 — NETFLIX.",Alto Mar S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928256.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6rkZhZOOJHgRhbiC2KNuN65FtaV.jpg" audio-track="por" description="Alto Mar S01E04 — NETFLIX.",Alto Mar S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928257.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vV7qOREuEYVcoTjcSSYswjle1PP.jpg" audio-track="por" description="Alto Mar S01E05 — NETFLIX.",Alto Mar S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928258.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7LwIZtHDR5oDdP5upftUXa2QOTm.jpg" audio-track="por" description="Alto Mar S01E06 — NETFLIX.",Alto Mar S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928259.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/nWSmlhBfgrDxydGBgUcipIj4YmK.jpg" audio-track="por" description="Alto Mar S01E07 — NETFLIX.",Alto Mar S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928260.mp4
+#EXTINF:0 type="video" tvg-name="Alto Mar S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/93ObnBI0wgA50Eq9yuCOZDmqlqt.jpg" audio-track="por" description="Alto Mar S01E08 — NETFLIX.",Alto Mar S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928261.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/AreUldTLWKOcunX6Qy5wVpDFcNt.jpg" audio-track="por" description="Mecânica em Família S01E01 — NETFLIX.",Mecânica em Família S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922698.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hJBoULxulfa0EO9x2WMFlJpm0jr.jpg" audio-track="por" description="Mecânica em Família S01E02 — NETFLIX.",Mecânica em Família S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922699.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kb0ESds5tkNV79OeHurjqlWPuYb.jpg" audio-track="por" description="Mecânica em Família S01E03 — NETFLIX.",Mecânica em Família S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922700.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bz5PmsTfJh6JC3p3GQZKGENChDZ.jpg" audio-track="por" description="Mecânica em Família S01E04 — NETFLIX.",Mecânica em Família S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922701.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/a1Ud6VpSHY0cBh5cFKEF3cq4KVw.jpg" audio-track="por" description="Mecânica em Família S01E05 — NETFLIX.",Mecânica em Família S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922702.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tPxEweeUrjGRkxq3BpF0H7wFGkV.jpg" audio-track="por" description="Mecânica em Família S01E06 — NETFLIX.",Mecânica em Família S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922703.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jzjP82PVIEXP3MEMXpsvujcDBL9.jpg" audio-track="por" description="Mecânica em Família S01E07 — NETFLIX.",Mecânica em Família S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922704.mp4
+#EXTINF:0 type="video" tvg-name="Mecânica em Família S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/aUWWtiuTe70woVVJbkAKHp5Y4Tc.jpg" audio-track="por" description="Mecânica em Família S01E08 — NETFLIX.",Mecânica em Família S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922705.mp4

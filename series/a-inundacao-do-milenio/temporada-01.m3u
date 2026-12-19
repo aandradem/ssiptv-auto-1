@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cUqYRKRMDLFArN2XoMW8XawQhjh.jpg" audio-track="por" description="A Inundação do Milênio S01E01 — NETFLIX.",A Inundação do Milênio S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924487.mp4
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/o8P6j88sElEENuCd4InG50XJfGL.jpg" audio-track="por" description="A Inundação do Milênio S01E02 — NETFLIX.",A Inundação do Milênio S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924488.mp4
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/e4m15eO63HYu6hff91dUNlvZAOS.jpg" audio-track="por" description="A Inundação do Milênio S01E03 — NETFLIX.",A Inundação do Milênio S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924489.mp4
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/lB9YT0WvAqgjirv5NTz5uh4B9LU.jpg" audio-track="por" description="A Inundação do Milênio S01E04 — NETFLIX.",A Inundação do Milênio S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924490.mp4
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/utxYyuGJXi0ijMO2ceq2kBJEymJ.jpg" audio-track="por" description="A Inundação do Milênio S01E05 — NETFLIX.",A Inundação do Milênio S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924491.mp4
+#EXTINF:0 type="video" tvg-name="A Inundação do Milênio S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tzFtTUz03Dje5pnT4yNJrnUY5ai.jpg" audio-track="por" description="A Inundação do Milênio S01E06 — NETFLIX.",A Inundação do Milênio S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924492.mp4

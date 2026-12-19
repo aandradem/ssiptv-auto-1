@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E01" tvg-logo="https://image.tmdb.org/t/p/w300/yK0YQ2OaHJqpCJxA1SbUflquB9c.jpg" audio-track="por" description="Queer Eye S06E01 — NETFLIX.",Queer Eye S06E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859909.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E02" tvg-logo="https://image.tmdb.org/t/p/w300/nAgBiBvPoRK5JrsA2RugEz01Du2.jpg" audio-track="por" description="Queer Eye S06E02 — NETFLIX.",Queer Eye S06E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859911.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E03" tvg-logo="https://image.tmdb.org/t/p/w300/7kfGL8e9o5b9VeLzSK6JYrgvxgR.jpg" audio-track="por" description="Queer Eye S06E03 — NETFLIX.",Queer Eye S06E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859912.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E04" tvg-logo="https://image.tmdb.org/t/p/w300/s5lyrM7p5QO8cPUnTskGG8dVdif.jpg" audio-track="por" description="Queer Eye S06E04 — NETFLIX.",Queer Eye S06E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859913.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E05" tvg-logo="https://image.tmdb.org/t/p/w300/9dQmwXMv7xA0NWbyKw8uDMIOUIQ.jpg" audio-track="por" description="Queer Eye S06E05 — NETFLIX.",Queer Eye S06E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859915.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E06" tvg-logo="https://image.tmdb.org/t/p/w300/bbZhhXOH1aA7er9CRjuFtCs7Reb.jpg" audio-track="por" description="Queer Eye S06E06 — NETFLIX.",Queer Eye S06E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859916.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E07" tvg-logo="https://image.tmdb.org/t/p/w300/mGIG2ZPZrpugbdDhUONZTWRc2Uo.jpg" audio-track="por" description="Queer Eye S06E07 — NETFLIX.",Queer Eye S06E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859918.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E08" tvg-logo="https://image.tmdb.org/t/p/w300/iO9v5aWBn5bTRmQ8HeXlzqksurP.jpg" audio-track="por" description="Queer Eye S06E08 — NETFLIX.",Queer Eye S06E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859919.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E09" tvg-logo="https://image.tmdb.org/t/p/w300/kFfzEJIlKiCGnwdqSYFpMfJujvc.jpg" audio-track="por" description="Queer Eye S06E09 — NETFLIX.",Queer Eye S06E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859920.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S06E10" tvg-logo="https://image.tmdb.org/t/p/w300/mzPmzDH0uOgbSuHxteRFoM77qMu.jpg" audio-track="por" description="Queer Eye S06E10 — NETFLIX.",Queer Eye S06E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859922.mp4

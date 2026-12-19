@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Gilmore Girls: Um Ano para Recordar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cq9xJEohKJVAhJOMEbt5NU82NH0.jpg" audio-track="por" description="Gilmore Girls: Um Ano para Recordar S01E01 — NETFLIX.",Gilmore Girls: Um Ano para Recordar S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030263.mp4
+#EXTINF:0 type="video" tvg-name="Gilmore Girls: Um Ano para Recordar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kIyncYz6vBS55JSgYzxUl9WAmY4.jpg" audio-track="por" description="Gilmore Girls: Um Ano para Recordar S01E02 — NETFLIX.",Gilmore Girls: Um Ano para Recordar S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030264.mp4
+#EXTINF:0 type="video" tvg-name="Gilmore Girls: Um Ano para Recordar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/eiOVBuEtflgXd5nWZNtLtbf8f6N.jpg" audio-track="por" description="Gilmore Girls: Um Ano para Recordar S01E03 — NETFLIX.",Gilmore Girls: Um Ano para Recordar S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030265.mp4
+#EXTINF:0 type="video" tvg-name="Gilmore Girls: Um Ano para Recordar S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9cj5cWLWhIXDAqXibormgPWHjZX.jpg" audio-track="por" description="Gilmore Girls: Um Ano para Recordar S01E04 — NETFLIX.",Gilmore Girls: Um Ano para Recordar S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030266.mp4

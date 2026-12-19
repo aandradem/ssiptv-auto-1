@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/73FDW1nbzJabByBje1SqjaWfsZB.jpg" audio-track="por" description="Namorado de Natal S02E01 — NETFLIX.",Namorado de Natal S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024676.mp4
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/wpkeIKZ0DU38w3RN7jGvuHLYwaQ.jpg" audio-track="por" description="Namorado de Natal S02E02 — NETFLIX.",Namorado de Natal S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024677.mp4
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/kAR6Hj2whUHarBkYH26EFQW3zQd.jpg" audio-track="por" description="Namorado de Natal S02E03 — NETFLIX.",Namorado de Natal S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024678.mp4
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/s3CxFO8kGAcBMQBJmHEJpmutzUk.jpg" audio-track="por" description="Namorado de Natal S02E04 — NETFLIX.",Namorado de Natal S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024679.mp4
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/vXtFeGKC4YoWN3wJEm2OLbbtlg.jpg" audio-track="por" description="Namorado de Natal S02E05 — NETFLIX.",Namorado de Natal S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024680.mp4
+#EXTINF:0 type="video" tvg-name="Namorado de Natal S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/eqUeAts6tzhti5YOb3cThmbNVQm.jpg" audio-track="por" description="Namorado de Natal S02E06 — NETFLIX.",Namorado de Natal S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024681.mp4

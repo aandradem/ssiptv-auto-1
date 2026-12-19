@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jYsVXqRo0bf7402XiiL4JZ4wxKc.jpg" audio-track="por" description="Minha Casa Repaginada S01E01 — NETFLIX.",Minha Casa Repaginada S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922368.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zxSyCBVtQhAb8mDYx6tFYTmmZeD.jpg" audio-track="por" description="Minha Casa Repaginada S01E02 — NETFLIX.",Minha Casa Repaginada S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922369.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jKFcJXkxYhPLsxINJOuIu6Axzvb.jpg" audio-track="por" description="Minha Casa Repaginada S01E03 — NETFLIX.",Minha Casa Repaginada S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922370.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8tDAo1W6JzHldF9F55j5y1Wwbl3.jpg" audio-track="por" description="Minha Casa Repaginada S01E04 — NETFLIX.",Minha Casa Repaginada S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922371.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/96NGd95obYji5hSERuPp0LIiNEh.jpg" audio-track="por" description="Minha Casa Repaginada S01E05 — NETFLIX.",Minha Casa Repaginada S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922372.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/yM23SCu2G8sdE9SYiu4cBMapigg.jpg" audio-track="por" description="Minha Casa Repaginada S01E06 — NETFLIX.",Minha Casa Repaginada S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922373.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kJiqNFuDVx3OU02Kg1Nct4OlOd5.jpg" audio-track="por" description="Minha Casa Repaginada S01E07 — NETFLIX.",Minha Casa Repaginada S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922374.mp4
+#EXTINF:0 type="video" tvg-name="Minha Casa Repaginada S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/9f8qCFyRqjhbEnbPE9eSlfFz5dW.jpg" audio-track="por" description="Minha Casa Repaginada S01E08 — NETFLIX.",Minha Casa Repaginada S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922375.mp4

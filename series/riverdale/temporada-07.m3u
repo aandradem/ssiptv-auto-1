@@ -1,0 +1,61 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Riverdale S07E01" tvg-logo="https://image.tmdb.org/t/p/w300/bwYhzeK1MVfH6SrLSEvTxuyGloT.jpg" audio-track="por" description="Riverdale S07E01 — NETFLIX.",Riverdale S07E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034401.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E02" tvg-logo="https://image.tmdb.org/t/p/w300/fKczZ5gDZTTagKijnLB3mkqVqhx.jpg" audio-track="por" description="Riverdale S07E02 — NETFLIX.",Riverdale S07E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034402.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E03" tvg-logo="https://image.tmdb.org/t/p/w300/hGw7Q0D25onFkP9hL3RhkA5DTxT.jpg" audio-track="por" description="Riverdale S07E03 — NETFLIX.",Riverdale S07E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034403.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E04" tvg-logo="https://image.tmdb.org/t/p/w300/hY2j5addIRECJ5VxXnSlgvkZ367.jpg" audio-track="por" description="Riverdale S07E04 — NETFLIX.",Riverdale S07E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034404.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E05" tvg-logo="https://image.tmdb.org/t/p/w300/eFaYKgmQYd7cq5ar5ACxAP3EGFN.jpg" audio-track="por" description="Riverdale S07E05 — NETFLIX.",Riverdale S07E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034405.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E06" tvg-logo="https://image.tmdb.org/t/p/w300/wnTNfC1YHoWcrWIjA3bhU40wE7G.jpg" audio-track="por" description="Riverdale S07E06 — NETFLIX.",Riverdale S07E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034406.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E07" tvg-logo="https://image.tmdb.org/t/p/w300/9naVppZpsBauMvSsdaAGvESDPVO.jpg" audio-track="por" description="Riverdale S07E07 — NETFLIX.",Riverdale S07E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034407.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E08" tvg-logo="https://image.tmdb.org/t/p/w300/kl3Qg9wzwUR2XrtYcBwErP2Bh2Y.jpg" audio-track="por" description="Riverdale S07E08 — NETFLIX.",Riverdale S07E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034408.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E09" tvg-logo="https://image.tmdb.org/t/p/w300/ibvkIcFuECEDzQuzMhCbD4Eg9ex.jpg" audio-track="por" description="Riverdale S07E09 — NETFLIX.",Riverdale S07E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034409.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E10" tvg-logo="https://image.tmdb.org/t/p/w300/srsh24yiGOoaggLLvKBbyxkuoak.jpg" audio-track="por" description="Riverdale S07E10 — NETFLIX.",Riverdale S07E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034410.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E11" tvg-logo="https://image.tmdb.org/t/p/w300/qz80IxWODSPVPz1b25LzUPl3uxB.jpg" audio-track="por" description="Riverdale S07E11 — NETFLIX.",Riverdale S07E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034411.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E12" tvg-logo="https://image.tmdb.org/t/p/w300/8gekLRugqszY64G2Lr5tLOEIjgA.jpg" audio-track="por" description="Riverdale S07E12 — NETFLIX.",Riverdale S07E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034412.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E13" tvg-logo="https://image.tmdb.org/t/p/w300/1jmeKf3C038oOHE57RSifMIg5z5.jpg" audio-track="por" description="Riverdale S07E13 — NETFLIX.",Riverdale S07E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034413.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E14" tvg-logo="https://image.tmdb.org/t/p/w300/bGDfy4AjIZkBTV3JpRMSeUaMpjt.jpg" audio-track="por" description="Riverdale S07E14 — NETFLIX.",Riverdale S07E14
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034414.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E15" tvg-logo="https://image.tmdb.org/t/p/w300/5HKltbDLElW4dTceLlpp2Bwutao.jpg" audio-track="por" description="Riverdale S07E15 — NETFLIX.",Riverdale S07E15
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034415.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E16" tvg-logo="https://image.tmdb.org/t/p/w300/iBjTQgEK87UOUmHoHfzZNbnjbkg.jpg" audio-track="por" description="Riverdale S07E16 — NETFLIX.",Riverdale S07E16
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034416.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E17" tvg-logo="https://image.tmdb.org/t/p/w300/ikWQSYmd1fTWDjvbGBKjJLsH4Yt.jpg" audio-track="por" description="Riverdale S07E17 — NETFLIX.",Riverdale S07E17
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034417.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E18" tvg-logo="https://image.tmdb.org/t/p/w300/uY3MHHltuKBFuAw8wn1aFLf2DW1.jpg" audio-track="por" description="Riverdale S07E18 — NETFLIX.",Riverdale S07E18
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034418.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E19" tvg-logo="https://image.tmdb.org/t/p/w300/cPsWccszLHF9r336NNZL5Qxibbn.jpg" audio-track="por" description="Riverdale S07E19 — NETFLIX.",Riverdale S07E19
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034419.mp4
+#EXTINF:0 type="video" tvg-name="Riverdale S07E20" tvg-logo="https://image.tmdb.org/t/p/w300/OrtjXZmvx03MKjxRe3goJGKN3h.jpg" audio-track="por" description="Riverdale S07E20 — NETFLIX.",Riverdale S07E20
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034420.mp4

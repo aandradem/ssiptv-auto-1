@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Longe Demais S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gW1c0R2N32EE7CnibVgHekFS3Qn.jpg" audio-track="por" description="Longe Demais S01E01 — NETFLIX.",Longe Demais S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924000.mp4
+#EXTINF:0 type="video" tvg-name="Longe Demais S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rlEKNyFNbzdkNoCrCZcqFu5KjMz.jpg" audio-track="por" description="Longe Demais S01E02 — NETFLIX.",Longe Demais S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924001.mp4
+#EXTINF:0 type="video" tvg-name="Longe Demais S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2FFcUYCRe1JgFlAfPbFZh3T7l5h.jpg" audio-track="por" description="Longe Demais S01E03 — NETFLIX.",Longe Demais S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924002.mp4
+#EXTINF:0 type="video" tvg-name="Longe Demais S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8zdafNKs6Kq1g5z6JyEmjaZn8N0.jpg" audio-track="por" description="Longe Demais S01E04 — NETFLIX.",Longe Demais S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924003.mp4
+#EXTINF:0 type="video" tvg-name="Longe Demais S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9kdF0YX74YWNR5c4ixJz0fV2Sv5.jpg" audio-track="por" description="Longe Demais S01E05 — NETFLIX.",Longe Demais S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924004.mp4

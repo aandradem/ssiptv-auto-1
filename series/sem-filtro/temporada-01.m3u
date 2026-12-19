@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/usv72OffOmqNCDEgtgB3AtCrYdS.jpg" audio-track="por" description="Sem Filtro S01E01 — NETFLIX.",Sem Filtro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923579.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2j8klUEohweYzEKvojCIiRP04GC.jpg" audio-track="por" description="Sem Filtro S01E02 — NETFLIX.",Sem Filtro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923580.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xKleXkxZ4ISvcaTim786DACaSrd.jpg" audio-track="por" description="Sem Filtro S01E03 — NETFLIX.",Sem Filtro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923581.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uUUOnOhjhIJsKlSLNipragHN9CN.jpg" audio-track="por" description="Sem Filtro S01E04 — NETFLIX.",Sem Filtro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923582.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/snMaBzx4LIBPc5JCMlexB6P6VbJ.jpg" audio-track="por" description="Sem Filtro S01E05 — NETFLIX.",Sem Filtro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923583.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2o2s9wzx8UZH7MZbUYTRq4iVM7w.jpg" audio-track="por" description="Sem Filtro S01E06 — NETFLIX.",Sem Filtro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923584.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jx77VVd3CrGiGHrMrNslQRwnJvG.jpg" audio-track="por" description="Sem Filtro S01E07 — NETFLIX.",Sem Filtro S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923585.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8PYEyfCpjo96LKiwp4FjXaYfuz.jpg" audio-track="por" description="Sem Filtro S01E08 — NETFLIX.",Sem Filtro S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923586.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/zwQnygIgPv7cYrwk8wiPQDCYQs3.jpg" audio-track="por" description="Sem Filtro S01E09 — NETFLIX.",Sem Filtro S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923587.mp4
+#EXTINF:0 type="video" tvg-name="Sem Filtro S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/1GAAuuR2L0vGQhh6V6oX0riKx0D.jpg" audio-track="por" description="Sem Filtro S01E10 — NETFLIX.",Sem Filtro S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923588.mp4

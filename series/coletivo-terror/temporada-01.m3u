@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/voKUQcNYKIeaKFL8ov7Ic1ke2lp.jpg" audio-track="por" description="Coletivo Terror S01E01 — NETFLIX.",Coletivo Terror S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026191.mp4
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mml5jSVuromXQ60UaWOPbcITdMR.jpg" audio-track="por" description="Coletivo Terror S01E02 — NETFLIX.",Coletivo Terror S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026192.mp4
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7I1SN5LEDiOeQZGxBrrbnbsfKff.jpg" audio-track="por" description="Coletivo Terror S01E03 — NETFLIX.",Coletivo Terror S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026193.mp4
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gojyUFMY2FypdVmdYuUumd5hfq4.jpg" audio-track="por" description="Coletivo Terror S01E04 — NETFLIX.",Coletivo Terror S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026194.mp4
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/btHJ05NfdFqXTTgxLSU73HZhIcs.jpg" audio-track="por" description="Coletivo Terror S01E05 — NETFLIX.",Coletivo Terror S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026195.mp4
+#EXTINF:0 type="video" tvg-name="Coletivo Terror S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cxwjXhvVgOCTwMEoQ0KnbgUIu09.jpg" audio-track="por" description="Coletivo Terror S01E06 — NETFLIX.",Coletivo Terror S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026196.mp4

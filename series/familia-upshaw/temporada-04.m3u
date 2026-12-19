@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/l57de7BzSRhlU1q3c7dxjjFYBcx.jpg" audio-track="por" description="Família Upshaw S04E01 — NETFLIX.",Família Upshaw S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021864.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/yTUHfeU6Q1KhSfnkPfUfdSNFtgc.jpg" audio-track="por" description="Família Upshaw S04E02 — NETFLIX.",Família Upshaw S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021865.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/r9bWAqmAs1eCheHR2jubsvV9bbi.jpg" audio-track="por" description="Família Upshaw S04E03 — NETFLIX.",Família Upshaw S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021866.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/n0yvoHfAf0aREwgImIWQeBf9Oj2.jpg" audio-track="por" description="Família Upshaw S04E04 — NETFLIX.",Família Upshaw S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021867.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/r7KUEbwlP2s1CrHX3fzfbTgXziI.jpg" audio-track="por" description="Família Upshaw S04E05 — NETFLIX.",Família Upshaw S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021868.mp4
+#EXTINF:0 type="video" tvg-name="Família Upshaw S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/iLrkNckMl2RpBfTjjZ41baoGk5D.jpg" audio-track="por" description="Família Upshaw S04E06 — NETFLIX.",Família Upshaw S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021869.mp4

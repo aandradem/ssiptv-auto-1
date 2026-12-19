@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qPByu30PZo0JqWFzr3mY7kBH04C.jpg" audio-track="por" description="Inacreditavel S01E01 — NETFLIX.",Inacreditavel S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928283.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zEY2zDOVhHrp27Rudyt4QI5ut1H.jpg" audio-track="por" description="Inacreditavel S01E02 — NETFLIX.",Inacreditavel S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928284.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2G3mvoxNxXT2vR6WNQ7kxaiX6HO.jpg" audio-track="por" description="Inacreditavel S01E03 — NETFLIX.",Inacreditavel S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928285.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nxRyjaq5GD4cOEXlUr9D3J8rSJ.jpg" audio-track="por" description="Inacreditavel S01E04 — NETFLIX.",Inacreditavel S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928286.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6asq6RClc233jt0YtyavVAWJyar.jpg" audio-track="por" description="Inacreditavel S01E05 — NETFLIX.",Inacreditavel S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928287.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gtZJdWmjZyDW9fX43IePd9xpGC9.jpg" audio-track="por" description="Inacreditavel S01E06 — NETFLIX.",Inacreditavel S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928288.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/r6r5f8zbjEBXBnoRHoE8XPujuvU.jpg" audio-track="por" description="Inacreditavel S01E07 — NETFLIX.",Inacreditavel S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928289.mp4
+#EXTINF:0 type="video" tvg-name="Inacreditavel S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/hmhjFWbr1uhbzK65OjpSBCII2ND.jpg" audio-track="por" description="Inacreditavel S01E08 — NETFLIX.",Inacreditavel S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928290.mp4

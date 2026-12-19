@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Black Space S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lXK5uOWd2Bp4j23a1UzA7xb8DUi.jpg" audio-track="por" description="Black Space S01E01 — NETFLIX.",Black Space S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927159.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/t0ZPxtNusEvnDl6g1e5kKORsHxl.jpg" audio-track="por" description="Black Space S01E02 — NETFLIX.",Black Space S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927160.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xcNwOJ87RNPHpIJKbpluBZLo9x1.jpg" audio-track="por" description="Black Space S01E03 — NETFLIX.",Black Space S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927161.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vHDothhmR6h4xNjltVE6XdPhaoF.jpg" audio-track="por" description="Black Space S01E04 — NETFLIX.",Black Space S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927162.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eCCkIpkv8KaT36KZ6ftnCXAWTp8.jpg" audio-track="por" description="Black Space S01E05 — NETFLIX.",Black Space S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927163.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kHhz48Na8e7ArwdQbClrHhNAhK.jpg" audio-track="por" description="Black Space S01E06 — NETFLIX.",Black Space S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927164.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/w0iQS0cmPfbJmFs5HhTKt82qPqg.jpg" audio-track="por" description="Black Space S01E07 — NETFLIX.",Black Space S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927165.mp4
+#EXTINF:0 type="video" tvg-name="Black Space S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/e59fuBU547I7mnm11qwtYq9P871.jpg" audio-track="por" description="Black Space S01E08 — NETFLIX.",Black Space S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927166.mp4

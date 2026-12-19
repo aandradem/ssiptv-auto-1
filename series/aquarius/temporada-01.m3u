@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Aquarius S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bGG6lCxvBU2FQ9kw27TBhsDflFB.jpg" audio-track="por" description="Aquarius S01E01 — NETFLIX.",Aquarius S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026807.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/f7JzOHZCpV1az2u7BvDj1FJKV8H.jpg" audio-track="por" description="Aquarius S01E02 — NETFLIX.",Aquarius S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026808.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rzTDpfiO9U8r2nvsXu3mtZpjNwY.jpg" audio-track="por" description="Aquarius S01E03 — NETFLIX.",Aquarius S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026809.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xJK5S7F577D4408Cp39z5sEtnrf.jpg" audio-track="por" description="Aquarius S01E04 — NETFLIX.",Aquarius S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026810.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vL4Tf9QBfUz918qizU6QCGwFTne.jpg" audio-track="por" description="Aquarius S01E05 — NETFLIX.",Aquarius S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026811.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/n3tBZit8EMLPW5AXVkQMmTWbnLP.jpg" audio-track="por" description="Aquarius S01E06 — NETFLIX.",Aquarius S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026812.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hLSE3w0qLJzhRAtfS8pZxT0mMV4.jpg" audio-track="por" description="Aquarius S01E07 — NETFLIX.",Aquarius S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026813.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/f0T0YTPQ6nDbMqKS0gds7tnsvWb.jpg" audio-track="por" description="Aquarius S01E08 — NETFLIX.",Aquarius S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026814.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/1pKNHJO8nGTB6rrbUAjBYBIymVC.jpg" audio-track="por" description="Aquarius S01E09 — NETFLIX.",Aquarius S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026815.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/4pbkUofuYqgNWsQ1nwZu7HcVDiQ.jpg" audio-track="por" description="Aquarius S01E10 — NETFLIX.",Aquarius S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026816.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/1H34IcTzHYKGVuxOW4yHfNCzN9t.jpg" audio-track="por" description="Aquarius S01E11 — NETFLIX.",Aquarius S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026817.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/iiX0j4QU9lHV3fC9mFSq9HUY45V.jpg" audio-track="por" description="Aquarius S01E12 — NETFLIX.",Aquarius S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026818.mp4
+#EXTINF:0 type="video" tvg-name="Aquarius S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/iHxd7zZUgYlLEMB7IXQDvgho5Ss.jpg" audio-track="por" description="Aquarius S01E13 — NETFLIX.",Aquarius S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026819.mp4

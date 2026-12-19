@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Vince Staples Show S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hQLJtX0XPQeFrdy5LNmouKfkfGL.jpg" audio-track="por" description="The Vince Staples Show S01E01 — NETFLIX.",The Vince Staples Show S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920379.mp4
+#EXTINF:0 type="video" tvg-name="The Vince Staples Show S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kQIF6Sqsz0ipFRlVNhBRa3LNRIz.jpg" audio-track="por" description="The Vince Staples Show S01E02 — NETFLIX.",The Vince Staples Show S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920380.mp4
+#EXTINF:0 type="video" tvg-name="The Vince Staples Show S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cy4FmrWIW0YzUv8J1lboQddaTQs.jpg" audio-track="por" description="The Vince Staples Show S01E03 — NETFLIX.",The Vince Staples Show S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920381.mp4
+#EXTINF:0 type="video" tvg-name="The Vince Staples Show S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yBicEDIhPa30oN1VwURNYHjhBu5.jpg" audio-track="por" description="The Vince Staples Show S01E04 — NETFLIX.",The Vince Staples Show S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920382.mp4
+#EXTINF:0 type="video" tvg-name="The Vince Staples Show S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zwDzocfoXgBDxiUVFS8RfnykmmJ.jpg" audio-track="por" description="The Vince Staples Show S01E05 — NETFLIX.",The Vince Staples Show S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920383.mp4

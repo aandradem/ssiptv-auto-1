@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9qgwd08WLgv3MpZwLlmOiFy98Ll.jpg" audio-track="por" description="Arquivo 81 S01E01 — NETFLIX.",Arquivo 81 S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925835.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/q2tK0BPJdIgZqYTajTX33bv0622.jpg" audio-track="por" description="Arquivo 81 S01E02 — NETFLIX.",Arquivo 81 S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925836.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6kIlFeCnS9EIuF5isKc4FUJdtEW.jpg" audio-track="por" description="Arquivo 81 S01E03 — NETFLIX.",Arquivo 81 S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925837.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6lwdC5VKIcz90NwswG3Dy2aEIfp.jpg" audio-track="por" description="Arquivo 81 S01E04 — NETFLIX.",Arquivo 81 S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925838.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2ISpg1oZ7GgPgD0RErNXwwX5qS.jpg" audio-track="por" description="Arquivo 81 S01E05 — NETFLIX.",Arquivo 81 S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925839.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2jBdZfzc8eKX7gl4lcfXcYSnnAr.jpg" audio-track="por" description="Arquivo 81 S01E06 — NETFLIX.",Arquivo 81 S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925840.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/gJI9671HJYwMk8mGdXVvfPttPXC.jpg" audio-track="por" description="Arquivo 81 S01E07 — NETFLIX.",Arquivo 81 S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925841.mp4
+#EXTINF:0 type="video" tvg-name="Arquivo 81 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lf02lDoLoDqVVGGEbq38aWfxDo1.jpg" audio-track="por" description="Arquivo 81 S01E08 — NETFLIX.",Arquivo 81 S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925842.mp4

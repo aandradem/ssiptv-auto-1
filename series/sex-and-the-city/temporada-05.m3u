@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/tf9TtZD6bN7RxGX0Bf25BhFaOPO.jpg" audio-track="por" description="Sex and the City S05E01 — NETFLIX.",Sex and the City S05E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851616.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/nSNqG1Vm75CqWnHo6Jcr1Z1rhD2.jpg" audio-track="por" description="Sex and the City S05E02 — NETFLIX.",Sex and the City S05E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851617.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/9zL8YMymIK1g5S2duEEAZVGl9tz.jpg" audio-track="por" description="Sex and the City S05E03 — NETFLIX.",Sex and the City S05E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851618.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/sIpoLaeNY5qiy3Gipnf0aD7FC08.jpg" audio-track="por" description="Sex and the City S05E04 — NETFLIX.",Sex and the City S05E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851620.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/16eODP3iXLR7MREgrZvUIRFNOnB.jpg" audio-track="por" description="Sex and the City S05E05 — NETFLIX.",Sex and the City S05E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851621.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/f9d3RmYzpnRUJnPo17l0Rd5Jtoc.jpg" audio-track="por" description="Sex and the City S05E06 — NETFLIX.",Sex and the City S05E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851623.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/tXJBq5R6BI684c11XWA4vIFj3rn.jpg" audio-track="por" description="Sex and the City S05E07 — NETFLIX.",Sex and the City S05E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851624.mp4
+#EXTINF:0 type="video" tvg-name="Sex and the City S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/xEIRJRsUaVpp2TCHgwx1ypGsDmT.jpg" audio-track="por" description="Sex and the City S05E08 — NETFLIX.",Sex and the City S05E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1851626.mp4

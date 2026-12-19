@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7fQdb4N8v9AocqlLsvwKlQNOUXr.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E01 — NETFLIX.",Sara A Mulher nas Sombras S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915974.mp4
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/743AqLm8mif2wu55U3XusJKMxoh.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E02 — NETFLIX.",Sara A Mulher nas Sombras S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915975.mp4
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/c2bmTGdMzVBTLRO0AS3zxocJfUw.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E03 — NETFLIX.",Sara A Mulher nas Sombras S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915976.mp4
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hLA9a4MaiGtt2NBNl8CX1hlhO6Z.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E04 — NETFLIX.",Sara A Mulher nas Sombras S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915977.mp4
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tbnalbUUC30CLPmjr48jDPM1BWB.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E05 — NETFLIX.",Sara A Mulher nas Sombras S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915978.mp4
+#EXTINF:0 type="video" tvg-name="Sara A Mulher nas Sombras S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7GPpHtBUqLA7wYXImaRJtVNHSGM.jpg" audio-track="por" description="Sara A Mulher nas Sombras S01E06 — NETFLIX.",Sara A Mulher nas Sombras S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915979.mp4

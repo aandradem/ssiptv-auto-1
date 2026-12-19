@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="KAOS S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jNLU9ztEbxqJ9yBoGKvOQ8ZT5nF.jpg" audio-track="por" description="KAOS S01E01 — NETFLIX.",KAOS S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919152.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6Kxf4KkkKuw8GBN75httOcUaOFx.jpg" audio-track="por" description="KAOS S01E02 — NETFLIX.",KAOS S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919153.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fUUPnz6u1QDYRkH2BtscEw00dad.jpg" audio-track="por" description="KAOS S01E03 — NETFLIX.",KAOS S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919154.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/o3sc8I2klnKN6tMuHfmcxY5SN4j.jpg" audio-track="por" description="KAOS S01E04 — NETFLIX.",KAOS S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919155.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/rD7qbkYFioo4O7M0PaJy7aA27Db.jpg" audio-track="por" description="KAOS S01E05 — NETFLIX.",KAOS S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919156.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gu1fujtgcLFusVE2IKXvyJ5roVF.jpg" audio-track="por" description="KAOS S01E06 — NETFLIX.",KAOS S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919157.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pOmTED332lionfOsy8dSuKJRZTu.jpg" audio-track="por" description="KAOS S01E07 — NETFLIX.",KAOS S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919158.mp4
+#EXTINF:0 type="video" tvg-name="KAOS S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/p42vWPhWZQwPwgaIAs31kDmuP6z.jpg" audio-track="por" description="KAOS S01E08 — NETFLIX.",KAOS S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919159.mp4

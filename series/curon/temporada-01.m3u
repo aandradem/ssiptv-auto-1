@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Curon S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rMFz1rAd3rQPWUOdeQrN86Nrt2C.jpg" audio-track="por" description="Curon S01E01 — NETFLIX.",Curon S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025901.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3vGctbz1XEarmt6UNkK8V2oicV8.jpg" audio-track="por" description="Curon S01E02 — NETFLIX.",Curon S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025902.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3YPz2oOtXA7ShlEXyN8wEke3eKU.jpg" audio-track="por" description="Curon S01E03 — NETFLIX.",Curon S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025903.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9XXl6gfq0zOYfK9eZwCUjsPHq6W.jpg" audio-track="por" description="Curon S01E04 — NETFLIX.",Curon S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025904.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jA4hsMetco92S1sSRkhMfrY9H77.jpg" audio-track="por" description="Curon S01E05 — NETFLIX.",Curon S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025905.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9SOWGnG04PW41cBg4OcgFYRk3se.jpg" audio-track="por" description="Curon S01E06 — NETFLIX.",Curon S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025906.mp4
+#EXTINF:0 type="video" tvg-name="Curon S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/4TBgyhzD4C39kWSBvLjmV4tilPg.jpg" audio-track="por" description="Curon S01E07 — NETFLIX.",Curon S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025907.mp4

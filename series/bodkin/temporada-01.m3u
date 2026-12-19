@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bodkin S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/A3HziQTgZ1T8bSshIutxicktJIh.jpg" audio-track="por" description="Bodkin S01E01 — NETFLIX.",Bodkin S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920124.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nelltNrTFg4HbxbZDnSwLo2F8vp.jpg" audio-track="por" description="Bodkin S01E02 — NETFLIX.",Bodkin S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920125.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4BzzHxLrrkLTljwB4ujgFFYbPN2.jpg" audio-track="por" description="Bodkin S01E03 — NETFLIX.",Bodkin S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920126.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xNkDzgpZ5rUO7IYVVzaNZkpLreQ.jpg" audio-track="por" description="Bodkin S01E04 — NETFLIX.",Bodkin S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920127.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6NYXbhWbZSwKGEXIdff9XJG0sIu.jpg" audio-track="por" description="Bodkin S01E05 — NETFLIX.",Bodkin S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920128.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/atIefJZSmXk6jWhrNoNk4EjDbIr.jpg" audio-track="por" description="Bodkin S01E06 — NETFLIX.",Bodkin S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920129.mp4
+#EXTINF:0 type="video" tvg-name="Bodkin S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/28rFLEygKX9WgmYS4pKpECoEG0y.jpg" audio-track="por" description="Bodkin S01E07 — NETFLIX.",Bodkin S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920130.mp4

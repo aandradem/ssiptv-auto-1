@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sean Combs O Acerto de Contas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tj23et4SWeIMRhXgPS3xDrWGbO7.jpg" audio-track="por" description="Sean Combs O Acerto de Contas S01E01 — NETFLIX.",Sean Combs O Acerto de Contas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049460.mp4
+#EXTINF:0 type="video" tvg-name="Sean Combs O Acerto de Contas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2SuRa8vrTX6fwU5aNBWCasQPLNF.jpg" audio-track="por" description="Sean Combs O Acerto de Contas S01E02 — NETFLIX.",Sean Combs O Acerto de Contas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049461.mp4
+#EXTINF:0 type="video" tvg-name="Sean Combs O Acerto de Contas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sz5jV1tOBDXguc2SP1xXz1RZHGu.jpg" audio-track="por" description="Sean Combs O Acerto de Contas S01E03 — NETFLIX.",Sean Combs O Acerto de Contas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049462.mp4
+#EXTINF:0 type="video" tvg-name="Sean Combs O Acerto de Contas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ndTOHfOzaDmuAwR6z7hI7xG2Qgt.jpg" audio-track="por" description="Sean Combs O Acerto de Contas S01E04 — NETFLIX.",Sean Combs O Acerto de Contas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2049463.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g9joPAsO0G0nLkHRw5y6nYzteqr.jpg" audio-track="por" description="Young Famous e African S01E01 — NETFLIX.",Young Famous e African S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056464.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ajiy7hAi6gxX8MwqBqMN7dECGt6.jpg" audio-track="por" description="Young Famous e African S01E02 — NETFLIX.",Young Famous e African S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056465.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/60qATBfYGXtK31C577oowzmtLOP.jpg" audio-track="por" description="Young Famous e African S01E03 — NETFLIX.",Young Famous e African S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056466.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/LUnK9rAIhE6Ct6AExhOpzySes0.jpg" audio-track="por" description="Young Famous e African S01E04 — NETFLIX.",Young Famous e African S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056467.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7Uz5vKV9f1mUVE5jnDndkJ9CT8f.jpg" audio-track="por" description="Young Famous e African S01E05 — NETFLIX.",Young Famous e African S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056468.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/coXZVai4xh2zNfGsYZ2eeGfJndZ.jpg" audio-track="por" description="Young Famous e African S01E06 — NETFLIX.",Young Famous e African S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056469.mp4
+#EXTINF:0 type="video" tvg-name="Young Famous e African S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iwDyjW6D1WujlNh3AKs29jWV8b8.jpg" audio-track="por" description="Young Famous e African S01E07 — NETFLIX.",Young Famous e African S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2056470.mp4

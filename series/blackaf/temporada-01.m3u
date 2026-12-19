@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="#blackAF S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lSqvCVROgAQ1u1N5IAIBGrBCTjp.jpg" audio-track="por" description="#blackAF S01E01 — NETFLIX.",#blackAF S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344883.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qDegRyop90ceH0rjGg02M98c9KS.jpg" audio-track="por" description="#blackAF S01E02 — NETFLIX.",#blackAF S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344884.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/p17NdHni5fWNXQOliNWO2OflA3Q.jpg" audio-track="por" description="#blackAF S01E03 — NETFLIX.",#blackAF S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344885.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vVDyfsFmdI0Pjzi4Hj8BaRGtY1a.jpg" audio-track="por" description="#blackAF S01E04 — NETFLIX.",#blackAF S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344886.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/aV2DsyVZmnefvnxKb56wRo5KsXD.jpg" audio-track="por" description="#blackAF S01E05 — NETFLIX.",#blackAF S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344887.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5upBh3StdgX4LeWUV6uzIY2l9So.jpg" audio-track="por" description="#blackAF S01E06 — NETFLIX.",#blackAF S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344888.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yfpLonCO4zxe19k0B6rdA0y6MHX.jpg" audio-track="por" description="#blackAF S01E07 — NETFLIX.",#blackAF S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344889.mp4
+#EXTINF:0 type="video" tvg-name="#blackAF S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/rfkXJPFKzR7owcooIpj4cMy34Xk.jpg" audio-track="por" description="#blackAF S01E08 — NETFLIX.",#blackAF S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2344890.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/SkwTyZq1toxkawGoDDZe5SgTN5.jpg" audio-track="por" description="O Rei dos Pneus S01E01 — NETFLIX.",O Rei dos Pneus S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920050.mp4
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/67mGU7B7EPYngHrJuYJFxVRBmVV.jpg" audio-track="por" description="O Rei dos Pneus S01E02 — NETFLIX.",O Rei dos Pneus S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920051.mp4
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/5tvjps7OqLB0V5kYEkU0IVxjXxd.jpg" audio-track="por" description="O Rei dos Pneus S01E03 — NETFLIX.",O Rei dos Pneus S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920052.mp4
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qomyL1QQByXvf1RrcKhYxsgDvB4.jpg" audio-track="por" description="O Rei dos Pneus S01E04 — NETFLIX.",O Rei dos Pneus S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920053.mp4
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jYSY3TdXDcLq88dhh8eWyV77DPH.jpg" audio-track="por" description="O Rei dos Pneus S01E05 — NETFLIX.",O Rei dos Pneus S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920054.mp4
+#EXTINF:0 type="video" tvg-name="O Rei dos Pneus S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2T5fle4lsQQFUWAevePAepek6CW.jpg" audio-track="por" description="O Rei dos Pneus S01E06 — NETFLIX.",O Rei dos Pneus S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920055.mp4

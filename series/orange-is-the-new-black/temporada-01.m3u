@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g8EpHVZZn0LJvRW7raCSkfO17mE.jpg" audio-track="por" description="Orange Is The New Black S01E01 — NETFLIX.",Orange Is The New Black S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004001.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mbLSYxzuC9AyVmWEoTTizPS7c3y.jpg" audio-track="por" description="Orange Is The New Black S01E02 — NETFLIX.",Orange Is The New Black S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004002.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4DAE2Afsop5NYJIR27WcRep3PF9.jpg" audio-track="por" description="Orange Is The New Black S01E03 — NETFLIX.",Orange Is The New Black S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004003.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/eCxIEhDguoaIpoIHct0QeTGjSRH.jpg" audio-track="por" description="Orange Is The New Black S01E04 — NETFLIX.",Orange Is The New Black S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004004.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ZUQMlwisANsGExqFy3xiAncO4o.jpg" audio-track="por" description="Orange Is The New Black S01E05 — NETFLIX.",Orange Is The New Black S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004005.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/pHL87ffFnhbAziM7S9jnHet6EN5.jpg" audio-track="por" description="Orange Is The New Black S01E06 — NETFLIX.",Orange Is The New Black S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004006.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/qy9fJf1LTieUEcZqKnlBU1y1SxT.jpg" audio-track="por" description="Orange Is The New Black S01E07 — NETFLIX.",Orange Is The New Black S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004007.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/fIbkhhqGNGCq01aSn5vKhqOhtIL.jpg" audio-track="por" description="Orange Is The New Black S01E08 — NETFLIX.",Orange Is The New Black S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004008.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/bdcoyRcv1aQKW0CyRYOmWhHykEW.jpg" audio-track="por" description="Orange Is The New Black S01E09 — NETFLIX.",Orange Is The New Black S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004009.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7iBAq85IZAiNn3bQhAueCj421t0.jpg" audio-track="por" description="Orange Is The New Black S01E10 — NETFLIX.",Orange Is The New Black S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004010.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/gt0YGGOjWY1MMiC6IvQWNrnJZvb.jpg" audio-track="por" description="Orange Is The New Black S01E11 — NETFLIX.",Orange Is The New Black S01E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004011.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/xNl7oihTm2PQB9V3LR3fNhnL2Ug.jpg" audio-track="por" description="Orange Is The New Black S01E12 — NETFLIX.",Orange Is The New Black S01E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004012.mp4
+#EXTINF:0 type="video" tvg-name="Orange Is The New Black S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/za4SjyamKLOHLwDVUPjStYZfayL.jpg" audio-track="por" description="Orange Is The New Black S01E13 — NETFLIX.",Orange Is The New Black S01E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004013.mp4

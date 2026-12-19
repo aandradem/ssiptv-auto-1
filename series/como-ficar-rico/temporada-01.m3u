@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/evEFBHrxELCTsKPY5ScATN2rQZz.jpg" audio-track="por" description="Como Ficar Rico S01E01 — NETFLIX.",Como Ficar Rico S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922846.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yqNN2Picmwv4CRcV1j8TF60U1AJ.jpg" audio-track="por" description="Como Ficar Rico S01E02 — NETFLIX.",Como Ficar Rico S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922847.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bgtfyd05b1mLalLpg6A7z0frbJR.jpg" audio-track="por" description="Como Ficar Rico S01E03 — NETFLIX.",Como Ficar Rico S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922848.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vpiUmy9AFPMHMp5lrtvBHVnoGCE.jpg" audio-track="por" description="Como Ficar Rico S01E04 — NETFLIX.",Como Ficar Rico S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922849.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5haq8yWQdDGrKXyOUKHSWGzaGGm.jpg" audio-track="por" description="Como Ficar Rico S01E05 — NETFLIX.",Como Ficar Rico S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922850.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dsYnzYzu0EGs30Z1GsZekP8TXgL.jpg" audio-track="por" description="Como Ficar Rico S01E06 — NETFLIX.",Como Ficar Rico S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922851.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/2mWcGrWGtTVcAn0WdDpnHxUe7qz.jpg" audio-track="por" description="Como Ficar Rico S01E07 — NETFLIX.",Como Ficar Rico S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922852.mp4
+#EXTINF:0 type="video" tvg-name="Como Ficar Rico S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/l1oIGMYk0lOJxvu4kLzGJXiU3dr.jpg" audio-track="por" description="Como Ficar Rico S01E08 — NETFLIX.",Como Ficar Rico S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922853.mp4

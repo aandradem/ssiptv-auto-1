@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Sinner S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/1YUWoFEigdjTueQGTnYUyLdb4wE.jpg" audio-track="por" description="The Sinner S02E01 — NETFLIX.",The Sinner S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012004.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/x177PgpjHwUetomYrIGR22uwjCz.jpg" audio-track="por" description="The Sinner S02E02 — NETFLIX.",The Sinner S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012005.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/mjPSCVim8MsALYlKh8YZqQ0wQxF.jpg" audio-track="por" description="The Sinner S02E03 — NETFLIX.",The Sinner S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012006.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/hakjuXPW6T1g3D2yjQ0fMX9UYgD.jpg" audio-track="por" description="The Sinner S02E04 — NETFLIX.",The Sinner S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012007.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/8Wq6GGQcyWWuCy2oDYXF95B1NB7.jpg" audio-track="por" description="The Sinner S02E05 — NETFLIX.",The Sinner S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012008.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/avJlkF4Dx4FROor8VnDfGQ0wJg0.jpg" audio-track="por" description="The Sinner S02E06 — NETFLIX.",The Sinner S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012009.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/AnmUPC91BDp9gALxtze9gXizFgw.jpg" audio-track="por" description="The Sinner S02E07 — NETFLIX.",The Sinner S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012010.mp4
+#EXTINF:0 type="video" tvg-name="The Sinner S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/ccLQskTPEqr3OKJOli4rwwJiUou.jpg" audio-track="por" description="The Sinner S02E08 — NETFLIX.",The Sinner S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2012011.mp4

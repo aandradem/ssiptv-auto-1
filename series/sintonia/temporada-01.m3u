@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sintonia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3t0OVmeVHKV1hYRMmD0atY1hyCL.jpg" audio-track="por" description="Sintonia S01E01 — NETFLIX.",Sintonia S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021806.mp4
+#EXTINF:0 type="video" tvg-name="Sintonia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nFsuaUiGicHJJmLLdKi0bZalAkS.jpg" audio-track="por" description="Sintonia S01E02 — NETFLIX.",Sintonia S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021807.mp4
+#EXTINF:0 type="video" tvg-name="Sintonia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/wgCMiPbpbowrjscp5q17YJWWXcE.jpg" audio-track="por" description="Sintonia S01E03 — NETFLIX.",Sintonia S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021808.mp4
+#EXTINF:0 type="video" tvg-name="Sintonia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sWjsjl1sVF8M7dbwPONgCy49KaP.jpg" audio-track="por" description="Sintonia S01E04 — NETFLIX.",Sintonia S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021809.mp4
+#EXTINF:0 type="video" tvg-name="Sintonia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/iW9vTgLS9LKs60aiFT7elFIAI5B.jpg" audio-track="por" description="Sintonia S01E05 — NETFLIX.",Sintonia S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021810.mp4
+#EXTINF:0 type="video" tvg-name="Sintonia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/r29WM1T4Q0B12tdLZ7rTSnZijy7.jpg" audio-track="por" description="Sintonia S01E06 — NETFLIX.",Sintonia S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021811.mp4

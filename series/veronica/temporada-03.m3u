@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bom Dia, Verônica S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/6mthGC0uaLDa42gFHjhA8eQkoVt.jpg" audio-track="por" description="Verônica S03E01 — NETFLIX.",Verônica S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033997.mp4
+#EXTINF:0 type="video" tvg-name="Bom Dia, Verônica S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/y3HeD4ckv2GhpRQdgefxqIOkfSv.jpg" audio-track="por" description="Verônica S03E02 — NETFLIX.",Verônica S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033998.mp4
+#EXTINF:0 type="video" tvg-name="Bom Dia, Verônica S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/3MvDpIlZNyBCAk3CRFchOCmyHYq.jpg" audio-track="por" description="Verônica S03E03 — NETFLIX.",Verônica S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2033999.mp4

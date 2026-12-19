@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pesadelos da Natureza S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/njgMlD1s7pZuT2lWTJNCFsEQOUB.jpg" audio-track="por" description="Pesadelos da Natureza S01E01 — NETFLIX.",Pesadelos da Natureza S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009334.mp4
+#EXTINF:0 type="video" tvg-name="Pesadelos da Natureza S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1adKy5N8aNp1zFUEFyiUtng6zaZ.jpg" audio-track="por" description="Pesadelos da Natureza S01E02 — NETFLIX.",Pesadelos da Natureza S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009335.mp4
+#EXTINF:0 type="video" tvg-name="Pesadelos da Natureza S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b16aDj2SJkBZVTXx2PcxK2h0s8D.jpg" audio-track="por" description="Pesadelos da Natureza S01E03 — NETFLIX.",Pesadelos da Natureza S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009336.mp4

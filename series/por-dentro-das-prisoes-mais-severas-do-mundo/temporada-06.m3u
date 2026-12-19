@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Por Dentro das Prisoes Mais Severas do Mundo S06E01" tvg-logo="https://image.tmdb.org/t/p/w300/o0VfKXNhfz6bkYzeePIutRvTVSF.jpg" audio-track="por" description="Por Dentro das Prisoes Mais Severas do Mundo S06E01 — NETFLIX.",Por Dentro das Prisoes Mais Severas do Mundo S06E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1836191.mp4
+#EXTINF:0 type="video" tvg-name="Por Dentro das Prisoes Mais Severas do Mundo S06E02" tvg-logo="https://image.tmdb.org/t/p/w300/yeS2EE4AA0s97V8bFVL3025uLZM.jpg" audio-track="por" description="Por Dentro das Prisoes Mais Severas do Mundo S06E02 — NETFLIX.",Por Dentro das Prisoes Mais Severas do Mundo S06E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1836192.mp4
+#EXTINF:0 type="video" tvg-name="Por Dentro das Prisoes Mais Severas do Mundo S06E03" tvg-logo="https://image.tmdb.org/t/p/w300/z5BaQbHnHM9XTWAqgB2dBYVGjZL.jpg" audio-track="por" description="Por Dentro das Prisoes Mais Severas do Mundo S06E03 — NETFLIX.",Por Dentro das Prisoes Mais Severas do Mundo S06E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1836194.mp4
+#EXTINF:0 type="video" tvg-name="Por Dentro das Prisoes Mais Severas do Mundo S06E04" tvg-logo="https://image.tmdb.org/t/p/w300/uKXZZ96GjWS8182J85PT4UZnM6c.jpg" audio-track="por" description="Por Dentro das Prisoes Mais Severas do Mundo S06E04 — NETFLIX.",Por Dentro das Prisoes Mais Severas do Mundo S06E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1836195.mp4

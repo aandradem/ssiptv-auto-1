@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4RL8Jvhmr25SFYF3RF6x99DqHeB.jpg" audio-track="por" description="Mestres de Ferro S01E01 — NETFLIX.",Mestres de Ferro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927040.mp4
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9NTl7cZXwZNrmX5JXnuSTb4onUP.jpg" audio-track="por" description="Mestres de Ferro S01E02 — NETFLIX.",Mestres de Ferro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927041.mp4
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vvZ4zCwGZxnDlf8dwjf7jiNWZb8.jpg" audio-track="por" description="Mestres de Ferro S01E03 — NETFLIX.",Mestres de Ferro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927042.mp4
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mH2BZ7h1JnrdNFWpcfU3s3obzkk.jpg" audio-track="por" description="Mestres de Ferro S01E04 — NETFLIX.",Mestres de Ferro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927043.mp4
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/myzicRs89w6YsTmnuJWBG6F6PuK.jpg" audio-track="por" description="Mestres de Ferro S01E05 — NETFLIX.",Mestres de Ferro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927044.mp4
+#EXTINF:0 type="video" tvg-name="Mestres de Ferro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qdv3RleYWYwb0UCIMP7irKdzCxv.jpg" audio-track="por" description="Mestres de Ferro S01E06 — NETFLIX.",Mestres de Ferro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927045.mp4

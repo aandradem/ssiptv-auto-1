@@ -1,0 +1,15 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 01 (19 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 02 (25 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 03 (26 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 04 (25 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 05 (26 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 06 (26 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rl0XPi2KhIakUdXi1WDQw9hA8r5.jpg" description="Jornada nas Estrelas A Nova Missao - Temporada 07 (25 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jornada-nas-estrelas-a-nova-missao/temporada-07.m3u

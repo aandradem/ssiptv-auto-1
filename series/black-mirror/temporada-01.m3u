@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Black Mirror S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9w27Lgeq8KVxhz4ysygT6ranxf1.jpg" audio-track="por" description="Black Mirror S01E01 — NETFLIX.",Black Mirror S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021963.mp4
+#EXTINF:0 type="video" tvg-name="Black Mirror S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/c62HKSbeTRkatK223O3m58CmmPd.jpg" audio-track="por" description="Black Mirror S01E02 — NETFLIX.",Black Mirror S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021964.mp4
+#EXTINF:0 type="video" tvg-name="Black Mirror S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4PWu1S4RME6RnGSJUJuuSz19R2G.jpg" audio-track="por" description="Black Mirror S01E03 — NETFLIX.",Black Mirror S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2021965.mp4

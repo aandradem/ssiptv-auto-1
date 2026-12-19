@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nmHPxj8SiOU0Rr27uJGqrwJhjUZ.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E01 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924373.mp4
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uk5OaridGjC5t4BWE66a8CAp9LF.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E02 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924374.mp4
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1sEYrx3okoB3gLor6wsVKBmaryB.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E03 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924375.mp4
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7ZPiGKgR7AQaBEfy5yVg0jFqH87.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E04 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924376.mp4
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4IB4Hvh4gL47NlJjKJFD6QSPRRb.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E05 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924377.mp4
+#EXTINF:0 type="video" tvg-name="Notre-Dame: Catedral em Chamas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/bzNy3kGHe5T1pvcnC5X1bg0QrQb.jpg" audio-track="por" description="Notre-Dame: Catedral em Chamas S01E06 — NETFLIX.",Notre-Dame: Catedral em Chamas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924378.mp4

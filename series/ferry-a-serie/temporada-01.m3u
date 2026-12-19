@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oQoeP7ggQhlVFfBn6G3VXe3uKKj.jpg" audio-track="por" description="Ferry A Serie S01E01 — NETFLIX.",Ferry A Serie S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921200.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bLCLffx3NBByaXnUr3HxrqvesS1.jpg" audio-track="por" description="Ferry A Serie S01E02 — NETFLIX.",Ferry A Serie S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921201.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vzFthmQ2RToNv0f9qxVSaJWmJFV.jpg" audio-track="por" description="Ferry A Serie S01E03 — NETFLIX.",Ferry A Serie S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921202.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oZ9wQjyTjU2RNkkuYcBWy4Cj2qT.jpg" audio-track="por" description="Ferry A Serie S01E04 — NETFLIX.",Ferry A Serie S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921203.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/isvsvMoKD4uGGx4Itdeha9nnOuU.jpg" audio-track="por" description="Ferry A Serie S01E05 — NETFLIX.",Ferry A Serie S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921204.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/m0BjbThZEggnMMau2IZHp7BJRd6.jpg" audio-track="por" description="Ferry A Serie S01E06 — NETFLIX.",Ferry A Serie S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921205.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bFqgDbRul8rSUOHsaVdTPyPpOHm.jpg" audio-track="por" description="Ferry A Serie S01E07 — NETFLIX.",Ferry A Serie S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921206.mp4
+#EXTINF:0 type="video" tvg-name="Ferry A Serie S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yKIp2u1NnO1aPXgrS8zWrfb7NNq.jpg" audio-track="por" description="Ferry A Serie S01E08 — NETFLIX.",Ferry A Serie S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921207.mp4

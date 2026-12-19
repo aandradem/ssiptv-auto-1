@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1Kbm1MwgagUzPzq2De2MyyFCCYI.jpg" audio-track="por" description="O Cuco de Cristal S01E01 — NETFLIX.",O Cuco de Cristal S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044158.mp4
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1b0J09UnnAzE7hkXLPn81cBMruo.jpg" audio-track="por" description="O Cuco de Cristal S01E02 — NETFLIX.",O Cuco de Cristal S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044159.mp4
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dHZd0PjNSlEh48LJfjPOezhi3pM.jpg" audio-track="por" description="O Cuco de Cristal S01E03 — NETFLIX.",O Cuco de Cristal S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044160.mp4
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4vX20SWOfqxJ39Kk5tp1DLJSsQ2.jpg" audio-track="por" description="O Cuco de Cristal S01E04 — NETFLIX.",O Cuco de Cristal S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044161.mp4
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/Ake04DqiEe3duLOvj4qHGZ8AdgT.jpg" audio-track="por" description="O Cuco de Cristal S01E05 — NETFLIX.",O Cuco de Cristal S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044162.mp4
+#EXTINF:0 type="video" tvg-name="O Cuco de Cristal S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/x9CsiQxkFL3zNJzshyZbkfmHiw1.jpg" audio-track="por" description="O Cuco de Cristal S01E06 — NETFLIX.",O Cuco de Cristal S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2044163.mp4

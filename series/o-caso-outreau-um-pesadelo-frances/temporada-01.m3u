@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Caso Outreau Um Pesadelo Frances S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hhquLuwidzsjjg1mObyRlQVv0Tz.jpg" audio-track="por" description="O Caso Outreau Um Pesadelo Frances S01E01 — NETFLIX.",O Caso Outreau Um Pesadelo Frances S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920304.mp4
+#EXTINF:0 type="video" tvg-name="O Caso Outreau Um Pesadelo Frances S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/myQ67NVIf1jotXauFv5X8fNNIHc.jpg" audio-track="por" description="O Caso Outreau Um Pesadelo Frances S01E02 — NETFLIX.",O Caso Outreau Um Pesadelo Frances S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920305.mp4
+#EXTINF:0 type="video" tvg-name="O Caso Outreau Um Pesadelo Frances S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b2LH4HFumO2epdFW6Jb61u9c0if.jpg" audio-track="por" description="O Caso Outreau Um Pesadelo Frances S01E03 — NETFLIX.",O Caso Outreau Um Pesadelo Frances S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920306.mp4
+#EXTINF:0 type="video" tvg-name="O Caso Outreau Um Pesadelo Frances S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kjj84U2mdGLlQhacSf00rUA5dLe.jpg" audio-track="por" description="O Caso Outreau Um Pesadelo Frances S01E04 — NETFLIX.",O Caso Outreau Um Pesadelo Frances S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920307.mp4

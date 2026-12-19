@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Red Rose S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gOMTK2SQ9CniutPeO7JNQ0F4mPF.jpg" audio-track="por" description="Red Rose S01E01 — NETFLIX.",Red Rose S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923589.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/r1nh8ctfM86HHv8XCrIRYQtmOM9.jpg" audio-track="por" description="Red Rose S01E02 — NETFLIX.",Red Rose S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923590.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lF402mUgBAmZnS8oV4ShY7KjmjP.jpg" audio-track="por" description="Red Rose S01E03 — NETFLIX.",Red Rose S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923591.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/meORqBdWbdu8KFK4g27ceyOjzAg.jpg" audio-track="por" description="Red Rose S01E04 — NETFLIX.",Red Rose S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923592.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/oUqsq3wN85OBXni60q18R3Iy5LV.jpg" audio-track="por" description="Red Rose S01E05 — NETFLIX.",Red Rose S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923593.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3cpbRVGSZENPFExX7g07B6G4Y95.jpg" audio-track="por" description="Red Rose S01E06 — NETFLIX.",Red Rose S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923594.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/omu7Z3XUPTLSxu4GAcoCviOxBis.jpg" audio-track="por" description="Red Rose S01E07 — NETFLIX.",Red Rose S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923595.mp4
+#EXTINF:0 type="video" tvg-name="Red Rose S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/hed4J6nyhCljkRILUskGtIMMCy2.jpg" audio-track="por" description="Red Rose S01E08 — NETFLIX.",Red Rose S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923596.mp4

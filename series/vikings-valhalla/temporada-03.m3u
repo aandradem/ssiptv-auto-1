@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/tedt228T4y2GviKpz5cw22H3YnQ.jpg" audio-track="por" description="Vikings: Valhalla S03E01 — NETFLIX.",Vikings: Valhalla S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970425.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/9Q6hjOeGmB9CGsaVse1wqDBWVPe.jpg" audio-track="por" description="Vikings: Valhalla S03E02 — NETFLIX.",Vikings: Valhalla S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970426.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/o894y6wG65D8D3dLHlNsXeB04My.jpg" audio-track="por" description="Vikings: Valhalla S03E03 — NETFLIX.",Vikings: Valhalla S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970427.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/kE8Nc9JuFzd6elun3wg6QFHOiMm.jpg" audio-track="por" description="Vikings: Valhalla S03E04 — NETFLIX.",Vikings: Valhalla S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970428.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/1kRyl7jAOhfDQbO1tMVUYL3lMdq.jpg" audio-track="por" description="Vikings: Valhalla S03E05 — NETFLIX.",Vikings: Valhalla S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970429.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/mnyxlWS0RBQwmLCeDfMfpFRrpaG.jpg" audio-track="por" description="Vikings: Valhalla S03E06 — NETFLIX.",Vikings: Valhalla S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970430.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/iPNTkPVZG1DL2yMHROMG10iHdIs.jpg" audio-track="por" description="Vikings: Valhalla S03E07 — NETFLIX.",Vikings: Valhalla S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970431.mp4
+#EXTINF:0 type="video" tvg-name="Vikings: Valhalla S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/rX5IPjjU8zz26httjy7PbH85Mqw.jpg" audio-track="por" description="Vikings: Valhalla S03E08 — NETFLIX.",Vikings: Valhalla S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1970432.mp4

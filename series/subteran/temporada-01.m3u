@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Subteran S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3z6ii14aH0KqcYomTTWt2ulwjeu.jpg" audio-track="por" description="Subteran S01E01 — NETFLIX.",Subteran S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917730.mp4
+#EXTINF:0 type="video" tvg-name="Subteran S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kVbOEFFMJ0qwSOVIQAmPIpLZJHQ.jpg" audio-track="por" description="Subteran S01E02 — NETFLIX.",Subteran S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917731.mp4
+#EXTINF:0 type="video" tvg-name="Subteran S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7SnYksHzHd7URfhqRavHjIgG1wd.jpg" audio-track="por" description="Subteran S01E03 — NETFLIX.",Subteran S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917732.mp4
+#EXTINF:0 type="video" tvg-name="Subteran S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7BGBp5LqDSqReksqRjNHcjeZpDY.jpg" audio-track="por" description="Subteran S01E04 — NETFLIX.",Subteran S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917733.mp4
+#EXTINF:0 type="video" tvg-name="Subteran S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/A66wLWNx1qfexZhYVDhH3rzcu58.jpg" audio-track="por" description="Subteran S01E05 — NETFLIX.",Subteran S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917734.mp4
+#EXTINF:0 type="video" tvg-name="Subteran S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xSd4KqgtD8sf3b30n7tulkX8qpg.jpg" audio-track="por" description="Subteran S01E06 — NETFLIX.",Subteran S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917735.mp4

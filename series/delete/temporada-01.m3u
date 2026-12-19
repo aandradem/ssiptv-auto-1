@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Delete S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pG0C68eEUKZRDZnma7i1bFTHLJa.jpg" audio-track="por" description="Delete S01E01 — NETFLIX.",Delete S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922389.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tPYn9QT8st27EwpkI3cfnec7fr4.jpg" audio-track="por" description="Delete S01E02 — NETFLIX.",Delete S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922390.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7OZvpCJc5egtPgsSpAuw1Xwy0rl.jpg" audio-track="por" description="Delete S01E03 — NETFLIX.",Delete S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922391.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/k8NA2BaS9Kudrxnad69pxpXcKkF.jpg" audio-track="por" description="Delete S01E04 — NETFLIX.",Delete S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922392.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/pbJEOa2LbwhHV57rr0zaLiBhSMG.jpg" audio-track="por" description="Delete S01E05 — NETFLIX.",Delete S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922393.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/vwgbH3rOMeNy1MUJFmMjIRgTx3e.jpg" audio-track="por" description="Delete S01E06 — NETFLIX.",Delete S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922394.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jwoSwcfFCV07rzy7ck0xISyU8Gp.jpg" audio-track="por" description="Delete S01E07 — NETFLIX.",Delete S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922395.mp4
+#EXTINF:0 type="video" tvg-name="Delete S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/zHSrbRM4SWU89n7r02Pr9m4y4Mk.jpg" audio-track="por" description="Delete S01E08 — NETFLIX.",Delete S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922396.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jPn5vXQaub4JrKsn2Iugh7Dnk2O.jpg" audio-track="por" description="O Jardineiro S01E01 — NETFLIX.",O Jardineiro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916351.mp4
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mkaSUN2zqB1WWKVkapQpP5XNLXu.jpg" audio-track="por" description="O Jardineiro S01E02 — NETFLIX.",O Jardineiro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916352.mp4
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/p3IYWILwuAAVCOP55hEd7bj1We3.jpg" audio-track="por" description="O Jardineiro S01E03 — NETFLIX.",O Jardineiro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916353.mp4
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/r9LnlIfgj5iExLgwte41Sik7zpi.jpg" audio-track="por" description="O Jardineiro S01E04 — NETFLIX.",O Jardineiro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916354.mp4
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ze0ITEyhzMGvCJCPyX01BnglpqP.jpg" audio-track="por" description="O Jardineiro S01E05 — NETFLIX.",O Jardineiro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916355.mp4
+#EXTINF:0 type="video" tvg-name="O Jardineiro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/6Ngrzzipc0RxJ86N3xXZlu8GJmO.jpg" audio-track="por" description="O Jardineiro S01E06 — NETFLIX.",O Jardineiro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916356.mp4
