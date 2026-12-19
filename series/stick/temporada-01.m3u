@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Stick S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rA2nDNE8theQJ0RBihZqBLDgsms.jpg" audio-track="por" description="Stick S01E01 — APPLE TV+.",Stick S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836383.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ckT9fJ46zKR5cSvEkBVOyl437Zi.jpg" audio-track="por" description="Stick S01E02 — APPLE TV+.",Stick S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836385.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/w71OU0cSKdB6PygSsslUcVBOPTj.jpg" audio-track="por" description="Stick S01E03 — APPLE TV+.",Stick S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836386.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zOmjR7zgLpRx0u4ybWT9G8vwP2O.jpg" audio-track="por" description="Stick S01E04 — APPLE TV+.",Stick S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836388.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ajusjRpRrW2vUrAqisyZB0Js1cJ.jpg" audio-track="por" description="Stick S01E05 — APPLE TV+.",Stick S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836389.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xGIuAuA9yHQ7Lf2li5TtFEAdOO1.jpg" audio-track="por" description="Stick S01E06 — APPLE TV+.",Stick S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836391.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/66WjHuiZEorjRf1QgX6TkKimjc1.jpg" audio-track="por" description="Stick S01E07 — APPLE TV+.",Stick S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836392.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/oDzksnme2WhLgXgDkMq4pPepnbl.jpg" audio-track="por" description="Stick S01E08 — APPLE TV+.",Stick S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836394.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/nel6IQFH3pp5oZYsCIJOhr2Wwts.jpg" audio-track="por" description="Stick S01E09 — APPLE TV+.",Stick S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836395.mp4
+#EXTINF:0 type="video" tvg-name="Stick S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/dnozIh3LzGli2EaklqeWW7dGZfy.jpg" audio-track="por" description="Stick S01E10 — APPLE TV+.",Stick S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836397.mp4

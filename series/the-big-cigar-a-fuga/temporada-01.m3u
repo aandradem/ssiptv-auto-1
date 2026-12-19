@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g8zDwjOp2xAkGbKOzieFPZQwuTg.jpg" audio-track="por" description="The Big Cigar A Fuga S01E01 — APPLE TV+.",The Big Cigar A Fuga S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837441.mp4
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/loTjxzzLPwgZ1gyiCVbkuOmJ1GF.jpg" audio-track="por" description="The Big Cigar A Fuga S01E02 — APPLE TV+.",The Big Cigar A Fuga S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837443.mp4
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/28goJzjpbOv2cGzq6vWFhWwkyee.jpg" audio-track="por" description="The Big Cigar A Fuga S01E03 — APPLE TV+.",The Big Cigar A Fuga S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837444.mp4
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6yVTo9B7yRlFsW62teYgUWlZeTM.jpg" audio-track="por" description="The Big Cigar A Fuga S01E04 — APPLE TV+.",The Big Cigar A Fuga S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837446.mp4
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/p8Ifx2cvaHnl1dQoH7snpUBZLYa.jpg" audio-track="por" description="The Big Cigar A Fuga S01E05 — APPLE TV+.",The Big Cigar A Fuga S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837447.mp4
+#EXTINF:0 type="video" tvg-name="The Big Cigar A Fuga S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/f8ZdYR5PLMJWmEd1wLCWBQ4sDXC.jpg" audio-track="por" description="The Big Cigar A Fuga S01E06 — APPLE TV+.",The Big Cigar A Fuga S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837449.mp4

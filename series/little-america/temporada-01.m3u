@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Little America S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nmOUSa6CmGGuBMMYx2kT3QdyGHi.jpg" audio-track="por" description="Little America S01E01 — APPLE TV+.",Little America S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014636.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3XYhoWjQt15SvkRK1Gn0KY2ycev.jpg" audio-track="por" description="Little America S01E02 — APPLE TV+.",Little America S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014637.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/62oOET9mHW9fEWZoV4k39yYWJbk.jpg" audio-track="por" description="Little America S01E03 — APPLE TV+.",Little America S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014638.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/n5IZn9OccOmmemYVDvuaB5fb5zl.jpg" audio-track="por" description="Little America S01E04 — APPLE TV+.",Little America S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014639.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xspM2eIo0tHXMaCaGe8jz5Wf26P.jpg" audio-track="por" description="Little America S01E05 — APPLE TV+.",Little America S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014640.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3HT4ceCeYd4zeL7SysZFfuouxV7.jpg" audio-track="por" description="Little America S01E06 — APPLE TV+.",Little America S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014641.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/t9vS8je4Xeep64Vpwja9121ck9v.jpg" audio-track="por" description="Little America S01E07 — APPLE TV+.",Little America S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014642.mp4
+#EXTINF:0 type="video" tvg-name="Little America S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/z0yCde4kDtIVefjtAOqXa7BQDAd.jpg" audio-track="por" description="Little America S01E08 — APPLE TV+.",Little America S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014643.mp4

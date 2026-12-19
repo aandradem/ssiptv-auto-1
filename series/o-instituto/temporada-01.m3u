@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Instituto S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fK9XYdRf4Mi0QkTu27prFX8FsM9.jpg" audio-track="por" description="O Instituto S01E01 — APPLE TV+.",O Instituto S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817248.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/AeDoiKdHLnb28l3KlGbvxpsfopt.jpg" audio-track="por" description="O Instituto S01E02 — APPLE TV+.",O Instituto S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817250.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/pVbVnDGgVdzCKh9nk11lrPmV6ub.jpg" audio-track="por" description="O Instituto S01E03 — APPLE TV+.",O Instituto S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817251.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oFWupSztTMWLKz0X7LYxXqeEvCd.jpg" audio-track="por" description="O Instituto S01E04 — APPLE TV+.",O Instituto S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817253.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7rGQiitQaAo5jN8RE7I53g0aOx1.jpg" audio-track="por" description="O Instituto S01E05 — APPLE TV+.",O Instituto S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817254.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kVaQBymWG7fTV26TG0uTLAx3E8b.jpg" audio-track="por" description="O Instituto S01E06 — APPLE TV+.",O Instituto S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817256.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/xSu4z6mNLRkz5nQYPaySjQucuDL.jpg" audio-track="por" description="O Instituto S01E07 — APPLE TV+.",O Instituto S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817258.mp4
+#EXTINF:0 type="video" tvg-name="O Instituto S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/78DIglCLtKRukzt1JXKz96d3d2M.jpg" audio-track="por" description="O Instituto S01E08 — APPLE TV+.",O Instituto S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1817259.mp4

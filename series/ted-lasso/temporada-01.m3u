@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8YJqx02JNMu9gNX7Ok7qgaNJJgl.jpg" audio-track="por" description="Ted Lasso S01E01 — APPLE TV+.",Ted Lasso S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023128.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2pNZYWhkY0DdUyVU8FEaYDSSfTW.jpg" audio-track="por" description="Ted Lasso S01E02 — APPLE TV+.",Ted Lasso S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023129.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/N280y3IWDEEimlOVxmvRljkKIN.jpg" audio-track="por" description="Ted Lasso S01E03 — APPLE TV+.",Ted Lasso S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023130.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fbWzpmQlFENbnS6GbvHZhzywozo.jpg" audio-track="por" description="Ted Lasso S01E04 — APPLE TV+.",Ted Lasso S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023131.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/p4KDV9hxszklNHdkRm564qWfq9R.jpg" audio-track="por" description="Ted Lasso S01E05 — APPLE TV+.",Ted Lasso S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023132.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/o9g5v73OPWNA0lP4R0QrOgTrH0k.jpg" audio-track="por" description="Ted Lasso S01E06 — APPLE TV+.",Ted Lasso S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023133.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iHc295TFzpmAMstLQvJe00oiF6G.jpg" audio-track="por" description="Ted Lasso S01E07 — APPLE TV+.",Ted Lasso S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023134.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/bEs22idG5SWG1qObfyMnCGavjMN.jpg" audio-track="por" description="Ted Lasso S01E08 — APPLE TV+.",Ted Lasso S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023135.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/rmNyV9dUPi7VeluqxYq0OFFCKNs.jpg" audio-track="por" description="Ted Lasso S01E09 — APPLE TV+.",Ted Lasso S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023136.mp4
+#EXTINF:0 type="video" tvg-name="Ted Lasso S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/i6AD9UGfac5wyP2wADG5cWS7EIZ.jpg" audio-track="por" description="Ted Lasso S01E10 — APPLE TV+.",Ted Lasso S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2023137.mp4

@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Acapulco S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5IP9orFtKw4GOyob9J14OvC0kNv.jpg" audio-track="por" description="Acapulco S01E01 — APPLE TV+.",Acapulco S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836441.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ktYD4UhshuxwN4FBg1JmeHQBxMT.jpg" audio-track="por" description="Acapulco S01E02 — APPLE TV+.",Acapulco S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836442.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8w4KKZ7rrU6ThQ563yMRvX7Wou.jpg" audio-track="por" description="Acapulco S01E03 — APPLE TV+.",Acapulco S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836444.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uErGLZl3DdyHlqzoinptWDLj4FS.jpg" audio-track="por" description="Acapulco S01E04 — APPLE TV+.",Acapulco S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836445.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xwMhnZb8EX4no2zr3U9COi0NTIQ.jpg" audio-track="por" description="Acapulco S01E05 — APPLE TV+.",Acapulco S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836447.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/21C0xP5r7FR8j2BI1sy5wkDHOQL.jpg" audio-track="por" description="Acapulco S01E06 — APPLE TV+.",Acapulco S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836448.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/38hQG5Pq190VQr3t6I3YvzeMxLa.jpg" audio-track="por" description="Acapulco S01E07 — APPLE TV+.",Acapulco S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836450.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/R7eauOJcXENJPp4KwFBHGUd67N.jpg" audio-track="por" description="Acapulco S01E08 — APPLE TV+.",Acapulco S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836451.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/d6mUGQQusp0e7Ad5nJ32u7JKAF3.jpg" audio-track="por" description="Acapulco S01E09 — APPLE TV+.",Acapulco S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836453.mp4
+#EXTINF:0 type="video" tvg-name="Acapulco S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/555ImD1GK0J3pKrMcxJ3OpEDldt.jpg" audio-track="por" description="Acapulco S01E10 — APPLE TV+.",Acapulco S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836454.mp4

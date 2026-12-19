@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pluribus S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5abqAAPKjFDqmNwLb0sCtGlS8aj.jpg" audio-track="por" description="Pluribus S01E01 — APPLE TV+.",Pluribus S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043193.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3uTzBoc6zkcKRexqB6nEhQYOglb.jpg" audio-track="por" description="Pluribus S01E02 — APPLE TV+.",Pluribus S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043194.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b2PaM8KcHLS2TIwQOyTSyiIn9FF.jpg" audio-track="por" description="Pluribus S01E03 — APPLE TV+.",Pluribus S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043195.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7HyFmXC7ydtA4aKzlimCPGLcdxJ.jpg" audio-track="por" description="Pluribus S01E04 — APPLE TV+.",Pluribus S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043196.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7dQXHMP7irZNis7erI8mHL3p8Ve.jpg" audio-track="por" description="Pluribus S01E05 — APPLE TV+.",Pluribus S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043197.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/u7RyWMcyi3Fhyr5UPlyYFuVJTYP.jpg" audio-track="por" description="Pluribus S01E06 — APPLE TV+.",Pluribus S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043198.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kcIF01S5674EzsvwyNE2oY9Y65Q.jpg" audio-track="por" description="Pluribus S01E07 — APPLE TV+.",Pluribus S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043199.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/d3uHwrDjnyfXv6Vradm88Xw2nV1.jpg" audio-track="por" description="Pluribus S01E08 — APPLE TV+.",Pluribus S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043200.mp4
+#EXTINF:0 type="video" tvg-name="Pluribus S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/gykreh1ZKPlQDucTvrNOYf7Ccxp.jpg" audio-track="por" description="Pluribus S01E09 — APPLE TV+.",Pluribus S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2043201.mp4

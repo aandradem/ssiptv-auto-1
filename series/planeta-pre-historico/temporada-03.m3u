@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Planeta Pré-Histórico S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/p91KHYedi6ZaoOiMpqmgY7rC7rW.jpg" audio-track="por" description="Planeta Pré-Histórico S03E01 — APPLE TV+.",Planeta Pré-Histórico S03E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948852.mp4
+#EXTINF:0 type="video" tvg-name="Planeta Pré-Histórico S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/4iQaD9rC12AHMmUDftnrH0x9Orp.jpg" audio-track="por" description="Planeta Pré-Histórico S03E02 — APPLE TV+.",Planeta Pré-Histórico S03E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948853.mp4
+#EXTINF:0 type="video" tvg-name="Planeta Pré-Histórico S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/nOSKUwFq9RBkRKKsqRouZzJUwHw.jpg" audio-track="por" description="Planeta Pré-Histórico S03E03 — APPLE TV+.",Planeta Pré-Histórico S03E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948854.mp4
+#EXTINF:0 type="video" tvg-name="Planeta Pré-Histórico S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/1qWLr7kFclsTLBz86v5PIwcli2p.jpg" audio-track="por" description="Planeta Pré-Histórico S03E04 — APPLE TV+.",Planeta Pré-Histórico S03E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948855.mp4
+#EXTINF:0 type="video" tvg-name="Planeta Pré-Histórico S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/prv2MijtZvEA2v7Ice1QueredGz.jpg" audio-track="por" description="Planeta Pré-Histórico S03E05 — APPLE TV+.",Planeta Pré-Histórico S03E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1948856.mp4

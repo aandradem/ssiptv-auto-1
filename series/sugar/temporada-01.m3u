@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sugar S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uqWAMIlH0Xm9TQc1qr36mHRhn73.jpg" audio-track="por" description="Sugar S01E01 — APPLE TV+.",Sugar S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838044.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/r6F32A5Pf6x1bngWFfPystXJlot.jpg" audio-track="por" description="Sugar S01E02 — APPLE TV+.",Sugar S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838045.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/oUvWZk6FR7bjBPC6N5DMp5f3Bdm.jpg" audio-track="por" description="Sugar S01E03 — APPLE TV+.",Sugar S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838047.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jCjKmNHqGqd4DIDlS68wnanOizU.jpg" audio-track="por" description="Sugar S01E04 — APPLE TV+.",Sugar S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838048.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tOHlZQawv3Bm0K0JkvEihsLchhq.jpg" audio-track="por" description="Sugar S01E05 — APPLE TV+.",Sugar S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838049.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8Nbz5K23VB6aCXT7ZFScXBGz4u1.jpg" audio-track="por" description="Sugar S01E06 — APPLE TV+.",Sugar S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838051.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hQOjC7jErlt2wCl67Bq2HgF7FGn.jpg" audio-track="por" description="Sugar S01E07 — APPLE TV+.",Sugar S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838052.mp4
+#EXTINF:0 type="video" tvg-name="Sugar S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/n3wsNYaWbG8PSZFVakibknHpuYW.jpg" audio-track="por" description="Sugar S01E08 — APPLE TV+.",Sugar S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838054.mp4

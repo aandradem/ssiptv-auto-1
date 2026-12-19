@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Condor S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ctq2SLK1gUCgREXUmcWKFt1iqc5.jpg" audio-track="por" description="Condor S01E01 — APPLE TV+.",Condor S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029149.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/41zgLUgmZSGYUpDLqDUqSHvpDLs.jpg" audio-track="por" description="Condor S01E02 — APPLE TV+.",Condor S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029150.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/o5wjD6tTwKT1W5kd0oZNmjN2vKT.jpg" audio-track="por" description="Condor S01E03 — APPLE TV+.",Condor S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029151.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yJxv5xz6gCm30GV7soVf2P0YEcO.jpg" audio-track="por" description="Condor S01E04 — APPLE TV+.",Condor S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029152.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eMsJ0xf5zOPKeFo3SFMgySzMphN.jpg" audio-track="por" description="Condor S01E05 — APPLE TV+.",Condor S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029153.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/oDQ8kA4J6Vb1U2a1pAOK3SmoHFQ.jpg" audio-track="por" description="Condor S01E06 — APPLE TV+.",Condor S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029154.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6ElBQrKWOUYQosQGzMTWiJmeFpI.jpg" audio-track="por" description="Condor S01E07 — APPLE TV+.",Condor S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029155.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/e7Xhqk8fyXxNDTobKyfmyQE2iU2.jpg" audio-track="por" description="Condor S01E08 — APPLE TV+.",Condor S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029156.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/a0tZ64gz58bevwMlQIrHVsjpxQn.jpg" audio-track="por" description="Condor S01E09 — APPLE TV+.",Condor S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029157.mp4
+#EXTINF:0 type="video" tvg-name="Condor S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7RIos2eY4CeLMgZmkWy7RBsBcvc.jpg" audio-track="por" description="Condor S01E10 — APPLE TV+.",Condor S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029158.mp4

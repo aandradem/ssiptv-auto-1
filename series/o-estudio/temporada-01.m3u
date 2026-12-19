@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Estudio S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eq9BVsnH8FFNEUaqAeyXze6wjlh.jpg" audio-track="por" description="O Estudio S01E01 — APPLE TV+.",O Estudio S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836655.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ooGsHK3Fg5FWQeQgPX3ujg6LFBe.jpg" audio-track="por" description="O Estudio S01E02 — APPLE TV+.",O Estudio S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836657.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/Gy75JkMYp7DESqUdnlc1y6yMoY.jpg" audio-track="por" description="O Estudio S01E03 — APPLE TV+.",O Estudio S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836658.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1mMc3EPUCOogcGboCtEzQW24At7.jpg" audio-track="por" description="O Estudio S01E04 — APPLE TV+.",O Estudio S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836660.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3Aa2iO9O96u2mlRQMAMR7jYBDBr.jpg" audio-track="por" description="O Estudio S01E05 — APPLE TV+.",O Estudio S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836661.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AYEtoda25HjNpKrXnKKjhfyDxx.jpg" audio-track="por" description="O Estudio S01E06 — APPLE TV+.",O Estudio S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836663.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/xc6IR18mgMQayrxLNPV2oe1HexQ.jpg" audio-track="por" description="O Estudio S01E07 — APPLE TV+.",O Estudio S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836664.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/Ak8ecQWq227ToWxGCUmzrYIFOPK.jpg" audio-track="por" description="O Estudio S01E08 — APPLE TV+.",O Estudio S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836666.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/x7JyRMWm6cFh8sGSfCNRh3sxYOP.jpg" audio-track="por" description="O Estudio S01E09 — APPLE TV+.",O Estudio S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836667.mp4
+#EXTINF:0 type="video" tvg-name="O Estudio S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7htiLT04c2pZ6ncXh51vGuVmK6z.jpg" audio-track="por" description="O Estudio S01E10 — APPLE TV+.",O Estudio S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1836668.mp4

@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tn79hKgbx2Pow8LvJE7z9G63qtA.jpg" description="Gangs Of London - Temporada 01 (9 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/gangs-of-london/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tn79hKgbx2Pow8LvJE7z9G63qtA.jpg" description="Gangs Of London - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/gangs-of-london/temporada-02.m3u

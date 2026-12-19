@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cxXa0ZuA4cqzeFT0L4r233DXVxv.jpg" audio-track="por" description="Stan Against Evil S01E01 — AMC+.",Stan Against Evil S01E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994375.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/s8fpavP0nzEDU7z6j4DO2fJZjhS.jpg" audio-track="por" description="Stan Against Evil S01E02 — AMC+.",Stan Against Evil S01E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994376.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mBwCOquDXtGFHjzc4t4PFiKS3rB.jpg" audio-track="por" description="Stan Against Evil S01E03 — AMC+.",Stan Against Evil S01E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994377.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hVJK14WS1wfVuXMFW7gIKAEhv4P.jpg" audio-track="por" description="Stan Against Evil S01E04 — AMC+.",Stan Against Evil S01E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994378.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gVQWlEGl0KFrMhID8XZjQuXHBPM.jpg" audio-track="por" description="Stan Against Evil S01E05 — AMC+.",Stan Against Evil S01E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994379.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eBfsTgAuORlJzLloKSXIDBf011P.jpg" audio-track="por" description="Stan Against Evil S01E06 — AMC+.",Stan Against Evil S01E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994380.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/Q6UG8NNNuvKaq8OorPr9XwFazk.jpg" audio-track="por" description="Stan Against Evil S01E07 — AMC+.",Stan Against Evil S01E07
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994381.mp4
+#EXTINF:0 type="video" tvg-name="Stan Against Evil S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yiJn0IVbe2eh4w79l3kveRqoABu.jpg" audio-track="por" description="Stan Against Evil S01E08 — AMC+.",Stan Against Evil S01E08
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/1994382.mp4
