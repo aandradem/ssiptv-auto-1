@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Na Cola dos Assassinos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eZrKRpmxn29c8KcVBMHOOfmHzRu.jpg" audio-track="por" description="Na Cola dos Assassinos S01E01 — NETFLIX.",Na Cola dos Assassinos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983839.mp4
+#EXTINF:0 type="video" tvg-name="Na Cola dos Assassinos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vfiLmyZ8aWNy5U3ObfXCTdlcpUT.jpg" audio-track="por" description="Na Cola dos Assassinos S01E02 — NETFLIX.",Na Cola dos Assassinos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983840.mp4
+#EXTINF:0 type="video" tvg-name="Na Cola dos Assassinos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9YS9fvgzi5Pyj9Dd0ajbeTemJTY.jpg" audio-track="por" description="Na Cola dos Assassinos S01E03 — NETFLIX.",Na Cola dos Assassinos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983841.mp4
+#EXTINF:0 type="video" tvg-name="Na Cola dos Assassinos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zEpaMsBypIUsx3YrQM0hGklA8hW.jpg" audio-track="por" description="Na Cola dos Assassinos S01E04 — NETFLIX.",Na Cola dos Assassinos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983842.mp4

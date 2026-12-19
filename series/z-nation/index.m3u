@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fZomOJwhTvLr4Gikobg2kPYb5W8.jpg" description="Z Nation - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/z-nation/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fZomOJwhTvLr4Gikobg2kPYb5W8.jpg" description="Z Nation - Temporada 02 (15 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/z-nation/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fZomOJwhTvLr4Gikobg2kPYb5W8.jpg" description="Z Nation - Temporada 03 (14 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/z-nation/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fZomOJwhTvLr4Gikobg2kPYb5W8.jpg" description="Z Nation - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/z-nation/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fZomOJwhTvLr4Gikobg2kPYb5W8.jpg" description="Z Nation - Temporada 05 (13 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/z-nation/temporada-05.m3u

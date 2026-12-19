@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mLTb4pviIxVTd79r60PTBg3Qzi.jpg" audio-track="por" description="Abstrato A Arte do Design S01E01 — NETFLIX.",Abstrato A Arte do Design S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041318.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/wtASoljXtKda2qS1mu48X5j2cnf.jpg" audio-track="por" description="Abstrato A Arte do Design S01E02 — NETFLIX.",Abstrato A Arte do Design S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041319.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/qdbfuZMgLWCj59C0apbqIB7REZ5.jpg" audio-track="por" description="Abstrato A Arte do Design S01E03 — NETFLIX.",Abstrato A Arte do Design S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041320.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/Cn36IE7v9NG7oCuS2m9FBbW3Qp.jpg" audio-track="por" description="Abstrato A Arte do Design S01E04 — NETFLIX.",Abstrato A Arte do Design S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041321.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mLPMXhnG5sWggbBKStCwT9Vkq6p.jpg" audio-track="por" description="Abstrato A Arte do Design S01E05 — NETFLIX.",Abstrato A Arte do Design S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041322.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/h0CQCq11QKFcwkHNGhZruzP7blo.jpg" audio-track="por" description="Abstrato A Arte do Design S01E06 — NETFLIX.",Abstrato A Arte do Design S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041323.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dnutfDlyaVRApKSF724R155OkZD.jpg" audio-track="por" description="Abstrato A Arte do Design S01E07 — NETFLIX.",Abstrato A Arte do Design S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041324.mp4
+#EXTINF:0 type="video" tvg-name="Abstrato A Arte do Design S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xxy0XkwZLSKVzr1GR7RbtoCoFsh.jpg" audio-track="por" description="Abstrato A Arte do Design S01E08 — NETFLIX.",Abstrato A Arte do Design S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041325.mp4

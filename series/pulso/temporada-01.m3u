@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pulso S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/obtjfXrYY4izoCz3z7cF8mVo7SM.jpg" audio-track="por" description="Pulso S01E01 — NETFLIX.",Pulso S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916379.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ghmqq3ULXOAKphRdiVV3P3LrKKp.jpg" audio-track="por" description="Pulso S01E02 — NETFLIX.",Pulso S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916380.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/u1MFzrmF6r3iH7X0wTanFrxxmOM.jpg" audio-track="por" description="Pulso S01E03 — NETFLIX.",Pulso S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916381.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/lWGKlvGpNxiynVAVCyLM3DECscq.jpg" audio-track="por" description="Pulso S01E04 — NETFLIX.",Pulso S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916382.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/8SnOs6pUnNLZ8SQl94xRSQlQcoz.jpg" audio-track="por" description="Pulso S01E05 — NETFLIX.",Pulso S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916383.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5xzcxj4zO6OIBuzNamC56eUTTUf.jpg" audio-track="por" description="Pulso S01E06 — NETFLIX.",Pulso S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916384.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/92sW7O2ss93cvNZooi71G7PI9xm.jpg" audio-track="por" description="Pulso S01E07 — NETFLIX.",Pulso S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916385.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yPlMqzSVPFYSzpouXw6SsVyf4Rg.jpg" audio-track="por" description="Pulso S01E08 — NETFLIX.",Pulso S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916386.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/uj2Ce7cTxpGt0DMIg5ChlozGwgM.jpg" audio-track="por" description="Pulso S01E09 — NETFLIX.",Pulso S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916387.mp4
+#EXTINF:0 type="video" tvg-name="Pulso S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/fqtdvIlnhqwzYr3chlaAh3pG2wT.jpg" audio-track="por" description="Pulso S01E10 — NETFLIX.",Pulso S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916388.mp4

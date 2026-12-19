@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6wWY0V5DhGjFELO6GMBNc7UzkB8.jpg" audio-track="por" description="Bem-vindos ao Éden S01E01 — NETFLIX.",Bem-vindos ao Éden S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965797.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pFGg5vWsJR6agAgKKvkYNYzrMmT.jpg" audio-track="por" description="Bem-vindos ao Éden S01E02 — NETFLIX.",Bem-vindos ao Éden S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965798.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yJh6cAyM27aLfUq3o7Qh8OnFXhT.jpg" audio-track="por" description="Bem-vindos ao Éden S01E03 — NETFLIX.",Bem-vindos ao Éden S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965799.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mfpLthJEygrsB9jXreSeSms9eVd.jpg" audio-track="por" description="Bem-vindos ao Éden S01E04 — NETFLIX.",Bem-vindos ao Éden S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965800.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/Am0sDEwD1x6qlD4Hs543prTWVK5.jpg" audio-track="por" description="Bem-vindos ao Éden S01E05 — NETFLIX.",Bem-vindos ao Éden S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965801.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cKwv8eLe1gfsA34WHUkCQK4dA9A.jpg" audio-track="por" description="Bem-vindos ao Éden S01E06 — NETFLIX.",Bem-vindos ao Éden S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965802.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/2fdJ6vVdNUBRDYafYBpqXJLj2lb.jpg" audio-track="por" description="Bem-vindos ao Éden S01E07 — NETFLIX.",Bem-vindos ao Éden S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965803.mp4
+#EXTINF:0 type="video" tvg-name="Bem-vindos ao Éden S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/mHWChXDWFT7T9rb5XWP6mOftvG.jpg" audio-track="por" description="Bem-vindos ao Éden S01E08 — NETFLIX.",Bem-vindos ao Éden S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965804.mp4

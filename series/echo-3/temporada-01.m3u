@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lCFSSUyPUgV4vDiD6GhbuCqIZ3Q.jpg" audio-track="por" description="Echo 3 S01E01 — APPLE TV+.",Echo 3 S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839249.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/e1USmSmCFZFqzYhegDElNzoyZJH.jpg" audio-track="por" description="Echo 3 S01E02 — APPLE TV+.",Echo 3 S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839250.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4zyPUf89l1juKTaqtKaziG9AxvW.jpg" audio-track="por" description="Echo 3 S01E03 — APPLE TV+.",Echo 3 S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839252.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/k0AXXWSfPFyn0WG8jvjYG6ULjER.jpg" audio-track="por" description="Echo 3 S01E04 — APPLE TV+.",Echo 3 S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839253.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/iIEEYmZRcTp3QoFLk1qiCKawYNm.jpg" audio-track="por" description="Echo 3 S01E05 — APPLE TV+.",Echo 3 S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839255.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9cc6TV3nfHEyAW0uEzuGHo0BRvK.jpg" audio-track="por" description="Echo 3 S01E06 — APPLE TV+.",Echo 3 S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839256.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/p457Y5lMnMVJZjuIyj85iymCQXd.jpg" audio-track="por" description="Echo 3 S01E07 — APPLE TV+.",Echo 3 S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839258.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3MjSeR9F0mCZjIucRCD02HyjUWc.jpg" audio-track="por" description="Echo 3 S01E08 — APPLE TV+.",Echo 3 S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839259.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/7MouJePXXPujGjsV1Lljaaf72UC.jpg" audio-track="por" description="Echo 3 S01E09 — APPLE TV+.",Echo 3 S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839261.mp4
+#EXTINF:0 type="video" tvg-name="Echo 3 S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/eINQkk3GuKliOWB9sNH6d05d3Ah.jpg" audio-track="por" description="Echo 3 S01E10 — APPLE TV+.",Echo 3 S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839262.mp4

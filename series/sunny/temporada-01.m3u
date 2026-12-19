@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sunny S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/heZViRSkoEk6aWqzl90ILXVLjID.jpg" audio-track="por" description="Sunny S01E01 — APPLE TV+.",Sunny S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837686.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9JwA88CVp8qMOYKBiihrBYdClwI.jpg" audio-track="por" description="Sunny S01E02 — APPLE TV+.",Sunny S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837688.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6Si3kxgMsq4tzXmszV6OabE2edm.jpg" audio-track="por" description="Sunny S01E03 — APPLE TV+.",Sunny S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837689.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/95CMuH307NbYYNfDnQf429pfP26.jpg" audio-track="por" description="Sunny S01E04 — APPLE TV+.",Sunny S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837691.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ynlprVAVGyTm3tnVv7CjOyeS4eP.jpg" audio-track="por" description="Sunny S01E05 — APPLE TV+.",Sunny S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837692.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kmf9wk5AiVguIiv90olO0AXDsmr.jpg" audio-track="por" description="Sunny S01E06 — APPLE TV+.",Sunny S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837694.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/s9jhY32XWfcPPbPT3gEu7uKP1SO.jpg" audio-track="por" description="Sunny S01E07 — APPLE TV+.",Sunny S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837695.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/pWG9pGVfEQssf45D6J9vvO3miYQ.jpg" audio-track="por" description="Sunny S01E08 — APPLE TV+.",Sunny S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837697.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/1cb2OF9yivlZqzJNQ0Rd1F1Hk1t.jpg" audio-track="por" description="Sunny S01E09 — APPLE TV+.",Sunny S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837698.mp4
+#EXTINF:0 type="video" tvg-name="Sunny S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/cMjDlYKSxamJG0QckMyUEY1TuiU.jpg" audio-track="por" description="Sunny S01E10 — APPLE TV+.",Sunny S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1837700.mp4

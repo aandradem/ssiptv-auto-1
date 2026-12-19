@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Equinox S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/sw2IYJk2yb6V08mo6NmCZd1pwUO.jpg" audio-track="por" description="Equinox S01E01 — NETFLIX.",Equinox S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025467.mp4
+#EXTINF:0 type="video" tvg-name="Equinox S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ngzrLkqQu7eqynCFD90ftQJN0hW.jpg" audio-track="por" description="Equinox S01E02 — NETFLIX.",Equinox S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025468.mp4
+#EXTINF:0 type="video" tvg-name="Equinox S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/i2qVf02vLq36HnKWc1ZqfaHbOmV.jpg" audio-track="por" description="Equinox S01E03 — NETFLIX.",Equinox S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025469.mp4
+#EXTINF:0 type="video" tvg-name="Equinox S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/x5o1kTTez4A4sx8XLxKYzQvmMqo.jpg" audio-track="por" description="Equinox S01E04 — NETFLIX.",Equinox S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025470.mp4
+#EXTINF:0 type="video" tvg-name="Equinox S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xmgn61tFeXYNhDxdk4ns4HP4evY.jpg" audio-track="por" description="Equinox S01E05 — NETFLIX.",Equinox S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025471.mp4
+#EXTINF:0 type="video" tvg-name="Equinox S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/hEQUSdigxP9o1rGWzeUApdiFDiE.jpg" audio-track="por" description="Equinox S01E06 — NETFLIX.",Equinox S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025472.mp4

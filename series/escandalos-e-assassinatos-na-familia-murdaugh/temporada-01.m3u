@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Escândalos e Assassinatos na Família Murdaugh S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nRVvLigr9cbndpTOSJ2QkVd48qm.jpg" audio-track="por" description="Escândalos e Assassinatos na Família Murdaugh S01E01 — NETFLIX.",Escândalos e Assassinatos na Família Murdaugh S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923576.mp4
+#EXTINF:0 type="video" tvg-name="Escândalos e Assassinatos na Família Murdaugh S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sK7KOwut0yGjcdDTARIoGJZamWG.jpg" audio-track="por" description="Escândalos e Assassinatos na Família Murdaugh S01E02 — NETFLIX.",Escândalos e Assassinatos na Família Murdaugh S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923577.mp4
+#EXTINF:0 type="video" tvg-name="Escândalos e Assassinatos na Família Murdaugh S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8iASk7zLfzsBTpmE1IXdANS3Ral.jpg" audio-track="por" description="Escândalos e Assassinatos na Família Murdaugh S01E03 — NETFLIX.",Escândalos e Assassinatos na Família Murdaugh S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923578.mp4

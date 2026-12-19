@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="iCarly S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/6wuZW85jNwFlcrRu3EPqHPraVj8.jpg" audio-track="por" description="iCarly S04E01 — NETFLIX.",iCarly S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024323.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/gcQcaSijMWRyUtzgbAaE0zwyLZt.jpg" audio-track="por" description="iCarly S04E02 — NETFLIX.",iCarly S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024324.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/dPrwKa3DmFQIvUv8bz3Jv2KgxwH.jpg" audio-track="por" description="iCarly S04E03 — NETFLIX.",iCarly S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024325.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/cgT6X7ikq5Mx8gE70ULRyhuo5fO.jpg" audio-track="por" description="iCarly S04E04 — NETFLIX.",iCarly S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024326.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/hjWRnmAisPAvk3oaG44m6djtNbj.jpg" audio-track="por" description="iCarly S04E05 — NETFLIX.",iCarly S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024327.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/yH7HRDrwagSQVV2iajLtioaWPJu.jpg" audio-track="por" description="iCarly S04E06 — NETFLIX.",iCarly S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024328.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/6rtI4JPDWqWjJA9VnXyddDYN077.jpg" audio-track="por" description="iCarly S04E08 — NETFLIX.",iCarly S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024329.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/w2RRPdu1boQMRiWkAJE64QlszEL.jpg" audio-track="por" description="iCarly S04E09 — NETFLIX.",iCarly S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024330.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/mJG4RzH1vsR04WFcMi9RSVZMV88.jpg" audio-track="por" description="iCarly S04E10 — NETFLIX.",iCarly S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024331.mp4
+#EXTINF:0 type="video" tvg-name="iCarly S04E11" tvg-logo="https://image.tmdb.org/t/p/w300/feMjxAetwoGrYdHd6vtLSrWFe1x.jpg" audio-track="por" description="iCarly S04E11 — NETFLIX.",iCarly S04E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024332.mp4

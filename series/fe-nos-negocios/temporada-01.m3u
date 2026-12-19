@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1cGZGsPRQQiJf6t23XCNonkZkxV.jpg" audio-track="por" description="Fe nos Negocios S01E01 — NETFLIX.",Fe nos Negocios S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920263.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rb38Xs1QzCOLbSvMkt9CeBsQIWQ.jpg" audio-track="por" description="Fe nos Negocios S01E02 — NETFLIX.",Fe nos Negocios S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920264.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xEfxiJ9aZSz8nfo4ZdBOU8zr5rX.jpg" audio-track="por" description="Fe nos Negocios S01E03 — NETFLIX.",Fe nos Negocios S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920265.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uFQWP1RoRNNXikqyZ1MduigviAY.jpg" audio-track="por" description="Fe nos Negocios S01E04 — NETFLIX.",Fe nos Negocios S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920266.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kWVpyv5B1QWPOenjE0Gv1ic9Rx5.jpg" audio-track="por" description="Fe nos Negocios S01E05 — NETFLIX.",Fe nos Negocios S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920267.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/hOfTcNA31kgDYc0gVHn6KpyCM24.jpg" audio-track="por" description="Fe nos Negocios S01E06 — NETFLIX.",Fe nos Negocios S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920268.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/4Qkf5fIIigAtiUDxgTkqDfHbEwm.jpg" audio-track="por" description="Fe nos Negocios S01E07 — NETFLIX.",Fe nos Negocios S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920269.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3W26O3FZPOfkXZRkOxd5f7AXShv.jpg" audio-track="por" description="Fe nos Negocios S01E08 — NETFLIX.",Fe nos Negocios S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920270.mp4
+#EXTINF:0 type="video" tvg-name="Fe nos Negocios S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/futtUGy48xVHv3A4XhQYL8fShmm.jpg" audio-track="por" description="Fe nos Negocios S01E09 — NETFLIX.",Fe nos Negocios S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920271.mp4

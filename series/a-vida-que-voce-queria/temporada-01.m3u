@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pkK65ONpKERPRdMrbVzyp3pqE9j.jpg" audio-track="por" description="A Vida que Voce Queria S01E01 — NETFLIX.",A Vida que Voce Queria S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920044.mp4
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qSz4UKbK5qdoZRwCANaSrmpu8WD.jpg" audio-track="por" description="A Vida que Voce Queria S01E02 — NETFLIX.",A Vida que Voce Queria S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920045.mp4
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//ehr8VbxdZbSHAn4gAaL7uzWz8Ky.jpg" audio-track="por" description="A Vida que Voce Queria S01E03 — NETFLIX.",A Vida que Voce Queria S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920046.mp4
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/w8RKeTS1NAsL0HrSZQRxOewMZOX.jpg" audio-track="por" description="A Vida que Voce Queria S01E04 — NETFLIX.",A Vida que Voce Queria S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920047.mp4
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9X4VWAfJQKbrDuAsUJeU1ECehdb.jpg" audio-track="por" description="A Vida que Voce Queria S01E05 — NETFLIX.",A Vida que Voce Queria S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920048.mp4
+#EXTINF:0 type="video" tvg-name="A Vida que Voce Queria S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cn1hnoNuyvJVhz190vXcb6fW3n2.jpg" audio-track="por" description="A Vida que Voce Queria S01E06 — NETFLIX.",A Vida que Voce Queria S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920049.mp4

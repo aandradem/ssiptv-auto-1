@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mistérios sem Solução S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//5Gn9hoJZUiJX5yb4datIcoq3Day.jpg" audio-track="por" description="Mistérios sem Solução S04E01 — NETFLIX.",Mistérios sem Solução S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2005166.mp4
+#EXTINF:0 type="video" tvg-name="Mistérios sem Solução S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//5Gn9hoJZUiJX5yb4datIcoq3Day.jpg" audio-track="por" description="Mistérios sem Solução S04E02 — NETFLIX.",Mistérios sem Solução S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2005167.mp4
+#EXTINF:0 type="video" tvg-name="Mistérios sem Solução S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//5Gn9hoJZUiJX5yb4datIcoq3Day.jpg" audio-track="por" description="Mistérios sem Solução S04E03 — NETFLIX.",Mistérios sem Solução S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2005168.mp4
+#EXTINF:0 type="video" tvg-name="Mistérios sem Solução S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//5Gn9hoJZUiJX5yb4datIcoq3Day.jpg" audio-track="por" description="Mistérios sem Solução S04E04 — NETFLIX.",Mistérios sem Solução S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2005169.mp4
+#EXTINF:0 type="video" tvg-name="Mistérios sem Solução S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//5Gn9hoJZUiJX5yb4datIcoq3Day.jpg" audio-track="por" description="Mistérios sem Solução S04E05 — NETFLIX.",Mistérios sem Solução S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2005170.mp4

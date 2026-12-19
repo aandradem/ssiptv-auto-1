@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Detox S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hBuV58i4A87i82LB10R5lauij19.jpg" audio-track="por" description="Detox S01E01 — NETFLIX.",Detox S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393183.mp4
+#EXTINF:0 type="video" tvg-name="Detox S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/eTilgQ20VlcvIJ48PxZq4PlqRGn.jpg" audio-track="por" description="Detox S01E02 — NETFLIX.",Detox S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393184.mp4
+#EXTINF:0 type="video" tvg-name="Detox S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bYg3o0UViJjI1sNBt9xPlwkK29n.jpg" audio-track="por" description="Detox S01E03 — NETFLIX.",Detox S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393185.mp4
+#EXTINF:0 type="video" tvg-name="Detox S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oRDUhXAzDhVJpCe9Y2qq6lsPwyO.jpg" audio-track="por" description="Detox S01E04 — NETFLIX.",Detox S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393186.mp4
+#EXTINF:0 type="video" tvg-name="Detox S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7rU1Ct46OFRahAbYB4Pm2l1CLbX.jpg" audio-track="por" description="Detox S01E05 — NETFLIX.",Detox S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393187.mp4
+#EXTINF:0 type="video" tvg-name="Detox S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cGsnzWqxpex6Un8ltd9qxUblWBg.jpg" audio-track="por" description="Detox S01E06 — NETFLIX.",Detox S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393188.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/glEVMnbb7VWocIic0tRFp1UAgSS.jpg" audio-track="por" description="Mao de Ferro S01E01 — NETFLIX.",Mao de Ferro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920308.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/l74QERtWLwuOIDcets6izALuyAi.jpg" audio-track="por" description="Mao de Ferro S01E02 — NETFLIX.",Mao de Ferro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920309.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hD9EtLMF0OAJjHTo02awggHN5Ua.jpg" audio-track="por" description="Mao de Ferro S01E03 — NETFLIX.",Mao de Ferro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920310.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bExE79cSRdCnmtbe4YMcePZnf3I.jpg" audio-track="por" description="Mao de Ferro S01E04 — NETFLIX.",Mao de Ferro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920311.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/izGhj29gdK7uhRKDqh69WQQ5QSo.jpg" audio-track="por" description="Mao de Ferro S01E05 — NETFLIX.",Mao de Ferro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920312.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1sMvPNjjVaJ4aTCETdav6Utn7GL.jpg" audio-track="por" description="Mao de Ferro S01E06 — NETFLIX.",Mao de Ferro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920313.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/f0dWlFwbH2sH3JsARefamTP3V9z.jpg" audio-track="por" description="Mao de Ferro S01E07 — NETFLIX.",Mao de Ferro S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920314.mp4
+#EXTINF:0 type="video" tvg-name="Mao de Ferro S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/eTIHhZeIIVSY5sC1HiGbOsqerpg.jpg" audio-track="por" description="Mao de Ferro S01E08 — NETFLIX.",Mao de Ferro S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920315.mp4

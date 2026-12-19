@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4RU3h0VF30ZYHqq5RIxHftOYIiH.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E01 — NETFLIX.",Jerry Jones e seus Cowboys S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914894.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/74cASGibe5v5Ejx6gjeBEp57LRl.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E02 — NETFLIX.",Jerry Jones e seus Cowboys S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914895.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/73lO9fMGn6z6oTYjI76JEgSvtsx.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E03 — NETFLIX.",Jerry Jones e seus Cowboys S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914896.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/c7jtJ0HzlnxXczzyXNIC1Nt1vIu.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E04 — NETFLIX.",Jerry Jones e seus Cowboys S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914897.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/w0VHoDRVlgYgUmPdKa8GpVRcXfw.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E05 — NETFLIX.",Jerry Jones e seus Cowboys S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914898.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9dXsBm7zGw4a1FkYR28WjdrTwPR.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E06 — NETFLIX.",Jerry Jones e seus Cowboys S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914899.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/1EdhTBmV95SrzFY4hScgyR8Pxjv.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E07 — NETFLIX.",Jerry Jones e seus Cowboys S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914900.mp4
+#EXTINF:0 type="video" tvg-name="Jerry Jones e seus Cowboys S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/At8pG5BVQyrVkHCXUn3wcVTe4fX.jpg" audio-track="por" description="Jerry Jones e seus Cowboys S01E08 — NETFLIX.",Jerry Jones e seus Cowboys S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914901.mp4

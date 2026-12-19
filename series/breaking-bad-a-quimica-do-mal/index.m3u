@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg" description="Breaking Bad: A Química do Mal - Temporada 01 (7 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/breaking-bad-a-quimica-do-mal/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg" description="Breaking Bad: A Química do Mal - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/breaking-bad-a-quimica-do-mal/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg" description="Breaking Bad: A Química do Mal - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/breaking-bad-a-quimica-do-mal/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg" description="Breaking Bad: A Química do Mal - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/breaking-bad-a-quimica-do-mal/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg" description="Breaking Bad: A Química do Mal - Temporada 05 (16 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/breaking-bad-a-quimica-do-mal/temporada-05.m3u

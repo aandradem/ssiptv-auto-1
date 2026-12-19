@@ -1,0 +1,43 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="14:00 KASIMPASA x FENERBAHÇE 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",14:00 KASIMPASA x FENERBAHÇE 1
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421029.m3u8
+#EXTINF:0 type="stream" tvg-name="14:00 KASIMPASA x FENERBAHÇE 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",14:00 KASIMPASA x FENERBAHÇE 2
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421030.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="14:00 KASIMPASA x FENERBAHÇE 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",14:00 KASIMPASA x FENERBAHÇE 3
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421031.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN4.br" tvg-name="14:00 KASIMPASA x FENERBAHÇE 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" audio-track="por",14:00 KASIMPASA x FENERBAHÇE 4
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421032.m3u8
+#EXTINF:0 type="stream" tvg-name="14:30 FROSINONE x LAZIO 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",14:30 FROSINONE x LAZIO 1
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421033.m3u8
+#EXTINF:0 type="stream" tvg-name="14:30 FROSINONE x LAZIO 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",14:30 FROSINONE x LAZIO 2
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421034.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="14:30 FROSINONE x LAZIO 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",14:30 FROSINONE x LAZIO 3
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421035.m3u8
+#EXTINF:0 type="stream" tvg-name="16:30 BAYERN x WERDER BREMEN 1" tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" audio-track="por",16:30 BAYERN x WERDER BREMEN 1
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421036.m3u8
+#EXTINF:0 type="stream" tvg-name="16:30 BAYERN x WERDER BREMEN 2" tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" audio-track="por",16:30 BAYERN x WERDER BREMEN 2
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421037.m3u8
+#EXTINF:0 type="stream" tvg-id="SPORTTV+.pt" tvg-name="16:30 BAYERN x WERDER BREMEN 3" tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" audio-track="por",16:30 BAYERN x WERDER BREMEN 3
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421038.m3u8
+#EXTINF:0 type="stream" tvg-name="16:30 BAYERN x WERDER BREMEN 4" tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" audio-track="por",16:30 BAYERN x WERDER BREMEN 4
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421039.m3u8
+#EXTINF:0 type="stream" tvg-name="16:45 LECCE x INTER 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",16:45 LECCE x INTER 1
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421040.m3u8
+#EXTINF:0 type="stream" tvg-name="16:45 LECCE x INTER 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",16:45 LECCE x INTER 2
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421041.m3u8
+#EXTINF:0 type="stream" tvg-id="ESPN.us" tvg-name="16:45 LECCE x INTER 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" audio-track="por",16:45 LECCE x INTER 3
+#EXTGRP:EVENTOS DO DIA
+http://zzzip.lat:80/65689527/29278256/2421042.m3u8

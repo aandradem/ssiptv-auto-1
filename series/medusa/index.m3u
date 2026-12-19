@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pB4INrINxuD7KrvKN1vWHaqZB5F.jpg" description="Medusa - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/medusa/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pB4INrINxuD7KrvKN1vWHaqZB5F.jpg" description="Medusa - Temporada 02 (12 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/medusa/temporada-02.m3u

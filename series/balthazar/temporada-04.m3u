@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Balthazar S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/mGIav4RsLEM3xY5fgQSrBiNFP5h.jpg" audio-track="por" description="Balthazar S04E01 — PRIME VIDEO.",Balthazar S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939743.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/sZgKdu1uh7AIelZ2nQ8QsBuhh7i.jpg" audio-track="por" description="Balthazar S04E02 — PRIME VIDEO.",Balthazar S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939744.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/10LibkmumS1N3UJI12s8LIxCcvO.jpg" audio-track="por" description="Balthazar S04E03 — PRIME VIDEO.",Balthazar S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939745.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/m7tJCeR3l7hKLHX41nDzSkM0VVP.jpg" audio-track="por" description="Balthazar S04E04 — PRIME VIDEO.",Balthazar S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939746.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/r0LwSTt9dkEipRkQN3K51wmgrL2.jpg" audio-track="por" description="Balthazar S04E05 — PRIME VIDEO.",Balthazar S04E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939747.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/c1lTj2iKOMQyPaD492FNL8UgeTi.jpg" audio-track="por" description="Balthazar S04E06 — PRIME VIDEO.",Balthazar S04E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939748.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/A7fsZQAlMvneqv57QG9fVJxN7rC.jpg" audio-track="por" description="Balthazar S04E07 — PRIME VIDEO.",Balthazar S04E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939749.mp4
+#EXTINF:0 type="video" tvg-name="Balthazar S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/eNF0FfnLCWqq4Wecz0CaLst4eSe.jpg" audio-track="por" description="Balthazar S04E08 — PRIME VIDEO.",Balthazar S04E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939750.mp4

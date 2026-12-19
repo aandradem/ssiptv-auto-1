@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Doctor Who S14E00" tvg-logo="https://image.tmdb.org/t/p/w500//8xz8ZPiuRLeaganjKd6WtE6S50E.jpg" audio-track="por" description="Doctor Who S14E00 — PRIME VIDEO.",Doctor Who S14E00
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969600.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S14E01" tvg-logo="https://image.tmdb.org/t/p/w500//8xz8ZPiuRLeaganjKd6WtE6S50E.jpg" audio-track="por" description="Doctor Who S14E01 — PRIME VIDEO.",Doctor Who S14E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969601.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S14E02" tvg-logo="https://image.tmdb.org/t/p/w500//8xz8ZPiuRLeaganjKd6WtE6S50E.jpg" audio-track="por" description="Doctor Who S14E02 — PRIME VIDEO.",Doctor Who S14E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969602.mp4

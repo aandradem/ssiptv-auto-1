@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/ae7bVkxC85Kob5o61DaqYhLMQ9s.jpg" audio-track="por" description="Cobra Kai S02E01 — NETFLIX.",Cobra Kai S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953974.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/6Ikaxc1FM8wpThQyivgOxCxPYJu.jpg" audio-track="por" description="Cobra Kai S02E02 — NETFLIX.",Cobra Kai S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953975.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/tRJSVrofOb2zxPiIW7zyt2QoCN1.jpg" audio-track="por" description="Cobra Kai S02E03 — NETFLIX.",Cobra Kai S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953976.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/oiUAkGqWaPXXJzNU2fiand2D2xr.jpg" audio-track="por" description="Cobra Kai S02E04 — NETFLIX.",Cobra Kai S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953977.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/nb4kO1an17iW4ccf3rjFCa8jaCx.jpg" audio-track="por" description="Cobra Kai S02E05 — NETFLIX.",Cobra Kai S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953978.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/lnOVfMbL9cItiJNn0fAPsVldxSs.jpg" audio-track="por" description="Cobra Kai S02E06 — NETFLIX.",Cobra Kai S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953979.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/mvUpEnLWPre0sqh8SGN8gTtDrS6.jpg" audio-track="por" description="Cobra Kai S02E07 — NETFLIX.",Cobra Kai S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953980.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/7zkb0Fqz6HvaO3n9hLoTqb6sVl5.jpg" audio-track="por" description="Cobra Kai S02E08 — NETFLIX.",Cobra Kai S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953981.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E09" tvg-logo="https://image.tmdb.org/t/p/w300/idUaLxCQkgzPvruHyzXLeh7wddW.jpg" audio-track="por" description="Cobra Kai S02E09 — NETFLIX.",Cobra Kai S02E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953982.mp4
+#EXTINF:0 type="video" tvg-name="Cobra Kai S02E10" tvg-logo="https://image.tmdb.org/t/p/w300/kVXBPI1smqILLKgvnXoR74M9vRe.jpg" audio-track="por" description="Cobra Kai S02E10 — NETFLIX.",Cobra Kai S02E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1953983.mp4

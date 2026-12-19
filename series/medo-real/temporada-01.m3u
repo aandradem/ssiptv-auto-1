@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Medo Real S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cd2cfkzRbg2W55M0B8D6b17tF8i.jpg" audio-track="por" description="Medo Real S01E01 — NETFLIX.",Medo Real S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2007878.mp4
+#EXTINF:0 type="video" tvg-name="Medo Real S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3M7MWCNa5QCwXNQZOuqG2Byejgx.jpg" audio-track="por" description="Medo Real S01E02 — NETFLIX.",Medo Real S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2007879.mp4
+#EXTINF:0 type="video" tvg-name="Medo Real S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yYwsJTVzLlpevfhMoM8ampxzjcQ.jpg" audio-track="por" description="Medo Real S01E03 — NETFLIX.",Medo Real S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2007880.mp4
+#EXTINF:0 type="video" tvg-name="Medo Real S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nNzxy2cmGJs4LJip6L0Uib0AW0L.jpg" audio-track="por" description="Medo Real S01E04 — NETFLIX.",Medo Real S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2007881.mp4
+#EXTINF:0 type="video" tvg-name="Medo Real S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/uJefOeDz8msAqPigUlvaOkSJKqK.jpg" audio-track="por" description="Medo Real S01E05 — NETFLIX.",Medo Real S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2007882.mp4

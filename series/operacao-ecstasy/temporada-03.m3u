@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/znkVJJFT7rVSwGh6bygq6NvRICQ.jpg" audio-track="por" description="Operação Ecstasy S03E01 — NETFLIX.",Operação Ecstasy S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034634.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/v52EciLH9HwsrIEipu0P9jin2f5.jpg" audio-track="por" description="Operação Ecstasy S03E02 — NETFLIX.",Operação Ecstasy S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034635.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/g9PecwRHOk4BmKTD59PEf7gvaVA.jpg" audio-track="por" description="Operação Ecstasy S03E03 — NETFLIX.",Operação Ecstasy S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034636.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/Ahox1Qx3r4mOggzGINZinoOpliy.jpg" audio-track="por" description="Operação Ecstasy S03E04 — NETFLIX.",Operação Ecstasy S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034637.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/hcOp1sdeboZKwvUgLuepmF6VHOF.jpg" audio-track="por" description="Operação Ecstasy S03E05 — NETFLIX.",Operação Ecstasy S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034638.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/ft4WXnjfqO4nMoQ8uPGrCvgaZob.jpg" audio-track="por" description="Operação Ecstasy S03E06 — NETFLIX.",Operação Ecstasy S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034639.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/70x0ixCJQLMkUbjx8RSNb2Dvv6y.jpg" audio-track="por" description="Operação Ecstasy S03E07 — NETFLIX.",Operação Ecstasy S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034640.mp4
+#EXTINF:0 type="video" tvg-name="Operação Ecstasy S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/2GkKOfhjevSZhdyzWG3zrmONESJ.jpg" audio-track="por" description="Operação Ecstasy S03E08 — NETFLIX.",Operação Ecstasy S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2034641.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gskkQQfjteknSho5UlfyK9KrzxU.jpg" audio-track="por" description="Schmigadoon! S01E01 — APPLE TV+.",Schmigadoon! S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853690.mp4
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uLyNB6bDgda5cmQ97UA0ODjub4N.jpg" audio-track="por" description="Schmigadoon! S01E02 — APPLE TV+.",Schmigadoon! S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853691.mp4
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3cqWIWlpMppgTh2FHSK7lMcOUKd.jpg" audio-track="por" description="Schmigadoon! S01E03 — APPLE TV+.",Schmigadoon! S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853692.mp4
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gwRopwF6CaofYS3pIJtvusuIN7l.jpg" audio-track="por" description="Schmigadoon! S01E04 — APPLE TV+.",Schmigadoon! S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853694.mp4
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vMMZuMzd9ZkZ8BHESazsDfD0wgV.jpg" audio-track="por" description="Schmigadoon! S01E05 — APPLE TV+.",Schmigadoon! S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853695.mp4
+#EXTINF:0 type="video" tvg-name="Schmigadoon! S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1Uk9AYJ5qQiQq4Z6Qf38CEBvoIk.jpg" audio-track="por" description="Schmigadoon! S01E06 — APPLE TV+.",Schmigadoon! S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1853697.mp4

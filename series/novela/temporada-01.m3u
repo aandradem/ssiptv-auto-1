@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Novela S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/b8hyCc2CWKuCITIo7zwn4ki2n4C.jpg" audio-track="por" description="Novela S01E01 — Novelas Atuais.",Novela S01E01
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827709.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yzRHZh9ZGvkcoaJtahFyUcvJeVl.jpg" audio-track="por" description="Novela S01E02 — Novelas Atuais.",Novela S01E02
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827711.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7rtUtUT3sqkgp76EGjLGYfKA3Tg.jpg" audio-track="por" description="Novela S01E03 — Novelas Atuais.",Novela S01E03
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827712.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ykr0BgDX9AcZdj2qW8komyBWBVJ.jpg" audio-track="por" description="Novela S01E04 — Novelas Atuais.",Novela S01E04
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827714.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zNodchtSgWWzXSvRvkqrCzGKjLW.jpg" audio-track="por" description="Novela S01E05 — Novelas Atuais.",Novela S01E05
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827715.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jUJ25xLx9Rr7EEBhuEPiNDHO0zB.jpg" audio-track="por" description="Novela S01E06 — Novelas Atuais.",Novela S01E06
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827717.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/629Qam6S3YSF1MF5E9gnqjmeKRS.jpg" audio-track="por" description="Novela S01E07 — Novelas Atuais.",Novela S01E07
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827718.mp4
+#EXTINF:0 type="video" tvg-name="Novela S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/608hmOjrNI2wQdTq6KNi7Npmn8n.jpg" audio-track="por" description="Novela S01E08 — Novelas Atuais.",Novela S01E08
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1827720.mp4

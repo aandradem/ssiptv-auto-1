@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Nina S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E01 — Novelas Atuais.",Nina S01E01
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046979.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E02 — Novelas Atuais.",Nina S01E02
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046980.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E03 — Novelas Atuais.",Nina S01E03
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046981.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E04 — Novelas Atuais.",Nina S01E04
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046982.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E05 — Novelas Atuais.",Nina S01E05
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046983.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E06 — Novelas Atuais.",Nina S01E06
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046984.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E07 — Novelas Atuais.",Nina S01E07
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046985.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E08 — Novelas Atuais.",Nina S01E08
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046986.mp4
+#EXTINF:0 type="video" tvg-name="Nina S01E09" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" audio-track="por" description="Nina S01E09 — Novelas Atuais.",Nina S01E09
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/2046987.mp4

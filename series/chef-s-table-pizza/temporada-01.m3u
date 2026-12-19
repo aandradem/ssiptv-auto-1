@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/otU1GBbqeY6RQmIvX3WpXvrysYg.jpg" audio-track="por" description="Chef's Table: Pizza S01E01 — NETFLIX.",Chef's Table: Pizza S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924688.mp4
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/njyruAXKjHbjMcO6PExymCXLFPI.jpg" audio-track="por" description="Chef's Table: Pizza S01E02 — NETFLIX.",Chef's Table: Pizza S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924689.mp4
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2ZADG3B5ljCt90J05bVIfhtU1Cz.jpg" audio-track="por" description="Chef's Table: Pizza S01E03 — NETFLIX.",Chef's Table: Pizza S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924690.mp4
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wf5RwKBfa7Cg1jc5I7V8Pa3lrFc.jpg" audio-track="por" description="Chef's Table: Pizza S01E04 — NETFLIX.",Chef's Table: Pizza S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924691.mp4
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/1N1tsbfKoyNGba9sasNNoK7uEWE.jpg" audio-track="por" description="Chef's Table: Pizza S01E05 — NETFLIX.",Chef's Table: Pizza S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924692.mp4
+#EXTINF:0 type="video" tvg-name="Chef's Table: Pizza S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1oWHHr2XWi6ffVD9Jf2rbq2o8jn.jpg" audio-track="por" description="Chef's Table: Pizza S01E06 — NETFLIX.",Chef's Table: Pizza S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924693.mp4

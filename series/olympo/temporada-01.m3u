@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Olympo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9tfeR4imIq1JlKQM5y8dplyEm4m.jpg" audio-track="por" description="Olympo S01E01 — NETFLIX.",Olympo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915826.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fj0GYCIK4LFKJpzfbAu5HkJLnsw.jpg" audio-track="por" description="Olympo S01E02 — NETFLIX.",Olympo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915827.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tNYVEYnez5hohzCG0Z5lxxlzPYg.jpg" audio-track="por" description="Olympo S01E03 — NETFLIX.",Olympo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915828.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fsUNLEUUybcvZS6aHa0HjAY9iyT.jpg" audio-track="por" description="Olympo S01E04 — NETFLIX.",Olympo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915829.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/svClPpXpa7BBrz1EIhynQE4G6IW.jpg" audio-track="por" description="Olympo S01E05 — NETFLIX.",Olympo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915830.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rg8aD8JLhHRuMMUQmPXM9RKV0XD.jpg" audio-track="por" description="Olympo S01E06 — NETFLIX.",Olympo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915831.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rztiOh56PpVOTsWTASTGaop3m1q.jpg" audio-track="por" description="Olympo S01E07 — NETFLIX.",Olympo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915832.mp4
+#EXTINF:0 type="video" tvg-name="Olympo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xVb9AfJ6BkQQd2oHi2YYqjQzKN1.jpg" audio-track="por" description="Olympo S01E08 — NETFLIX.",Olympo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915833.mp4

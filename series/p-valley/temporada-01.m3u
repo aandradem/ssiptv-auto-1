@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="P Valley S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jB0MHLrDtAFfmAipLAbb85VEhDF.jpg" audio-track="por" description="P Valley S01E01 — APPLE TV+.",P Valley S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902726.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/57E6KHB0CUnorIenxIGZ8qK4YEP.jpg" audio-track="por" description="P Valley S01E02 — APPLE TV+.",P Valley S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902727.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lSNgFvjVyAQBCivHknuFjoUuyr9.jpg" audio-track="por" description="P Valley S01E03 — APPLE TV+.",P Valley S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902728.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kDiuZai34YWQSUea6N42GZkNpxo.jpg" audio-track="por" description="P Valley S01E04 — APPLE TV+.",P Valley S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902729.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ligAvTkkAZ5zqE2X5SvTCchq1l7.jpg" audio-track="por" description="P Valley S01E05 — APPLE TV+.",P Valley S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902730.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9mM3zRhjRNOeeyuoXGYVAkGgZ8G.jpg" audio-track="por" description="P Valley S01E06 — APPLE TV+.",P Valley S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902731.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/f0Sfv5BycuOf3Or7vCb7HmIw1iN.jpg" audio-track="por" description="P Valley S01E07 — APPLE TV+.",P Valley S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902732.mp4
+#EXTINF:0 type="video" tvg-name="P Valley S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/h8EiVWZKK3shbuXkwTxrc7fmQRM.jpg" audio-track="por" description="P Valley S01E08 — APPLE TV+.",P Valley S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1902733.mp4

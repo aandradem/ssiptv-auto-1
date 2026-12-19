@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Brinquedos que Marcam Época S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/AuJDeKh4VqSIojBm5VF1FNVPs3f.jpg" audio-track="por" description="Brinquedos que Marcam Época S01E01 — NETFLIX.",Brinquedos que Marcam Época S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983555.mp4
+#EXTINF:0 type="video" tvg-name="Brinquedos que Marcam Época S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/8FSsmQfOOUgKl38dhNjrvy4CfDX.jpg" audio-track="por" description="Brinquedos que Marcam Época S01E02 — NETFLIX.",Brinquedos que Marcam Época S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983556.mp4
+#EXTINF:0 type="video" tvg-name="Brinquedos que Marcam Época S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hAoFisDzndjidb0kIfV6GFz7e2Z.jpg" audio-track="por" description="Brinquedos que Marcam Época S01E03 — NETFLIX.",Brinquedos que Marcam Época S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983557.mp4
+#EXTINF:0 type="video" tvg-name="Brinquedos que Marcam Época S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/dwyQMWUXXHAhrDqceFYY3SMK2js.jpg" audio-track="por" description="Brinquedos que Marcam Época S01E04 — NETFLIX.",Brinquedos que Marcam Época S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983558.mp4

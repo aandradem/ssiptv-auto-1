@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Menina e o Porquinho S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/flkjB2Mts0qPQuJklO4Msa25TeL.jpg" audio-track="por" description="A Menina e o Porquinho S01E01 — Infantil e Animação.",A Menina e o Porquinho S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2008103.mp4
+#EXTINF:0 type="video" tvg-name="A Menina e o Porquinho S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xOwZy58IMaZIObsrqB9sJPWueZ7.jpg" audio-track="por" description="A Menina e o Porquinho S01E02 — Infantil e Animação.",A Menina e o Porquinho S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2008104.mp4
+#EXTINF:0 type="video" tvg-name="A Menina e o Porquinho S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/r6wbcQJytlmSsovOWeu6MCIkYlm.jpg" audio-track="por" description="A Menina e o Porquinho S01E03 — Infantil e Animação.",A Menina e o Porquinho S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2008105.mp4

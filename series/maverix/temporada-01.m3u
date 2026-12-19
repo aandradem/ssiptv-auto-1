@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="MaveriX S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lyL16lcgP8BXUOa9m8qz54MUU3c.jpg" audio-track="por" description="MaveriX S01E01 — NETFLIX.",MaveriX S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925169.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5bYbgmeKqAFEqaL9F9dIuMSpzuj.jpg" audio-track="por" description="MaveriX S01E02 — NETFLIX.",MaveriX S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925170.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2bHRNdpeyqAiHguXcNltxXdfT9x.jpg" audio-track="por" description="MaveriX S01E03 — NETFLIX.",MaveriX S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925171.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qk2TAMRG6e8fikFCTPF7R9OlWal.jpg" audio-track="por" description="MaveriX S01E04 — NETFLIX.",MaveriX S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925172.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jysTDscztmBQgxGuRpxNvebRv2q.jpg" audio-track="por" description="MaveriX S01E05 — NETFLIX.",MaveriX S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925173.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eaasY3YFwQ9zEXWgYswBjrYqA1N.jpg" audio-track="por" description="MaveriX S01E06 — NETFLIX.",MaveriX S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925174.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7mSPgK26NKGVLkJJS3ExyvLuhNV.jpg" audio-track="por" description="MaveriX S01E07 — NETFLIX.",MaveriX S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925175.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/cfrFlP6gAygnnZ1SSq5XiLXIXpb.jpg" audio-track="por" description="MaveriX S01E08 — NETFLIX.",MaveriX S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925176.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/v2oD7ZG4jfo5V0kfT47PoH8Sf12.jpg" audio-track="por" description="MaveriX S01E09 — NETFLIX.",MaveriX S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925177.mp4
+#EXTINF:0 type="video" tvg-name="MaveriX S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/x5WMCtTbMXE90mS9MLtD6lW1Ry5.jpg" audio-track="por" description="MaveriX S01E10 — NETFLIX.",MaveriX S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925178.mp4

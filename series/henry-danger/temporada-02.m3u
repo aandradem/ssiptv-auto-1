@@ -1,0 +1,55 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/jUhRBaoWQpaJxLHkdFxa5OVr0l8.jpg" audio-track="por" description="Henry Danger S02E01 — NETFLIX.",Henry Danger S02E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026539.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/9miVh35ZunLSUCrNvVLlmJhaMeE.jpg" audio-track="por" description="Henry Danger S02E02 — NETFLIX.",Henry Danger S02E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026540.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/gKBYCma7M7OLnkmwSVmv9Wk2rZe.jpg" audio-track="por" description="Henry Danger S02E03 — NETFLIX.",Henry Danger S02E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026541.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/vsVshpjdfS1WjRwD3QigIesdR72.jpg" audio-track="por" description="Henry Danger S02E04 — NETFLIX.",Henry Danger S02E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026542.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/3bnl7IZxD3AxpWuLZl0VqtNYTQE.jpg" audio-track="por" description="Henry Danger S02E05 — NETFLIX.",Henry Danger S02E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026543.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/cAZ1MACVjGGn8Ddm0bxvQE48DGe.jpg" audio-track="por" description="Henry Danger S02E06 — NETFLIX.",Henry Danger S02E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026544.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/oWJfLRgNy25L5eSL7UKNt8da6JY.jpg" audio-track="por" description="Henry Danger S02E07 — NETFLIX.",Henry Danger S02E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026545.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/hB6THXzuajQQJR7m5OQW2egAQNe.jpg" audio-track="por" description="Henry Danger S02E08 — NETFLIX.",Henry Danger S02E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026546.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E09" tvg-logo="https://image.tmdb.org/t/p/w300/eu5hvfLn7WiDpKMmgt1azQttDsy.jpg" audio-track="por" description="Henry Danger S02E09 — NETFLIX.",Henry Danger S02E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026547.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E10" tvg-logo="https://image.tmdb.org/t/p/w300/fsT6fjpUrcDmaacfkDXqhbINGUF.jpg" audio-track="por" description="Henry Danger S02E10 — NETFLIX.",Henry Danger S02E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026548.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E11" tvg-logo="https://image.tmdb.org/t/p/w300/93x3HQFiRhsiigxJ9j5dGgeNOo9.jpg" audio-track="por" description="Henry Danger S02E11 — NETFLIX.",Henry Danger S02E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026549.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E12" tvg-logo="https://image.tmdb.org/t/p/w300/ktLIM25RmE4BqaEfHdIMWXdf0Yv.jpg" audio-track="por" description="Henry Danger S02E12 — NETFLIX.",Henry Danger S02E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026550.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E13" tvg-logo="https://image.tmdb.org/t/p/w300/aBnZAyKIk3sRhhr0joBsRYDitYi.jpg" audio-track="por" description="Henry Danger S02E13 — NETFLIX.",Henry Danger S02E13
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026551.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E14" tvg-logo="https://image.tmdb.org/t/p/w300/uCfh4IoUq6TvnFCyAeKP85z8r8O.jpg" audio-track="por" description="Henry Danger S02E14 — NETFLIX.",Henry Danger S02E14
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026552.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E15" tvg-logo="https://image.tmdb.org/t/p/w300/2zh0HpPrEczrVU5ZkLSS3mOoUEI.jpg" audio-track="por" description="Henry Danger S02E15 — NETFLIX.",Henry Danger S02E15
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026553.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E16" tvg-logo="https://image.tmdb.org/t/p/w300/fyW7X2zwWzEQPtBiPP2oQt5bBlw.jpg" audio-track="por" description="Henry Danger S02E16 — NETFLIX.",Henry Danger S02E16
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026554.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E17" tvg-logo="https://image.tmdb.org/t/p/w300/kpNazkClavvOzZvstgmXaE1hWdo.jpg" audio-track="por" description="Henry Danger S02E17 — NETFLIX.",Henry Danger S02E17
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026555.mp4
+#EXTINF:0 type="video" tvg-name="Henry Danger S02E18" tvg-logo="https://image.tmdb.org/t/p/w300/caAo0EZpLMuPnrxWAuiLlaaEnxj.jpg" audio-track="por" description="Henry Danger S02E18 — NETFLIX.",Henry Danger S02E18
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026556.mp4

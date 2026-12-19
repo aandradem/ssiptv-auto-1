@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Ringue S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gsRPCFIyMZDX8J9trc6GdhfArqT.jpg" audio-track="por" description="O Ringue S01E01 — NETFLIX.",O Ringue S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918242.mp4
+#EXTINF:0 type="video" tvg-name="O Ringue S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ql5FXWevByptCyzxAEpQHV87WJ.jpg" audio-track="por" description="O Ringue S01E02 — NETFLIX.",O Ringue S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918243.mp4
+#EXTINF:0 type="video" tvg-name="O Ringue S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/oqwXvmfgWV0lADWwfBlyGKepwjY.jpg" audio-track="por" description="O Ringue S01E03 — NETFLIX.",O Ringue S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918244.mp4
+#EXTINF:0 type="video" tvg-name="O Ringue S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3f3DujIo6Z52t4vb2U7JZAgnMPz.jpg" audio-track="por" description="O Ringue S01E04 — NETFLIX.",O Ringue S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918245.mp4
+#EXTINF:0 type="video" tvg-name="O Ringue S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/e43Wo6eyHMAYi4TL9NWWuMrSFDj.jpg" audio-track="por" description="O Ringue S01E05 — NETFLIX.",O Ringue S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918246.mp4

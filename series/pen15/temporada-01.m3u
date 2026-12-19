@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="PEN15 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jjwzMeBPFS7mORTq549aXCMzk9R.jpg" audio-track="por" description="PEN15 S01E01 — PRIME VIDEO.",PEN15 S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834513.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tawl8cPkC9tlG6fecDEclxYEZPv.jpg" audio-track="por" description="PEN15 S01E02 — PRIME VIDEO.",PEN15 S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834514.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/8dClNCifKtlKemb2gL3qDQ8vTaE.jpg" audio-track="por" description="PEN15 S01E03 — PRIME VIDEO.",PEN15 S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834516.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/lShdm7rIDvomuRg46lvjLYGr0Qz.jpg" audio-track="por" description="PEN15 S01E04 — PRIME VIDEO.",PEN15 S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834517.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/uIHbd2uPm2Lize0QsSL8i1oD5nC.jpg" audio-track="por" description="PEN15 S01E05 — PRIME VIDEO.",PEN15 S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834519.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/t4VN4k6oSZwjZjLpA8XI0maSdfa.jpg" audio-track="por" description="PEN15 S01E06 — PRIME VIDEO.",PEN15 S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834520.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/38HyQCXp60dUlEB5xxVMpmdbkLs.jpg" audio-track="por" description="PEN15 S01E07 — PRIME VIDEO.",PEN15 S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834522.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4Crapr8OAfRVQoJHGsDqizkeonj.jpg" audio-track="por" description="PEN15 S01E08 — PRIME VIDEO.",PEN15 S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834523.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/gTwOD4Sy4webiiIOATJIXEvSkji.jpg" audio-track="por" description="PEN15 S01E09 — PRIME VIDEO.",PEN15 S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834525.mp4
+#EXTINF:0 type="video" tvg-name="PEN15 S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/eQ5F8BV6VZqNe0jl2DLRAMHI3st.jpg" audio-track="por" description="PEN15 S01E10 — PRIME VIDEO.",PEN15 S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834526.mp4

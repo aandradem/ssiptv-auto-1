@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/brecJ9G1rcXsk5BT94sdLReMyrr.jpg" audio-track="por" description="Sr. e Sra. Smith S01E01 — PRIME VIDEO.",Sr. e Sra. Smith S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824824.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/od0Td6tCPOVbON1XoBOjQ2tMXI0.jpg" audio-track="por" description="Sr. e Sra. Smith S01E02 — PRIME VIDEO.",Sr. e Sra. Smith S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824826.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hk5D2lLfjCxKC8P4ramPYp7ZRP1.jpg" audio-track="por" description="Sr. e Sra. Smith S01E03 — PRIME VIDEO.",Sr. e Sra. Smith S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824827.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vWfB1xTS6V4iez3yYuStmXNqcsT.jpg" audio-track="por" description="Sr. e Sra. Smith S01E04 — PRIME VIDEO.",Sr. e Sra. Smith S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824829.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vUQPi9GjgHWigNvf6CohRWzysjf.jpg" audio-track="por" description="Sr. e Sra. Smith S01E05 — PRIME VIDEO.",Sr. e Sra. Smith S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824830.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8VClVpZ3jwj1buFBP8jJvvvcswl.jpg" audio-track="por" description="Sr. e Sra. Smith S01E06 — PRIME VIDEO.",Sr. e Sra. Smith S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824832.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/5rHaexHUYBhrtykm4zpNwuD7xHY.jpg" audio-track="por" description="Sr. e Sra. Smith S01E07 — PRIME VIDEO.",Sr. e Sra. Smith S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824833.mp4
+#EXTINF:0 type="video" tvg-name="Sr. e Sra. Smith S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/oyXkzq70tuXZCWDDza1RcwTxKj.jpg" audio-track="por" description="Sr. e Sra. Smith S01E08 — PRIME VIDEO.",Sr. e Sra. Smith S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824835.mp4

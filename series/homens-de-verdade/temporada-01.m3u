@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/d5zYYOu7AzRJ2MGq6Nm0C74TlN8.jpg" audio-track="por" description="Homens de Verdade S01E01 — NETFLIX.",Homens de Verdade S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916034.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/o1fNQgG4EBW9XjyriIO3IfANDfl.jpg" audio-track="por" description="Homens de Verdade S01E02 — NETFLIX.",Homens de Verdade S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916035.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1hxy5yKzB5eFoSVBeTHJ2XLTa89.jpg" audio-track="por" description="Homens de Verdade S01E03 — NETFLIX.",Homens de Verdade S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916036.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3mUf2SK7lJhyxXSJ4EmIMuvs5WY.jpg" audio-track="por" description="Homens de Verdade S01E04 — NETFLIX.",Homens de Verdade S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916037.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nXNn5rQgNNxEtjC6gBaJ3cJXcDw.jpg" audio-track="por" description="Homens de Verdade S01E05 — NETFLIX.",Homens de Verdade S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916038.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zBBk3h9g5xuOeCFKULnyCoNaepV.jpg" audio-track="por" description="Homens de Verdade S01E06 — NETFLIX.",Homens de Verdade S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916039.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bWTRXJz1qiCt8n10A1HYXfzJgr0.jpg" audio-track="por" description="Homens de Verdade S01E07 — NETFLIX.",Homens de Verdade S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916040.mp4
+#EXTINF:0 type="video" tvg-name="Homens de Verdade S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6lJvTYAty2czeG6JQ6HSlDfnxJ9.jpg" audio-track="por" description="Homens de Verdade S01E08 — NETFLIX.",Homens de Verdade S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916041.mp4

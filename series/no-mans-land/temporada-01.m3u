@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6nY8fQNXNvwRbkjvUWuy8XIrw9K.jpg" audio-track="por" description="No Mans Land S01E01 — APPLE TV+.",No Mans Land S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029095.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pkxDNbvJaSygAgUxW5ky9ofBgOd.jpg" audio-track="por" description="No Mans Land S01E02 — APPLE TV+.",No Mans Land S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029096.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9ApfjXbCHRNrSq6svofMXNKOUUF.jpg" audio-track="por" description="No Mans Land S01E03 — APPLE TV+.",No Mans Land S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029097.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fiPCMlSo3E6PntEl12mt8iCVZJd.jpg" audio-track="por" description="No Mans Land S01E04 — APPLE TV+.",No Mans Land S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029098.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cvWUVQ2US4Z1A10OkFwMkbrc5fj.jpg" audio-track="por" description="No Mans Land S01E05 — APPLE TV+.",No Mans Land S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029099.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3YdqPGcA7BA10ISiadYc9igJ0vl.jpg" audio-track="por" description="No Mans Land S01E06 — APPLE TV+.",No Mans Land S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029100.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7zy1MSyU3Dh6PKYX02y8Vr4K5hb.jpg" audio-track="por" description="No Mans Land S01E07 — APPLE TV+.",No Mans Land S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029101.mp4
+#EXTINF:0 type="video" tvg-name="No Mans Land S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/85GQ5Dq1VBBa0xUCdShMrXMUJQS.jpg" audio-track="por" description="No Mans Land S01E08 — APPLE TV+.",No Mans Land S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2029102.mp4

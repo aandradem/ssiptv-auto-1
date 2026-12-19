@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/aOOOdhkmhncbikMVqXfVxwQ6lQw.jpg" audio-track="por" description="Stranger Things S05E01 — NETFLIX.",Stranger Things S05E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823247.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/loM7T7Mwd849wFaWj9KPlNNSHZr.jpg" audio-track="por" description="Stranger Things S05E02 — NETFLIX.",Stranger Things S05E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823249.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/iCsM4oeBM9PIESD6PJw7mWO1xbl.jpg" audio-track="por" description="Stranger Things S05E03 — NETFLIX.",Stranger Things S05E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823250.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/r0uVKBsPj74lQGNRdC9IM2P5roW.jpg" audio-track="por" description="Stranger Things S05E04 — NETFLIX.",Stranger Things S05E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823251.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/A9gML0mmuyE2m3hGK0eZZA2tRPg.jpg" audio-track="por" description="Stranger Things S05E05 — NETFLIX.",Stranger Things S05E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823253.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/zwJuStMjSOT1jaPUkX3dweIciRs.jpg" audio-track="por" description="Stranger Things S05E06 — NETFLIX.",Stranger Things S05E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823254.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/xJv3oJoVQqITux8N9isJfb1Ao6g.jpg" audio-track="por" description="Stranger Things S05E07 — NETFLIX.",Stranger Things S05E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823256.mp4
+#EXTINF:0 type="video" tvg-name="Stranger Things S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/kP23RWbUWM6vGhT9PxFyP5VT3y4.jpg" audio-track="por" description="Stranger Things S05E08 — NETFLIX.",Stranger Things S05E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1823257.mp4

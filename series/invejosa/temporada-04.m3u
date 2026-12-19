@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Invejosa S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/otrTBCUgwmvEIREfBJeW9Ht99Z4.jpg" audio-track="por" description="Invejosa S04E01 — NETFLIX.",Invejosa S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323869.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/rbwIHCutpaxWJxv0cXouNW4BICI.jpg" audio-track="por" description="Invejosa S04E02 — NETFLIX.",Invejosa S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323870.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/9dO3DGWKsndlBApUTo5dAgbo8I0.jpg" audio-track="por" description="Invejosa S04E03 — NETFLIX.",Invejosa S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323871.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/v7j7BoOcfy1BgKA6y3FizqzW4GR.jpg" audio-track="por" description="Invejosa S04E04 — NETFLIX.",Invejosa S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323872.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/yCgSgNHmbgoIdDcmAM9XokBpRFy.jpg" audio-track="por" description="Invejosa S04E05 — NETFLIX.",Invejosa S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323873.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/t3PKu7W7KXNp9ksog0Z9PaxcAwa.jpg" audio-track="por" description="Invejosa S04E06 — NETFLIX.",Invejosa S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323874.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/88JRW26O3asShFSXAHVwKmK9mFM.jpg" audio-track="por" description="Invejosa S04E07 — NETFLIX.",Invejosa S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323875.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/677pi1u0QTp4kzRxlr5rPNSWKZQ.jpg" audio-track="por" description="Invejosa S04E08 — NETFLIX.",Invejosa S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323876.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/kZ3ojxHN3wjWVVL3dtYT1fcNmcT.jpg" audio-track="por" description="Invejosa S04E09 — NETFLIX.",Invejosa S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323877.mp4
+#EXTINF:0 type="video" tvg-name="Invejosa S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/lp9ZxuWPfWDKcu7Y0geV9ahHn05.jpg" audio-track="por" description="Invejosa S04E10 — NETFLIX.",Invejosa S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2323878.mp4

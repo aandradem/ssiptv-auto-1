@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/scvRzAwpc81wc8lTVTS3Nzn2YaW.jpg" audio-track="por" description="Um Homem da Flórida S01E01 — NETFLIX.",Um Homem da Flórida S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922861.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/s9yc1yTVWNiECGpZOBjIqfkVOS5.jpg" audio-track="por" description="Um Homem da Flórida S01E02 — NETFLIX.",Um Homem da Flórida S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922862.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b8qb2nBOzlSe2w3OBnSpiQ2zhEp.jpg" audio-track="por" description="Um Homem da Flórida S01E03 — NETFLIX.",Um Homem da Flórida S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922863.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/w0c1V640ReUu48kovmoKny9FD3X.jpg" audio-track="por" description="Um Homem da Flórida S01E04 — NETFLIX.",Um Homem da Flórida S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922864.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xGoMrFZl2BfatQn2YugHzzw0wGi.jpg" audio-track="por" description="Um Homem da Flórida S01E05 — NETFLIX.",Um Homem da Flórida S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922865.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xLS8UoH2w9zivbCz4OwCyS99EKW.jpg" audio-track="por" description="Um Homem da Flórida S01E06 — NETFLIX.",Um Homem da Flórida S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922866.mp4
+#EXTINF:0 type="video" tvg-name="Um Homem da Flórida S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hWF0vQDVtMycdMGo31bhtboBHsI.jpg" audio-track="por" description="Um Homem da Flórida S01E07 — NETFLIX.",Um Homem da Flórida S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922867.mp4

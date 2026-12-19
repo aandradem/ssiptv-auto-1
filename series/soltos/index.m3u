@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" description="Soltos - Temporada 01 (8 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/soltos/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" description="Soltos - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/soltos/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" description="Soltos - Temporada 03 (9 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/soltos/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" description="Soltos - Temporada 04 (8 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/soltos/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o2jYq0aUpvjbGBb4IqFoBm3TmWI.jpg" description="Soltos - Temporada 05 (8 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/soltos/temporada-05.m3u

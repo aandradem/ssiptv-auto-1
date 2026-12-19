@@ -1,0 +1,4 @@
+#EXTM3U size="Big" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dual (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//wDEse2TQRiyfhdlusSXBdkDOQRj.jpg" audio-track="por" description="Dual (2022) (2022) — FICÇÃO CIENTÍFICA.",Dual (2022)
+#EXTGRP:FICÇÃO CIENTÍFICA
+http://zzzip.lat:80/movie/65689527/29278256/1881754.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Small Light S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/w25VQAY63VrFe4FO8VRX3xOhdKo.jpg" audio-track="por" description="A Small Light S01E01 — PRIME VIDEO.",A Small Light S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860139.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/46UmLQbD90wkryFjMjoFRP0DA5x.jpg" audio-track="por" description="A Small Light S01E02 — PRIME VIDEO.",A Small Light S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860141.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/d6WlO76Aa84rem08p2nXWT0LKNv.jpg" audio-track="por" description="A Small Light S01E03 — PRIME VIDEO.",A Small Light S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860142.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bjcabEhoWf0wkW8osN9FqdH3tQL.jpg" audio-track="por" description="A Small Light S01E04 — PRIME VIDEO.",A Small Light S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860144.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/d37lZ2ErH6Q9rhOzmKmUZCdS28t.jpg" audio-track="por" description="A Small Light S01E05 — PRIME VIDEO.",A Small Light S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860145.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qK5StVDqHERv3Ym7A1H3tlsq48.jpg" audio-track="por" description="A Small Light S01E06 — PRIME VIDEO.",A Small Light S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860147.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7tvsCoY7m6UBqIYEy2UXsd9BtOU.jpg" audio-track="por" description="A Small Light S01E07 — PRIME VIDEO.",A Small Light S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860148.mp4
+#EXTINF:0 type="video" tvg-name="A Small Light S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8Hs2w61WdptZmetHfzqzKHyIadA.jpg" audio-track="por" description="A Small Light S01E08 — PRIME VIDEO.",A Small Light S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1860149.mp4

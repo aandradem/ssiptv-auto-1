@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="3% S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E01 — Infantil e Animação.",3% S04E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818289.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E02 — Infantil e Animação.",3% S04E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818291.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E03 — Infantil e Animação.",3% S04E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818292.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E04 — Infantil e Animação.",3% S04E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818294.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E05 — Infantil e Animação.",3% S04E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818295.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E06 — Infantil e Animação.",3% S04E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818297.mp4
+#EXTINF:0 type="video" tvg-name="3% S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//2kcVvynBFIWIVaULfFxaP67GEBj.jpg" audio-track="por" description="3% S04E07 — Infantil e Animação.",3% S04E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1818298.mp4

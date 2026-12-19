@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/inOAEeK6MfIsqCiARDxBEPqoHgH.jpg" audio-track="por" description="Selena: A Série S01E01 — NETFLIX.",Selena: A Série S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024958.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/m99ZSAYnyrfmAV1L0nJJ5LdeyX7.jpg" audio-track="por" description="Selena: A Série S01E02 — NETFLIX.",Selena: A Série S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024959.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ziMZaiRQGGN3HhWdxFwQTKDzpG9.jpg" audio-track="por" description="Selena: A Série S01E03 — NETFLIX.",Selena: A Série S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024960.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2emCDJIHyMpKINoEr3b6j9L5MUH.jpg" audio-track="por" description="Selena: A Série S01E04 — NETFLIX.",Selena: A Série S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024961.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2Vo0JPKyX1DIm87CIYYaIdHMP00.jpg" audio-track="por" description="Selena: A Série S01E05 — NETFLIX.",Selena: A Série S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024962.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/4asQ6QGX0VxfGSRCMFBm6pA6YGD.jpg" audio-track="por" description="Selena: A Série S01E06 — NETFLIX.",Selena: A Série S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024963.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7zHOekVLNtya6z1V024DB9KWlyS.jpg" audio-track="por" description="Selena: A Série S01E07 — NETFLIX.",Selena: A Série S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024964.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/hio7o7jJYLkpQ3ok8krkspiS5RV.jpg" audio-track="por" description="Selena: A Série S01E08 — NETFLIX.",Selena: A Série S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024965.mp4
+#EXTINF:0 type="video" tvg-name="Selena: A Série S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/tjqMxoQHslWfaf7VetOkHPU2sIh.jpg" audio-track="por" description="Selena: A Série S01E09 — NETFLIX.",Selena: A Série S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2024966.mp4

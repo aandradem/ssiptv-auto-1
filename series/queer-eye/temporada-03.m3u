@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/gBeTJX6JS5I7bv43YSy9zNrrBLR.jpg" audio-track="por" description="Queer Eye S03E01 — NETFLIX.",Queer Eye S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859872.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/q2IyJxYb4P3FwEVV0emISdIt3qu.jpg" audio-track="por" description="Queer Eye S03E02 — NETFLIX.",Queer Eye S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859873.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/6A3qgNOioRlWz7Ba8yBf6m4V3Rg.jpg" audio-track="por" description="Queer Eye S03E03 — NETFLIX.",Queer Eye S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859875.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/rmzQMqVG08GjRTe0fsCLiJAeOU1.jpg" audio-track="por" description="Queer Eye S03E04 — NETFLIX.",Queer Eye S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859876.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/3bRLykoTHnHBoJicaCzr1Jgpz1L.jpg" audio-track="por" description="Queer Eye S03E05 — NETFLIX.",Queer Eye S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859878.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/vLNAzGj1kFevshFSmsBgfMm8Zvd.jpg" audio-track="por" description="Queer Eye S03E06 — NETFLIX.",Queer Eye S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859879.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/4PEWZTX6HeiUMgTD4ZAIkWsDJDI.jpg" audio-track="por" description="Queer Eye S03E07 — NETFLIX.",Queer Eye S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859881.mp4
+#EXTINF:0 type="video" tvg-name="Queer Eye S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/hyx6TEnIhuXzGatBiOi2CEck1xE.jpg" audio-track="por" description="Queer Eye S03E08 — NETFLIX.",Queer Eye S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1859882.mp4

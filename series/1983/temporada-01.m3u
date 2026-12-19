@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="1983 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/85bY4VBeJyXSuxSy14kUdg0KLGF.jpg" audio-track="por" description="1983 S01E01 (1983) — NETFLIX.",1983 S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927430.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/apnRyrOahNrKTwP6uCKgF0bXpnS.jpg" audio-track="por" description="1983 S01E02 (1983) — NETFLIX.",1983 S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927431.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lAa6Ez8XoCcWPSE95NSHm74lDRo.jpg" audio-track="por" description="1983 S01E03 (1983) — NETFLIX.",1983 S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927432.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/eajuZTi3wgsNFgEnFwN3M1ettcf.jpg" audio-track="por" description="1983 S01E04 (1983) — NETFLIX.",1983 S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927433.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nIAH6oYdjUnZjW0X2Ie6XpefKwC.jpg" audio-track="por" description="1983 S01E05 (1983) — NETFLIX.",1983 S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927434.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AvbcOspZ708gSJY3bDzQCXhr3sC.jpg" audio-track="por" description="1983 S01E06 (1983) — NETFLIX.",1983 S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927435.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fqNqSVh3IEiITvCWlwz3docpFCZ.jpg" audio-track="por" description="1983 S01E07 (1983) — NETFLIX.",1983 S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927436.mp4
+#EXTINF:0 type="video" tvg-name="1983 S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/oLTpBky9vaNUrb7BPbPBi2cl0LD.jpg" audio-track="por" description="1983 S01E08 (1983) — NETFLIX.",1983 S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927437.mp4

@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Titãs S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/1HuE6I5pBpwsPf4Nyw4wWvcTSh7.jpg" audio-track="por" description="Titãs S04E01 — NETFLIX.",Titãs S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965611.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/645gzp34CGhYxhgGDQlCAlSAO1H.jpg" audio-track="por" description="Titãs S04E02 — NETFLIX.",Titãs S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965612.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/aZ14GzeVXxcO0YOL2sgGfUHNfR6.jpg" audio-track="por" description="Titãs S04E03 — NETFLIX.",Titãs S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965613.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/jgddaq7KFmvwtjS0ruDlYjAmFTA.jpg" audio-track="por" description="Titãs S04E04 — NETFLIX.",Titãs S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965614.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/5uyxgFwuC7LsKB9rlXjBWFYDBFT.jpg" audio-track="por" description="Titãs S04E05 — NETFLIX.",Titãs S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965615.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/eXQe3C8bFomg7TAi2gUX3q6HGlU.jpg" audio-track="por" description="Titãs S04E06 — NETFLIX.",Titãs S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965616.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/jzEOj7VWqeusJr5qJXyuYHz0zyv.jpg" audio-track="por" description="Titãs S04E07 — NETFLIX.",Titãs S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965617.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/psPWJiMkXqw99QpZZEpYlgIkK6.jpg" audio-track="por" description="Titãs S04E08 — NETFLIX.",Titãs S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965618.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/tPHRi7gbR8O4fU3hSZRxLV1VYTy.jpg" audio-track="por" description="Titãs S04E09 — NETFLIX.",Titãs S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965619.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/xmTkAAHxJt0LgTKkXUGivDK0zQh.jpg" audio-track="por" description="Titãs S04E10 — NETFLIX.",Titãs S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965620.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E11" tvg-logo="https://image.tmdb.org/t/p/w300/sQs8UeWOE0APYLJZHX1rYIO6Eb9.jpg" audio-track="por" description="Titãs S04E11 — NETFLIX.",Titãs S04E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965621.mp4
+#EXTINF:0 type="video" tvg-name="Titãs S04E12" tvg-logo="https://image.tmdb.org/t/p/w300/sQ1dFa94c37iW2SOJb83PPKqKts.jpg" audio-track="por" description="Titãs S04E12 — NETFLIX.",Titãs S04E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1965622.mp4

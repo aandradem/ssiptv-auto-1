@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6Kd09yYpf2qEYusPB9rtsidMnJu.jpg" description="Ginger - Temporada 01 (20 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ginger/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6Kd09yYpf2qEYusPB9rtsidMnJu.jpg" description="Ginger - Temporada 02 (19 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ginger/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6Kd09yYpf2qEYusPB9rtsidMnJu.jpg" description="Ginger - Temporada 03 (18 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ginger/temporada-03.m3u

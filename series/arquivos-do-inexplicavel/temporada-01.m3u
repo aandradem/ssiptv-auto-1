@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/d874nFymKNldV0lq02VcJYEdQjk.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E01 — NETFLIX.",Arquivos do Inexplicavel S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393933.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/krD0FhSWEy3J6rXWnvstFXWNwT6.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E02 — NETFLIX.",Arquivos do Inexplicavel S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393934.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/h7UiR0o07zsiY7xjBTATOdM2IQA.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E03 — NETFLIX.",Arquivos do Inexplicavel S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393935.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2LfWsaygFcEpQBPA0g497Nhr5g0.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E04 — NETFLIX.",Arquivos do Inexplicavel S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393936.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/e0sElgvn4sleMlHA3xiZ90HMO89.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E05 — NETFLIX.",Arquivos do Inexplicavel S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393937.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/ccYsdEloOXfn771UvOhWMvMoOe3.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E06 — NETFLIX.",Arquivos do Inexplicavel S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393938.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/u95IUkZJxB4dFH1xhAd3GyfX4vo.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E07 — NETFLIX.",Arquivos do Inexplicavel S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393939.mp4
+#EXTINF:0 type="video" tvg-name="Arquivos do Inexplicavel S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yRfUpkyc6uFl5UdrEEzXvk0ZogN.jpg" audio-track="por" description="Arquivos do Inexplicavel S01E08 — NETFLIX.",Arquivos do Inexplicavel S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2393940.mp4

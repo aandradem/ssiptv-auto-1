@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vida S03E01" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E01 — Novelas Atuais.",Vida S03E01
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945047.mp4
+#EXTINF:0 type="video" tvg-name="Vida S03E02" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E02 — Novelas Atuais.",Vida S03E02
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945048.mp4
+#EXTINF:0 type="video" tvg-name="Vida S03E03" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E03 — Novelas Atuais.",Vida S03E03
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945049.mp4
+#EXTINF:0 type="video" tvg-name="Vida S03E04" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E04 — Novelas Atuais.",Vida S03E04
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945050.mp4
+#EXTINF:0 type="video" tvg-name="Vida S03E05" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E05 — Novelas Atuais.",Vida S03E05
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945051.mp4
+#EXTINF:0 type="video" tvg-name="Vida S03E06" tvg-logo="https://image.tmdb.org/t/p/w500/" audio-track="por" description="Vida S03E06 — Novelas Atuais.",Vida S03E06
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/series/65689527/29278256/1945052.mp4

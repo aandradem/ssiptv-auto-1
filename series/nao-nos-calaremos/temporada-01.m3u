@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gR2PH2rAAnKiTp2N6jcQvvxQrab.jpg" audio-track="por" description="Nao nos Calaremos S01E01 — NETFLIX.",Nao nos Calaremos S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990627.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/AKP4cawXVylERHHfm50d6wxNuC.jpg" audio-track="por" description="Nao nos Calaremos S01E02 — NETFLIX.",Nao nos Calaremos S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990628.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4uim9ssmdD5aRhfO8lJk64xv7q3.jpg" audio-track="por" description="Nao nos Calaremos S01E03 — NETFLIX.",Nao nos Calaremos S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990629.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wPQlpGgKmhZ6N2gkXFru8dBw51y.jpg" audio-track="por" description="Nao nos Calaremos S01E04 — NETFLIX.",Nao nos Calaremos S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990630.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tUSAYuctBIfSPdrCoWJK3S3btFA.jpg" audio-track="por" description="Nao nos Calaremos S01E05 — NETFLIX.",Nao nos Calaremos S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990631.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gc96jXbtOrObZyGyjQxJqseqd4V.jpg" audio-track="por" description="Nao nos Calaremos S01E06 — NETFLIX.",Nao nos Calaremos S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990632.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jO7Aebe2Gt2zOBnGuWNuxsB4Cfo.jpg" audio-track="por" description="Nao nos Calaremos S01E07 — NETFLIX.",Nao nos Calaremos S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990633.mp4
+#EXTINF:0 type="video" tvg-name="Nao nos Calaremos S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/butHhbKxhUsOhVnBrramlr1KzbB.jpg" audio-track="por" description="Nao nos Calaremos S01E08 — NETFLIX.",Nao nos Calaremos S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990634.mp4

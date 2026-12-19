@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/bMotPuUBBbACKxmGUWcr5jSInOw.jpg" audio-track="por" description="Expresso do Amanhã S03E01 — NETFLIX.",Expresso do Amanhã S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038826.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/fqtJkVL6kVOtbMNGEcyqEAvcblZ.jpg" audio-track="por" description="Expresso do Amanhã S03E02 — NETFLIX.",Expresso do Amanhã S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038827.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/8QtJrKpDmPK8LnZY9J9BWX8jJPG.jpg" audio-track="por" description="Expresso do Amanhã S03E03 — NETFLIX.",Expresso do Amanhã S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038828.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/xUkpnOSUiwr9spHOoM3hSiIqoHg.jpg" audio-track="por" description="Expresso do Amanhã S03E04 — NETFLIX.",Expresso do Amanhã S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038829.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/dZzkf9UqfUgIAFJCgUpJ6ct0ReW.jpg" audio-track="por" description="Expresso do Amanhã S03E05 — NETFLIX.",Expresso do Amanhã S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038830.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/5CZISwRdFJJHzVDRiXsyxQyekeD.jpg" audio-track="por" description="Expresso do Amanhã S03E06 — NETFLIX.",Expresso do Amanhã S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038831.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/w5QQvwunKrVARWaZctX3p7oRTlx.jpg" audio-track="por" description="Expresso do Amanhã S03E07 — NETFLIX.",Expresso do Amanhã S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038832.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/xNC5RiYNdHtkJEsOX7FPqsaOn0t.jpg" audio-track="por" description="Expresso do Amanhã S03E08 — NETFLIX.",Expresso do Amanhã S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038833.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/17nJg0yn30ieL7q3aOQSNKBTEH3.jpg" audio-track="por" description="Expresso do Amanhã S03E09 — NETFLIX.",Expresso do Amanhã S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038834.mp4
+#EXTINF:0 type="video" tvg-name="Expresso do Amanhã S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/4SOO8WZ0sdspOdW9v1VZw2Frsui.jpg" audio-track="por" description="Expresso do Amanhã S03E10 — NETFLIX.",Expresso do Amanhã S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2038835.mp4

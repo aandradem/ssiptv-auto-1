@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nAMdrwyLKB85THepyCVTPeEwLSQ.jpg" audio-track="por" description="Ponto Final S01E01 — NETFLIX.",Ponto Final S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920682.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/q6RGzf8ZnnkoeSe9DdsdhbV7jEn.jpg" audio-track="por" description="Ponto Final S01E02 — NETFLIX.",Ponto Final S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920683.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bUDltYd6PjsSLbkS3sw7JS4wCvc.jpg" audio-track="por" description="Ponto Final S01E03 — NETFLIX.",Ponto Final S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920684.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4Jgzf42YFHgip9oEzGhecDZAtp1.jpg" audio-track="por" description="Ponto Final S01E04 — NETFLIX.",Ponto Final S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920685.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ex3bNAA5ga2ch27XFCrBN1IhWgu.jpg" audio-track="por" description="Ponto Final S01E05 — NETFLIX.",Ponto Final S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920686.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9hcZpCeHh7YKVnEMClEAfCg89zp.jpg" audio-track="por" description="Ponto Final S01E06 — NETFLIX.",Ponto Final S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920687.mp4
+#EXTINF:0 type="video" tvg-name="Ponto Final S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/frC9e00DyJyXZh3vWLe84txWDru.jpg" audio-track="por" description="Ponto Final S01E07 — NETFLIX.",Ponto Final S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920688.mp4

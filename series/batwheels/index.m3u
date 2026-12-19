@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//2BY0gFzJfVMAJkYameynkOkHcA1.jpg" description="Batwheels - Temporada 01 (22 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/batwheels/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//2BY0gFzJfVMAJkYameynkOkHcA1.jpg" description="Batwheels - Temporada 02 (37 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/batwheels/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//2BY0gFzJfVMAJkYameynkOkHcA1.jpg" description="Batwheels - Temporada 03 (14 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/batwheels/temporada-03.m3u

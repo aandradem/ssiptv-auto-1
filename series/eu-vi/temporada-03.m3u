@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/r4aIPwihmtLtaTibJLl1hcSaaeb.jpg" audio-track="por" description="Eu Vi S03E01 — NETFLIX.",Eu Vi S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983909.mp4
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/qIUd3MZk8NPgmk4cEKIhlRxCvZ9.jpg" audio-track="por" description="Eu Vi S03E02 — NETFLIX.",Eu Vi S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983910.mp4
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/br752GLBfK0LYg2vhLz9lAs2Igy.jpg" audio-track="por" description="Eu Vi S03E03 — NETFLIX.",Eu Vi S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983911.mp4
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/duQFU1lIsDinOb8ZsjvydeKXJ0R.jpg" audio-track="por" description="Eu Vi S03E04 — NETFLIX.",Eu Vi S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983912.mp4
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/4gr5YxnDbfkglfJFbc5e9CDiYnh.jpg" audio-track="por" description="Eu Vi S03E05 — NETFLIX.",Eu Vi S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983913.mp4
+#EXTINF:0 type="video" tvg-name="Eu Vi S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/rk7YEQ6CRbqrcdEAhH5O6XJ67lO.jpg" audio-track="por" description="Eu Vi S03E06 — NETFLIX.",Eu Vi S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1983914.mp4

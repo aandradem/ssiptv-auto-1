@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Red Eye S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/w34GSXanQPKyWsS5HfXZ7PAX8Vv.jpg" audio-track="por" description="Red Eye S01E01 — PRIME VIDEO.",Red Eye S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819059.mp4
+#EXTINF:0 type="video" tvg-name="Red Eye S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/irYUmIQMHXatUc5CechvDqQey5.jpg" audio-track="por" description="Red Eye S01E02 — PRIME VIDEO.",Red Eye S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819061.mp4
+#EXTINF:0 type="video" tvg-name="Red Eye S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/v12koz1EfeMn4kCNY2Igr3Bavju.jpg" audio-track="por" description="Red Eye S01E03 — PRIME VIDEO.",Red Eye S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819062.mp4
+#EXTINF:0 type="video" tvg-name="Red Eye S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6cfkKPgXD35HexQmohX8tTkUB4p.jpg" audio-track="por" description="Red Eye S01E04 — PRIME VIDEO.",Red Eye S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819064.mp4
+#EXTINF:0 type="video" tvg-name="Red Eye S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/sHAdGBqkBGcwdBsf59PxoxudbF9.jpg" audio-track="por" description="Red Eye S01E05 — PRIME VIDEO.",Red Eye S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819065.mp4
+#EXTINF:0 type="video" tvg-name="Red Eye S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AnJM5Q30ufIPBwvk1MAYunbLbEL.jpg" audio-track="por" description="Red Eye S01E06 — PRIME VIDEO.",Red Eye S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819067.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/9hzvQFES7IKFavvQ4HPO590y6vX.jpg" audio-track="por" description="Forca Policial Indiana S01E01 — PRIME VIDEO.",Forca Policial Indiana S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825100.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/t4bhPpW17VtwffGahatgp4qWtVN.jpg" audio-track="por" description="Forca Policial Indiana S01E02 — PRIME VIDEO.",Forca Policial Indiana S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825101.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7N4BbjPP2kiZFBE22tS7hSxEFXu.jpg" audio-track="por" description="Forca Policial Indiana S01E03 — PRIME VIDEO.",Forca Policial Indiana S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825103.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xzrpeSRkDZ5OoMbGosFUKW9opTk.jpg" audio-track="por" description="Forca Policial Indiana S01E04 — PRIME VIDEO.",Forca Policial Indiana S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825104.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/e9JcRjzs6qiMyGQgtzHxUrEVKWJ.jpg" audio-track="por" description="Forca Policial Indiana S01E05 — PRIME VIDEO.",Forca Policial Indiana S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825106.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/13IcHNiQTZBf7O6FqTBME5ADJVC.jpg" audio-track="por" description="Forca Policial Indiana S01E06 — PRIME VIDEO.",Forca Policial Indiana S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825107.mp4
+#EXTINF:0 type="video" tvg-name="Forca Policial Indiana S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/lRth1NtQP8pWNgj1EHcndm98waA.jpg" audio-track="por" description="Forca Policial Indiana S01E07 — PRIME VIDEO.",Forca Policial Indiana S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825109.mp4

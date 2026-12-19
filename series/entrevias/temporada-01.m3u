@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Entrevías S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6O7tTwve2N7Icjb2BhxJazBft7o.jpg" audio-track="por" description="Entrevías S01E01 — NETFLIX.",Entrevías S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857336.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lu3KK5rGGTZ9amlbYw6oapnbaMm.jpg" audio-track="por" description="Entrevías S01E02 — NETFLIX.",Entrevías S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857337.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1kSO40TX1X9n7IX8DgjkkBn26bN.jpg" audio-track="por" description="Entrevías S01E03 — NETFLIX.",Entrevías S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857338.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5gjARWTBex3SPa7cxrXi5dRSr4Q.jpg" audio-track="por" description="Entrevías S01E04 — NETFLIX.",Entrevías S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857340.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/fXEFaZmqIafV6Vg5gBrIsFMBmWX.jpg" audio-track="por" description="Entrevías S01E05 — NETFLIX.",Entrevías S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857341.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/uQB9v9lmZFiDzqotJgEvWzxh3zq.jpg" audio-track="por" description="Entrevías S01E06 — NETFLIX.",Entrevías S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857343.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/7mbHCL4qG4Hox5aDEt3vjZUI8hB.jpg" audio-track="por" description="Entrevías S01E07 — NETFLIX.",Entrevías S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857344.mp4
+#EXTINF:0 type="video" tvg-name="Entrevías S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/rwVa9paKe8YfzQvzMVBfz25J0gs.jpg" audio-track="por" description="Entrevías S01E08 — NETFLIX.",Entrevías S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1857346.mp4

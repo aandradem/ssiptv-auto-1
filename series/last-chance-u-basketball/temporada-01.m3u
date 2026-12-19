@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/yu0tgEuehAQauT1YDP8jrj6gKMt.jpg" audio-track="por" description="Last Chance U: Basketball S01E01 — NETFLIX.",Last Chance U: Basketball S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025167.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/udKXpBBGDLcKNpki65EMe5MNb4E.jpg" audio-track="por" description="Last Chance U: Basketball S01E02 — NETFLIX.",Last Chance U: Basketball S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025168.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xc3CQeNgpMxo4i3opzgDGBXFoZy.jpg" audio-track="por" description="Last Chance U: Basketball S01E03 — NETFLIX.",Last Chance U: Basketball S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025169.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/inNImG133NNEWX0WYT1bCMChYeR.jpg" audio-track="por" description="Last Chance U: Basketball S01E04 — NETFLIX.",Last Chance U: Basketball S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025170.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tEk3JBvBmcD12i9sFYAcEzkKGH4.jpg" audio-track="por" description="Last Chance U: Basketball S01E05 — NETFLIX.",Last Chance U: Basketball S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025171.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2Q0HixH1IyVIScI93ynXPomc49j.jpg" audio-track="por" description="Last Chance U: Basketball S01E06 — NETFLIX.",Last Chance U: Basketball S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025172.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ar8rTyKOzUCXupevo0GN422SCWb.jpg" audio-track="por" description="Last Chance U: Basketball S01E07 — NETFLIX.",Last Chance U: Basketball S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025173.mp4
+#EXTINF:0 type="video" tvg-name="Last Chance U: Basketball S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/k0bvTYB2Iq3HNXpXhd5S9eijQ7Y.jpg" audio-track="por" description="Last Chance U: Basketball S01E08 — NETFLIX.",Last Chance U: Basketball S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025174.mp4

@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dom S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/pI8R2lL5GrP7Ti8vuqc1HifA31I.jpg" audio-track="por" description="Dom S03E01 — PRIME VIDEO.",Dom S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331228.mp4
+#EXTINF:0 type="video" tvg-name="Dom S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/kZAHf4BTZ0ADsDrsaTUMtC5ljk0.jpg" audio-track="por" description="Dom S03E02 — PRIME VIDEO.",Dom S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331229.mp4
+#EXTINF:0 type="video" tvg-name="Dom S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/s6PgBUGORGSpn6IWqXv0a8AUGzc.jpg" audio-track="por" description="Dom S03E03 — PRIME VIDEO.",Dom S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331230.mp4
+#EXTINF:0 type="video" tvg-name="Dom S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/qxdyz5p9TSH9fX4wrRgkfEdgee0.jpg" audio-track="por" description="Dom S03E04 — PRIME VIDEO.",Dom S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331231.mp4
+#EXTINF:0 type="video" tvg-name="Dom S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/s1zoXH4xv7zLxRam2kWC4ATJl8S.jpg" audio-track="por" description="Dom S03E05 — PRIME VIDEO.",Dom S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331232.mp4

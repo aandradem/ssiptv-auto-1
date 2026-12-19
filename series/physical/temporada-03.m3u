@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Physical S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/1iUc7LtJfVqqNK6sq7Bkbz0Nbkd.jpg" audio-track="por" description="Physical S03E01 — APPLE TV+.",Physical S03E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891473.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/sUHiyYYqWgTq0v8KsJ1Vokh9urW.jpg" audio-track="por" description="Physical S03E02 — APPLE TV+.",Physical S03E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891475.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/6QJWB5HnbaA6QvzJuVEP0KfoCRX.jpg" audio-track="por" description="Physical S03E03 — APPLE TV+.",Physical S03E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891476.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/hMZq6Wtc6shjXNcLBQVnYhy5dLm.jpg" audio-track="por" description="Physical S03E04 — APPLE TV+.",Physical S03E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891477.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/cMPYXWC2KmWeQ7svpGIMfM1qzwy.jpg" audio-track="por" description="Physical S03E05 — APPLE TV+.",Physical S03E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891479.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/dHjTbQOjNNmViyhiQPhsJKLAIGP.jpg" audio-track="por" description="Physical S03E06 — APPLE TV+.",Physical S03E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891480.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/tC5lKpcc3vqCEFYsBFC5QyxAIXm.jpg" audio-track="por" description="Physical S03E07 — APPLE TV+.",Physical S03E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891481.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/5J3SPxYL1KpNt4ePhCU1uoAEKLR.jpg" audio-track="por" description="Physical S03E08 — APPLE TV+.",Physical S03E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891482.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/uB1gTJ7SS3wMck8jpsuxpe6L6tR.jpg" audio-track="por" description="Physical S03E09 — APPLE TV+.",Physical S03E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891483.mp4
+#EXTINF:0 type="video" tvg-name="Physical S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/uMLUAZ4ceBiMXPP25Y26OTxIxe9.jpg" audio-track="por" description="Physical S03E10 — APPLE TV+.",Physical S03E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1891485.mp4

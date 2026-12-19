@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Desejo Obsessivo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/miNNU7NqOAei7GeyqsCz6yMUANt.jpg" audio-track="por" description="Desejo Obsessivo S01E01 — NETFLIX.",Desejo Obsessivo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922915.mp4
+#EXTINF:0 type="video" tvg-name="Desejo Obsessivo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/t3Hm7rcyg2E8OsofGoM96105fhJ.jpg" audio-track="por" description="Desejo Obsessivo S01E02 — NETFLIX.",Desejo Obsessivo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922916.mp4
+#EXTINF:0 type="video" tvg-name="Desejo Obsessivo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/nm4CpQ2QncBFBPDJq3v4gkXQeF6.jpg" audio-track="por" description="Desejo Obsessivo S01E03 — NETFLIX.",Desejo Obsessivo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922917.mp4
+#EXTINF:0 type="video" tvg-name="Desejo Obsessivo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gZ8NebtIVho5T4iMSqiXPVKvu8e.jpg" audio-track="por" description="Desejo Obsessivo S01E04 — NETFLIX.",Desejo Obsessivo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922918.mp4

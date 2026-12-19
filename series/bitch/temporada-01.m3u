@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/764iNILpS6C5oI7g6kjnOPxXlCw.jpg" audio-track="por" description="Bitch S01E01 — NETFLIX.",Bitch S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924979.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bB8JmBCMrBgYW402u0kUDP1f8JF.jpg" audio-track="por" description="Bitch S01E02 — NETFLIX.",Bitch S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924980.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/34wCPGFnblAvrbUWyVHH3RNWq8J.jpg" audio-track="por" description="Bitch S01E03 — NETFLIX.",Bitch S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924981.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bnYiBsjhGEtNLvz25F9vwAPBknh.jpg" audio-track="por" description="Bitch S01E04 — NETFLIX.",Bitch S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924982.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wKRekFHs9Z3gQeXxCcIUkU1PxoW.jpg" audio-track="por" description="Bitch S01E05 — NETFLIX.",Bitch S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924983.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2WyS6kW9x1TzmOT7NnCRDMD8awt.jpg" audio-track="por" description="Bitch S01E06 — NETFLIX.",Bitch S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924984.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fo2KWckI2vetEmq9MZPfL03nUz0.jpg" audio-track="por" description="Bitch S01E07 — NETFLIX.",Bitch S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924985.mp4
+#EXTINF:0 type="video" tvg-name="Boo, Bitch S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lF2fJ1zsopkNythhq2sVlxATxVM.jpg" audio-track="por" description="Bitch S01E08 — NETFLIX.",Bitch S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924986.mp4

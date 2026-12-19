@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg" description="Gravity Falls: Um Verão de Mistérios - Temporada 01 (20 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/gravity-falls-um-verao-de-misterios/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg" description="Gravity Falls: Um Verão de Mistérios - Temporada 02 (21 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/gravity-falls-um-verao-de-misterios/temporada-02.m3u

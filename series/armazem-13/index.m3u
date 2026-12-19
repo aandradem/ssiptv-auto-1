@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yhv9SvKZ1gH7DkRlENvcWAwbuKJ.jpg" description="Armazem 13 - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/armazem-13/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yhv9SvKZ1gH7DkRlENvcWAwbuKJ.jpg" description="Armazem 13 - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/armazem-13/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yhv9SvKZ1gH7DkRlENvcWAwbuKJ.jpg" description="Armazem 13 - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/armazem-13/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yhv9SvKZ1gH7DkRlENvcWAwbuKJ.jpg" description="Armazem 13 - Temporada 04 (20 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/armazem-13/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yhv9SvKZ1gH7DkRlENvcWAwbuKJ.jpg" description="Armazem 13 - Temporada 05 (6 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/armazem-13/temporada-05.m3u

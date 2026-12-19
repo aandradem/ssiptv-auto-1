@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6qOUhYapshJ9uoDI33SYzm1PoRj.jpg" audio-track="por" description="Baby Bandito S01E01 — NETFLIX.",Baby Bandito S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920492.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xYwkXsnE8FkIri9Icf9zXoWo9eA.jpg" audio-track="por" description="Baby Bandito S01E02 — NETFLIX.",Baby Bandito S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920493.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dUxEAiV5RYP4VG03D9QCaiGpMdk.jpg" audio-track="por" description="Baby Bandito S01E03 — NETFLIX.",Baby Bandito S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920494.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/dZHkbW9q18PSkgFNuHC4XObtMkp.jpg" audio-track="por" description="Baby Bandito S01E04 — NETFLIX.",Baby Bandito S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920495.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eQPWoiPGlZt54Onsu3Sp316Auz4.jpg" audio-track="por" description="Baby Bandito S01E05 — NETFLIX.",Baby Bandito S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920496.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5L2UdWxgSNg1RwJrmyItQfhJisw.jpg" audio-track="por" description="Baby Bandito S01E06 — NETFLIX.",Baby Bandito S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920497.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/teJytSOaLAdzzoYrHkj6CKG3jmk.jpg" audio-track="por" description="Baby Bandito S01E07 — NETFLIX.",Baby Bandito S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920498.mp4
+#EXTINF:0 type="video" tvg-name="Baby Bandito S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6vHSGeSrwD6FLqMumSz3fHmKJ2S.jpg" audio-track="por" description="Baby Bandito S01E08 — NETFLIX.",Baby Bandito S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920499.mp4

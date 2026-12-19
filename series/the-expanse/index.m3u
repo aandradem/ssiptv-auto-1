@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 03 (12 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 04 (10 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 05 (10 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tzXQdklwgEGOOHSE4ynN4imjz0K.jpg" description="The Expanse - Temporada 06 (6 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-expanse/temporada-06.m3u

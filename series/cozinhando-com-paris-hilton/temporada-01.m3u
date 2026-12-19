@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xgYBgDoZSMvRTxE2q47an3Pu3py.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E01 — NETFLIX.",Cozinhando com Paris Hilton S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927194.mp4
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/x5SlaxzOPMNb8xCJNl9295gXXv8.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E02 — NETFLIX.",Cozinhando com Paris Hilton S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927195.mp4
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1XiGOfSIzrA759qHkA09C6MzWOK.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E03 — NETFLIX.",Cozinhando com Paris Hilton S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927196.mp4
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fyueeKexpODqXOfLB2TQhxMPldv.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E04 — NETFLIX.",Cozinhando com Paris Hilton S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927197.mp4
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9bxBaELJZxcwQt7snmPCvATV63Z.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E05 — NETFLIX.",Cozinhando com Paris Hilton S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927198.mp4
+#EXTINF:0 type="video" tvg-name="Cozinhando com Paris Hilton S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lCAJQ89Ge88dzxCl3BorJW8xzJA.jpg" audio-track="por" description="Cozinhando com Paris Hilton S01E06 — NETFLIX.",Cozinhando com Paris Hilton S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927199.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Lovesick S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/idIPIv9axcxuFNsWBxWWuSNpvYm.jpg" audio-track="por" description="Lovesick S01E01 — NETFLIX.",Lovesick S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365986.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/I3ZBGX3WjEXbp4ZqqNTJVb9sir.jpg" audio-track="por" description="Lovesick S01E02 — NETFLIX.",Lovesick S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365987.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cOOV5bP9qpUdoxiW5fJz4X4vouu.jpg" audio-track="por" description="Lovesick S01E03 — NETFLIX.",Lovesick S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365988.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tONBa4EZAp3lnOGD4IE2atUzLzC.jpg" audio-track="por" description="Lovesick S01E04 — NETFLIX.",Lovesick S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365989.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/96C3sR6cVPBRvjfRUuyXZBL9c9V.jpg" audio-track="por" description="Lovesick S01E05 — NETFLIX.",Lovesick S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365990.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/p8MfqzKXDzwO4ue0z46fuAJQ8M4.jpg" audio-track="por" description="Lovesick S01E06 — NETFLIX.",Lovesick S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365991.mp4
+#EXTINF:0 type="video" tvg-name="Lovesick S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//pWXx3zHzIX91VWM0oJGJtisce0Q.jpg" audio-track="por" description="Lovesick S01E07 — NETFLIX.",Lovesick S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2365992.mp4

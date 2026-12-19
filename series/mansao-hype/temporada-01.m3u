@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eswwEEIEe1LoDRWHgOJJqQfEspc.jpg" audio-track="por" description="Mansão Hype S01E01 — NETFLIX.",Mansão Hype S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925968.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3NNwGSN8zvtSre8FEpagoEuHlTv.jpg" audio-track="por" description="Mansão Hype S01E02 — NETFLIX.",Mansão Hype S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925969.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9rKl4JQAUvzFGs8nFH4rwvoB6zu.jpg" audio-track="por" description="Mansão Hype S01E03 — NETFLIX.",Mansão Hype S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925970.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oAvxBuywRe1zHPNptRrYIxdajAw.jpg" audio-track="por" description="Mansão Hype S01E04 — NETFLIX.",Mansão Hype S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925971.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ifZrDI7sDwP8CSEVRCODE42I0Ms.jpg" audio-track="por" description="Mansão Hype S01E05 — NETFLIX.",Mansão Hype S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925972.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/snpjwId7zMe6BtcrrQCrFcoYDAO.jpg" audio-track="por" description="Mansão Hype S01E06 — NETFLIX.",Mansão Hype S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925973.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bh7kw9CAXNNaW5CueJ3FaSpPCFE.jpg" audio-track="por" description="Mansão Hype S01E07 — NETFLIX.",Mansão Hype S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925974.mp4
+#EXTINF:0 type="video" tvg-name="Mansão Hype S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yDec0UDwdPRB2LZ6HSs7WXwHHnw.jpg" audio-track="por" description="Mansão Hype S01E08 — NETFLIX.",Mansão Hype S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925975.mp4

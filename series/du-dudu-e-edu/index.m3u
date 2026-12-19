@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 05 (13 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg" description="Du Dudu e Edu - Temporada 06 (1 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/du-dudu-e-edu/temporada-06.m3u

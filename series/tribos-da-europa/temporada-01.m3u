@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/v774EyGjYM82ii9kfDWidsmMmdN.jpg" audio-track="por" description="Tribos da Europa S01E01 — NETFLIX.",Tribos da Europa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025191.mp4
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5Q2fGb1QoyJR0V3vl5RVmYDNKfT.jpg" audio-track="por" description="Tribos da Europa S01E02 — NETFLIX.",Tribos da Europa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025192.mp4
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/t4dDHeXjOkLguTDPIPUKQEqCL08.jpg" audio-track="por" description="Tribos da Europa S01E03 — NETFLIX.",Tribos da Europa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025193.mp4
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mO9fNP3wOScp9xrjvX4ehbhGoqy.jpg" audio-track="por" description="Tribos da Europa S01E04 — NETFLIX.",Tribos da Europa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025194.mp4
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qlZAXlWQLgReNtPyPfZFnXEk6LP.jpg" audio-track="por" description="Tribos da Europa S01E05 — NETFLIX.",Tribos da Europa S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025195.mp4
+#EXTINF:0 type="video" tvg-name="Tribos da Europa S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/aDjZKP7uNqu7LlIASGQ9A7ylSnW.jpg" audio-track="por" description="Tribos da Europa S01E06 — NETFLIX.",Tribos da Europa S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025196.mp4

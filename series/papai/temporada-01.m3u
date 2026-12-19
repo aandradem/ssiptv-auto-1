@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eJxjbyNBvP9jaFyyPzIxoyNMq6D.jpg" audio-track="por" description="Papai S01E01 — PRIME VIDEO.",Papai S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033184.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4VJaNhbHoCGFE8Ix922Xouo3sFO.jpg" audio-track="por" description="Papai S01E02 — PRIME VIDEO.",Papai S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033185.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/iIknDkYea6raGHllCPsQb4ZZE93.jpg" audio-track="por" description="Papai S01E03 — PRIME VIDEO.",Papai S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033186.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yNQvjVPNLK4bIKC7BXA7tybH6jV.jpg" audio-track="por" description="Papai S01E04 — PRIME VIDEO.",Papai S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033187.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ewSfvRrWOD2pfZNqqmmmmYSkpWZ.jpg" audio-track="por" description="Papai S01E05 — PRIME VIDEO.",Papai S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033188.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1CY0gPvA2NzdGE2s8umIDIPDBHG.jpg" audio-track="por" description="Papai S01E06 — PRIME VIDEO.",Papai S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033189.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/zXDqSu2FbX4t6fLxewK81zOeYan.jpg" audio-track="por" description="Papai S01E07 — PRIME VIDEO.",Papai S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033190.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/r7NhNv4ik2SW7UUYCq7AI6a1SBi.jpg" audio-track="por" description="Papai S01E08 — PRIME VIDEO.",Papai S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033191.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/h0cXOe5TLV8VVRGQYavANFVaNF2.jpg" audio-track="por" description="Papai S01E09 — PRIME VIDEO.",Papai S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033192.mp4
+#EXTINF:0 type="video" tvg-name="Olá, Papai S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/8VzNz5o4GgG7BGxjeoo1ARJyGGy.jpg" audio-track="por" description="Papai S01E10 — PRIME VIDEO.",Papai S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033193.mp4

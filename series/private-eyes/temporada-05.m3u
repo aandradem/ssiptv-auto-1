@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/g6CXU5Khv2MAVjqg5ci4SE2aG4Q.jpg" audio-track="por" description="Private Eyes S05E01 — PRIME VIDEO.",Private Eyes S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929310.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/nkwxb461F2DacS4piTAyR3OIw0k.jpg" audio-track="por" description="Private Eyes S05E02 — PRIME VIDEO.",Private Eyes S05E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929311.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/ro3UK3AaruYCfZBmPMJWkgobnpb.jpg" audio-track="por" description="Private Eyes S05E03 — PRIME VIDEO.",Private Eyes S05E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929312.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/7DYWGWwCua3Z3FVlVsq2N8Xwi4n.jpg" audio-track="por" description="Private Eyes S05E04 — PRIME VIDEO.",Private Eyes S05E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929313.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/ufRyE49MRFZDWVtsJXbRCfNqVie.jpg" audio-track="por" description="Private Eyes S05E05 — PRIME VIDEO.",Private Eyes S05E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929314.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/3GGjKTltCoqPcdTmLPnHAtXxgIk.jpg" audio-track="por" description="Private Eyes S05E06 — PRIME VIDEO.",Private Eyes S05E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929315.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/nOtGCeLAggTgqsQQSk0yYaq2aNb.jpg" audio-track="por" description="Private Eyes S05E07 — PRIME VIDEO.",Private Eyes S05E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929316.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/a2QcmrCGiyAZXfTWcGTSBd0hsxW.jpg" audio-track="por" description="Private Eyes S05E08 — PRIME VIDEO.",Private Eyes S05E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929317.mp4

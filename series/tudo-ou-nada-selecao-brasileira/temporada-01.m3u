@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tudo ou Nada: Seleção Brasileira S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1n4Bi8mbgtnj0UeBDE4DpyljYqP.jpg" audio-track="por" description="Tudo ou Nada: Seleção Brasileira S01E01 — PRIME VIDEO.",Tudo ou Nada: Seleção Brasileira S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012220.mp4
+#EXTINF:0 type="video" tvg-name="Tudo ou Nada: Seleção Brasileira S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rVAfuMxGFGrlfN3rno6KUySzubM.jpg" audio-track="por" description="Tudo ou Nada: Seleção Brasileira S01E02 — PRIME VIDEO.",Tudo ou Nada: Seleção Brasileira S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012221.mp4
+#EXTINF:0 type="video" tvg-name="Tudo ou Nada: Seleção Brasileira S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jNKIFcH7V2EMtZ2JDENVXcHKkhy.jpg" audio-track="por" description="Tudo ou Nada: Seleção Brasileira S01E03 — PRIME VIDEO.",Tudo ou Nada: Seleção Brasileira S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012222.mp4
+#EXTINF:0 type="video" tvg-name="Tudo ou Nada: Seleção Brasileira S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8ogNvFJgtM00MazLO1URfSqXySZ.jpg" audio-track="por" description="Tudo ou Nada: Seleção Brasileira S01E04 — PRIME VIDEO.",Tudo ou Nada: Seleção Brasileira S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012223.mp4
+#EXTINF:0 type="video" tvg-name="Tudo ou Nada: Seleção Brasileira S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/nIswuBtraGB4ITDOEYIPIHrQahV.jpg" audio-track="por" description="Tudo ou Nada: Seleção Brasileira S01E05 — PRIME VIDEO.",Tudo ou Nada: Seleção Brasileira S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2012224.mp4

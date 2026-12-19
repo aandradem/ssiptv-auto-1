@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Supacell S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/a9LwHPlg4y4bMm7uQSx3GdLetoi.jpg" audio-track="por" description="Supacell S01E01 — NETFLIX.",Supacell S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919736.mp4
+#EXTINF:0 type="video" tvg-name="Supacell S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fhs06BzNyzLINGleoMhkdDZzQ21.jpg" audio-track="por" description="Supacell S01E02 — NETFLIX.",Supacell S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919737.mp4
+#EXTINF:0 type="video" tvg-name="Supacell S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/qNxgBKp3A5AgPomxsUXwxpP3P6f.jpg" audio-track="por" description="Supacell S01E03 — NETFLIX.",Supacell S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919738.mp4
+#EXTINF:0 type="video" tvg-name="Supacell S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3HgmsxtTG7yTtkVT4uCg5PrE1gr.jpg" audio-track="por" description="Supacell S01E04 — NETFLIX.",Supacell S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919739.mp4
+#EXTINF:0 type="video" tvg-name="Supacell S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/16YFQ765LR2F5aFapoNfMTn2Z9P.jpg" audio-track="por" description="Supacell S01E05 — NETFLIX.",Supacell S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919740.mp4
+#EXTINF:0 type="video" tvg-name="Supacell S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/uAJ4smsjUXCbT8Nyg9omEb7FnSi.jpg" audio-track="por" description="Supacell S01E06 — NETFLIX.",Supacell S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919741.mp4

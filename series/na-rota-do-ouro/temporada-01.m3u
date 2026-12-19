@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jXFPOnZ0NzmZHLKJc1LP1gDqyvN.jpg" audio-track="por" description="Na Rota do Ouro S01E01 — NETFLIX.",Na Rota do Ouro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920169.mp4
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/uxWbYqDJwmxw2DuEeHktlp8rJsq.jpg" audio-track="por" description="Na Rota do Ouro S01E02 — NETFLIX.",Na Rota do Ouro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920170.mp4
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7iHQNxs9Rog0zSlnCOrUDmP81R9.jpg" audio-track="por" description="Na Rota do Ouro S01E03 — NETFLIX.",Na Rota do Ouro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920171.mp4
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8kyb0FJYjQtbvyaXGf3Pmt7pZNZ.jpg" audio-track="por" description="Na Rota do Ouro S01E04 — NETFLIX.",Na Rota do Ouro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920172.mp4
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cjrn8EgQR9bqPAsbJ9XUQj2JYn9.jpg" audio-track="por" description="Na Rota do Ouro S01E05 — NETFLIX.",Na Rota do Ouro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920173.mp4
+#EXTINF:0 type="video" tvg-name="Na Rota do Ouro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/iFkqAJbqlxydl7vTqKgsr8iReb8.jpg" audio-track="por" description="Na Rota do Ouro S01E06 — NETFLIX.",Na Rota do Ouro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920174.mp4

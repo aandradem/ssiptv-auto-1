@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vidrados S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/74klCoSfvvC65h6rLxAHCX4D8wi.jpg" audio-track="por" description="Vidrados S01E01 — NETFLIX.",Vidrados S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928383.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1T7A5P6f5x1catQoZ4KnMGJqeDe.jpg" audio-track="por" description="Vidrados S01E02 — NETFLIX.",Vidrados S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928384.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4rQJVxGhQKN6qmVCYVevbjgUGEN.jpg" audio-track="por" description="Vidrados S01E03 — NETFLIX.",Vidrados S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928385.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/6hni4uTXTkyA0qPHs6Pl2QXx5fV.jpg" audio-track="por" description="Vidrados S01E04 — NETFLIX.",Vidrados S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928386.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ofCNqRBWD8QJexKZPmpPw6p8gkD.jpg" audio-track="por" description="Vidrados S01E05 — NETFLIX.",Vidrados S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928387.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/pPdCs0l92Dvjpa9nQAWpm8zFv01.jpg" audio-track="por" description="Vidrados S01E06 — NETFLIX.",Vidrados S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928388.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/s7AToBVuNAcSW3GK4Bny8u6MZZS.jpg" audio-track="por" description="Vidrados S01E07 — NETFLIX.",Vidrados S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928389.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/pVRSzFUzY3HDhBgBqGiGZCQC1Ka.jpg" audio-track="por" description="Vidrados S01E08 — NETFLIX.",Vidrados S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928390.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/xkNm7FMSwN2TBASIpKZdowOgere.jpg" audio-track="por" description="Vidrados S01E09 — NETFLIX.",Vidrados S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928391.mp4
+#EXTINF:0 type="video" tvg-name="Vidrados S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/achgBzCosmFHDVMmY7YjmYV8FrY.jpg" audio-track="por" description="Vidrados S01E10 — NETFLIX.",Vidrados S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1928392.mp4

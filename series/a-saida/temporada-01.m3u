@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Saída S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/caJvUHGsqI08ZlC2yhgSI7V5Lcl.jpg" audio-track="por" description="A Saída S01E01 — NETFLIX.",A Saída S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927133.mp4
+#EXTINF:0 type="video" tvg-name="A Saída S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9Oou5Umx0zatkPFYwjBR0LMCq5q.jpg" audio-track="por" description="A Saída S01E02 — NETFLIX.",A Saída S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927134.mp4
+#EXTINF:0 type="video" tvg-name="A Saída S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/exOHNJOjmW3qFkWqVUZkVYXwgWp.jpg" audio-track="por" description="A Saída S01E03 — NETFLIX.",A Saída S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927135.mp4
+#EXTINF:0 type="video" tvg-name="A Saída S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8enrCC1deHiTFtPPrhq0JEvH0Fw.jpg" audio-track="por" description="A Saída S01E04 — NETFLIX.",A Saída S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927136.mp4
+#EXTINF:0 type="video" tvg-name="A Saída S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xV9uAQOK8nZGrQ8w10dCfUl3yhh.jpg" audio-track="por" description="A Saída S01E05 — NETFLIX.",A Saída S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927137.mp4
+#EXTINF:0 type="video" tvg-name="A Saída S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kyWMkY57KmtQuNhs8UmnlTlXMrZ.jpg" audio-track="por" description="A Saída S01E06 — NETFLIX.",A Saída S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927138.mp4

@@ -1,0 +1,49 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 01 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 01 HD²
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774550.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 01 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 01 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774551.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 01 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 01 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774549.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 01 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 01 HD⁴
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774552.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 02 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 02 HD²
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774554.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 02 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 02 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774555.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 02 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 02 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774553.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 02 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 02 HD⁴
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774556.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 03 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 03 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774558.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 03 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 03 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774557.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 04 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 04 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774560.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 04 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 04 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774559.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 05 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 05 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774562.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 05 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 05 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774561.m3u8
+#EXTINF:0 type="stream" tvg-id="24HAnimes" tvg-name="CANAL GOAT 06 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 06 HD³
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774564.m3u8
+#EXTINF:0 type="stream" tvg-name="CANAL GOAT 06 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" audio-track="por",CANAL GOAT 06 HD¹
+#EXTGRP:CANAL GOAT
+http://zzzip.lat:80/65689527/29278256/1774563.m3u8

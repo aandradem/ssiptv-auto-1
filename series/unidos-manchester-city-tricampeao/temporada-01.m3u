@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eMGBDkV7Acj1j7zU7zkWcJ2otkG.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E01 — NETFLIX.",Unidos Manchester City Tricampeao S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920229.mp4
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3D59jHiXgft4CkeQfP6u6t9wA0b.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E02 — NETFLIX.",Unidos Manchester City Tricampeao S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920230.mp4
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ydko8KyRw3fLg1ibbvAGWJmwoms.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E03 — NETFLIX.",Unidos Manchester City Tricampeao S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920231.mp4
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/p0jXl56Ie7c6Ncad9zfhdmV9f3F.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E04 — NETFLIX.",Unidos Manchester City Tricampeao S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920232.mp4
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gfpY01p4KyzqmG9aeZoHFgDrnvk.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E05 — NETFLIX.",Unidos Manchester City Tricampeao S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920233.mp4
+#EXTINF:0 type="video" tvg-name="Unidos Manchester City Tricampeao S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lSuXkK2mFqMcFNg63jjk5LmsL41.jpg" audio-track="por" description="Unidos Manchester City Tricampeao S01E06 — NETFLIX.",Unidos Manchester City Tricampeao S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920234.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Easy S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8RbEIdWtzLhSEiNjkYsojDuMXAV.jpg" audio-track="por" description="Easy S01E01 — NETFLIX.",Easy S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405225.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/XqgnDZXZAaEZAlSfXUrwk6X038.jpg" audio-track="por" description="Easy S01E02 — NETFLIX.",Easy S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405226.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9paa5iiKmD9lwl2EytZXtW6NahR.jpg" audio-track="por" description="Easy S01E03 — NETFLIX.",Easy S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405227.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/r5mLU6AKFvnoglrEXGM5FpSGtcy.jpg" audio-track="por" description="Easy S01E04 — NETFLIX.",Easy S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405228.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yDvfXg2t9uplbgXXV8K6wIj9GIl.jpg" audio-track="por" description="Easy S01E05 — NETFLIX.",Easy S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405229.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/r9HBysw1RhxF88ih9MelTvNopqh.jpg" audio-track="por" description="Easy S01E06 — NETFLIX.",Easy S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405230.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kZPfdgbRHCkTRTYhAcY1U6O2cIf.jpg" audio-track="por" description="Easy S01E07 — NETFLIX.",Easy S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405231.mp4
+#EXTINF:0 type="video" tvg-name="Easy S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/s0ekTb4BLXeBXfZyQpVkTgsrdrX.jpg" audio-track="por" description="Easy S01E08 — NETFLIX.",Easy S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2405232.mp4

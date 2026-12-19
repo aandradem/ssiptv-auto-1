@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Criminal: França S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qnNjQDfvvsj0mtcsweRgXLjC8tV.jpg" audio-track="por" description="Criminal: França S01E01 — NETFLIX.",Criminal: França S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030465.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: França S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2yB1m7deJIiC06Y9UdBc9eChk1E.jpg" audio-track="por" description="Criminal: França S01E02 — NETFLIX.",Criminal: França S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030466.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: França S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2vrJO6POMPvCysrsPNsySmVtmU1.jpg" audio-track="por" description="Criminal: França S01E03 — NETFLIX.",Criminal: França S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030467.mp4

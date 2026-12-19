@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1HED7IujdqyzC93VwXEpHxFatjg.jpg" audio-track="por" description="Quarentoes em Crise S01E01 — NETFLIX.",Quarentoes em Crise S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916610.mp4
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/7tOQ61FwIzeO2kNEW7rm6MgawxM.jpg" audio-track="por" description="Quarentoes em Crise S01E02 — NETFLIX.",Quarentoes em Crise S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916611.mp4
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/onWgrUEjztgNUnBim0w5a1qNqdK.jpg" audio-track="por" description="Quarentoes em Crise S01E03 — NETFLIX.",Quarentoes em Crise S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916612.mp4
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gKs2ZF1tOz3MIXh9vu7tvnEHxPd.jpg" audio-track="por" description="Quarentoes em Crise S01E04 — NETFLIX.",Quarentoes em Crise S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916613.mp4
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hrJzxLMewuNy9UoqZeYJ8c3L3hT.jpg" audio-track="por" description="Quarentoes em Crise S01E05 — NETFLIX.",Quarentoes em Crise S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916614.mp4
+#EXTINF:0 type="video" tvg-name="Quarentoes em Crise S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kC206jwdPp5R2pWSYoGVPEiiebI.jpg" audio-track="por" description="Quarentoes em Crise S01E06 — NETFLIX.",Quarentoes em Crise S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916615.mp4

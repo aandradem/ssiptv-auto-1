@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uf254hj13B8HbkixLfyK7Cnul6k.jpg" audio-track="por" description="Deserto Selvagem S01E01 — APPLE TV+.",Deserto Selvagem S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838809.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/d1EdiHUvuzrMDvEA7PK0uCO2ghj.jpg" audio-track="por" description="Deserto Selvagem S01E02 — APPLE TV+.",Deserto Selvagem S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838811.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/reKeKuzx99457CRwSmbSXf4yFQJ.jpg" audio-track="por" description="Deserto Selvagem S01E03 — APPLE TV+.",Deserto Selvagem S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838812.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/dcOgcsjA0QTAzadCBhtq9NWJGZp.jpg" audio-track="por" description="Deserto Selvagem S01E04 — APPLE TV+.",Deserto Selvagem S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838814.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/41dEx7z5zezkikbPZiVW6OYJ9K3.jpg" audio-track="por" description="Deserto Selvagem S01E05 — APPLE TV+.",Deserto Selvagem S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838815.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nSpbu3eydTb6wUGBQw8cMzKBaxy.jpg" audio-track="por" description="Deserto Selvagem S01E06 — APPLE TV+.",Deserto Selvagem S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838817.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/uM47ZdpiUoOrFd3E0haeSu7sqmy.jpg" audio-track="por" description="Deserto Selvagem S01E07 — APPLE TV+.",Deserto Selvagem S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838818.mp4
+#EXTINF:0 type="video" tvg-name="Deserto Selvagem S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xSGvD62JGMnTmNqEcBINq3SRykW.jpg" audio-track="por" description="Deserto Selvagem S01E08 — APPLE TV+.",Deserto Selvagem S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1838820.mp4

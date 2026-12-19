@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Coliseu S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oBUcD4S2vt8WU9lkYytVhuJgK9O.jpg" audio-track="por" description="Coliseu S01E01 — Infantil e Animação.",Coliseu S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056565.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/tUbe22ODVzjoPw1CvvlofxgW4gy.jpg" audio-track="por" description="Coliseu S01E02 — Infantil e Animação.",Coliseu S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056566.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bggzbL8Va6UgBTSMuGBfp2D9L6d.jpg" audio-track="por" description="Coliseu S01E03 — Infantil e Animação.",Coliseu S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056567.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ap4IF9jBZJ60lmWpY0LSNx8Pbjm.jpg" audio-track="por" description="Coliseu S01E04 — Infantil e Animação.",Coliseu S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056568.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//tUuAkhX4yq1En3z9rmlzULXRuon.jpg" audio-track="por" description="Coliseu S01E05 — Infantil e Animação.",Coliseu S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056569.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//tUuAkhX4yq1En3z9rmlzULXRuon.jpg" audio-track="por" description="Coliseu S01E06 — Infantil e Animação.",Coliseu S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056570.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//tUuAkhX4yq1En3z9rmlzULXRuon.jpg" audio-track="por" description="Coliseu S01E07 — Infantil e Animação.",Coliseu S01E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056571.mp4
+#EXTINF:0 type="video" tvg-name="Coliseu S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//tUuAkhX4yq1En3z9rmlzULXRuon.jpg" audio-track="por" description="Coliseu S01E08 — Infantil e Animação.",Coliseu S01E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2056572.mp4

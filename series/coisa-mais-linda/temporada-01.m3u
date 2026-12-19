@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4vOjGWWuAKpGf1snaAPoxzNKgOq.jpg" audio-track="por" description="Coisa Mais Linda S01E01 — NETFLIX.",Coisa Mais Linda S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023254.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/iKNLUZwHH0RN7F1DLFwChNYHawW.jpg" audio-track="por" description="Coisa Mais Linda S01E02 — NETFLIX.",Coisa Mais Linda S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023255.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/HXu3cJyvlQpjoUGzfmjkYLnEVg.jpg" audio-track="por" description="Coisa Mais Linda S01E03 — NETFLIX.",Coisa Mais Linda S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023256.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/m4ERIElepZnjjyKvKhg9TvgTA3y.jpg" audio-track="por" description="Coisa Mais Linda S01E04 — NETFLIX.",Coisa Mais Linda S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023257.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/p93JPDJAZHbhVyYxhq1yB1ceK1W.jpg" audio-track="por" description="Coisa Mais Linda S01E05 — NETFLIX.",Coisa Mais Linda S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023258.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wlExc4bJZnqtOI3G4heg1zNPMPj.jpg" audio-track="por" description="Coisa Mais Linda S01E06 — NETFLIX.",Coisa Mais Linda S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023259.mp4
+#EXTINF:0 type="video" tvg-name="Coisa Mais Linda S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/iaxMKzUURiOag4XeSmkkbRUD5.jpg" audio-track="por" description="Coisa Mais Linda S01E07 — NETFLIX.",Coisa Mais Linda S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2023260.mp4

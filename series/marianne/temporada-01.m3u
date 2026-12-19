@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Marianne S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jolldqnvaZxp8xdVCi8DeaXFBx6.jpg" audio-track="por" description="Marianne S01E01 — NETFLIX.",Marianne S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920020.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xqdMLwVCubL0suN0SxqWHh1rDle.jpg" audio-track="por" description="Marianne S01E02 — NETFLIX.",Marianne S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920021.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/czNJrc9gWB9VYKg0S5XBvLWdsQ1.jpg" audio-track="por" description="Marianne S01E03 — NETFLIX.",Marianne S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920022.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sK40gsjlpnulavsy6WOj4dsDYtR.jpg" audio-track="por" description="Marianne S01E04 — NETFLIX.",Marianne S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920023.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lBlwinGchDnbEOOpsIk16mkDC5d.jpg" audio-track="por" description="Marianne S01E05 — NETFLIX.",Marianne S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920024.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kKyQy1HurImzmYlJEXNi4FL5NlQ.jpg" audio-track="por" description="Marianne S01E06 — NETFLIX.",Marianne S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920025.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/whjONsMsy2FnSGTybrrxIvClpUT.jpg" audio-track="por" description="Marianne S01E07 — NETFLIX.",Marianne S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920026.mp4
+#EXTINF:0 type="video" tvg-name="Marianne S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/9qyhj6WwpYPEyKpUyQgOqNoP2Jz.jpg" audio-track="por" description="Marianne S01E08 — NETFLIX.",Marianne S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920027.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/4nlRL3hMV9F1bIqipsM6hQxsJRD.jpg" audio-track="por" description="Midas do Ferro-Velho S03E01 — NETFLIX.",Midas do Ferro-Velho S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398840.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/buRqv0fRN8CDJP1xJo5VeIlq6bw.jpg" audio-track="por" description="Midas do Ferro-Velho S03E02 — NETFLIX.",Midas do Ferro-Velho S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398841.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/w3xJMu3PySmPocnFUu6DHYGdsrm.jpg" audio-track="por" description="Midas do Ferro-Velho S03E03 — NETFLIX.",Midas do Ferro-Velho S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398842.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/AgJJH3aLyQzBsKMFAjOIuErRbPn.jpg" audio-track="por" description="Midas do Ferro-Velho S03E04 — NETFLIX.",Midas do Ferro-Velho S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398843.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/n0M3CVeCml93GPinPy8QLzWHNt5.jpg" audio-track="por" description="Midas do Ferro-Velho S03E05 — NETFLIX.",Midas do Ferro-Velho S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398844.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/uZK5oPVE8aMZch7HdcQ2LAvKjtg.jpg" audio-track="por" description="Midas do Ferro-Velho S03E06 — NETFLIX.",Midas do Ferro-Velho S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398845.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/31fprV6cmlNdx9nGIbkdzu1DP70.jpg" audio-track="por" description="Midas do Ferro-Velho S03E07 — NETFLIX.",Midas do Ferro-Velho S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398846.mp4
+#EXTINF:0 type="video" tvg-name="Midas do Ferro-Velho S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/2mdprWbaSOsRhiuB11KlcUn8uZb.jpg" audio-track="por" description="Midas do Ferro-Velho S03E08 — NETFLIX.",Midas do Ferro-Velho S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2398847.mp4

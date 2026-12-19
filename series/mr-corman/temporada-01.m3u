@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hGsSAOkithOZez79NE806duerL0.jpg" audio-track="por" description="Mr. Corman S01E01 — APPLE TV+.",Mr. Corman S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943166.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rRd2AkAjk06eFwF2v6PtwEOW4tc.jpg" audio-track="por" description="Mr. Corman S01E02 — APPLE TV+.",Mr. Corman S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943167.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4dQimpHmCm3RamSDcnKkH8YGAzJ.jpg" audio-track="por" description="Mr. Corman S01E03 — APPLE TV+.",Mr. Corman S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943168.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kLlHg21ZoMiYGf7rmsoVLuS09TY.jpg" audio-track="por" description="Mr. Corman S01E04 — APPLE TV+.",Mr. Corman S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943169.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/759UEQF1SSJMhfjTuIOJLMw4ECj.jpg" audio-track="por" description="Mr. Corman S01E05 — APPLE TV+.",Mr. Corman S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943170.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qsdnqWMABCjh33cKoUQb7kDqDGH.jpg" audio-track="por" description="Mr. Corman S01E06 — APPLE TV+.",Mr. Corman S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943171.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yWODI3zSyweLpiODKUW5Aw4KVxQ.jpg" audio-track="por" description="Mr. Corman S01E07 — APPLE TV+.",Mr. Corman S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943172.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/23RMjlSZ4CDAfRVK4HWXWsDq3aI.jpg" audio-track="por" description="Mr. Corman S01E08 — APPLE TV+.",Mr. Corman S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943173.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/tiCa0jKwQiUjO69G4hWHQQnwD7F.jpg" audio-track="por" description="Mr. Corman S01E09 — APPLE TV+.",Mr. Corman S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943174.mp4
+#EXTINF:0 type="video" tvg-name="Mr. Corman S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/k2SU08y3pDhBKOKuGjMnI67nKk4.jpg" audio-track="por" description="Mr. Corman S01E10 — APPLE TV+.",Mr. Corman S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1943175.mp4

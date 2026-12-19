@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Maldivas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pxaVMRkDJhjviSPJBpMAOSJ1frv.jpg" audio-track="por" description="Maldivas S01E01 — NETFLIX.",Maldivas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925066.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nJ5oGV5yTVNJOerou9i09v0fJE1.jpg" audio-track="por" description="Maldivas S01E02 — NETFLIX.",Maldivas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925067.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kYRfMlNdIYKdl7SSDGIPQROdF7s.jpg" audio-track="por" description="Maldivas S01E03 — NETFLIX.",Maldivas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925068.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/egJA14MTdFFsDGwuiE74WAbyIYO.jpg" audio-track="por" description="Maldivas S01E04 — NETFLIX.",Maldivas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925069.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/iK9YnpLZTdBWi7Inu0TQh8GDnio.jpg" audio-track="por" description="Maldivas S01E05 — NETFLIX.",Maldivas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925070.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kkUHX1d4S59iESpbTmUSkjUslzR.jpg" audio-track="por" description="Maldivas S01E06 — NETFLIX.",Maldivas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925071.mp4
+#EXTINF:0 type="video" tvg-name="Maldivas S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rMz428ZgwC7Pk1I5l1OP8a6gqEm.jpg" audio-track="por" description="Maldivas S01E07 — NETFLIX.",Maldivas S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925072.mp4

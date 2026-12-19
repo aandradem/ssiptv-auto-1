@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/x50RGRXzl2Ohib9t6aL6by4m4LW.jpg" audio-track="por" description="Watchmen: Capítulo 1 (2024) (2024) — Novelas Atuais.",Watchmen: Capítulo 1 (2024)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1852716.mp4
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/rvSEowY2XE0Gb06FBEwQng2M6KX.jpg" audio-track="por" description="Watchmen: Capítulo 2 (2024) (2024) — Novelas Atuais.",Watchmen: Capítulo 2 (2024)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1852295.mp4

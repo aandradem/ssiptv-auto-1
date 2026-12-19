@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/86dTn5ydR24ndMMRG5kYPHPaahq.jpg" description="He-Man e os Mestres do Universo - Temporada 01 (20 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/he-man-e-os-mestres-do-universo/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/86dTn5ydR24ndMMRG5kYPHPaahq.jpg" description="He-Man e os Mestres do Universo - Temporada 02 (16 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/he-man-e-os-mestres-do-universo/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/86dTn5ydR24ndMMRG5kYPHPaahq.jpg" description="He-Man e os Mestres do Universo - Temporada 03 (8 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/he-man-e-os-mestres-do-universo/temporada-03.m3u

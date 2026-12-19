@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/nLzETLBtRJz1jlKq5OCAx78SxLd.jpg" audio-track="por" description="Detetive Alex Cross S02E01 — PRIME VIDEO.",Detetive Alex Cross S02E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821695.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/x9qX4oWfZywEhjkiuWfGQ1DPaCt.jpg" audio-track="por" description="Detetive Alex Cross S02E02 — PRIME VIDEO.",Detetive Alex Cross S02E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821697.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/vPoPen9EvI3VSwyzlzefbiSvgvB.jpg" audio-track="por" description="Detetive Alex Cross S02E03 — PRIME VIDEO.",Detetive Alex Cross S02E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821698.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/4uvF7t3gI0KZHyOrEON15Ah5pL7.jpg" audio-track="por" description="Detetive Alex Cross S02E04 — PRIME VIDEO.",Detetive Alex Cross S02E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821700.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/yWlLpHk71gboUWEAfMPHNOAx7qu.jpg" audio-track="por" description="Detetive Alex Cross S02E05 — PRIME VIDEO.",Detetive Alex Cross S02E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821701.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/zXq5ZpMOs9KjZ5Mx06p43HjNFQA.jpg" audio-track="por" description="Detetive Alex Cross S02E06 — PRIME VIDEO.",Detetive Alex Cross S02E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821703.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/ehQZvlFABaukETAmNY1NJyquTiO.jpg" audio-track="por" description="Detetive Alex Cross S02E07 — PRIME VIDEO.",Detetive Alex Cross S02E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821704.mp4
+#EXTINF:0 type="video" tvg-name="Detetive Alex Cross S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/v0iHoB0nqkv54KP4WLcmwiFXf3N.jpg" audio-track="por" description="Detetive Alex Cross S02E08 — PRIME VIDEO.",Detetive Alex Cross S02E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1821706.mp4

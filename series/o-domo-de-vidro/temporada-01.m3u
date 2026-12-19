@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nHzF1lrxbQ5hwMrR1ksQuvAqxxS.jpg" audio-track="por" description="O Domo de Vidro S01E01 — NETFLIX.",O Domo de Vidro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916337.mp4
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lUgTT2nqHpef8dBAA0sEEliSVyw.jpg" audio-track="por" description="O Domo de Vidro S01E02 — NETFLIX.",O Domo de Vidro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916338.mp4
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/w0PzoW9vHcrY4SYeZmCoWNNs4yM.jpg" audio-track="por" description="O Domo de Vidro S01E03 — NETFLIX.",O Domo de Vidro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916339.mp4
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2s4mEpSntD6IPPs9iiA6NuiizSn.jpg" audio-track="por" description="O Domo de Vidro S01E04 — NETFLIX.",O Domo de Vidro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916340.mp4
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kjI2xLBHC2R3SKw45JXo0UsfUj9.jpg" audio-track="por" description="O Domo de Vidro S01E05 — NETFLIX.",O Domo de Vidro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916341.mp4
+#EXTINF:0 type="video" tvg-name="O Domo de Vidro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xUS7DOzql8YqdGkkwi3DofccfKO.jpg" audio-track="por" description="O Domo de Vidro S01E06 — NETFLIX.",O Domo de Vidro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916342.mp4

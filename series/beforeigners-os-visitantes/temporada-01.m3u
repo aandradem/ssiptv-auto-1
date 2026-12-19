@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6PXNHav7fgJJse4UO4003a1db2g.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E01 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005093.mp4
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5hcniRVc6d4CmOAj1QW8sViNvxG.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E02 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005094.mp4
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kWnT4c6DAHT2dDhjwTKVw6ijEO9.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E03 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005095.mp4
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uH1v9l3kfB6bhUagPD3OUFNA2i8.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E04 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005096.mp4
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/emZMMBrEChjlFwo0IgEDXOJzGFA.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E05 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005097.mp4
+#EXTINF:0 type="video" tvg-name="Beforeigners: Os Visitantes S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/75SC4KnH38qdhkAsR8cqH4D1qUA.jpg" audio-track="por" description="Beforeigners: Os Visitantes S01E06 — PRIME VIDEO.",Beforeigners: Os Visitantes S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2005098.mp4

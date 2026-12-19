@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E01 — NETFLIX.",Só Se For Por Amor S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924557.mp4
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E02 — NETFLIX.",Só Se For Por Amor S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924558.mp4
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E03 — NETFLIX.",Só Se For Por Amor S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924559.mp4
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E04 — NETFLIX.",Só Se For Por Amor S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924560.mp4
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E05 — NETFLIX.",Só Se For Por Amor S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924561.mp4
+#EXTINF:0 type="video" tvg-name="Só Se For Por Amor S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//2MxYaviOwMZOOCP38vJx2C0y33V.jpg" audio-track="por" description="Só Se For Por Amor S01E06 — NETFLIX.",Só Se For Por Amor S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924562.mp4

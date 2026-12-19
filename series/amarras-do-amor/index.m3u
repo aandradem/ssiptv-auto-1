@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3K9gTI9E288A4kiqLKX6dWjrq3Y.jpg" description="Amarras do Amor - Temporada 01 (24 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amarras-do-amor/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3K9gTI9E288A4kiqLKX6dWjrq3Y.jpg" description="Amarras do Amor - Temporada 02 (24 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amarras-do-amor/temporada-02.m3u

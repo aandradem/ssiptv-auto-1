@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Territory S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/x7pGZsdc5raEGZNfWNLKKfawQF3.jpg" audio-track="por" description="Territory S01E01 — NETFLIX.",Territory S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918355.mp4
+#EXTINF:0 type="video" tvg-name="Territory S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ofZ3JLsBah1igVJn804HxBEgilZ.jpg" audio-track="por" description="Territory S01E02 — NETFLIX.",Territory S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918356.mp4
+#EXTINF:0 type="video" tvg-name="Territory S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//jPoNveBQWYwwWf2UnK27LEtWiqb.jpg" audio-track="por" description="Territory S01E03 — NETFLIX.",Territory S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918357.mp4
+#EXTINF:0 type="video" tvg-name="Territory S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//jPoNveBQWYwwWf2UnK27LEtWiqb.jpg" audio-track="por" description="Territory S01E04 — NETFLIX.",Territory S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918358.mp4
+#EXTINF:0 type="video" tvg-name="Territory S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/uhZ7NBZPtriQqaE4jlMuJN2DUpz.jpg" audio-track="por" description="Territory S01E05 — NETFLIX.",Territory S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918359.mp4
+#EXTINF:0 type="video" tvg-name="Territory S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//jPoNveBQWYwwWf2UnK27LEtWiqb.jpg" audio-track="por" description="Territory S01E06 — NETFLIX.",Territory S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918360.mp4

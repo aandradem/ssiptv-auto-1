@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8rYVLNKYpOsmrmEPkvCPgfjB42A.jpg" audio-track="por" description="Com Amor Meghan S01E01 — NETFLIX.",Com Amor Meghan S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916586.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/r5PGRmAnEPMveLj25pD10LqJsGp.jpg" audio-track="por" description="Com Amor Meghan S01E02 — NETFLIX.",Com Amor Meghan S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916587.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/25j3bpXny0jNbE1cRtcSRmUi4nd.jpg" audio-track="por" description="Com Amor Meghan S01E03 — NETFLIX.",Com Amor Meghan S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916588.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/uXkTJDQiRpDITS4bmhgv4YF5Tfj.jpg" audio-track="por" description="Com Amor Meghan S01E04 — NETFLIX.",Com Amor Meghan S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916589.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/w0wQL984blkKj2y8u51uYukhTVq.jpg" audio-track="por" description="Com Amor Meghan S01E05 — NETFLIX.",Com Amor Meghan S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916590.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2RH4lK9nJgKDLCiXqBNFnkLu6ki.jpg" audio-track="por" description="Com Amor Meghan S01E06 — NETFLIX.",Com Amor Meghan S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916591.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fYGRLLEiiccxX6qfWgFWs4JTF1f.jpg" audio-track="por" description="Com Amor Meghan S01E07 — NETFLIX.",Com Amor Meghan S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916592.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor Meghan S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1VtCAdyaY3PLgKIN6MV22OCl8V0.jpg" audio-track="por" description="Com Amor Meghan S01E08 — NETFLIX.",Com Amor Meghan S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916593.mp4

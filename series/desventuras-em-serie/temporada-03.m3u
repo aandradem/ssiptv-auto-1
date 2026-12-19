@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/qbDcsOE3q70WFnXdHq2deEZczQb.jpg" audio-track="por" description="Desventuras em Série S03E01 — NETFLIX.",Desventuras em Série S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914861.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/9e5HmqQ66QQSgalkxD8JEl7C0mr.jpg" audio-track="por" description="Desventuras em Série S03E02 — NETFLIX.",Desventuras em Série S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914862.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/kO80PQY1wnQgEWdsGpyRiZVKyLL.jpg" audio-track="por" description="Desventuras em Série S03E03 — NETFLIX.",Desventuras em Série S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914863.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/rlSZwo8er5sgAkahpQfsfvLj8bL.jpg" audio-track="por" description="Desventuras em Série S03E04 — NETFLIX.",Desventuras em Série S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914864.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/oRILVxRUPNE3PM4RrGFYvtxiGwI.jpg" audio-track="por" description="Desventuras em Série S03E05 — NETFLIX.",Desventuras em Série S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914865.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/j4l1uWN90LuzArZ2GvKXBiY1FpB.jpg" audio-track="por" description="Desventuras em Série S03E06 — NETFLIX.",Desventuras em Série S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914866.mp4
+#EXTINF:0 type="video" tvg-name="Desventuras em Série S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/ivzLVNFmKAQ8n7B1UBz2vGxuhSu.jpg" audio-track="por" description="Desventuras em Série S03E07 — NETFLIX.",Desventuras em Série S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914867.mp4

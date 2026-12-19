@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Prisma S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/30ppC6W6dd3PR26FpLrMaemyass.jpg" audio-track="por" description="Prisma S01E01 — PRIME VIDEO.",Prisma S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831581.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6eXt0R6QoXb1yAHjbgQT4xbdz7W.jpg" audio-track="por" description="Prisma S01E02 — PRIME VIDEO.",Prisma S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831582.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/pn6ZpTIZdlDFZuKoFR62nMZUOuX.jpg" audio-track="por" description="Prisma S01E03 — PRIME VIDEO.",Prisma S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831584.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/s2Y1dMFo6KDhcV6LCCiIS2qpxaZ.jpg" audio-track="por" description="Prisma S01E04 — PRIME VIDEO.",Prisma S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831585.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2nSFlthasBDGHcM1maVygjIzcnZ.jpg" audio-track="por" description="Prisma S01E05 — PRIME VIDEO.",Prisma S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831587.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/zr1g8XjbGhnjDks4TgSJEVSOWiH.jpg" audio-track="por" description="Prisma S01E06 — PRIME VIDEO.",Prisma S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831588.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hMqk4FI78L8kMKNg0So7JWp93jA.jpg" audio-track="por" description="Prisma S01E07 — PRIME VIDEO.",Prisma S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831590.mp4
+#EXTINF:0 type="video" tvg-name="Prisma S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gaURG86LrEuRIijpQYxzcjqplC6.jpg" audio-track="por" description="Prisma S01E08 — PRIME VIDEO.",Prisma S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1831591.mp4

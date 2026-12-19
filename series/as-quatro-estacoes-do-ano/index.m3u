@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/efc4T4cE3zF1yU4qUa13Em3KdLg.jpg" description="As Quatro Estacoes do Ano - Temporada 01 (8 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-quatro-estacoes-do-ano/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/efc4T4cE3zF1yU4qUa13Em3KdLg.jpg" description="As Quatro Estacoes do Ano - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-quatro-estacoes-do-ano/temporada-02.m3u

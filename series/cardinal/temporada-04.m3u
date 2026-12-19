@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Cardinal S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/ohMdvLmxr56rq4wzOcY7u5Y2gTf.jpg" audio-track="por" description="Cardinal S04E01 — PRIME VIDEO.",Cardinal S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975293.mp4
+#EXTINF:0 type="video" tvg-name="Cardinal S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/uLy0JkD7Toasu1Jsb4cB0ALDTFr.jpg" audio-track="por" description="Cardinal S04E02 — PRIME VIDEO.",Cardinal S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975294.mp4
+#EXTINF:0 type="video" tvg-name="Cardinal S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/8ZBmi489BvEDntQDhliUHXqwsP6.jpg" audio-track="por" description="Cardinal S04E03 — PRIME VIDEO.",Cardinal S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975295.mp4
+#EXTINF:0 type="video" tvg-name="Cardinal S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/cytq4JsxNwvQiBvhGMv7OqVmB9q.jpg" audio-track="por" description="Cardinal S04E04 — PRIME VIDEO.",Cardinal S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975296.mp4
+#EXTINF:0 type="video" tvg-name="Cardinal S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/auNKBI3eVJU1sHafNZMGMhecZZg.jpg" audio-track="por" description="Cardinal S04E05 — PRIME VIDEO.",Cardinal S04E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975297.mp4
+#EXTINF:0 type="video" tvg-name="Cardinal S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/gK3iFT6ip1rqW4Plby81nygXVhH.jpg" audio-track="por" description="Cardinal S04E06 — PRIME VIDEO.",Cardinal S04E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1975298.mp4

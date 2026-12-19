@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Undone S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/aOBzdKVWtJUDFEMctlLNzQjgKTU.jpg" audio-track="por" description="Undone S01E01 — Infantil e Animação.",Undone S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012278.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yyHDOrhJl7u4kH3yrHelEMTipZX.jpg" audio-track="por" description="Undone S01E02 — Infantil e Animação.",Undone S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012279.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sRL7iTEXoxzyIHovKcVMlEJT21G.jpg" audio-track="por" description="Undone S01E03 — Infantil e Animação.",Undone S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012280.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/g8TvlVHDeKN8NcNW5vM17UQ48md.jpg" audio-track="por" description="Undone S01E04 — Infantil e Animação.",Undone S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012281.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vl0KoSWf4eSsJcNlPSPG1dgLA21.jpg" audio-track="por" description="Undone S01E05 — Infantil e Animação.",Undone S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012282.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/mi0dyU9tnkXZGvmFGPQuWVMSvOv.jpg" audio-track="por" description="Undone S01E06 — Infantil e Animação.",Undone S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012283.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/mG1o6wsTRfswiN6VyUKvrrZpCqD.jpg" audio-track="por" description="Undone S01E07 — Infantil e Animação.",Undone S01E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012284.mp4
+#EXTINF:0 type="video" tvg-name="Undone S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/gLLMuItfXzjEJm7nBnopYA6M1o.jpg" audio-track="por" description="Undone S01E08 — Infantil e Animação.",Undone S01E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2012285.mp4

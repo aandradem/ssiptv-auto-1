@@ -1,0 +1,15 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 03 (10 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 04 (12 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 05 (12 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 06 (10 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iWTEc8thjU37vID83kav4kpqzXp.jpg" description="Virgin River - Temporada 07 (10 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/virgin-river/temporada-07.m3u

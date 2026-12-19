@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Os Reis da Selva S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg" audio-track="por" description="Os Reis da Selva S01E01 — PRIME VIDEO.",Os Reis da Selva S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824496.mp4
+#EXTINF:0 type="video" tvg-name="Os Reis da Selva S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg" audio-track="por" description="Os Reis da Selva S01E02 — PRIME VIDEO.",Os Reis da Selva S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824498.mp4
+#EXTINF:0 type="video" tvg-name="Os Reis da Selva S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg" audio-track="por" description="Os Reis da Selva S01E03 — PRIME VIDEO.",Os Reis da Selva S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824499.mp4
+#EXTINF:0 type="video" tvg-name="Os Reis da Selva S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg" audio-track="por" description="Os Reis da Selva S01E04 — PRIME VIDEO.",Os Reis da Selva S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824501.mp4
+#EXTINF:0 type="video" tvg-name="Os Reis da Selva S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg" audio-track="por" description="Os Reis da Selva S01E05 — PRIME VIDEO.",Os Reis da Selva S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824502.mp4

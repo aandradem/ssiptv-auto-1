@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Snowfall S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/nMgvfhxAGVFmBBzJNhFObUydfMu.jpg" audio-track="por" description="Snowfall S05E01 — PRIME VIDEO.",Snowfall S05E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035918.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/lzGuZLLtVf2gcQ19EyWhXtR9UrW.jpg" audio-track="por" description="Snowfall S05E02 — PRIME VIDEO.",Snowfall S05E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035919.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/pzElid1Z1MwuGj1Sb6PBKvvBdag.jpg" audio-track="por" description="Snowfall S05E03 — PRIME VIDEO.",Snowfall S05E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035920.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/vm0l37JkpynEyye5CxvEMbY9EGY.jpg" audio-track="por" description="Snowfall S05E04 — PRIME VIDEO.",Snowfall S05E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035921.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/7qppfpcOEw0UHF0XZ2iXzijhhuI.jpg" audio-track="por" description="Snowfall S05E05 — PRIME VIDEO.",Snowfall S05E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035922.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E06" tvg-logo="https://image.tmdb.org/t/p/w300/8BPsgV7qCUuRbr2fxSvML5CTk6Q.jpg" audio-track="por" description="Snowfall S05E06 — PRIME VIDEO.",Snowfall S05E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035923.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E07" tvg-logo="https://image.tmdb.org/t/p/w300/ebGGqT8hERg0brwrVavBQQd1ZAw.jpg" audio-track="por" description="Snowfall S05E07 — PRIME VIDEO.",Snowfall S05E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035924.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E08" tvg-logo="https://image.tmdb.org/t/p/w300/h2IpVGvoG1l57GQ4QeeOYzZmgmv.jpg" audio-track="por" description="Snowfall S05E08 — PRIME VIDEO.",Snowfall S05E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035925.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E09" tvg-logo="https://image.tmdb.org/t/p/w300/g9bZjJanrUTMuZCZ83w72tHLfdg.jpg" audio-track="por" description="Snowfall S05E09 — PRIME VIDEO.",Snowfall S05E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035926.mp4
+#EXTINF:0 type="video" tvg-name="Snowfall S05E10" tvg-logo="https://image.tmdb.org/t/p/w300/ymH4SAtbRMb8KiPrKhX3zF7XZrZ.jpg" audio-track="por" description="Snowfall S05E10 — PRIME VIDEO.",Snowfall S05E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2035927.mp4

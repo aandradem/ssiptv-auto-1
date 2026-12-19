@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/wRCTXZ6z24akgCcFU3woJFYUTmi.jpg" audio-track="por" description="Sadako: Capitulo Final (2019) (2019) — Novelas Atuais.",Sadako: Capitulo Final (2019)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1871266.mp4

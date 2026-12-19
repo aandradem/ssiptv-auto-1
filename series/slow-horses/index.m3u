@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 02 (6 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 03 (6 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 04 (6 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 05 (6 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tClsXI4gZ2QXOiFfonB9tNF2EP4.jpg" description="Slow Horses - Temporada 06 (6 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/slow-horses/temporada-06.m3u

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E01 — NETFLIX.",Son of a Donkey S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041347.mp4
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E02 — NETFLIX.",Son of a Donkey S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041348.mp4
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E03 — NETFLIX.",Son of a Donkey S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041349.mp4
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E04 — NETFLIX.",Son of a Donkey S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041350.mp4
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E05 — NETFLIX.",Son of a Donkey S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041351.mp4
+#EXTINF:0 type="video" tvg-name="Son of a Donkey S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg" audio-track="por" description="Son of a Donkey S01E06 — NETFLIX.",Son of a Donkey S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2041352.mp4

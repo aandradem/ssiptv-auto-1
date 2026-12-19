@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gT5oePRm2cixOopcI5gnK7aId14.jpg" audio-track="por" description="Disclaimer S01E01 — APPLE TV+.",Disclaimer S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987950.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ndNveEwowbdMguBCjMBZyfHrClW.jpg" audio-track="por" description="Disclaimer S01E02 — APPLE TV+.",Disclaimer S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987951.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1nP0tztEeGsuV8qaPaXDQLBpupF.jpg" audio-track="por" description="Disclaimer S01E03 — APPLE TV+.",Disclaimer S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987952.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hrafG9RbSuSwO63zkVh7zr68jH7.jpg" audio-track="por" description="Disclaimer S01E04 — APPLE TV+.",Disclaimer S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987953.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/sWwB2omq8K8Gn7o9lkguhfzxZxN.jpg" audio-track="por" description="Disclaimer S01E05 — APPLE TV+.",Disclaimer S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987954.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/q8V4nidwLpu3FwkIzUAwZb1huR5.jpg" audio-track="por" description="Disclaimer S01E06 — APPLE TV+.",Disclaimer S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987955.mp4
+#EXTINF:0 type="video" tvg-name="Disclaimer S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jzRKUpq7T0iGUhaP6gqM1aPgsiZ.jpg" audio-track="por" description="Disclaimer S01E07 — APPLE TV+.",Disclaimer S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1987956.mp4

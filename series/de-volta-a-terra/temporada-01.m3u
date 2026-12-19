@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3C6kYLTtzRZBCC8k5njIHG7mKSg.jpg" audio-track="por" description="De Volta à Terra S01E01 — NETFLIX.",De Volta à Terra S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925179.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/7RNoLNM62j438lwo1y2vDIs0AoP.jpg" audio-track="por" description="De Volta à Terra S01E02 — NETFLIX.",De Volta à Terra S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925180.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9DoXMa37hSZUA8mEgCR69SdHxEz.jpg" audio-track="por" description="De Volta à Terra S01E03 — NETFLIX.",De Volta à Terra S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925181.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pP06LlTU83BbkctZTzL893WswDg.jpg" audio-track="por" description="De Volta à Terra S01E04 — NETFLIX.",De Volta à Terra S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925182.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/fGS1lgnMVdOByX0g4xlgv4FM7da.jpg" audio-track="por" description="De Volta à Terra S01E05 — NETFLIX.",De Volta à Terra S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925183.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/eFhWRtNqGgivgEq34NBF6d0vCve.jpg" audio-track="por" description="De Volta à Terra S01E06 — NETFLIX.",De Volta à Terra S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925184.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pQUTQn00T8H6GvWwlu9btcwD8T6.jpg" audio-track="por" description="De Volta à Terra S01E07 — NETFLIX.",De Volta à Terra S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925185.mp4
+#EXTINF:0 type="video" tvg-name="De Volta à Terra S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qdU31m1dvyjrikTbYENgfprK87Q.jpg" audio-track="por" description="De Volta à Terra S01E08 — NETFLIX.",De Volta à Terra S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925186.mp4

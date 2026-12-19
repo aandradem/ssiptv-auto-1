@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gvyd3u2mUK3GJFhD0U15SRmBXn3.jpg" audio-track="por" description="Two Weeks to Live S01E01 — PRIME VIDEO.",Two Weeks to Live S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029031.mp4
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/dd3SFjTr9EOfNFQIVOAGOjqVBgk.jpg" audio-track="por" description="Two Weeks to Live S01E02 — PRIME VIDEO.",Two Weeks to Live S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029032.mp4
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3EJ3EQVD9Z52qB2e5j4NFqss62L.jpg" audio-track="por" description="Two Weeks to Live S01E03 — PRIME VIDEO.",Two Weeks to Live S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029033.mp4
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hL3LT9W8yEAI33NCqyQbUw6x7Vm.jpg" audio-track="por" description="Two Weeks to Live S01E04 — PRIME VIDEO.",Two Weeks to Live S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029034.mp4
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/kw7kgq2WjCfoZhQQvucB234xf6q.jpg" audio-track="por" description="Two Weeks to Live S01E05 — PRIME VIDEO.",Two Weeks to Live S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029035.mp4
+#EXTINF:0 type="video" tvg-name="Two Weeks to Live S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/vnDxMOW1LWyf55i373GCZnfbc6q.jpg" audio-track="por" description="Two Weeks to Live S01E06 — PRIME VIDEO.",Two Weeks to Live S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029036.mp4

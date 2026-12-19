@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dexter S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/97VmyFgGYJECb76lxvbARLU17kk.jpg" audio-track="por" description="Dexter S03E01 — NETFLIX.",Dexter S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014694.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/gaKRlCQcuiSRjJwst4HPoUvrGWv.jpg" audio-track="por" description="Dexter S03E02 — NETFLIX.",Dexter S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014695.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/2HNU4LQ9db6iDlz3QqniyNXWbaS.jpg" audio-track="por" description="Dexter S03E03 — NETFLIX.",Dexter S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014696.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/2WszcqVwyn9MU8uSAD9CWR9pXZy.jpg" audio-track="por" description="Dexter S03E04 — NETFLIX.",Dexter S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014697.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/xzg0wTQNR1IjlqeCLPC8teyJwQ3.jpg" audio-track="por" description="Dexter S03E05 — NETFLIX.",Dexter S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014698.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/nRxCveqjRzd1L7tMnmlaKKUmxXO.jpg" audio-track="por" description="Dexter S03E06 — NETFLIX.",Dexter S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014699.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/bb4eTOgQoiukJWMQ92yoykjqtc6.jpg" audio-track="por" description="Dexter S03E07 — NETFLIX.",Dexter S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014700.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/tR2cMweg59bfOvNbD1yWhLTii19.jpg" audio-track="por" description="Dexter S03E08 — NETFLIX.",Dexter S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014701.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/2KawUqC77Z7BONLI1NSsUZeTByk.jpg" audio-track="por" description="Dexter S03E09 — NETFLIX.",Dexter S03E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014702.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/rVBE0V97W4ZdFjZjnOyQWWPdxkz.jpg" audio-track="por" description="Dexter S03E10 — NETFLIX.",Dexter S03E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014703.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E11" tvg-logo="https://image.tmdb.org/t/p/w300/kz2SS1ryWW3mVNnzdHWjeFxXOap.jpg" audio-track="por" description="Dexter S03E11 — NETFLIX.",Dexter S03E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014704.mp4
+#EXTINF:0 type="video" tvg-name="Dexter S03E12" tvg-logo="https://image.tmdb.org/t/p/w300/eA7iCZXyED1D7GSiJHwzc2iTj4l.jpg" audio-track="por" description="Dexter S03E12 — NETFLIX.",Dexter S03E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2014705.mp4

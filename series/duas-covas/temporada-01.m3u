@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Duas Covas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/b0BUIntk9nTZ8FVwL8LNPUuEdf6.jpg" audio-track="por" description="Duas Covas S01E01 — NETFLIX.",Duas Covas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914871.mp4
+#EXTINF:0 type="video" tvg-name="Duas Covas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/aJRFHdCzeYN5DNjflmF5miThqxX.jpg" audio-track="por" description="Duas Covas S01E02 — NETFLIX.",Duas Covas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914872.mp4
+#EXTINF:0 type="video" tvg-name="Duas Covas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6TgXC0mkMv0hLlXRIVbQX9CwJzp.jpg" audio-track="por" description="Duas Covas S01E03 — NETFLIX.",Duas Covas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1914873.mp4

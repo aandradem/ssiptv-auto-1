@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fleabag S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vlFDprUHK2yNBDsbIXsFNP8ludv.jpg" audio-track="por" description="Fleabag S01E01 — PRIME VIDEO.",Fleabag S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024522.mp4
+#EXTINF:0 type="video" tvg-name="Fleabag S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/yQoj0DSvLFsL1rHojlg8NGoFdrS.jpg" audio-track="por" description="Fleabag S01E02 — PRIME VIDEO.",Fleabag S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024523.mp4
+#EXTINF:0 type="video" tvg-name="Fleabag S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7uo4YNnYcAoCrGkND5YyeFqUGTY.jpg" audio-track="por" description="Fleabag S01E03 — PRIME VIDEO.",Fleabag S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024524.mp4
+#EXTINF:0 type="video" tvg-name="Fleabag S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5zqMpp6ITsFaJQgBcDboalu6pKN.jpg" audio-track="por" description="Fleabag S01E04 — PRIME VIDEO.",Fleabag S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024525.mp4
+#EXTINF:0 type="video" tvg-name="Fleabag S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/AmijSCBSw13HcYVrER0gl006cs4.jpg" audio-track="por" description="Fleabag S01E05 — PRIME VIDEO.",Fleabag S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024526.mp4
+#EXTINF:0 type="video" tvg-name="Fleabag S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2Aw8Cr7JHtQKOhvr7D7ltuu22sJ.jpg" audio-track="por" description="Fleabag S01E06 — PRIME VIDEO.",Fleabag S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2024527.mp4

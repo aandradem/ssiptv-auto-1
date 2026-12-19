@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Pachinko S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/b5aBln4obFnGocA2HqmWyt0N9Lp.jpg" audio-track="por" description="Pachinko S01E01 — APPLE TV+.",Pachinko S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974845.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1b2iA9YrLit1rzNyAOpGpd6cjis.jpg" audio-track="por" description="Pachinko S01E02 — APPLE TV+.",Pachinko S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974846.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zIvYMLTSYAEsLMKqWUAi3fmaChQ.jpg" audio-track="por" description="Pachinko S01E03 — APPLE TV+.",Pachinko S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974847.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mZWAEJ2j1N2QJO4UoSaGeLHVzqo.jpg" audio-track="por" description="Pachinko S01E04 — APPLE TV+.",Pachinko S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974848.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dHkExldLDdL1SLcM8g3UHrTjAj1.jpg" audio-track="por" description="Pachinko S01E05 — APPLE TV+.",Pachinko S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974849.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nNBjWYBgeyAJWhCkUtZOMXCiFrt.jpg" audio-track="por" description="Pachinko S01E06 — APPLE TV+.",Pachinko S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974850.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/f3x8Bc1saIB3XNdKwRPZodF73Tb.jpg" audio-track="por" description="Pachinko S01E07 — APPLE TV+.",Pachinko S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974851.mp4
+#EXTINF:0 type="video" tvg-name="Pachinko S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/9FM9rCSO40K9DNQcPIH9qKYyX3k.jpg" audio-track="por" description="Pachinko S01E08 — APPLE TV+.",Pachinko S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1974852.mp4

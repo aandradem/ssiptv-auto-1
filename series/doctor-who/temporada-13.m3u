@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E01" tvg-logo="https://image.tmdb.org/t/p/w300/9zdtqxzJrETPeHrJaRp5BhuultY.jpg" audio-track="por" description="Doctor Who S13E01 — PRIME VIDEO.",Doctor Who S13E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969594.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E02" tvg-logo="https://image.tmdb.org/t/p/w300/lZEmZo4iJqvHLKDxhORT9x9C33d.jpg" audio-track="por" description="Doctor Who S13E02 — PRIME VIDEO.",Doctor Who S13E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969595.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E03" tvg-logo="https://image.tmdb.org/t/p/w300/yTLrnRKrbRJooWr0kQB6ZE44uzD.jpg" audio-track="por" description="Doctor Who S13E03 — PRIME VIDEO.",Doctor Who S13E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969596.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E04" tvg-logo="https://image.tmdb.org/t/p/w300/xBkFTHLnA0ZjHAfVLW8NTc2E0FW.jpg" audio-track="por" description="Doctor Who S13E04 — PRIME VIDEO.",Doctor Who S13E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969597.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E05" tvg-logo="https://image.tmdb.org/t/p/w300/jcEyyiqsYMLA2VdiZanEGfg8oQC.jpg" audio-track="por" description="Doctor Who S13E05 — PRIME VIDEO.",Doctor Who S13E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969598.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Who S13E06" tvg-logo="https://image.tmdb.org/t/p/w300/20wu1cj5iZWyphnYQvKY1M9yBYQ.jpg" audio-track="por" description="Doctor Who S13E06 — PRIME VIDEO.",Doctor Who S13E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1969599.mp4

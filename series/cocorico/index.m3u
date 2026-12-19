@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 01 (51 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 02 (72 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 03 (23 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 04 (22 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 05 (27 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eeMDzsQrJGJ91Jh0tLJM1vUB3oH.jpg" description="Cocoricó - Temporada 06 (38 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cocorico/temporada-06.m3u

@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Grand Army S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cPnXqmylA90iCgZVQPo5LnayJJu.jpg" audio-track="por" description="Grand Army S01E01 — NETFLIX.",Grand Army S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025501.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/f0hmCK4iQFAbTfv2hno7IpOC0rI.jpg" audio-track="por" description="Grand Army S01E02 — NETFLIX.",Grand Army S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025502.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b0Qmqgso5K7UyN3GE1PR6ztF8YF.jpg" audio-track="por" description="Grand Army S01E03 — NETFLIX.",Grand Army S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025503.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pmcYBtr7NDugDqwZxLbMeGhAZZT.jpg" audio-track="por" description="Grand Army S01E04 — NETFLIX.",Grand Army S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025504.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6gGslY4rmhBWW0WX6OX4nRVLReV.jpg" audio-track="por" description="Grand Army S01E05 — NETFLIX.",Grand Army S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025505.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/hIty6fxoYiA2CZhyBz8iv3VqCIQ.jpg" audio-track="por" description="Grand Army S01E06 — NETFLIX.",Grand Army S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025506.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/44rTcCQ4uNrGqcmefAAkmPeQPzC.jpg" audio-track="por" description="Grand Army S01E07 — NETFLIX.",Grand Army S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025507.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/oZIczG1POuJyuCaLFD7xSIF4xzA.jpg" audio-track="por" description="Grand Army S01E08 — NETFLIX.",Grand Army S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025508.mp4
+#EXTINF:0 type="video" tvg-name="Grand Army S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/a1wieSNtd0lCgQVvHWtx3L5Au68.jpg" audio-track="por" description="Grand Army S01E09 — NETFLIX.",Grand Army S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025509.mp4

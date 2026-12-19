@@ -1,0 +1,94 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="105 FM - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/105-fm.png" audio-track="por",105 FM - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386472.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="89 FM - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/89-a-rock.png" audio-track="por",89 FM - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386473.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="93 FM - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/93-fm.png" audio-track="por",93 FM - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386474.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="98 FM - MG" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/98-fm.png" audio-track="por",98 FM - MG
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386475.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Alpha FM 101.7 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/alpha-sp.png" audio-track="por",Alpha FM 101.7 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386476.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Alvorada FM 94.9 - MG" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/alvorada-bh.png" audio-track="por",Alvorada FM 94.9 - MG
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386477.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Capital AM - 1040 AM - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/capital.png" audio-track="por",Capital AM - 1040 AM - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386478.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="CBN FM  90.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/cbn.png" audio-track="por",CBN FM 90.5 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386479.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Clube FM 105.5 - DF" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/clube-brasilia.png" audio-track="por",Clube FM 105.5 - DF
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386480.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Energia 97 FM  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/energia.png" audio-track="por",Energia 97 FM - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386481.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Feliz FM 92.1 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/feliz.png" audio-track="por",Feliz FM 92.1 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386482.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="FM O Dia 100.5 - RJ" tvg-logo="https://www.fmodia.com.br/wp-content/uploads/2023/09/cropped-logo-fm-o-dia-topo-1.png" audio-track="por",FM O Dia 100.5 - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386483.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Itapoan FM 97.5 - BA" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/itapoan-fm.png" audio-track="por",Itapoan FM 97.5 - BA
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386484.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="JB FM 99.9 - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/jb-fm.png" audio-track="por",JB FM 99.9 - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386485.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Jovem Pan FM  101.7 - SC" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png" audio-track="por",Jovem Pan FM 101.7 - SC
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386486.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Kiss FM 92.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/kiss.png" audio-track="por",Kiss FM 92.5 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386487.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Melodia FM 97.5 - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/melodia-rj.png" audio-track="por",Melodia FM 97.5 - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386488.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Metropole FM 101.3  - BA" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png" audio-track="por",Metropole FM 101.3 - BA
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386489.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Metropolitana FM 98.5 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/metropolitana-online.png" audio-track="por",Metropolitana FM 98.5 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386490.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Nativa FM 95.3 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png" audio-track="por",Nativa FM 95.3 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386491.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Nova Brasil FM 89.7 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/novabrasil.png" audio-track="por",Nova Brasil FM 89.7 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386492.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Antena 1 FM 103.7 - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/antena.png" audio-track="por",Rádio Antena 1 FM 103.7 - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386493.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Band FM 96.1 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/band.png" audio-track="por",Rádio Band FM 96.1 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386494.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Disney FM 91.3 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/disney.png" audio-track="por",Rádio Disney FM 91.3 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386495.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Globo FM 98.1  - RJ" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/globo.png" audio-track="por",Rádio Globo FM 98.1 - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386496.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Nova Paradiso 89.5 FM  - RJ" tvg-logo="https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg" audio-track="por",Rádio Nova Paradiso 89.5 FM - RJ
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386497.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Rádio Top 104.9 FM - SC" tvg-logo="https://img.radios.com.br/radio/lg/radio13919_1712584526.jpg" audio-track="por",Rádio Top 104.9 FM - SC
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386498.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Saudade FM 99.7  - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/saudade.png" audio-track="por",Saudade FM 99.7 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386499.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="TMC FM 100.1 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/transamerica.png" audio-track="por",TMC FM 100.1 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386500.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="Transcontinental FM 104.7 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/transcontinental-fm.png" audio-track="por",Transcontinental FM 104.7 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386501.m3u8
+#EXTINF:0 type="stream" tvg-id="24HMusicas" tvg-name="USP FM 93.7 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/usp.png" audio-track="por",USP FM 93.7 - SP
+#EXTGRP:RADIOS
+http://zzzip.lat:80/65689527/29278256/2386502.m3u8

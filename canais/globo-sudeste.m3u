@@ -1,0 +1,184 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-hd" tvg-name="GLOBO ES - GAZETA NOROESTE FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - GAZETA NOROESTE FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235387.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-hd" tvg-name="GLOBO ES - GAZETA NOROESTE HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - GAZETA NOROESTE HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235386.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-hd" tvg-name="GLOBO ES - GAZETA NOROESTE SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - GAZETA NOROESTE SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235385.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboNordeste.br" tvg-name="GLOBO ES - TV GAZETA NOROESTE FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA NOROESTE FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601654.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-hd" tvg-name="GLOBO ES - TV GAZETA NOROESTE HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA NOROESTE HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601655.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-sul" tvg-name="GLOBO ES - TV GAZETA NOROESTE SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA NOROESTE SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601656.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-sul" tvg-name="GLOBO ES - TV GAZETA SUL FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA SUL FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601657.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-sul" tvg-name="GLOBO ES - TV GAZETA SUL HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA SUL HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601658.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-gazeta-sul" tvg-name="GLOBO ES - TV GAZETA SUL SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO ES - TV GAZETA SUL SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/1601659.m3u8
+#EXTINF:0 type="stream" tvg-id="EPTVSuldeMinas.br" tvg-name="GLOBO MG - EPTV SUL DE MINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - EPTV SUL DE MINAS FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/794236.m3u8
+#EXTINF:0 type="stream" tvg-id="EPTVSuldeMinas.br" tvg-name="GLOBO MG - EPTV SUL DE MINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - EPTV SUL DE MINAS HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/794235.m3u8
+#EXTINF:0 type="stream" tvg-id="EPTVSuldeMinas.br" tvg-name="GLOBO MG - EPTV SUL DE MINAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - EPTV SUL DE MINAS SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/794234.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO ARAXÁ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO ARAXÁ FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235396.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO ARAXÁ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO ARAXÁ HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235395.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO ARAXÁ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO ARAXÁ SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235394.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO UBERLANDIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO UBERLANDIA FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235402.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO UBERLANDIA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO UBERLANDIA HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235401.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇAO UBERLANDIA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇAO UBERLANDIA SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235400.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇÃO JUIZ DE FORA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇÃO JUIZ DE FORA FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235405.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇÃO JUIZ DE FORA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇÃO JUIZ DE FORA HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235404.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTEGRAÇÃO JUIZ DE FORA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTEGRAÇÃO JUIZ DE FORA SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235403.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTERTV DOS VALES FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV DOS VALES FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235390.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTERTV DOS VALES HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV DOS VALES HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235389.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MG - INTERTV DOS VALES SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV DOS VALES SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235388.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVGrandeMinas.br" tvg-name="GLOBO MG - INTERTV GRANDE MINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV GRANDE MINAS FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235393.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVGrandeMinas.br" tvg-name="GLOBO MG - INTERTV GRANDE MINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV GRANDE MINAS HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235392.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVGrandeMinas.br" tvg-name="GLOBO MG - INTERTV GRANDE MINAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MG - INTERTV GRANDE MINAS SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235391.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ - INTERTV ALTO LITORAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV ALTO LITORAL FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235408.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ - INTERTV ALTO LITORAL HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV ALTO LITORAL HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235407.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ - INTERTV ALTO LITORAL SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV ALTO LITORAL SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235406.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVSerraPlusMar.br" tvg-name="GLOBO RJ - INTERTV SERRA MAR FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV SERRA MAR FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235411.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVSerraPlusMar.br" tvg-name="GLOBO RJ - INTERTV SERRA MAR HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV SERRA MAR HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235410.m3u8
+#EXTINF:0 type="stream" tvg-id="InterTVSerraPlusMar.br" tvg-name="GLOBO RJ - INTERTV SERRA MAR SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO RJ - INTERTV SERRA MAR SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235409.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - DIARIO FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - DIARIO FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235420.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - DIARIO HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - DIARIO HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235419.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - DIARIO SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - DIARIO SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235418.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - EPTV CAMPINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV CAMPINAS FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235414.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - EPTV CAMPINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV CAMPINAS HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235413.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - EPTV CAMPINAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV CAMPINAS SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235412.m3u8
+#EXTINF:0 type="stream" tvg-id="br#eptv-sul-de-minas-hd" tvg-name="GLOBO SP - EPTV RIBEIRAO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV RIBEIRAO PRETO FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235417.m3u8
+#EXTINF:0 type="stream" tvg-id="br#eptv-sul-de-minas-hd" tvg-name="GLOBO SP - EPTV RIBEIRAO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV RIBEIRAO PRETO HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235416.m3u8
+#EXTINF:0 type="stream" tvg-id="br#eptv-sul-de-minas-hd" tvg-name="GLOBO SP - EPTV RIBEIRAO PRETO SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - EPTV RIBEIRAO PRETO SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235415.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - FRONTREIRA PAULISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - FRONTREIRA PAULISTA FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235423.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - FRONTREIRA PAULISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - FRONTREIRA PAULISTA HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235422.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - FRONTRIRA PAULISTA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - FRONTRIRA PAULISTA SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235421.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM BAURU FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM BAURU FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235426.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM BAURU HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM BAURU HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235425.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM BAURU SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM BAURU SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235424.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SAO JOSÉ DO RIO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SAO JOSÉ DO RIO PRETO FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235432.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SAO JOSÉ DO RIO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SAO JOSÉ DO RIO PRETO HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235431.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SAO JOSÉ DO RIO PRETO SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SAO JOSÉ DO RIO PRETO SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235430.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SOROCABA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SOROCABA FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235435.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SOROCABA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SOROCABA HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235434.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO SP - TEM SOROCABA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TEM SOROCABA SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235433.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO SP - TRIBUNA SANTOS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TRIBUNA SANTOS HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/671524.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO SP - TRIBUNA SANTOS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - TRIBUNA SANTOS SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/671525.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-sp" tvg-name="GLOBO SP - VANGUARDA TAUBATÉ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - VANGUARDA TAUBATÉ FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235437.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-sp" tvg-name="GLOBO SP - VANGUARDA TAUBATÉ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO SP - VANGUARDA TAUBATÉ SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235436.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBOO MG - INTEGRAÇAO UBERABA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBOO MG - INTEGRAÇAO UBERABA FHD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235440.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBOO MG - INTEGRAÇAO UBERABA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBOO MG - INTEGRAÇAO UBERABA HD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235439.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBOO MG - INTEGRAÇAO UBERABA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBOO MG - INTEGRAÇAO UBERABA SD
+#EXTGRP:GLOBO | SUDESTE
+http://zzzip.lat:80/65689527/29278256/235438.m3u8

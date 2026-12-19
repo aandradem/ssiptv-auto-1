@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g5raPTbn6EpHv9LgE7l33nPI5ZV.jpg" audio-track="por" description="Casamento sem Filtro S01E01 — NETFLIX.",Casamento sem Filtro S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004120.mp4
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rPkYweSCBBuNUKgTxoAGIM3SaOs.jpg" audio-track="por" description="Casamento sem Filtro S01E02 — NETFLIX.",Casamento sem Filtro S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004121.mp4
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zyDv4CG8OFTfMSpKkhzvOWBq1ac.jpg" audio-track="por" description="Casamento sem Filtro S01E03 — NETFLIX.",Casamento sem Filtro S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004122.mp4
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/Tv5eenyHVXmMwsGHAV2WzUWcPd.jpg" audio-track="por" description="Casamento sem Filtro S01E04 — NETFLIX.",Casamento sem Filtro S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004123.mp4
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vWN7mMHl1Pp9jsLQLhAbG4cqTeV.jpg" audio-track="por" description="Casamento sem Filtro S01E05 — NETFLIX.",Casamento sem Filtro S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004124.mp4
+#EXTINF:0 type="video" tvg-name="Casamento sem Filtro S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9vuB2jIAcNMDOA62qdWzw6icvRf.jpg" audio-track="por" description="Casamento sem Filtro S01E06 — NETFLIX.",Casamento sem Filtro S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2004125.mp4

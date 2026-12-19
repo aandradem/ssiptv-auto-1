@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/idVVZnJlqHVUykXwgmcnpCdH1x8.jpg" description="Agente 86 - Temporada 01 (30 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agente-86/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/idVVZnJlqHVUykXwgmcnpCdH1x8.jpg" description="Agente 86 - Temporada 02 (30 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agente-86/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/idVVZnJlqHVUykXwgmcnpCdH1x8.jpg" description="Agente 86 - Temporada 03 (26 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agente-86/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/idVVZnJlqHVUykXwgmcnpCdH1x8.jpg" description="Agente 86 - Temporada 04 (26 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agente-86/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/idVVZnJlqHVUykXwgmcnpCdH1x8.jpg" description="Agente 86 - Temporada 05 (26 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agente-86/temporada-05.m3u

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hkRmAVdAY8MSPb7BXmL6x5r1cdY.jpg" audio-track="por" description="Má Fortuna S01E01 — PRIME VIDEO.",Má Fortuna S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827474.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/aFxq5Y3Q1cLzuB1ABotfxw1h4lW.jpg" audio-track="por" description="Má Fortuna S01E02 — PRIME VIDEO.",Má Fortuna S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827475.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/4F0he4Xl5gFPFK3EkBZwc5vDkc2.jpg" audio-track="por" description="Má Fortuna S01E03 — PRIME VIDEO.",Má Fortuna S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827477.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1vjjcv3Ov8idtJ7H8RFcIObidsL.jpg" audio-track="por" description="Má Fortuna S01E04 — PRIME VIDEO.",Má Fortuna S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827478.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9iSLDUfKWxorEtzP6oTIQlLbrbF.jpg" audio-track="por" description="Má Fortuna S01E05 — PRIME VIDEO.",Má Fortuna S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827480.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sO1J9I1UixjdAh7DNRQKDJ4Oqu1.jpg" audio-track="por" description="Má Fortuna S01E06 — PRIME VIDEO.",Má Fortuna S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827481.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/9vtGbShg0pmJNhK5Z1MFWhf7Utg.jpg" audio-track="por" description="Má Fortuna S01E07 — PRIME VIDEO.",Má Fortuna S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827483.mp4
+#EXTINF:0 type="video" tvg-name="Má Fortuna S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/7eUjYZdWYpRKbeRmTUi61bFzwe8.jpg" audio-track="por" description="Má Fortuna S01E08 — PRIME VIDEO.",Má Fortuna S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827484.mp4

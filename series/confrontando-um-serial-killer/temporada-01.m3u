@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Confrontando um Serial Killer S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pWsReMGsBKcuyKulP72EvlY5qhd.jpg" audio-track="por" description="Confrontando um Serial Killer S01E01 — APPLE TV+.",Confrontando um Serial Killer S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887291.mp4
+#EXTINF:0 type="video" tvg-name="Confrontando um Serial Killer S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5z5Tij4o5QZBuLgrUP7rAyMRo2Z.jpg" audio-track="por" description="Confrontando um Serial Killer S01E02 — APPLE TV+.",Confrontando um Serial Killer S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887292.mp4
+#EXTINF:0 type="video" tvg-name="Confrontando um Serial Killer S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/728ntwVjLzPGWT9j888wAiaIuMX.jpg" audio-track="por" description="Confrontando um Serial Killer S01E03 — APPLE TV+.",Confrontando um Serial Killer S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887294.mp4
+#EXTINF:0 type="video" tvg-name="Confrontando um Serial Killer S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/SeX4dnQqbLC0JpWLIa2VHv7b2C.jpg" audio-track="por" description="Confrontando um Serial Killer S01E04 — APPLE TV+.",Confrontando um Serial Killer S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887295.mp4
+#EXTINF:0 type="video" tvg-name="Confrontando um Serial Killer S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5LBTp6oSqJBEXO6Jk96i0YeFCMn.jpg" audio-track="por" description="Confrontando um Serial Killer S01E05 — APPLE TV+.",Confrontando um Serial Killer S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1887297.mp4

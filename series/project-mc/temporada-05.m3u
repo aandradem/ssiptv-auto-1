@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Project Mc S05E01" tvg-logo="https://image.tmdb.org/t/p/w300/zfnX2IXSP5MS6Oyfa5G4TZZ8xYs.jpg" audio-track="por" description="Project Mc S05E01 — NETFLIX.",Project Mc S05E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1945257.mp4
+#EXTINF:0 type="video" tvg-name="Project Mc S05E02" tvg-logo="https://image.tmdb.org/t/p/w300/89pluvP23i4vqgqTT6YkC1Wiu5q.jpg" audio-track="por" description="Project Mc S05E02 — NETFLIX.",Project Mc S05E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1945258.mp4
+#EXTINF:0 type="video" tvg-name="Project Mc S05E03" tvg-logo="https://image.tmdb.org/t/p/w300/oNx0N7V5WwxZTfPupjpHWp4Iidj.jpg" audio-track="por" description="Project Mc S05E03 — NETFLIX.",Project Mc S05E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1945259.mp4
+#EXTINF:0 type="video" tvg-name="Project Mc S05E04" tvg-logo="https://image.tmdb.org/t/p/w300/qSUjEtzXs7eegeMBHw3SRBlj9d9.jpg" audio-track="por" description="Project Mc S05E04 — NETFLIX.",Project Mc S05E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1945260.mp4
+#EXTINF:0 type="video" tvg-name="Project Mc S05E05" tvg-logo="https://image.tmdb.org/t/p/w300/occaWHefzaLwThp4o1TCymUXiNA.jpg" audio-track="por" description="Project Mc S05E05 — NETFLIX.",Project Mc S05E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1945261.mp4

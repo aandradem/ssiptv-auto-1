@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hmaF6zQMdpmPrQif5Y3rCFWrA6J.jpg" audio-track="por" description="A Melhor Irma S01E01 — PRIME VIDEO.",A Melhor Irma S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818311.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/LoBRD3s3tTCqgQCmpoTRJQa55e.jpg" audio-track="por" description="A Melhor Irma S01E02 — PRIME VIDEO.",A Melhor Irma S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818312.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kiWdwQJ9355cTjpKTuiB5VEzIrd.jpg" audio-track="por" description="A Melhor Irma S01E03 — PRIME VIDEO.",A Melhor Irma S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818314.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oezpha7cEQjriYyQXo50xYwLWPf.jpg" audio-track="por" description="A Melhor Irma S01E04 — PRIME VIDEO.",A Melhor Irma S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818315.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/sJs8GyoD3nEwsyZynhdjdYq7yuy.jpg" audio-track="por" description="A Melhor Irma S01E05 — PRIME VIDEO.",A Melhor Irma S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818317.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/obzrtASityoTWF4zlnEZD95oGEk.jpg" audio-track="por" description="A Melhor Irma S01E06 — PRIME VIDEO.",A Melhor Irma S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818318.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/eee7fHhpW1LkeHXxZB5attVpAas.jpg" audio-track="por" description="A Melhor Irma S01E07 — PRIME VIDEO.",A Melhor Irma S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818320.mp4
+#EXTINF:0 type="video" tvg-name="A Melhor Irma S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1sSfKjuwhTOxRgioG6PiPRNtQJQ.jpg" audio-track="por" description="A Melhor Irma S01E08 — PRIME VIDEO.",A Melhor Irma S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818321.mp4

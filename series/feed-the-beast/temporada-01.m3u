@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/j3lnrLnDMcj5JdDL2y2Rwmy4JVJ.jpg" audio-track="por" description="Feed the Beast S01E01 — PRIME VIDEO.",Feed the Beast S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824747.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/7fKA34G583Ps4zRMpzotQWPb2bw.jpg" audio-track="por" description="Feed the Beast S01E02 — PRIME VIDEO.",Feed the Beast S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824749.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/p4lWcbUFGcKN3oiF8Y5h84Ssx8I.jpg" audio-track="por" description="Feed the Beast S01E03 — PRIME VIDEO.",Feed the Beast S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824750.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/Avcyq8UYri2L5H9BPpbKlIwFltp.jpg" audio-track="por" description="Feed the Beast S01E04 — PRIME VIDEO.",Feed the Beast S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824752.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vZUiLKq0yDkTaxL2SvHHTwL3G6.jpg" audio-track="por" description="Feed the Beast S01E05 — PRIME VIDEO.",Feed the Beast S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824753.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/96Mddn0ezTJEWdAGknLpYtBBMTM.jpg" audio-track="por" description="Feed the Beast S01E06 — PRIME VIDEO.",Feed the Beast S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824755.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6OotrRGbAb8yVhaMjJAmxZXZXXR.jpg" audio-track="por" description="Feed the Beast S01E07 — PRIME VIDEO.",Feed the Beast S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824756.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/hm2kPrLFNQ41TraF5C484bqPJkG.jpg" audio-track="por" description="Feed the Beast S01E08 — PRIME VIDEO.",Feed the Beast S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824758.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/3uQ73VS7vwdFayjB6F91pRAuQ7X.jpg" audio-track="por" description="Feed the Beast S01E09 — PRIME VIDEO.",Feed the Beast S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824759.mp4
+#EXTINF:0 type="video" tvg-name="Feed the Beast S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/eO85lOd7vy0lewFU1QKfNzhXZM1.jpg" audio-track="por" description="Feed the Beast S01E10 — PRIME VIDEO.",Feed the Beast S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1824761.mp4

@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//krGB8oyeV4g2GYACX82Ae3Nd8wj.jpg" description="O Mecanismo - Temporada 01 (8 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-mecanismo/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//krGB8oyeV4g2GYACX82Ae3Nd8wj.jpg" description="O Mecanismo - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-mecanismo/temporada-02.m3u

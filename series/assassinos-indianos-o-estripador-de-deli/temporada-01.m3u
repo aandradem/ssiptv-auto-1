@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Assassinos Indianos: O Estripador de Déli S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tDxnHNL4XdIaeXBcqFWCvQQWiUm.jpg" audio-track="por" description="Assassinos Indianos: O Estripador de Déli S01E01 — NETFLIX.",Assassinos Indianos: O Estripador de Déli S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990895.mp4
+#EXTINF:0 type="video" tvg-name="Assassinos Indianos: O Estripador de Déli S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9VkodFHH1POZcdMhoF27zpzHgqc.jpg" audio-track="por" description="Assassinos Indianos: O Estripador de Déli S01E02 — NETFLIX.",Assassinos Indianos: O Estripador de Déli S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990896.mp4
+#EXTINF:0 type="video" tvg-name="Assassinos Indianos: O Estripador de Déli S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2F99ZnFsM5wLAyib7C72IQyi8Mx.jpg" audio-track="por" description="Assassinos Indianos: O Estripador de Déli S01E03 — NETFLIX.",Assassinos Indianos: O Estripador de Déli S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990897.mp4

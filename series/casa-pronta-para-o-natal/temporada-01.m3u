@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Casa Pronta Para o Natal S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/nouIs2oUbsg3tpTc1hRAjfl7MQZ.jpg" audio-track="por" description="Casa Pronta Para o Natal S01E01 — NETFLIX.",Casa Pronta Para o Natal S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400185.mp4
+#EXTINF:0 type="video" tvg-name="Casa Pronta Para o Natal S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cS60KB8ASwUvcYz8LMSrnsC8Y2N.jpg" audio-track="por" description="Casa Pronta Para o Natal S01E02 — NETFLIX.",Casa Pronta Para o Natal S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400186.mp4
+#EXTINF:0 type="video" tvg-name="Casa Pronta Para o Natal S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ovW305ClzNN0Cr9qcrgGGWocr6D.jpg" audio-track="por" description="Casa Pronta Para o Natal S01E03 — NETFLIX.",Casa Pronta Para o Natal S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400187.mp4
+#EXTINF:0 type="video" tvg-name="Casa Pronta Para o Natal S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ivkrtnSVfZ9kvR5oOROj2bk8Q0w.jpg" audio-track="por" description="Casa Pronta Para o Natal S01E04 — NETFLIX.",Casa Pronta Para o Natal S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400188.mp4

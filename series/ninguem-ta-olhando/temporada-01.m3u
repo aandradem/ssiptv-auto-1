@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vZz3vNjc3Uk9yKMPe7PUABMZ5EX.jpg" audio-track="por" description="Ninguém Tá Olhando S01E01 — NETFLIX.",Ninguém Tá Olhando S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026739.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gf4oYEbuaKfdhPVKUXQoaiJlupe.jpg" audio-track="por" description="Ninguém Tá Olhando S01E02 — NETFLIX.",Ninguém Tá Olhando S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026740.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vYsrQpFneCBBVuX2I3KWaYeGEyT.jpg" audio-track="por" description="Ninguém Tá Olhando S01E03 — NETFLIX.",Ninguém Tá Olhando S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026741.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9As6R2aRBsCIfN1k758k1xc1QWQ.jpg" audio-track="por" description="Ninguém Tá Olhando S01E04 — NETFLIX.",Ninguém Tá Olhando S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026742.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lGe5Wfe6OBiATgiMLrdB2snKSLA.jpg" audio-track="por" description="Ninguém Tá Olhando S01E05 — NETFLIX.",Ninguém Tá Olhando S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026743.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/mskgSe6g0DwxuRx6BrggxTOOXdy.jpg" audio-track="por" description="Ninguém Tá Olhando S01E06 — NETFLIX.",Ninguém Tá Olhando S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026744.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6BQeRg0dfEi3D2IavOC3l4z4nje.jpg" audio-track="por" description="Ninguém Tá Olhando S01E07 — NETFLIX.",Ninguém Tá Olhando S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026745.mp4
+#EXTINF:0 type="video" tvg-name="Ninguém Tá Olhando S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6b0rhslcja915FZagoOoTVxfmyJ.jpg" audio-track="por" description="Ninguém Tá Olhando S01E08 — NETFLIX.",Ninguém Tá Olhando S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2026746.mp4

@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rnaQFHonxB6Zm6L7lafLQwlPt6i.jpg" audio-track="por" description="So Eu e Ela S01E01 — PRIME VIDEO.",So Eu e Ela S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826102.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zKDANxe45BfWGezvachL9ezZ1id.jpg" audio-track="por" description="So Eu e Ela S01E02 — PRIME VIDEO.",So Eu e Ela S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826104.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/q5MwVGjsfRxcCz3uC6aexcZjNa1.jpg" audio-track="por" description="So Eu e Ela S01E03 — PRIME VIDEO.",So Eu e Ela S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826105.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sPt5cCtLazq5iL7qpFgHUbZqoX8.jpg" audio-track="por" description="So Eu e Ela S01E04 — PRIME VIDEO.",So Eu e Ela S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826107.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2DZFjjVfvY61yTFTbQdTQVkmwBj.jpg" audio-track="por" description="So Eu e Ela S01E05 — PRIME VIDEO.",So Eu e Ela S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826108.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/odmOuHHFhLo8F5yUhP2q7LXJjim.jpg" audio-track="por" description="So Eu e Ela S01E06 — PRIME VIDEO.",So Eu e Ela S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826110.mp4
+#EXTINF:0 type="video" tvg-name="So Eu e Ela S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yR6XnQlSTBcyxWdNIUXnAxCk3yp.jpg" audio-track="por" description="So Eu e Ela S01E07 — PRIME VIDEO.",So Eu e Ela S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1826111.mp4

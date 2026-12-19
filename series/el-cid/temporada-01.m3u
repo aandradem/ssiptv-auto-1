@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="El Cid S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/w5ea2kWu6s3Nm2lw5BvJJ3t3kDY.jpg" audio-track="por" description="El Cid S01E01 — PRIME VIDEO.",El Cid S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1944461.mp4
+#EXTINF:0 type="video" tvg-name="El Cid S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bYhqPbXDUPqtha9LZJUndqkyLFf.jpg" audio-track="por" description="El Cid S01E02 — PRIME VIDEO.",El Cid S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1944462.mp4
+#EXTINF:0 type="video" tvg-name="El Cid S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lMC6IgzdXTHO2QPLiEXvr0K2zgi.jpg" audio-track="por" description="El Cid S01E03 — PRIME VIDEO.",El Cid S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1944463.mp4
+#EXTINF:0 type="video" tvg-name="El Cid S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/MvPOmpHgUi809SrNaCvwdSXENw.jpg" audio-track="por" description="El Cid S01E04 — PRIME VIDEO.",El Cid S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1944464.mp4
+#EXTINF:0 type="video" tvg-name="El Cid S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/vfxtVsckC3wbiR6JAQ5yodPswEy.jpg" audio-track="por" description="El Cid S01E05 — PRIME VIDEO.",El Cid S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1944465.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E01 — NETFLIX.",Geração Z no Perrengue S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925040.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E02 — NETFLIX.",Geração Z no Perrengue S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925041.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E03 — NETFLIX.",Geração Z no Perrengue S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925042.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E04 — NETFLIX.",Geração Z no Perrengue S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925043.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E05 — NETFLIX.",Geração Z no Perrengue S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925044.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E06 — NETFLIX.",Geração Z no Perrengue S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925045.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E07 — NETFLIX.",Geração Z no Perrengue S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925046.mp4
+#EXTINF:0 type="video" tvg-name="Geração Z no Perrengue S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg" audio-track="por" description="Geração Z no Perrengue S01E08 — NETFLIX.",Geração Z no Perrengue S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925047.mp4

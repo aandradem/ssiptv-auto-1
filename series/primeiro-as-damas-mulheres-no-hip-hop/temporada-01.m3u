@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Primeiro as Damas: Mulheres no Hip-Hop S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dSZtuRvKrlKoJTQVSrNXDYiBcWT.jpg" audio-track="por" description="Primeiro as Damas: Mulheres no Hip-Hop S01E01 — NETFLIX.",Primeiro as Damas: Mulheres no Hip-Hop S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922064.mp4
+#EXTINF:0 type="video" tvg-name="Primeiro as Damas: Mulheres no Hip-Hop S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/h4VwcCoLotxP0WYLXwWokwEpKyE.jpg" audio-track="por" description="Primeiro as Damas: Mulheres no Hip-Hop S01E02 — NETFLIX.",Primeiro as Damas: Mulheres no Hip-Hop S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922065.mp4
+#EXTINF:0 type="video" tvg-name="Primeiro as Damas: Mulheres no Hip-Hop S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fhkhBz43asRYCDuOaEowSU6Xe26.jpg" audio-track="por" description="Primeiro as Damas: Mulheres no Hip-Hop S01E03 — NETFLIX.",Primeiro as Damas: Mulheres no Hip-Hop S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922066.mp4
+#EXTINF:0 type="video" tvg-name="Primeiro as Damas: Mulheres no Hip-Hop S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/5lJs5HlNwMt4zZxKvziG75QpO1Q.jpg" audio-track="por" description="Primeiro as Damas: Mulheres no Hip-Hop S01E04 — NETFLIX.",Primeiro as Damas: Mulheres no Hip-Hop S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922067.mp4

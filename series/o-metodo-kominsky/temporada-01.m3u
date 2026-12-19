@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rpD8SUZ6jkuKxeLFhn48m6DjvpP.jpg" audio-track="por" description="O Método Kominsky S01E01 — NETFLIX.",O Método Kominsky S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927672.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bnZNjRyA1qVvHIUtkjvZHqIquw6.jpg" audio-track="por" description="O Método Kominsky S01E02 — NETFLIX.",O Método Kominsky S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927673.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/498P1wmEM5nMbdab0qjxqnXdY6d.jpg" audio-track="por" description="O Método Kominsky S01E03 — NETFLIX.",O Método Kominsky S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927674.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/bdqHqO1gBE1WmaaUVWzC9unh2nL.jpg" audio-track="por" description="O Método Kominsky S01E04 — NETFLIX.",O Método Kominsky S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927675.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/2hn2TNcZLbUGfoTiH0UM2Vaxj5X.jpg" audio-track="por" description="O Método Kominsky S01E05 — NETFLIX.",O Método Kominsky S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927676.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nrrpZWBK785vNkj3K03SkOizmvC.jpg" audio-track="por" description="O Método Kominsky S01E06 — NETFLIX.",O Método Kominsky S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927677.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/8SjrSIB8Lt2Oq37OlfNEwP5S1z0.jpg" audio-track="por" description="O Método Kominsky S01E07 — NETFLIX.",O Método Kominsky S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927678.mp4
+#EXTINF:0 type="video" tvg-name="O Método Kominsky S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8BtJPwPLarMllL3uLLoosWtNUhp.jpg" audio-track="por" description="O Método Kominsky S01E08 — NETFLIX.",O Método Kominsky S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927679.mp4

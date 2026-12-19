@@ -1,0 +1,301 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="1128.etv" tvg-name="100 Lobo A Lenda da Pedra da Lua" tvg-logo="https://image.tmdb.org/t/p/w500/nSErXjw3cvYRjjcUXXOD4C368Wp.png" audio-track="por",100 Lobo A Lenda da Pedra da Lua
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342606.m3u8
+#EXTINF:0 type="stream" tvg-id="1129.etv" tvg-name="4 Contra o Apocalipse" tvg-logo="https://image.tmdb.org/t/p/w500/x5w5PjWHuRCUa3xYmzAryL2Dlqu.png" audio-track="por",4 Contra o Apocalipse
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342607.m3u8
+#EXTINF:0 type="stream" tvg-id="1130.etv" tvg-name="44 Gatos" tvg-logo="https://image.tmdb.org/t/p/w500/fBzON5LePXhK3sQ8t3tUUmt9gqc.png" audio-track="por",44 Gatos
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342608.m3u8
+#EXTINF:0 type="stream" tvg-id="1131.etv" tvg-name="A Casa do Mickey Mouse" tvg-logo="https://image.tmdb.org/t/p/w500/aEFQClPBtk4Oi909442i4bDVIcA.png" audio-track="por",A Casa do Mickey Mouse
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342609.m3u8
+#EXTINF:0 type="stream" tvg-id="1132.etv" tvg-name="A Corrida Maluca" tvg-logo="https://image.tmdb.org/t/p/w500/4poi1JXVE4rwXlTNbRdwHRH5wxN.png" audio-track="por",A Corrida Maluca
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342610.m3u8
+#EXTINF:0 type="stream" tvg-id="1133.etv" tvg-name="A Guarda do Leao" tvg-logo="https://image.tmdb.org/t/p/w500/4pZzJ1DMTaQVD6ATecLd4wq81Me.png" audio-track="por",A Guarda do Leao
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342611.m3u8
+#EXTINF:0 type="stream" tvg-id="1134.etv" tvg-name="A Pedra dos Sonhos" tvg-logo="https://image.tmdb.org/t/p/w500/vJWsSVP93tMth0mpW16wLc7A0d4.png" audio-track="por",A Pedra dos Sonhos
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342612.m3u8
+#EXTINF:0 type="stream" tvg-id="1135.etv" tvg-name="A Pequena Sereia" tvg-logo="https://image.tmdb.org/t/p/w500/ujLJ2FRqVqRCWYSwlaIvdVvt8B6.png" audio-track="por",A Pequena Sereia
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342613.m3u8
+#EXTINF:0 type="stream" tvg-id="1136.etv" tvg-name="A Vaca e o Frango" tvg-logo="https://image.tmdb.org/t/p/w500/tRgWFuXp2XcNk3sg8QUOh6wbnpv.png" audio-track="por",A Vaca e o Frango
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342614.m3u8
+#EXTINF:0 type="stream" tvg-id="1137.etv" tvg-name="A Xerife Callie no Oeste" tvg-logo="https://image.tmdb.org/t/p/w500/fdzqt8LUjW9j4DBmK9wkYFjrvHy.png" audio-track="por",A Xerife Callie no Oeste
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342615.m3u8
+#EXTINF:0 type="stream" tvg-id="1138.etv" tvg-name="Adolepeixes" tvg-logo="https://image.tmdb.org/t/p/w500/egWzBlaRsDJZ4eZcIS63VRoa3zq.png" audio-track="por",Adolepeixes
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342616.m3u8
+#EXTINF:0 type="stream" tvg-id="1139.etv" tvg-name="Alien TV" tvg-logo="https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png" audio-track="por",Alien TV
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342617.m3u8
+#EXTINF:0 type="stream" tvg-id="1140.etv" tvg-name="Andy e Seu Esquilo" tvg-logo="https://image.tmdb.org/t/p/w500/ulzbKOr8czZbCUVU3VBMzxCmB19.png" audio-track="por",Andy e Seu Esquilo
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342618.m3u8
+#EXTINF:0 type="stream" tvg-id="1141.etv" tvg-name="Animaniacs" tvg-logo="https://image.tmdb.org/t/p/w500/bWVU9NGXVLINW9olpyJCTHv5ytU.png" audio-track="por",Animaniacs
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342619.m3u8
+#EXTINF:0 type="stream" tvg-id="1142.etv" tvg-name="Arcane" tvg-logo="https://image.tmdb.org/t/p/w500/jXLNOzeEA8AoJy92dJTUUZXTMxK.png" audio-track="por",Arcane
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342620.m3u8
+#EXTINF:0 type="stream" tvg-id="1143.etv" tvg-name="As Aventuras de Jackie Chan" tvg-logo="https://image.tmdb.org/t/p/w500/cF6RLoKxQ7VebuCtsNm5dJmSB6P.png" audio-track="por",As Aventuras de Jackie Chan
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342621.m3u8
+#EXTINF:0 type="stream" tvg-id="1144.etv" tvg-name="As Aventuras do Gato de Botas" tvg-logo="https://image.tmdb.org/t/p/w500/9AwZxguQAQ0i8BfsP3BOuAUoiS2.png" audio-track="por",As Aventuras do Gato de Botas
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342622.m3u8
+#EXTINF:0 type="stream" tvg-id="1145.etv" tvg-name="As Meninas Superpoderosas 2016" tvg-logo="https://image.tmdb.org/t/p/w500/fQ0Tk0smD9asgWS2MB3zzaY8Si.png" audio-track="por",As Meninas Superpoderosas 2016
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342623.m3u8
+#EXTINF:0 type="stream" tvg-id="1146.etv" tvg-name="As Novas Aventuras do Ursinho Puff" tvg-logo="https://image.tmdb.org/t/p/w500/9XhNuH4fBgz86dIuoj6kcDxknOo.png" audio-track="por",As Novas Aventuras do Ursinho Puff
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342624.m3u8
+#EXTINF:0 type="stream" tvg-id="1147.etv" tvg-name="As Trapalhadas de Flapjack" tvg-logo="https://image.tmdb.org/t/p/w500/6IWsiTP0D2iSBVzWpfFxqz5M7dL.png" audio-track="por",As Trapalhadas de Flapjack
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342625.m3u8
+#EXTINF:0 type="stream" tvg-id="1148.etv" tvg-name="Batwheels" tvg-logo="https://image.tmdb.org/t/p/w500/tBE0PugcScmElbX8HeUXhyJXn5s.png" audio-track="por",Batwheels
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342626.m3u8
+#EXTINF:0 type="stream" tvg-id="1149.etv" tvg-name="Big Mouth" tvg-logo="https://image.tmdb.org/t/p/w500/bkcdZnx66OY7rU8GvE6W8vKRcjT.png" audio-track="por",Big Mouth
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342627.m3u8
+#EXTINF:0 type="stream" tvg-id="1150.etv" tvg-name="Bluey" tvg-logo="https://image.tmdb.org/t/p/w500/uFYNVaPt6dz1PH6tZ4vfdyOnKS.png" audio-track="por",Bluey
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342628.m3u8
+#EXTINF:0 type="stream" tvg-id="1151.etv" tvg-name="Bob Esponja Calca Quadrada" tvg-logo="https://image.tmdb.org/t/p/w500/uP3wp5UUlidOL4q7EURFOiHNe2s.png" audio-track="por",Bob Esponja Calca Quadrada
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342629.m3u8
+#EXTINF:0 type="stream" tvg-id="1152.etv" tvg-name="Capitao Fall" tvg-logo="https://image.tmdb.org/t/p/w500/gfrP0O8YWeFIlchXebDquDOBI0u.png" audio-track="por",Capitao Fall
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342630.m3u8
+#EXTINF:0 type="stream" tvg-id="1153.etv" tvg-name="Chaotic" tvg-logo="https://img.onetv.plus/icones_channels/CHAOTIC.png" audio-track="por",Chaotic
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342631.m3u8
+#EXTINF:0 type="stream" tvg-id="1154.etv" tvg-name="Coragem O Cao Covarde" tvg-logo="https://image.tmdb.org/t/p/w500/aDH0El9joHNWWxaAtq7HdVrsGWd.png" audio-track="por",Coragem O Cao Covarde
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342632.m3u8
+#EXTINF:0 type="stream" tvg-id="1155.etv" tvg-name="Daniel Tigre" tvg-logo="https://image.tmdb.org/t/p/w500/lq1qZaIqfzcHh96ljxSJAllic6y.png" audio-track="por",Daniel Tigre
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342633.m3u8
+#EXTINF:0 type="stream" tvg-id="1156.etv" tvg-name="Darkwing Duck" tvg-logo="https://image.tmdb.org/t/p/w500/e9hb8HLJR33ukiYyYDeOmUVV6Eb.png" audio-track="por",Darkwing Duck
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342634.m3u8
+#EXTINF:0 type="stream" tvg-id="1157.etv" tvg-name="Desencanto" tvg-logo="https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png" audio-track="por",Desencanto
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342635.m3u8
+#EXTINF:0 type="stream" tvg-id="1158.etv" tvg-name="Dora a Aventureira" tvg-logo="https://image.tmdb.org/t/p/w500/a1Gttw0n5dBHQcroFi4sg7V6F89.png" audio-track="por",Dora a Aventureira
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342636.m3u8
+#EXTINF:0 type="stream" tvg-id="1159.etv" tvg-name="Doug O Robo Curioso" tvg-logo="https://image.tmdb.org/t/p/w500/kK6yqQbdH48zmna669iqdyyLgPO.png" audio-track="por",Doug O Robo Curioso
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342637.m3u8
+#EXTINF:0 type="stream" tvg-id="1160.etv" tvg-name="Dragon Ball Super" tvg-logo="https://image.tmdb.org/t/p/w500/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png" audio-track="por",Dragon Ball Super
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342638.m3u8
+#EXTINF:0 type="stream" tvg-id="1161.etv" tvg-name="Elena de Avalor" tvg-logo="https://image.tmdb.org/t/p/w500/kWhReBAy4CjYKC1HrOxSNaXJyuR.png" audio-track="por",Elena de Avalor
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342639.m3u8
+#EXTINF:0 type="stream" tvg-id="1162.etv" tvg-name="Esquadrilha Parafuso" tvg-logo="https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png" audio-track="por",Esquadrilha Parafuso
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342640.m3u8
+#EXTINF:0 type="stream" tvg-id="1163.etv" tvg-name="Futurama" tvg-logo="https://image.tmdb.org/t/p/w500/6jNQtbazLLAu5gLzW46FP8EGePb.png" audio-track="por",Futurama
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342641.m3u8
+#EXTINF:0 type="stream" tvg-id="1164.etv" tvg-name="Gargulas" tvg-logo="https://image.tmdb.org/t/p/w500/1MWe4KpBlESSZ8bizA7E8IYdXdl.png" audio-track="por",Gargulas
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342642.m3u8
+#EXTINF:0 type="stream" tvg-id="1165.etv" tvg-name="Gigablaster" tvg-logo="https://image.tmdb.org/t/p/w500/2SkIVvM3N4sjif2KFoW35OoIqqT.png" audio-track="por",Gigablaster
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342643.m3u8
+#EXTINF:0 type="stream" tvg-id="1166.etv" tvg-name="Gigantossauro" tvg-logo="https://image.tmdb.org/t/p/w500/xCWgoWenPDYPapchm8SXrMgRfH0.png" audio-track="por",Gigantossauro
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342644.m3u8
+#EXTINF:0 type="stream" tvg-id="1167.etv" tvg-name="Ginger" tvg-logo="https://image.tmdb.org/t/p/w500/w6DBlL7sxmjRL5ybMnArSdNm0IL.png" audio-track="por",Ginger
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342645.m3u8
+#EXTINF:0 type="stream" tvg-id="1168.etv" tvg-name="He-Man e os Mestres do Universo" tvg-logo="https://image.tmdb.org/t/p/w500/bhoLppKvwgzG5eHiQrE0G7wrWmx.png" audio-track="por",He-Man e os Mestres do Universo
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342646.m3u8
+#EXTINF:0 type="stream" tvg-id="1169.etv" tvg-name="Heidi" tvg-logo="https://image.tmdb.org/t/p/w500/vq61HwjqGJunGriXZXBMba7H7JN.png" audio-track="por",Heidi
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342647.m3u8
+#EXTINF:0 type="stream" tvg-id="1170.etv" tvg-name="Hello Kitty Super Style" tvg-logo="https://image.tmdb.org/t/p/w500/qlhlMLuYjLltifS62PVtPghumvt.png" audio-track="por",Hello Kitty Super Style
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342648.m3u8
+#EXTINF:0 type="stream" tvg-id="1172.etv" tvg-name="Homem Aranha Acao Sem Limites" tvg-logo="https://image.tmdb.org/t/p/w500/qFmuhc5cv1WxE6gAk2bMvNIN5WP.png" audio-track="por",Homem Aranha Acao Sem Limites
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342650.m3u8
+#EXTINF:0 type="stream" tvg-id="1173.etv" tvg-name="Homem Formiga Curtas" tvg-logo="https://image.tmdb.org/t/p/w500/7O99NPKgPo0dAxJ4aMX4Qh4mnl0.png" audio-track="por",Homem Formiga Curtas
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342651.m3u8
+#EXTINF:0 type="stream" tvg-id="1171.etv" tvg-name="Homem-Aranha da Marvel" tvg-logo="https://image.tmdb.org/t/p/w500/5o0R6QzAviAvlNtqy1TFtJP7s5I.png" audio-track="por",Homem-Aranha da Marvel
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342649.m3u8
+#EXTINF:0 type="stream" tvg-id="1174.etv" tvg-name="Hora de Aventura com Fionna e Cake" tvg-logo="https://image.tmdb.org/t/p/w500/vEEzwkrTcDEzJy7uW39NXzT5C3M.png" audio-track="por",Hora de Aventura com Fionna e Cake
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342652.m3u8
+#EXTINF:0 type="stream" tvg-id="1175.etv" tvg-name="Hot Wheels Velocidade Maxima" tvg-logo="https://image.tmdb.org/t/p/w500/oNlFVOuZqNNnbhY0QJyOR9uaar.png" audio-track="por",Hot Wheels Velocidade Maxima
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342653.m3u8
+#EXTINF:0 type="stream" tvg-id="1176.etv" tvg-name="HouseBroken" tvg-logo="https://image.tmdb.org/t/p/w500/pTj5iAVhyOq6n8ttKcIDYpMvKUV.png" audio-track="por",HouseBroken
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342654.m3u8
+#EXTINF:0 type="stream" tvg-id="1177.etv" tvg-name="Irmao do Jorel" tvg-logo="https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png" audio-track="por",Irmao do Jorel
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342655.m3u8
+#EXTINF:0 type="stream" tvg-id="1178.etv" tvg-name="Jellystone" tvg-logo="https://image.tmdb.org/t/p/w500/9DJCWQ8WItnbjPluUXx7rkbhIqG.png" audio-track="por",Jellystone
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342656.m3u8
+#EXTINF:0 type="stream" tvg-id="1179.etv" tvg-name="Jentry Chau contra O Submundo" tvg-logo="https://image.tmdb.org/t/p/w500/hbN7tqvFgofzcoKXH5mewwbM5yZ.png" audio-track="por",Jentry Chau contra O Submundo
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342657.m3u8
+#EXTINF:0 type="stream" tvg-id="1180.etv" tvg-name="Johnny Test" tvg-logo="https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png" audio-track="por",Johnny Test
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342658.m3u8
+#EXTINF:0 type="stream" tvg-id="1181.etv" tvg-name="Justica Jovem" tvg-logo="https://image.tmdb.org/t/p/w500/5jcBonxP3YBbnyiBs5BoZvxMQej.png" audio-track="por",Justica Jovem
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342659.m3u8
+#EXTINF:0 type="stream" tvg-id="1182.etv" tvg-name="Kipo E Os Animonstros" tvg-logo="https://image.tmdb.org/t/p/w500/iiHYJeeOAVpYE5a4tBmT8MNvPqp.png" audio-track="por",Kipo E Os Animonstros
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342660.m3u8
+#EXTINF:0 type="stream" tvg-id="1183.etv" tvg-name="Larva Island" tvg-logo="https://image.tmdb.org/t/p/w500/1e4fjXeB2roEnrF9pp7JxIw6T5w.png" audio-track="por",Larva Island
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342661.m3u8
+#EXTINF:0 type="stream" tvg-id="1184.etv" tvg-name="Lazarus" tvg-logo="https://image.tmdb.org/t/p/w500/wdFNP28q5dyHZjtsR68UttnDSXi.png" audio-track="por",Lazarus
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342662.m3u8
+#EXTINF:0 type="stream" tvg-id="1185.etv" tvg-name="Lilo e Stitch A Serie" tvg-logo="https://image.tmdb.org/t/p/w500/pSOShSCjibbNy9bwKVePMzeJrQ0.png" audio-track="por",Lilo e Stitch A Serie
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342663.m3u8
+#EXTINF:0 type="stream" tvg-id="1186.etv" tvg-name="Magos Contos da Arcadia" tvg-logo="https://image.tmdb.org/t/p/w500/aTjrgRhjRs9piyKhxe4yBlu15fX.png" audio-track="por",Magos Contos da Arcadia
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342664.m3u8
+#EXTINF:0 type="stream" tvg-id="1187.etv" tvg-name="Masha e o Urso" tvg-logo="https://image.tmdb.org/t/p/w500/aDToc2R9INHiRMVZfKbUDqbzW0m.png" audio-track="por",Masha e o Urso
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342665.m3u8
+#EXTINF:0 type="stream" tvg-id="1188.etv" tvg-name="Maya e os 3 Guerreiros" tvg-logo="https://image.tmdb.org/t/p/w500/cq8kLhIKM4jkR5pkWiwuGLMmiMg.png" audio-track="por",Maya e os 3 Guerreiros
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342666.m3u8
+#EXTINF:0 type="stream" tvg-id="1189.etv" tvg-name="Miliki Family" tvg-logo="https://image.tmdb.org/t/p/w500/sSGxBuj0ZaParvOTUKcC8n7fQfn.png" audio-track="por",Miliki Family
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342667.m3u8
+#EXTINF:0 type="stream" tvg-id="1190.etv" tvg-name="Miraculous As Aventuras de LadyBug" tvg-logo="https://image.tmdb.org/t/p/w500/hiJizUyVjeZw93KTcbFfkixT05f.png" audio-track="por",Miraculous As Aventuras de LadyBug
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342668.m3u8
+#EXTINF:0 type="stream" tvg-id="1191.etv" tvg-name="Molang" tvg-logo="https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png" audio-track="por",Molang
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342669.m3u8
+#EXTINF:0 type="stream" tvg-id="1192.etv" tvg-name="Momonstros" tvg-logo="https://image.tmdb.org/t/p/w500/dUO4UhSYCMyCnchEEpvCXCfSBqN.png" audio-track="por",Momonstros
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342670.m3u8
+#EXTINF:0 type="stream" tvg-id="1193.etv" tvg-name="Monstros no Trabalho" tvg-logo="https://image.tmdb.org/t/p/w500/7KZ55MPceV1ENsv842ejny5fgSq.png" audio-track="por",Monstros no Trabalho
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342671.m3u8
+#EXTINF:0 type="stream" tvg-id="1194.etv" tvg-name="Mundo Bita" tvg-logo="https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png" audio-track="por",Mundo Bita
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342672.m3u8
+#EXTINF:0 type="stream" tvg-id="1195.etv" tvg-name="Murder Drones" tvg-logo="https://image.tmdb.org/t/p/w500/j3bemfQgvuldQPtYSR4hTKvC3Yq.png" audio-track="por",Murder Drones
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342673.m3u8
+#EXTINF:0 type="stream" tvg-id="1196.etv" tvg-name="O Acampamento de Lazlo" tvg-logo="https://image.tmdb.org/t/p/w500/dt9fAjH8Oaw61120vimNQsrqxtF.png" audio-track="por",O Acampamento de Lazlo
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342674.m3u8
+#EXTINF:0 type="stream" tvg-id="1197.etv" tvg-name="O Amor Invencivel" tvg-logo="https://img.onetv.plus/icones_channels/OAMORINVENCIVEL.png" audio-track="por",O Amor Invencivel
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342675.m3u8
+#EXTINF:0 type="stream" tvg-id="1198.etv" tvg-name="O Despertar das Tartarugas Ninja" tvg-logo="https://image.tmdb.org/t/p/w500/476lT2b2qfuuBQ8xqFYPNfF1Yvc.png" audio-track="por",O Despertar das Tartarugas Ninja
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342676.m3u8
+#EXTINF:0 type="stream" tvg-id="1199.etv" tvg-name="O Mundo Maravilhosamente Estranho de Gumball" tvg-logo="https://image.tmdb.org/t/p/w500/32ySJE6iE9Ib9pxSmnqACYwYPdT.png" audio-track="por",O Mundo Maravilhosamente Estranho de Gumball
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342677.m3u8
+#EXTINF:0 type="stream" tvg-id="1200.etv" tvg-name="O Novo Show do Pica-Pau" tvg-logo="https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png" audio-track="por",O Novo Show do Pica-Pau
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342678.m3u8
+#EXTINF:0 type="stream" tvg-id="1201.etv" tvg-name="O Show da Luna" tvg-logo="https://image.tmdb.org/t/p/w500/lldHRSx0EQgiJ3fYMXXwvQjJVD1.png" audio-track="por",O Show da Luna
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342679.m3u8
+#EXTINF:0 type="stream" tvg-id="1202.etv" tvg-name="O Show de Tom e Jerry" tvg-logo="https://image.tmdb.org/t/p/w500/kFIJGz58U8hRgAQ1KxA5iMWnpnR.png" audio-track="por",O Show de Tom e Jerry
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342680.m3u8
+#EXTINF:0 type="stream" tvg-id="1203.etv" tvg-name="O Show do Patrick Estrela" tvg-logo="https://image.tmdb.org/t/p/w500/zzfaS8yb5sKC3n6fOuHBx00Dnui.png" audio-track="por",O Show do Patrick Estrela
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342681.m3u8
+#EXTINF:0 type="stream" tvg-id="1204.etv" tvg-name="O Show dos Looney Tunes" tvg-logo="https://image.tmdb.org/t/p/w500/3lGVN8HQjTfkCImEFO9lgagB3GZ.png" audio-track="por",O Show dos Looney Tunes
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342682.m3u8
+#EXTINF:0 type="stream" tvg-id="1205.etv" tvg-name="Os Cadetes Mech" tvg-logo="https://image.tmdb.org/t/p/w500/v7Z6D2RqnQ7Aswh6DtRjoPw5mqN.png" audio-track="por",Os Cadetes Mech
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342683.m3u8
+#EXTINF:0 type="stream" tvg-id="1206.etv" tvg-name="Os Misterios de Frajola e Piu-Piu" tvg-logo="https://image.tmdb.org/t/p/w500/ge7QHRsEl8wKIb0UMIoqp06VFi.png" audio-track="por",Os Misterios de Frajola e Piu-Piu
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342684.m3u8
+#EXTINF:0 type="stream" tvg-id="1207.etv" tvg-name="Os Smurfs" tvg-logo="https://image.tmdb.org/t/p/w500/qZmrO3pOcLrKKCtA70qhEz8GVMW.png" audio-track="por",Os Smurfs
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342685.m3u8
+#EXTINF:0 type="stream" tvg-id="1209.etv" tvg-name="Pac Man e as Aventuras Fantasmagoricas" tvg-logo="https://image.tmdb.org/t/p/w500/35cyYjd0FlrP5hV918H4o0cXS9B.png" audio-track="por",Pac Man e as Aventuras Fantasmagoricas
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342687.m3u8
+#EXTINF:0 type="stream" tvg-id="1210.etv" tvg-name="Patrulheiros em Acao" tvg-logo="https://image.tmdb.org/t/p/w500/fZVKqenHom5JizmaowdU7pezuzY.png" audio-track="por",Patrulheiros em Acao
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342688.m3u8
+#EXTINF:0 type="stream" tvg-id="1211.etv" tvg-name="Peixonauta" tvg-logo="https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png" audio-track="por",Peixonauta
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342689.m3u8
+#EXTINF:0 type="stream" tvg-id="1212.etv" tvg-name="Perdidos em Oz" tvg-logo="https://image.tmdb.org/t/p/w500/k59OdXTIhprz8lgL8aD50b158Y1.png" audio-track="por",Perdidos em Oz
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342690.m3u8
+#EXTINF:0 type="stream" tvg-id="1208.etv" tvg-name="PJ Masks Herois de Pijama" tvg-logo="https://image.tmdb.org/t/p/w500/oBqBlzfSWggUBn5zDWSiKZmUWNz.png" audio-track="por",PJ Masks Herois de Pijama
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342686.m3u8
+#EXTINF:0 type="stream" tvg-id="1213.etv" tvg-name="Power Rangers Mighty Morphin" tvg-logo="https://image.tmdb.org/t/p/w500/fZSFB4NLxCJlVZ5SMsV1CdsqiyU.png" audio-track="por",Power Rangers Mighty Morphin
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342691.m3u8
+#EXTINF:0 type="stream" tvg-id="1214.etv" tvg-name="Santiago dos Mares" tvg-logo="https://image.tmdb.org/t/p/w500/hoVKwVL8iBuobrArcXqwFMzH0OG.png" audio-track="por",Santiago dos Mares
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342692.m3u8
+#EXTINF:0 type="stream" tvg-id="1215.etv" tvg-name="Street Fighter II Victory" tvg-logo="https://image.tmdb.org/t/p/w500/wFugPFAwYNUSU2sNi4ASCudhEko.png" audio-track="por",Street Fighter II Victory
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342693.m3u8
+#EXTINF:0 type="stream" tvg-id="1216.etv" tvg-name="Tara Duncan" tvg-logo="https://image.tmdb.org/t/p/w500/9OEO0ApbgipC1XYpx5c9yhMt64z.png" audio-track="por",Tara Duncan
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342694.m3u8
+#EXTINF:0 type="stream" tvg-id="1217.etv" tvg-name="ThunderCats" tvg-logo="https://image.tmdb.org/t/p/w500/5jR1hMoGba4iLohp61klNexopd5.png" audio-track="por",ThunderCats
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342695.m3u8
+#EXTINF:0 type="stream" tvg-id="1218.etv" tvg-name="Tico e Teco Defensores da Lei" tvg-logo="https://image.tmdb.org/t/p/w500/sRyvi3SC47yscaUGPVX2sRf374.png" audio-track="por",Tico e Teco Defensores da Lei
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342696.m3u8
+#EXTINF:0 type="stream" tvg-id="1219.etv" tvg-name="Todo Mundo Adora o Raymond" tvg-logo="https://image.tmdb.org/t/p/w500/c8bkGZMfq5r9fMFYKGnVrX7FfJf.png" audio-track="por",Todo Mundo Adora o Raymond
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342697.m3u8
+#EXTINF:0 type="stream" tvg-id="1220.etv" tvg-name="Todo Mundo Ainda Odeia o Chris" tvg-logo="https://image.tmdb.org/t/p/w500/3hRYalezTWUScmsiBq9L2f0QHJe.png" audio-track="por",Todo Mundo Ainda Odeia o Chris
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342698.m3u8
+#EXTINF:0 type="stream" tvg-id="1221.etv" tvg-name="Tubacao" tvg-logo="https://image.tmdb.org/t/p/w500/2ZubDNTnZ5BNQHipHbTtd4ywSkQ.png" audio-track="por",Tubacao
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342699.m3u8
+#EXTINF:0 type="stream" tvg-id="1222.etv" tvg-name="Turma CoComelon" tvg-logo="https://image.tmdb.org/t/p/w500/sCRzEpa9HH6AoyaaC6porourJs.png" audio-track="por",Turma CoComelon
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342700.m3u8
+#EXTINF:0 type="stream" tvg-id="1223.etv" tvg-name="Ultraman" tvg-logo="https://image.tmdb.org/t/p/w500/moR8zmEZ0BBVomEMUXJQVFLjDPW.png" audio-track="por",Ultraman
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342701.m3u8
+#EXTINF:0 type="stream" tvg-id="1224.etv" tvg-name="What If" tvg-logo="https://image.tmdb.org/t/p/w500/j9TysR7vlqxVhSOdjhf7Msbi8Ev.png" audio-track="por",What If
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342702.m3u8
+#EXTINF:0 type="stream" tvg-id="1225.etv" tvg-name="X-Men Evolution" tvg-logo="https://image.tmdb.org/t/p/w500/u1J9tUuBo22wrMLXFcpuXquEy6b.png" audio-track="por",X-Men Evolution
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342703.m3u8
+#EXTINF:0 type="stream" tvg-id="1226.etv" tvg-name="Yabba-Dabba Dinossauros" tvg-logo="https://image.tmdb.org/t/p/w500/3WcmprnZS0SyoBHpKKhblzAvKN0.png" audio-track="por",Yabba-Dabba Dinossauros
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342704.m3u8
+#EXTINF:0 type="stream" tvg-id="1227.etv" tvg-name="Ze Coleta" tvg-logo="https://image.tmdb.org/t/p/w500/gCx3SaShMeJEPkk5hd445RWxqu6.png" audio-track="por",Ze Coleta
+#EXTGRP:24H | DESENHOS
+http://zzzip.lat:80/65689527/29278256/2342705.m3u8

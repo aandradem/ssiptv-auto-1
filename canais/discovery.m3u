@@ -1,0 +1,73 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="DiscoveryChannel.br" tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png" audio-track="por",DISCOVERY CHANNEL FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437989.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryChannel.br" tvg-name="DISCOVERY CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png" audio-track="por",DISCOVERY CHANNEL HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437991.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryChannel.br" tvg-name="DISCOVERY CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png" audio-track="por",DISCOVERY CHANNEL SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437993.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryHomeHealth.br" tvg-name="DISCOVERY H&H FHD" tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png" audio-track="por",DISCOVERY H&H FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438001.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryHomeHealth.br" tvg-name="DISCOVERY H&H HD" tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png" audio-track="por",DISCOVERY H&H HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438003.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryHomeHealth.br" tvg-name="DISCOVERY H&H SD" tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png" audio-track="por",DISCOVERY H&H SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438005.m3u8
+#EXTINF:0 type="stream" tvg-id="InvestigationDiscovery.br" tvg-name="DISCOVERY ID FHD" tvg-logo="https://content.osn.com/bob/745x419/DCX.jpg" audio-track="por",DISCOVERY ID FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437995.m3u8
+#EXTINF:0 type="stream" tvg-id="InvestigationDiscovery.br" tvg-name="DISCOVERY ID HD" tvg-logo="https://content.osn.com/bob/745x419/DCX.jpg" audio-track="por",DISCOVERY ID HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437997.m3u8
+#EXTINF:0 type="stream" tvg-id="InvestigationDiscovery.br" tvg-name="DISCOVERY ID SD" tvg-logo="https://content.osn.com/bob/745x419/DCX.jpg" audio-track="por",DISCOVERY ID SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/437999.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryScience.br" tvg-name="DISCOVERY SCIENCE FHD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_SCIENCE.png" audio-track="por",DISCOVERY SCIENCE FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438007.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryScience.br" tvg-name="DISCOVERY SCIENCE HD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_SCIENCE.png" audio-track="por",DISCOVERY SCIENCE HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438009.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryScience.br" tvg-name="DISCOVERY SCIENCE SD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_SCIENCE.png" audio-track="por",DISCOVERY SCIENCE SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438011.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTheater.br" tvg-name="DISCOVERY THEATER FHD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png" audio-track="por",DISCOVERY THEATER FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438013.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTheater.br" tvg-name="DISCOVERY THEATER HD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png" audio-track="por",DISCOVERY THEATER HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438015.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTheater.br" tvg-name="DISCOVERY THEATER SD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png" audio-track="por",DISCOVERY THEATER SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438017.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tlc-hd" tvg-name="DISCOVERY TLC FHD" tvg-logo="https://img.onetv.plus/icones_channels/TLC_HD.png" audio-track="por",DISCOVERY TLC FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438031.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tlc-hd" tvg-name="DISCOVERY TLC HD" tvg-logo="https://img.onetv.plus/icones_channels/TLC_HD.png" audio-track="por",DISCOVERY TLC HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438033.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tlc-hd" tvg-name="DISCOVERY TLC SD" tvg-logo="https://img.onetv.plus/icones_channels/TLC_HD.png" audio-track="por",DISCOVERY TLC SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438035.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTurbo.br" tvg-name="DISCOVERY TURBO FHD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png" audio-track="por",DISCOVERY TURBO FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438019.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTurbo.br" tvg-name="DISCOVERY TURBO HD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png" audio-track="por",DISCOVERY TURBO HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438021.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryTurbo.br" tvg-name="DISCOVERY TURBO SD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png" audio-track="por",DISCOVERY TURBO SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438023.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryWorld.br" tvg-name="DISCOVERY WORLD FHD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png" audio-track="por",DISCOVERY WORLD FHD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438025.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryWorld.br" tvg-name="DISCOVERY WORLD HD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png" audio-track="por",DISCOVERY WORLD HD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438027.m3u8
+#EXTINF:0 type="stream" tvg-id="DiscoveryWorld.br" tvg-name="DISCOVERY WORLD SD" tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png" audio-track="por",DISCOVERY WORLD SD
+#EXTGRP:DISCOVERY
+http://zzzip.lat:80/65689527/29278256/438029.m3u8

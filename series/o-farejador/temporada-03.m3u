@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Farejador S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/fvCpBT60kMdkDIKxMNx8l6DYq2f.jpg" audio-track="por" description="O Farejador S03E01 — PRIME VIDEO.",O Farejador S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940652.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/2nctUkd7BM9v81XPJaBzQntw6dH.jpg" audio-track="por" description="O Farejador S03E02 — PRIME VIDEO.",O Farejador S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940653.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/3rM9p6pRz6JdE26W7eQ5epYJbGg.jpg" audio-track="por" description="O Farejador S03E03 — PRIME VIDEO.",O Farejador S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940654.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/wW6y16OKrqZjcJxjdplUwQZKa7L.jpg" audio-track="por" description="O Farejador S03E04 — PRIME VIDEO.",O Farejador S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940655.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/mibrhg4aaTIRclhDDKxvZhyedKU.jpg" audio-track="por" description="O Farejador S03E05 — PRIME VIDEO.",O Farejador S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940656.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/eQd6LYX5Ljf52tOw8gR1FmhPlv5.jpg" audio-track="por" description="O Farejador S03E06 — PRIME VIDEO.",O Farejador S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940657.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/hycQFFMwXRouvKMY83aX8vpjjmf.jpg" audio-track="por" description="O Farejador S03E07 — PRIME VIDEO.",O Farejador S03E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940658.mp4
+#EXTINF:0 type="video" tvg-name="O Farejador S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/rAfAHPQ2nEjmiM9g8syYNjiCigl.jpg" audio-track="por" description="O Farejador S03E08 — PRIME VIDEO.",O Farejador S03E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1940659.mp4

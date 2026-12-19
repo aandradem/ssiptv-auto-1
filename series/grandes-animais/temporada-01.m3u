@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mmkQ41n4WFHZZhK2TElWoJFB2xZ.jpg" audio-track="por" description="Grandes Animais S01E01 — APPLE TV+.",Grandes Animais S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839051.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/3Lr2IUiLlxoO8IlpQFGb3hZ8GZd.jpg" audio-track="por" description="Grandes Animais S01E02 — APPLE TV+.",Grandes Animais S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839052.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/g18CwvAeLdUYYEUfIbFWZ21oNu.jpg" audio-track="por" description="Grandes Animais S01E04 — APPLE TV+.",Grandes Animais S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839054.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/8ZXWpOysuS9zAsIdwKjw287FN03.jpg" audio-track="por" description="Grandes Animais S01E05 — APPLE TV+.",Grandes Animais S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839055.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/nVUA9nLyPo8BDEya3cT4YP2fsic.jpg" audio-track="por" description="Grandes Animais S01E06 — APPLE TV+.",Grandes Animais S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839057.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/daj56X9lr4u5ftfy0aMSS3s2WPc.jpg" audio-track="por" description="Grandes Animais S01E07 — APPLE TV+.",Grandes Animais S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839058.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8XxWKbbYsk0bxW7uCp5X1GTv1aY.jpg" audio-track="por" description="Grandes Animais S01E08 — APPLE TV+.",Grandes Animais S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839059.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/vVdjY1IcHUdEuTDAAKragmtJS4C.jpg" audio-track="por" description="Grandes Animais S01E09 — APPLE TV+.",Grandes Animais S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839061.mp4
+#EXTINF:0 type="video" tvg-name="Grandes Animais S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/zGfnLo3FV1GcKwpHki45cJ4slzD.jpg" audio-track="por" description="Grandes Animais S01E10 — APPLE TV+.",Grandes Animais S01E10
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1839062.mp4

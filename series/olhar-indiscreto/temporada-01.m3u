@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2rlCpbqxErPGyi10bjGjgVLkkRB.jpg" audio-track="por" description="Olhar Indiscreto S01E01 — NETFLIX.",Olhar Indiscreto S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923951.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mH6GIQX5yUycAZciNqcG80B37EQ.jpg" audio-track="por" description="Olhar Indiscreto S01E02 — NETFLIX.",Olhar Indiscreto S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923952.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hgvxqb7zu8e8shOlybVs0dk4J4a.jpg" audio-track="por" description="Olhar Indiscreto S01E03 — NETFLIX.",Olhar Indiscreto S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923953.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tPre6E1JqZxGjAgJSvkaizWY6KP.jpg" audio-track="por" description="Olhar Indiscreto S01E04 — NETFLIX.",Olhar Indiscreto S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923954.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zOr2Fssz665MLS3UBYYTw0wo6MN.jpg" audio-track="por" description="Olhar Indiscreto S01E05 — NETFLIX.",Olhar Indiscreto S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923955.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/b60rY9RBc5rCyBsT8McDo3ZGJCO.jpg" audio-track="por" description="Olhar Indiscreto S01E06 — NETFLIX.",Olhar Indiscreto S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923956.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/51PLvVaVu98uF9W39BMP0BGBnp7.jpg" audio-track="por" description="Olhar Indiscreto S01E07 — NETFLIX.",Olhar Indiscreto S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923957.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/eF1JsRZijC1YI4WHeyG8GBn5yEl.jpg" audio-track="por" description="Olhar Indiscreto S01E08 — NETFLIX.",Olhar Indiscreto S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923958.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/k2calvJSu8DctXkYvLpoayKoDPS.jpg" audio-track="por" description="Olhar Indiscreto S01E09 — NETFLIX.",Olhar Indiscreto S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923959.mp4
+#EXTINF:0 type="video" tvg-name="Olhar Indiscreto S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/edTLKYPctuHfzuecRjkZtph0jJg.jpg" audio-track="por" description="Olhar Indiscreto S01E10 — NETFLIX.",Olhar Indiscreto S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1923960.mp4

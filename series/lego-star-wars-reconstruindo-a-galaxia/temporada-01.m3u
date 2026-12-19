@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="LEGO Star Wars: Reconstruindo a Galáxia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fM1SaDlXrxylMg196w9YiXiGw4Z.jpg" audio-track="por" description="LEGO Star Wars: Reconstruindo a Galáxia S01E01 — Infantil e Animação.",LEGO Star Wars: Reconstruindo a Galáxia S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2366040.mp4
+#EXTINF:0 type="video" tvg-name="LEGO Star Wars: Reconstruindo a Galáxia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pZatyGRkZLeWI6yvoOS0zs2muxZ.jpg" audio-track="por" description="LEGO Star Wars: Reconstruindo a Galáxia S01E02 — Infantil e Animação.",LEGO Star Wars: Reconstruindo a Galáxia S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2366041.mp4
+#EXTINF:0 type="video" tvg-name="LEGO Star Wars: Reconstruindo a Galáxia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9K9YDkGTXD14vbOKPwOU8Qytq5N.jpg" audio-track="por" description="LEGO Star Wars: Reconstruindo a Galáxia S01E03 — Infantil e Animação.",LEGO Star Wars: Reconstruindo a Galáxia S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2366042.mp4
+#EXTINF:0 type="video" tvg-name="LEGO Star Wars: Reconstruindo a Galáxia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/CkUqixEzSMGjhrVgTxzLZeJvG8.jpg" audio-track="por" description="LEGO Star Wars: Reconstruindo a Galáxia S01E04 — Infantil e Animação.",LEGO Star Wars: Reconstruindo a Galáxia S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2366043.mp4

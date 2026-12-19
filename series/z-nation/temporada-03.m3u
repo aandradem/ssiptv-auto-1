@@ -1,0 +1,43 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Z Nation S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/FinF57EuPUM7ADF1tDMMWjtjIN.jpg" audio-track="por" description="Z Nation S03E01 — AMC+.",Z Nation S03E01
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040386.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/iSw3ZqqTaE397VrwmtpTA71zuTW.jpg" audio-track="por" description="Z Nation S03E02 — AMC+.",Z Nation S03E02
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040387.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/levyNJK0o5T2zDDjFye6LJjh3xs.jpg" audio-track="por" description="Z Nation S03E03 — AMC+.",Z Nation S03E03
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040388.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/6KcdD7AajUGlxmeAZqGOwYyW6c5.jpg" audio-track="por" description="Z Nation S03E04 — AMC+.",Z Nation S03E04
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040389.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/qzqXGxPz02tVfdmbo3GVVkAv18H.jpg" audio-track="por" description="Z Nation S03E05 — AMC+.",Z Nation S03E05
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040390.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/ynjra3C47F7N4K9csTDh6BAMtHU.jpg" audio-track="por" description="Z Nation S03E06 — AMC+.",Z Nation S03E06
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040391.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/eSUEmW1j6wj4xLBnGL28OlwMfuI.jpg" audio-track="por" description="Z Nation S03E07 — AMC+.",Z Nation S03E07
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040392.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/Nw4W2A1vBmL3Xx9EhTtxkNfCpH.jpg" audio-track="por" description="Z Nation S03E08 — AMC+.",Z Nation S03E08
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040393.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/i2VyRTvhD1PgNHqNGcqt24uYDKt.jpg" audio-track="por" description="Z Nation S03E09 — AMC+.",Z Nation S03E09
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040394.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/t4BDcrr26JWVKznaq1WUZpIANa.jpg" audio-track="por" description="Z Nation S03E10 — AMC+.",Z Nation S03E10
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040395.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E11" tvg-logo="https://image.tmdb.org/t/p/w300/iBM6Pfb2uNQ1HbDWTa3j51XwLSW.jpg" audio-track="por" description="Z Nation S03E11 — AMC+.",Z Nation S03E11
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040396.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E12" tvg-logo="https://image.tmdb.org/t/p/w300/hYcTPW3z5y8UIhROaamvvDKuLmr.jpg" audio-track="por" description="Z Nation S03E12 — AMC+.",Z Nation S03E12
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040397.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E13" tvg-logo="https://image.tmdb.org/t/p/w300/uFC2ImS3IhR3frJt3EcHnUYJyBB.jpg" audio-track="por" description="Z Nation S03E13 — AMC+.",Z Nation S03E13
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040398.mp4
+#EXTINF:0 type="video" tvg-name="Z Nation S03E14" tvg-logo="https://image.tmdb.org/t/p/w300/aTHVMcIg2ylu6Q58UiaZLsmxBBD.jpg" audio-track="por" description="Z Nation S03E14 — AMC+.",Z Nation S03E14
+#EXTGRP:AMC+
+http://zzzip.lat:80/series/65689527/29278256/2040399.mp4

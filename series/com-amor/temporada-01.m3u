@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Com Amor S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/dWKnXjofFmLKy1CveIuvErb6h1V.jpg" audio-track="por" description="Com Amor S01E01 — PRIME VIDEO.",Com Amor S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389318.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hNhXG96rjTQcVy2G0qGMh4AHruU.jpg" audio-track="por" description="Com Amor S01E02 — PRIME VIDEO.",Com Amor S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389319.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6zhtHatdX4QR3oLgGDmmAprKc4d.jpg" audio-track="por" description="Com Amor S01E03 — PRIME VIDEO.",Com Amor S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389320.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mqYEAvlpvI6cvx0GwJSdqdZMoB9.jpg" audio-track="por" description="Com Amor S01E04 — PRIME VIDEO.",Com Amor S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389321.mp4
+#EXTINF:0 type="video" tvg-name="Com Amor S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6hLtR2czUdyuvUoSbcFgGuX2Sri.jpg" audio-track="por" description="Com Amor S01E05 — PRIME VIDEO.",Com Amor S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389322.mp4

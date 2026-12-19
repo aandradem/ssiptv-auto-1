@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fargo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tZSRZ377JiiZKaYKmH6XnUHdERC.jpg" audio-track="por" description="Fargo S01E01 — PRIME VIDEO.",Fargo S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033724.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pVq4CeIwvlulOBTDELk4VVlEvD5.jpg" audio-track="por" description="Fargo S01E02 — PRIME VIDEO.",Fargo S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033725.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/269IUdtuzqCfRWOHxgkPX24Oj6h.jpg" audio-track="por" description="Fargo S01E03 — PRIME VIDEO.",Fargo S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033726.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/medpgSsX9bc0aeW8ujDbWTPC25x.jpg" audio-track="por" description="Fargo S01E04 — PRIME VIDEO.",Fargo S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033727.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/thwaGJ8kAkEWa5lrvmHPnQKMpwQ.jpg" audio-track="por" description="Fargo S01E05 — PRIME VIDEO.",Fargo S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033728.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xLGFpblLbcx5fFkIZpaw4X8cu9y.jpg" audio-track="por" description="Fargo S01E06 — PRIME VIDEO.",Fargo S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033729.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/mYQOLs7fEUwkLghF9jTpes8GzlI.jpg" audio-track="por" description="Fargo S01E07 — PRIME VIDEO.",Fargo S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033730.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/z0dQrylb9iFxu0ImB4ibCtIjcW7.jpg" audio-track="por" description="Fargo S01E08 — PRIME VIDEO.",Fargo S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033731.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/xIAN4BBuBGcATok05XGKIdsAUpR.jpg" audio-track="por" description="Fargo S01E09 — PRIME VIDEO.",Fargo S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033732.mp4
+#EXTINF:0 type="video" tvg-name="Fargo S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/iFqazjg50D0LnLI7IyplXLFiAN4.jpg" audio-track="por" description="Fargo S01E10 — PRIME VIDEO.",Fargo S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033733.mp4

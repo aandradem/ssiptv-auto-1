@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/bdoqC55STyd3xofF7mDTqGrKL11.jpg" audio-track="por" description="Slow Horses S04E01 — APPLE TV+.",Slow Horses S04E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951745.mp4
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/riuPXYv9UzMumjVyapTOsxGUcL4.jpg" audio-track="por" description="Slow Horses S04E02 — APPLE TV+.",Slow Horses S04E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951746.mp4
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/mTqJARAvBa9Weq7R9SndwMdDAGX.jpg" audio-track="por" description="Slow Horses S04E03 — APPLE TV+.",Slow Horses S04E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951747.mp4
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/3EUao8vitbNtkP4qb3W5cCM9YGB.jpg" audio-track="por" description="Slow Horses S04E04 — APPLE TV+.",Slow Horses S04E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951748.mp4
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/tPnfMkUXU7H4aWQdakuN8gC7H6q.jpg" audio-track="por" description="Slow Horses S04E05 — APPLE TV+.",Slow Horses S04E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951749.mp4
+#EXTINF:0 type="video" tvg-name="Slow Horses S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/1fFCTMjrWyg0VUNbo6j8JFnmzVi.jpg" audio-track="por" description="Slow Horses S04E06 — APPLE TV+.",Slow Horses S04E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/1951750.mp4

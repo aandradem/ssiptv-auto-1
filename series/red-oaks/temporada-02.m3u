@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/orTyZLoDk7z9R7LFb2vkF3HCbKi.jpg" audio-track="por" description="Red Oaks S02E01 — PRIME VIDEO.",Red Oaks S02E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002540.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/nOk5LHqof27fgK9ytNaJt3SJbkM.jpg" audio-track="por" description="Red Oaks S02E02 — PRIME VIDEO.",Red Oaks S02E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002541.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/uqsF7FOdx980t2YhUB6gtLNKn3u.jpg" audio-track="por" description="Red Oaks S02E03 — PRIME VIDEO.",Red Oaks S02E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002542.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/s1RTrezUyxmppceH5axzwceq6vo.jpg" audio-track="por" description="Red Oaks S02E04 — PRIME VIDEO.",Red Oaks S02E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002543.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/3rQF1UVxFypJeOHixum6IOw0Wx4.jpg" audio-track="por" description="Red Oaks S02E05 — PRIME VIDEO.",Red Oaks S02E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002544.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/8QTIIO0OtChotHdv9gLFjtbk3ry.jpg" audio-track="por" description="Red Oaks S02E06 — PRIME VIDEO.",Red Oaks S02E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002545.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/gbC34yXordF0cQQXtht0t2wIOl6.jpg" audio-track="por" description="Red Oaks S02E07 — PRIME VIDEO.",Red Oaks S02E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002546.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/eftOwfaUefhnAkRei27kRPE0XQa.jpg" audio-track="por" description="Red Oaks S02E08 — PRIME VIDEO.",Red Oaks S02E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002547.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E09" tvg-logo="https://image.tmdb.org/t/p/w300/zXuS6yLgfUKaQg6tcXuCFZRtMYO.jpg" audio-track="por" description="Red Oaks S02E09 — PRIME VIDEO.",Red Oaks S02E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002548.mp4
+#EXTINF:0 type="video" tvg-name="Red Oaks S02E10" tvg-logo="https://image.tmdb.org/t/p/w300/ttM6RRDi0PU8n6ayJWB3H2V91p8.jpg" audio-track="por" description="Red Oaks S02E10 — PRIME VIDEO.",Red Oaks S02E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002549.mp4

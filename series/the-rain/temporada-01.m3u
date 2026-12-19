@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Rain S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jfjJi0TWFwb3umNO7BVTmITVm1F.jpg" audio-track="por" description="The Rain S01E01 — NETFLIX.",The Rain S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831797.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ufUIUVu86iqdJwZVkk5wTX2E2By.jpg" audio-track="por" description="The Rain S01E02 — NETFLIX.",The Rain S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831798.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aFpV9MHGBooaggdLaqfJcU4haHn.jpg" audio-track="por" description="The Rain S01E03 — NETFLIX.",The Rain S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831800.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg" audio-track="por" description="The Rain S01E04 — NETFLIX.",The Rain S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831801.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg" audio-track="por" description="The Rain S01E05 — NETFLIX.",The Rain S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831803.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg" audio-track="por" description="The Rain S01E06 — NETFLIX.",The Rain S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831804.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg" audio-track="por" description="The Rain S01E07 — NETFLIX.",The Rain S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831806.mp4
+#EXTINF:0 type="video" tvg-name="The Rain S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg" audio-track="por" description="The Rain S01E08 — NETFLIX.",The Rain S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1831807.mp4

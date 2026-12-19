@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/rwEax33EIvVqHKOrTOnd3LVyJhb.jpg" audio-track="por" description="A Garota de Oslo S01E01 — NETFLIX.",A Garota de Oslo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920689.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/lv0G6poKO2IX6tJA9IzyQfj1ocU.jpg" audio-track="por" description="A Garota de Oslo S01E02 — NETFLIX.",A Garota de Oslo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920690.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/w3r7yAgyvAbhzyFi6axAz8D7qAB.jpg" audio-track="por" description="A Garota de Oslo S01E03 — NETFLIX.",A Garota de Oslo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920691.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hA9Q6WrJlZQuczLiG3dVInWLq04.jpg" audio-track="por" description="A Garota de Oslo S01E04 — NETFLIX.",A Garota de Oslo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920692.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/iZX8snHUXPyl5ZFJX2Dwy3j7d8A.jpg" audio-track="por" description="A Garota de Oslo S01E05 — NETFLIX.",A Garota de Oslo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920693.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7Zib8jITbmZ0vwSqmzORx9y2iiI.jpg" audio-track="por" description="A Garota de Oslo S01E06 — NETFLIX.",A Garota de Oslo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920694.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/awMANc78ZhSudfw9Hb2qcN4fCpo.jpg" audio-track="por" description="A Garota de Oslo S01E07 — NETFLIX.",A Garota de Oslo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920695.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/qrnmXANO10aPKsIDksN2JTU8AER.jpg" audio-track="por" description="A Garota de Oslo S01E08 — NETFLIX.",A Garota de Oslo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920696.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/kiuXp0zWvZxYwE47RU6HxaPQInj.jpg" audio-track="por" description="A Garota de Oslo S01E09 — NETFLIX.",A Garota de Oslo S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920697.mp4
+#EXTINF:0 type="video" tvg-name="A Garota de Oslo S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/t3ynbrp5D2vitDiLIuK1hBNh6AD.jpg" audio-track="por" description="A Garota de Oslo S01E10 — NETFLIX.",A Garota de Oslo S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920698.mp4

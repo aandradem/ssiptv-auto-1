@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/k03qSgEcKfwsoydGhrZLZ6tE6BA.jpg" audio-track="por" description="Jogo da Lava S01E01 — NETFLIX.",Jogo da Lava S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899317.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vq5ribirou9owkPWzM1Q5kJu29o.jpg" audio-track="por" description="Jogo da Lava S01E02 — NETFLIX.",Jogo da Lava S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899318.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yCGFO0tStlacUaWfJhfCCmoxf0J.jpg" audio-track="por" description="Jogo da Lava S01E03 — NETFLIX.",Jogo da Lava S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899319.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yVnLjdYZqHExDghOARV6HcmU8SS.jpg" audio-track="por" description="Jogo da Lava S01E04 — NETFLIX.",Jogo da Lava S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899320.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3ueDiZJMJWRfoC1DlKRyQLg95Ra.jpg" audio-track="por" description="Jogo da Lava S01E05 — NETFLIX.",Jogo da Lava S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899321.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AnbYum1Es3cPO1CvzfhKlOdSRVa.jpg" audio-track="por" description="Jogo da Lava S01E06 — NETFLIX.",Jogo da Lava S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899322.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tk9NqUqBuH9XXsipjZjf4qkCwef.jpg" audio-track="por" description="Jogo da Lava S01E07 — NETFLIX.",Jogo da Lava S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899323.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/ovgtymXu1bszObua2DKfhAmoC1D.jpg" audio-track="por" description="Jogo da Lava S01E08 — NETFLIX.",Jogo da Lava S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899324.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/joqqBD1SbDp7ZpXmmdAsbjU5QTZ.jpg" audio-track="por" description="Jogo da Lava S01E09 — NETFLIX.",Jogo da Lava S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899325.mp4
+#EXTINF:0 type="video" tvg-name="Jogo da Lava S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/pe9cAYF8PmvRuk2zfOo5zNsN8Nn.jpg" audio-track="por" description="Jogo da Lava S01E10 — NETFLIX.",Jogo da Lava S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1899326.mp4

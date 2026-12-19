@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4ciQYfQTgMWZZTj5D2Z9r5JZQ9n.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E01 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927121.mp4
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xVgPpcmjeZQLVh74cI0G5O1qjoy.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E02 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927122.mp4
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9Yf79zJ7j4Co0yO7UIccMJr4xfT.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E03 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927123.mp4
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kbJoKCruAJEHkhp1eeBmkPbxDJo.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E04 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927124.mp4
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ers353PsvgiSBQ6YoEE3HEMvdmW.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E05 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927125.mp4
+#EXTINF:0 type="video" tvg-name="Post Mortem: Ninguém Morre em Skarnes S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/owziLvz1o2LnGRQLn57iBHgm0ga.jpg" audio-track="por" description="Post Mortem: Ninguém Morre em Skarnes S01E06 — NETFLIX.",Post Mortem: Ninguém Morre em Skarnes S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927126.mp4

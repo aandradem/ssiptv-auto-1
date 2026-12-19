@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Playbook S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg" audio-track="por" description="The Playbook S01E01 — NETFLIX.",The Playbook S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029349.mp4
+#EXTINF:0 type="video" tvg-name="The Playbook S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg" audio-track="por" description="The Playbook S01E02 — NETFLIX.",The Playbook S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029350.mp4
+#EXTINF:0 type="video" tvg-name="The Playbook S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg" audio-track="por" description="The Playbook S01E03 — NETFLIX.",The Playbook S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029351.mp4
+#EXTINF:0 type="video" tvg-name="The Playbook S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg" audio-track="por" description="The Playbook S01E04 — NETFLIX.",The Playbook S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029352.mp4
+#EXTINF:0 type="video" tvg-name="The Playbook S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg" audio-track="por" description="The Playbook S01E05 — NETFLIX.",The Playbook S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2029353.mp4

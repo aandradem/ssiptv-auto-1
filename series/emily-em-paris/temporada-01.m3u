@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xXQKZgTBynnYWn7ygOk7RWh9Sko.jpg" audio-track="por" description="Emily em Paris S01E01 — NETFLIX.",Emily em Paris S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011907.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9TE1XQF8eQJUJkrlmyEeWtypUC3.jpg" audio-track="por" description="Emily em Paris S01E02 — NETFLIX.",Emily em Paris S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011908.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1IEDLPnuTgrYbJRzyu2hQSGRO4K.jpg" audio-track="por" description="Emily em Paris S01E03 — NETFLIX.",Emily em Paris S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011909.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mIMn71VYixR1CTMJByh1AXqNCcG.jpg" audio-track="por" description="Emily em Paris S01E04 — NETFLIX.",Emily em Paris S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011910.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/n00dC6eF9U8MNX4rGojHTcobj0o.jpg" audio-track="por" description="Emily em Paris S01E05 — NETFLIX.",Emily em Paris S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011911.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xXfem9qMwaxnayx78yBStEysnt4.jpg" audio-track="por" description="Emily em Paris S01E06 — NETFLIX.",Emily em Paris S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011912.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/5NBDjHEKEXMuUxJlVf5r9hzYm3E.jpg" audio-track="por" description="Emily em Paris S01E07 — NETFLIX.",Emily em Paris S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011913.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/wfayeln7TwG6BDxArGJtKwuL67l.jpg" audio-track="por" description="Emily em Paris S01E08 — NETFLIX.",Emily em Paris S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011914.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/7dpXIVCN6ha3Ftad16Tm8jddI92.jpg" audio-track="por" description="Emily em Paris S01E09 — NETFLIX.",Emily em Paris S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011915.mp4
+#EXTINF:0 type="video" tvg-name="Emily em Paris S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/4XdKG9BHVxQ53CRCy4TdCyOlSiZ.jpg" audio-track="por" description="Emily em Paris S01E10 — NETFLIX.",Emily em Paris S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2011916.mp4

@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Criminal: Alemanha S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/paTGJLYwF0OteNrhhpv4MmhQnqP.jpg" audio-track="por" description="Criminal: Alemanha S01E01 — NETFLIX.",Criminal: Alemanha S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030462.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: Alemanha S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/615eDPeyyac4GZh6hvZ5pVvqB0n.jpg" audio-track="por" description="Criminal: Alemanha S01E02 — NETFLIX.",Criminal: Alemanha S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030463.mp4
+#EXTINF:0 type="video" tvg-name="Criminal: Alemanha S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3dzdZDaTgJvhfJQQrrN5x0IHB1b.jpg" audio-track="por" description="Criminal: Alemanha S01E03 — NETFLIX.",Criminal: Alemanha S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2030464.mp4

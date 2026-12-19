@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/3EjpvUB1bC9DAYO45nktkUKFAUs.jpg" audio-track="por" description="Apartamento 6/9 S01E01 — NETFLIX.",Apartamento 6/9 S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921724.mp4
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/79pMPXYV59XpE54Pt5WKuqZW7Tq.jpg" audio-track="por" description="Apartamento 6/9 S01E02 — NETFLIX.",Apartamento 6/9 S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921725.mp4
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/dFmjVb0xNBvecY2uUyiKGUrD6Ky.jpg" audio-track="por" description="Apartamento 6/9 S01E03 — NETFLIX.",Apartamento 6/9 S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921726.mp4
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8RJeQ8hTWZWMCSfZGEYPiCMvduu.jpg" audio-track="por" description="Apartamento 6/9 S01E04 — NETFLIX.",Apartamento 6/9 S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921727.mp4
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3wIB0nLsUQFVU9KB3pKaARDeev6.jpg" audio-track="por" description="Apartamento 6/9 S01E05 — NETFLIX.",Apartamento 6/9 S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921728.mp4
+#EXTINF:0 type="video" tvg-name="Apartamento 6/9 S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/co0kx390mLnUCRojDf6G7OkCHgN.jpg" audio-track="por" description="Apartamento 6/9 S01E06 — NETFLIX.",Apartamento 6/9 S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921729.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Mentiras S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4uIJC21Jh891bbFFVSCAhTzv05J.jpg" audio-track="por" description="Mentiras S01E01 — NETFLIX.",Mentiras S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925521.mp4
+#EXTINF:0 type="video" tvg-name="Mentiras S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qD9AtClthAMsVY0aFVsw5wZL9MN.jpg" audio-track="por" description="Mentiras S01E02 — NETFLIX.",Mentiras S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925522.mp4
+#EXTINF:0 type="video" tvg-name="Mentiras S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lRB6K4hDr8ntK3yGJzF84Jnwgl5.jpg" audio-track="por" description="Mentiras S01E03 — NETFLIX.",Mentiras S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925523.mp4
+#EXTINF:0 type="video" tvg-name="Mentiras S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zuLgdVJ6szNEhqgpsJJfkZM3PaA.jpg" audio-track="por" description="Mentiras S01E04 — NETFLIX.",Mentiras S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925524.mp4
+#EXTINF:0 type="video" tvg-name="Mentiras S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hY5zEgZJ9kmlU3Wds7b7ilPpbMu.jpg" audio-track="por" description="Mentiras S01E05 — NETFLIX.",Mentiras S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925525.mp4
+#EXTINF:0 type="video" tvg-name="Mentiras S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1o3Tx9DuRzP1QL7nbyWjX7CMzbb.jpg" audio-track="por" description="Mentiras S01E06 — NETFLIX.",Mentiras S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925526.mp4

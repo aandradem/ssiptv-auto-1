@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/2FudfLo1mkgoYaQXV2Mk1x4GVjp.jpg" audio-track="por" description="Vis A Vis S04E01 — NETFLIX.",Vis A Vis S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032944.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/llFwma3SZkSwTCaZpVDgtlE78sA.jpg" audio-track="por" description="Vis A Vis S04E02 — NETFLIX.",Vis A Vis S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032945.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/orctXMH9Nl2iBOrKSUuhDInzX7m.jpg" audio-track="por" description="Vis A Vis S04E03 — NETFLIX.",Vis A Vis S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032946.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/ic4kMaqMZSPGCJSft9XpjtZDmjw.jpg" audio-track="por" description="Vis A Vis S04E04 — NETFLIX.",Vis A Vis S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032947.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/tfhknNJQUoEvJmsBQvXwMijbP3L.jpg" audio-track="por" description="Vis A Vis S04E05 — NETFLIX.",Vis A Vis S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032948.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/e8P3pF3qnrwwe8EVPhHZo0aKpXm.jpg" audio-track="por" description="Vis A Vis S04E06 — NETFLIX.",Vis A Vis S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032949.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/swYjBaeJ2EQMxcvW79Hm8VCxjkn.jpg" audio-track="por" description="Vis A Vis S04E07 — NETFLIX.",Vis A Vis S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032950.mp4
+#EXTINF:0 type="video" tvg-name="Vis A Vis S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/6S55n6azFZN77PZ9SczFAznPZQX.jpg" audio-track="por" description="Vis A Vis S04E08 — NETFLIX.",Vis A Vis S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2032951.mp4

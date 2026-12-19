@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Heartland S19E01" tvg-logo="https://image.tmdb.org/t/p/w300/hzySTJTkSc0HEEDJUclHGdYLESM.jpg" audio-track="por" description="Heartland S19E01 — PRIME VIDEO.",Heartland S19E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964533.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E02" tvg-logo="https://image.tmdb.org/t/p/w300/fYBXA9pZUTr94Ty7IncQpH37loz.jpg" audio-track="por" description="Heartland S19E02 — PRIME VIDEO.",Heartland S19E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964534.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E03" tvg-logo="https://image.tmdb.org/t/p/w300/h9Z3UwjLon3wWgV1fhtiIsUelhe.jpg" audio-track="por" description="Heartland S19E03 — PRIME VIDEO.",Heartland S19E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964535.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E04" tvg-logo="https://image.tmdb.org/t/p/w300/3Gft6pjZKj2Bv2J2ZIUntQUTG5J.jpg" audio-track="por" description="Heartland S19E04 — PRIME VIDEO.",Heartland S19E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964536.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E05" tvg-logo="https://image.tmdb.org/t/p/w300/zBerwiVyrOr8nEt9gi8U7Pmxs0a.jpg" audio-track="por" description="Heartland S19E05 — PRIME VIDEO.",Heartland S19E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964537.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E06" tvg-logo="https://image.tmdb.org/t/p/w300/zslxDYwzCsfe2Y3MejfTCFcPYlE.jpg" audio-track="por" description="Heartland S19E06 — PRIME VIDEO.",Heartland S19E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964538.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E07" tvg-logo="https://image.tmdb.org/t/p/w300/hUFp0ZF8q6tK2aPC5FzSYSiPbBl.jpg" audio-track="por" description="Heartland S19E07 — PRIME VIDEO.",Heartland S19E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964539.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E08" tvg-logo="https://image.tmdb.org/t/p/w300/rGAFu38zSmkC8lbQb784LYTzl1C.jpg" audio-track="por" description="Heartland S19E08 — PRIME VIDEO.",Heartland S19E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964540.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E09" tvg-logo="https://image.tmdb.org/t/p/w300/deOeWZxUljtESLDyf8zcPtkdWae.jpg" audio-track="por" description="Heartland S19E09 — PRIME VIDEO.",Heartland S19E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964541.mp4
+#EXTINF:0 type="video" tvg-name="Heartland S19E10" tvg-logo="https://image.tmdb.org/t/p/w300/7Z7c8G0biaLjldizVmjmLHwgZcm.jpg" audio-track="por" description="Heartland S19E10 — PRIME VIDEO.",Heartland S19E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1964542.mp4

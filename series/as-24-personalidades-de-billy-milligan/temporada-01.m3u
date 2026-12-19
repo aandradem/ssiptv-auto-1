@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="As 24 Personalidades de Billy Milligan S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/z9JvXXzjbGn0TG0hUGh9cgZ1TcX.jpg" audio-track="por" description="As 24 Personalidades de Billy Milligan S01E01 — NETFLIX.",As 24 Personalidades de Billy Milligan S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927036.mp4
+#EXTINF:0 type="video" tvg-name="As 24 Personalidades de Billy Milligan S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/a2ggK3SFFHb4Svyy6fsSk0mC1r7.jpg" audio-track="por" description="As 24 Personalidades de Billy Milligan S01E02 — NETFLIX.",As 24 Personalidades de Billy Milligan S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927037.mp4
+#EXTINF:0 type="video" tvg-name="As 24 Personalidades de Billy Milligan S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tlmP3UoDUvZGwS8bFtplFp4BNLr.jpg" audio-track="por" description="As 24 Personalidades de Billy Milligan S01E03 — NETFLIX.",As 24 Personalidades de Billy Milligan S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927038.mp4
+#EXTINF:0 type="video" tvg-name="As 24 Personalidades de Billy Milligan S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tlO1Gn4vYAfIamlBeNRIkB5AIEY.jpg" audio-track="por" description="As 24 Personalidades de Billy Milligan S01E04 — NETFLIX.",As 24 Personalidades de Billy Milligan S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1927039.mp4

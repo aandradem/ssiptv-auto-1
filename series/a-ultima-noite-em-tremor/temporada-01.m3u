@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/umWKcBaFU5v48cS771ZnolFCU3M.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E01 — NETFLIX.",A Ultima Noite em Tremor S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918347.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jQxD0msvaHP3cD8FyiSjbG6OyHw.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E02 — NETFLIX.",A Ultima Noite em Tremor S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918348.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/bqR63vWaIyFDcMOl4i6KFkFNPNL.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E03 — NETFLIX.",A Ultima Noite em Tremor S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918349.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/9gneAu8T5FHs5oaM8bOTyjKLmJt.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E04 — NETFLIX.",A Ultima Noite em Tremor S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918350.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/1KitFpqTT92n944nHFkNflg3c5W.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E05 — NETFLIX.",A Ultima Noite em Tremor S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918351.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sjakMpMkfVNQgEYuxHLBK8tvOf0.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E06 — NETFLIX.",A Ultima Noite em Tremor S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918352.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dguwiAzrKiTGUNRTiRjhBoJwx7D.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E07 — NETFLIX.",A Ultima Noite em Tremor S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918353.mp4
+#EXTINF:0 type="video" tvg-name="A Ultima Noite em Tremor S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/esYeQVPYQT9mnNxaNYLQ6jntz1b.jpg" audio-track="por" description="A Ultima Noite em Tremor S01E08 — NETFLIX.",A Ultima Noite em Tremor S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1918354.mp4

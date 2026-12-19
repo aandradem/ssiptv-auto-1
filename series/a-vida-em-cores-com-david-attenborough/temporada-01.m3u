@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Vida em Cores com David Attenborough S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/wXaSkqguDAv7Ri9lJn7jHLsKqRS.jpg" audio-track="por" description="A Vida em Cores com David Attenborough S01E01 — NETFLIX.",A Vida em Cores com David Attenborough S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025045.mp4
+#EXTINF:0 type="video" tvg-name="A Vida em Cores com David Attenborough S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/pRYCsBnFAIlRwFL8zsO1FNJnoVK.jpg" audio-track="por" description="A Vida em Cores com David Attenborough S01E02 — NETFLIX.",A Vida em Cores com David Attenborough S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025046.mp4
+#EXTINF:0 type="video" tvg-name="A Vida em Cores com David Attenborough S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//mIanPgm20EZyASoPayPUrDmeEH1.jpg" audio-track="por" description="A Vida em Cores com David Attenborough S01E03 — NETFLIX.",A Vida em Cores com David Attenborough S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2025047.mp4

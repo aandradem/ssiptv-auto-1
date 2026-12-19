@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8RlajxVjeyamLniLPrVsa3FKz52.jpg" audio-track="por" description="Ressurreição S01E01 — PRIME VIDEO.",Ressurreição S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036300.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rE61LXmz0UzxRcG4rvBlNvUHT1L.jpg" audio-track="por" description="Ressurreição S01E02 — PRIME VIDEO.",Ressurreição S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036301.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/twBDbwToVKarefehjySdMrSOzJd.jpg" audio-track="por" description="Ressurreição S01E03 — PRIME VIDEO.",Ressurreição S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036302.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/beDPvD2xOtkWYxsjjlWlJZxmGap.jpg" audio-track="por" description="Ressurreição S01E04 — PRIME VIDEO.",Ressurreição S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036303.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mE3UODH2YSJKQ9WZ7b6hW3ZfcD5.jpg" audio-track="por" description="Ressurreição S01E05 — PRIME VIDEO.",Ressurreição S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036304.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lCeZHVzUdJhXIpos9dOBeElI41e.jpg" audio-track="por" description="Ressurreição S01E06 — PRIME VIDEO.",Ressurreição S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036305.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fvsNzC80aQm3NgRjLBxrFpI5WPp.jpg" audio-track="por" description="Ressurreição S01E07 — PRIME VIDEO.",Ressurreição S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036306.mp4
+#EXTINF:0 type="video" tvg-name="Ressurreição S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/oHrCfirHd0D7U1Xke3jXLjKhaJ0.jpg" audio-track="por" description="Ressurreição S01E08 — PRIME VIDEO.",Ressurreição S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036307.mp4

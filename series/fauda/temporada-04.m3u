@@ -1,0 +1,73 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fauda S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/z97TOBMaAVIYwhqcqKdP7yfKRHb.jpg" audio-track="por" description="Fauda S04E01 — NETFLIX.",Fauda S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392548.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/z97TOBMaAVIYwhqcqKdP7yfKRHb.jpg" audio-track="por" description="Fauda S04E01 — NETFLIX.",Fauda S04E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053402.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/bh5J9Tsvc15oZfcUDzFESKqVbqX.jpg" audio-track="por" description="Fauda S04E02 — NETFLIX.",Fauda S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392553.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/bh5J9Tsvc15oZfcUDzFESKqVbqX.jpg" audio-track="por" description="Fauda S04E02 — NETFLIX.",Fauda S04E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053403.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/qWF7QeWHq2CvAXtYseB6CUCxxfC.jpg" audio-track="por" description="Fauda S04E03 — NETFLIX.",Fauda S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392558.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/qWF7QeWHq2CvAXtYseB6CUCxxfC.jpg" audio-track="por" description="Fauda S04E03 — NETFLIX.",Fauda S04E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053404.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/sENlBsurrN21gLLNdmtBbFaqTGY.jpg" audio-track="por" description="Fauda S04E04 — NETFLIX.",Fauda S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392563.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/sENlBsurrN21gLLNdmtBbFaqTGY.jpg" audio-track="por" description="Fauda S04E04 — NETFLIX.",Fauda S04E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053405.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/hYHOaAoaGg5cEUnwZYZl67g1vMG.jpg" audio-track="por" description="Fauda S04E05 — NETFLIX.",Fauda S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392568.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/hYHOaAoaGg5cEUnwZYZl67g1vMG.jpg" audio-track="por" description="Fauda S04E05 — NETFLIX.",Fauda S04E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053406.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/o9rlNdzCy5fAolRYgrvv6BoxGBy.jpg" audio-track="por" description="Fauda S04E06 — NETFLIX.",Fauda S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392573.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/o9rlNdzCy5fAolRYgrvv6BoxGBy.jpg" audio-track="por" description="Fauda S04E06 — NETFLIX.",Fauda S04E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053407.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/lpQKNvlw3dJCVNcrDbPXsjGYsWr.jpg" audio-track="por" description="Fauda S04E07 — NETFLIX.",Fauda S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392578.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/lpQKNvlw3dJCVNcrDbPXsjGYsWr.jpg" audio-track="por" description="Fauda S04E07 — NETFLIX.",Fauda S04E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053408.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/8mlNAiDL8nlDvUnd4OaqsCp83em.jpg" audio-track="por" description="Fauda S04E08 — NETFLIX.",Fauda S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392583.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/8mlNAiDL8nlDvUnd4OaqsCp83em.jpg" audio-track="por" description="Fauda S04E08 — NETFLIX.",Fauda S04E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053409.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/z3guEyzD77cjqVZ9S8GuLp1ugkq.jpg" audio-track="por" description="Fauda S04E09 — NETFLIX.",Fauda S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392588.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/z3guEyzD77cjqVZ9S8GuLp1ugkq.jpg" audio-track="por" description="Fauda S04E09 — NETFLIX.",Fauda S04E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053410.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/9edkGUbsJKEsS0VMej0oMFeB0Gv.jpg" audio-track="por" description="Fauda S04E10 — NETFLIX.",Fauda S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392593.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/9edkGUbsJKEsS0VMej0oMFeB0Gv.jpg" audio-track="por" description="Fauda S04E10 — NETFLIX.",Fauda S04E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053411.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E11" tvg-logo="https://image.tmdb.org/t/p/w300/7jtR8QixP07lPLqNuHSUihFjJ6o.jpg" audio-track="por" description="Fauda S04E11 — NETFLIX.",Fauda S04E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392598.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E11" tvg-logo="https://image.tmdb.org/t/p/w300/7jtR8QixP07lPLqNuHSUihFjJ6o.jpg" audio-track="por" description="Fauda S04E11 — NETFLIX.",Fauda S04E11
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053412.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E12" tvg-logo="https://image.tmdb.org/t/p/w300/z9LvuWwbq2og6a6PmdgUzH6ZN8w.jpg" audio-track="por" description="Fauda S04E12 — NETFLIX.",Fauda S04E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2392603.mp4
+#EXTINF:0 type="video" tvg-name="Fauda S04E12" tvg-logo="https://image.tmdb.org/t/p/w300/z9LvuWwbq2og6a6PmdgUzH6ZN8w.jpg" audio-track="por" description="Fauda S04E12 — NETFLIX.",Fauda S04E12
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2053413.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eCHXtsWHFQeQxR8VXuLuLpkhWhE.jpg" audio-track="por" description="Gangues de Oslo S01E01 — NETFLIX.",Gangues de Oslo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921690.mp4
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cy8WLlK3P05RJFN0TIAcdL4wvn7.jpg" audio-track="por" description="Gangues de Oslo S01E02 — NETFLIX.",Gangues de Oslo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921691.mp4
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lsC4dfuFt1fR0oFac7gl16fDk4l.jpg" audio-track="por" description="Gangues de Oslo S01E03 — NETFLIX.",Gangues de Oslo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921692.mp4
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yEbpPJKtzqZhExRzh048UBoiWI0.jpg" audio-track="por" description="Gangues de Oslo S01E04 — NETFLIX.",Gangues de Oslo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921693.mp4
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/7J2U4mrB5T5X924gnCUbTMXOoIN.jpg" audio-track="por" description="Gangues de Oslo S01E05 — NETFLIX.",Gangues de Oslo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921694.mp4
+#EXTINF:0 type="video" tvg-name="Gangues de Oslo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/cumHkiKuZrc1YtOBo9fNgdfmMOI.jpg" audio-track="por" description="Gangues de Oslo S01E06 — NETFLIX.",Gangues de Oslo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921695.mp4

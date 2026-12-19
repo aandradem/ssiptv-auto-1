@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Conspiracao Americana Os Crimes da Octopus S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7b56mOkHrbyGRgAsLctzEJvge22.jpg" audio-track="por" description="Conspiracao Americana Os Crimes da Octopus S01E01 — NETFLIX.",Conspiracao Americana Os Crimes da Octopus S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990656.mp4
+#EXTINF:0 type="video" tvg-name="Conspiracao Americana Os Crimes da Octopus S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/d5Pl46bInDjDyNK4uBuBRQNWy2A.jpg" audio-track="por" description="Conspiracao Americana Os Crimes da Octopus S01E02 — NETFLIX.",Conspiracao Americana Os Crimes da Octopus S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990657.mp4
+#EXTINF:0 type="video" tvg-name="Conspiracao Americana Os Crimes da Octopus S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sCditvVi1uZFsPTOFAmGFEizKIX.jpg" audio-track="por" description="Conspiracao Americana Os Crimes da Octopus S01E03 — NETFLIX.",Conspiracao Americana Os Crimes da Octopus S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990658.mp4
+#EXTINF:0 type="video" tvg-name="Conspiracao Americana Os Crimes da Octopus S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3AxYNojApibcmE0NF11XKjqA3oB.jpg" audio-track="por" description="Conspiracao Americana Os Crimes da Octopus S01E04 — NETFLIX.",Conspiracao Americana Os Crimes da Octopus S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990659.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8JuBpsni3lU3uO5gvAkqKEg8S59.jpg" audio-track="por" description="The Walking Dead Dead City S01E01 — PRIME VIDEO.",The Walking Dead Dead City S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882205.mp4
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hmViAo2LyHiWIJEkLcJc15H13hn.jpg" audio-track="por" description="The Walking Dead Dead City S01E02 — PRIME VIDEO.",The Walking Dead Dead City S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882206.mp4
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/h0TJtfHJ2GhMZbob2smz5tR8iVX.jpg" audio-track="por" description="The Walking Dead Dead City S01E03 — PRIME VIDEO.",The Walking Dead Dead City S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882208.mp4
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mkfjQfryyj2ho3LRxqt9uIIn0bk.jpg" audio-track="por" description="The Walking Dead Dead City S01E04 — PRIME VIDEO.",The Walking Dead Dead City S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882209.mp4
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9YPuy1oiuQclbHZiMpr7lTMb4Bs.jpg" audio-track="por" description="The Walking Dead Dead City S01E05 — PRIME VIDEO.",The Walking Dead Dead City S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882210.mp4
+#EXTINF:0 type="video" tvg-name="The Walking Dead Dead City S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2BoA0nZO7oSaiKXGjh1alyhXw2r.jpg" audio-track="por" description="The Walking Dead Dead City S01E06 — PRIME VIDEO.",The Walking Dead Dead City S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1882212.mp4

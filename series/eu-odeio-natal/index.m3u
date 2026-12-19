@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kf50IcVCKb6s7QXwzS9uFISdjqr.jpg" description="Eu Odeio Natal - Temporada 01 (6 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/eu-odeio-natal/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kf50IcVCKb6s7QXwzS9uFISdjqr.jpg" description="Eu Odeio Natal - Temporada 02 (6 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/eu-odeio-natal/temporada-02.m3u

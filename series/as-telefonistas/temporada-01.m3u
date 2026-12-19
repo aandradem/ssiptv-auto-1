@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gtlSWsfiKPVcHYNWalkrmQVgaaa.jpg" audio-track="por" description="As Telefonistas S01E01 — NETFLIX.",As Telefonistas S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915365.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cRPh6uPkFFoNuFgp54loqT9zHCC.jpg" audio-track="por" description="As Telefonistas S01E02 — NETFLIX.",As Telefonistas S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915366.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2wroGPcBwXAm8rXC5zEOgIOcRZy.jpg" audio-track="por" description="As Telefonistas S01E03 — NETFLIX.",As Telefonistas S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915367.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/1Nb1aTwSaN2NS2Cf9LQiyiLER0d.jpg" audio-track="por" description="As Telefonistas S01E04 — NETFLIX.",As Telefonistas S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915368.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/aEoh9aqp2btJlnODwK7spvjp9Eo.jpg" audio-track="por" description="As Telefonistas S01E05 — NETFLIX.",As Telefonistas S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915369.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jZpitYs5UohUW7GXL9ccBdWKqLF.jpg" audio-track="por" description="As Telefonistas S01E06 — NETFLIX.",As Telefonistas S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915370.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/4VKGZBe6KvHqJlLc1cJBzrgtDV9.jpg" audio-track="por" description="As Telefonistas S01E07 — NETFLIX.",As Telefonistas S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915371.mp4
+#EXTINF:0 type="video" tvg-name="As Telefonistas S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/eV4wgMPeQ6tq2lYj7k1bvZJBpSy.jpg" audio-track="por" description="As Telefonistas S01E08 — NETFLIX.",As Telefonistas S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1915372.mp4

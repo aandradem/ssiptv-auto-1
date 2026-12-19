@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Quarterback S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/shhrBdzd23hRoidg0Zv1XyqAlSA.jpg" audio-track="por" description="Quarterback S01E01 — NETFLIX.",Quarterback S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922360.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/21o27GAdn0yKa8dfPnz6wLXcepN.jpg" audio-track="por" description="Quarterback S01E02 — NETFLIX.",Quarterback S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922361.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/naGw8suu1t7VYmDT6LtBel0Q4FO.jpg" audio-track="por" description="Quarterback S01E03 — NETFLIX.",Quarterback S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922362.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nPJLlkuNp8YRx4gkySLwaGnAykH.jpg" audio-track="por" description="Quarterback S01E04 — NETFLIX.",Quarterback S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922363.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jVUca1zqOyTxEmj6Eh8tEH1eDNm.jpg" audio-track="por" description="Quarterback S01E05 — NETFLIX.",Quarterback S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922364.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/c1UL1hRdpZ6uWzJ5moMK6GieXMb.jpg" audio-track="por" description="Quarterback S01E06 — NETFLIX.",Quarterback S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922365.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/j2CmIxqdsup5m6Tgo6iAqhp1iwr.jpg" audio-track="por" description="Quarterback S01E07 — NETFLIX.",Quarterback S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922366.mp4
+#EXTINF:0 type="video" tvg-name="Quarterback S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/AiB0rR4e4arHPsctnhyWnYBgiS3.jpg" audio-track="por" description="Quarterback S01E08 — NETFLIX.",Quarterback S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1922367.mp4

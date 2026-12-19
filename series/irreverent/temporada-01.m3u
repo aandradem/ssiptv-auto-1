@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Irreverent S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uY3twQo1Vh793wYbBa9UfekvshT.jpg" audio-track="por" description="Irreverent S01E01 — PRIME VIDEO.",Irreverent S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819000.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/47tGm4D7nwqYQVdoVN8vwJ7rtiw.jpg" audio-track="por" description="Irreverent S01E02 — PRIME VIDEO.",Irreverent S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819001.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/nWk8RJr7CQB4z5m675X2BQmfs6u.jpg" audio-track="por" description="Irreverent S01E03 — PRIME VIDEO.",Irreverent S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819003.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/jZ3tWrIqqLmWE8Pb16qQ1IHrFQP.jpg" audio-track="por" description="Irreverent S01E04 — PRIME VIDEO.",Irreverent S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819004.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/4CAbfCADQRad1qRd3Sll8yC6kuc.jpg" audio-track="por" description="Irreverent S01E05 — PRIME VIDEO.",Irreverent S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819006.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AkrgRk5H3pHgneE8qjwDKKUSNUC.jpg" audio-track="por" description="Irreverent S01E06 — PRIME VIDEO.",Irreverent S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819007.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/5DQwIluTGiy8Wr9Q9Yc6yycP0A2.jpg" audio-track="por" description="Irreverent S01E07 — PRIME VIDEO.",Irreverent S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819009.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/zMUeq6bKQxyyFVoolJwWDv7eVWI.jpg" audio-track="por" description="Irreverent S01E08 — PRIME VIDEO.",Irreverent S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819010.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/fKmbF8nQ4obUu2BgbZluLS1sdCJ.jpg" audio-track="por" description="Irreverent S01E09 — PRIME VIDEO.",Irreverent S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819012.mp4
+#EXTINF:0 type="video" tvg-name="Irreverent S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/zVWOVcRY3C32CU8PGLgjj7FetE1.jpg" audio-track="por" description="Irreverent S01E10 — PRIME VIDEO.",Irreverent S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1819013.mp4

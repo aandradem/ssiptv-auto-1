@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Terremoto do Everest S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8ojaYeTBkmKXSgM0mPylYupIsy.jpg" audio-track="por" description="O Terremoto do Everest S01E01 — NETFLIX.",O Terremoto do Everest S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924465.mp4
+#EXTINF:0 type="video" tvg-name="O Terremoto do Everest S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/909xIdfEwE7CKtWnqJ1hQ8u5IbH.jpg" audio-track="por" description="O Terremoto do Everest S01E02 — NETFLIX.",O Terremoto do Everest S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924466.mp4
+#EXTINF:0 type="video" tvg-name="O Terremoto do Everest S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kjb5Z4lpTpZVg1ImbXxMkoZktNC.jpg" audio-track="por" description="O Terremoto do Everest S01E03 — NETFLIX.",O Terremoto do Everest S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1924467.mp4

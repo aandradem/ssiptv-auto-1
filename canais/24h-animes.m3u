@@ -1,0 +1,238 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="1000.etv" tvg-name="100 Coisas para Fazer Antes de Virar Zumbi" tvg-logo="https://image.tmdb.org/t/p/w500/j7wpNBHsbYT7YjL1HG9jECe0WxR.png" audio-track="por",100 Coisas para Fazer Antes de Virar Zumbi
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342431.m3u8
+#EXTINF:0 type="stream" tvg-id="1001.etv" tvg-name="Ataque dos Titas" tvg-logo="https://image.tmdb.org/t/p/w500/qSntvVN1vTFZJQRcUzzAPcb0KPO.png" audio-track="por",Ataque dos Titas
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342432.m3u8
+#EXTINF:0 type="stream" tvg-id="1002.etv" tvg-name="Baki Hanma" tvg-logo="https://image.tmdb.org/t/p/w500/fDGW4QaC1f58TzwCMxR0efu6kOS.png" audio-track="por",Baki Hanma
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342433.m3u8
+#EXTINF:0 type="stream" tvg-id="1003.etv" tvg-name="Beyblade X" tvg-logo="https://image.tmdb.org/t/p/w500/sC8VGgUi1KSJpx9TjAWj8Z3Ee1A.png" audio-track="por",Beyblade X
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342434.m3u8
+#EXTINF:0 type="stream" tvg-id="1004.etv" tvg-name="Black Clover" tvg-logo="https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png" audio-track="por",Black Clover
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342435.m3u8
+#EXTINF:0 type="stream" tvg-id="1005.etv" tvg-name="Bleach" tvg-logo="https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png" audio-track="por",Bleach
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342436.m3u8
+#EXTINF:0 type="stream" tvg-id="1006.etv" tvg-name="Blue Lock" tvg-logo="https://image.tmdb.org/t/p/w500/frZHsrVO7BjhfoHeWRBebKTU5u7.png" audio-track="por",Blue Lock
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342437.m3u8
+#EXTINF:0 type="stream" tvg-id="1007.etv" tvg-name="Chainsaw Man" tvg-logo="https://image.tmdb.org/t/p/w500/8X3AdUA5q3owusAXOiCOn3FwXUa.png" audio-track="por",Chainsaw Man
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342438.m3u8
+#EXTINF:0 type="stream" tvg-id="1008.etv" tvg-name="Cowboy Bebop" tvg-logo="https://image.tmdb.org/t/p/w500/6vmCfzkK9Skrhlccu0VtviIsVH0.png" audio-track="por",Cowboy Bebop
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342439.m3u8
+#EXTINF:0 type="stream" tvg-id="1009.etv" tvg-name="DAN DA DAN" tvg-logo="https://image.tmdb.org/t/p/w500/A9jO4m2vVmvuEhTMf6E6sK16kMp.png" audio-track="por",DAN DA DAN
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342440.m3u8
+#EXTINF:0 type="stream" tvg-id="1010.etv" tvg-name="Death Note" tvg-logo="https://image.tmdb.org/t/p/w500/mbDyY5qEDKVQNvuHk71OvxH8Cjg.png" audio-track="por",Death Note
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342441.m3u8
+#EXTINF:0 type="stream" tvg-id="1011.etv" tvg-name="Demon Lord Retry L" tvg-logo="https://image.tmdb.org/t/p/w500/lLouXh2eP28T1zcrYHZSUOIjCqz.png" audio-track="por",Demon Lord Retry L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342442.m3u8
+#EXTINF:0 type="stream" tvg-id="1012.etv" tvg-name="Demon Slayer Kimetsu No Yaiba L" tvg-logo="https://image.tmdb.org/t/p/w500/ecghlDeabR3X3Vv8tXIOeXHQvQe.png" audio-track="por",Demon Slayer Kimetsu No Yaiba L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342443.m3u8
+#EXTINF:0 type="stream" tvg-id="1013.etv" tvg-name="Digimon Adventure" tvg-logo="https://image.tmdb.org/t/p/w500/bwx1V2BtzdmyMSb2sSuLVqgRZAt.png" audio-track="por",Digimon Adventure
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342444.m3u8
+#EXTINF:0 type="stream" tvg-id="1014.etv" tvg-name="Digimon Savers" tvg-logo="https://image.tmdb.org/t/p/w500/qlHPQyvpELegSOmqGdl4uU3eKlE.png" audio-track="por",Digimon Savers
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342445.m3u8
+#EXTINF:0 type="stream" tvg-id="1015.etv" tvg-name="Digimon Tamers" tvg-logo="https://image.tmdb.org/t/p/w500/1bTTgamCCXdfGxTrV1eXAaq3B0v.png" audio-track="por",Digimon Tamers
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342446.m3u8
+#EXTINF:0 type="stream" tvg-id="1016.etv" tvg-name="Dororo L" tvg-logo="https://img.onetv.plus/icones_channels/Dororo_logo.png" audio-track="por",Dororo L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342447.m3u8
+#EXTINF:0 type="stream" tvg-id="1017.etv" tvg-name="Dr Stone" tvg-logo="https://image.tmdb.org/t/p/w500/hnCHjH1xvqDDGLrt7vL7Ur0oy5c.png" audio-track="por",Dr Stone
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342448.m3u8
+#EXTINF:0 type="stream" tvg-id="1018.etv" tvg-name="Dragon Ball DAIMA" tvg-logo="https://image.tmdb.org/t/p/w500/HFAyXFb8VpdJCXZPylKo3jtNT8.png" audio-track="por",Dragon Ball DAIMA
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342449.m3u8
+#EXTINF:0 type="stream" tvg-id="1019.etv" tvg-name="Dragon Ball GT" tvg-logo="https://image.tmdb.org/t/p/w500/lyrXcWp8QWFyEXepcEG0SEJvCG4.png" audio-track="por",Dragon Ball GT
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342450.m3u8
+#EXTINF:0 type="stream" tvg-id="1020.etv" tvg-name="Dragon Ball Super" tvg-logo="https://image.tmdb.org/t/p/w500/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png" audio-track="por",Dragon Ball Super
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342451.m3u8
+#EXTINF:0 type="stream" tvg-id="1021.etv" tvg-name="Dragon Ball Z" tvg-logo="https://image.tmdb.org/t/p/w500/yMoktMFgvqnsQ1Pii9xwturAHx4.png" audio-track="por",Dragon Ball Z
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342452.m3u8
+#EXTINF:0 type="stream" tvg-id="1022.etv" tvg-name="Dragon Quest The Adventure of Dai L" tvg-logo="https://image.tmdb.org/t/p/w500/At3fW8zBPECsre4nGsBOYt5XtbM.png" audio-track="por",Dragon Quest The Adventure of Dai L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342453.m3u8
+#EXTINF:0 type="stream" tvg-id="1023.etv" tvg-name="Edens Zero" tvg-logo="https://image.tmdb.org/t/p/w500/tWcHryFQpFL1JMuyFZzEKklnzTv.png" audio-track="por",Edens Zero
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342454.m3u8
+#EXTINF:0 type="stream" tvg-id="1024.etv" tvg-name="Fairy Tail" tvg-logo="https://image.tmdb.org/t/p/w500/90pMH74Gm4o7IAXSpQtWp5J7jjq.png" audio-track="por",Fairy Tail
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342455.m3u8
+#EXTINF:0 type="stream" tvg-id="1025.etv" tvg-name="Fire Force" tvg-logo="https://image.tmdb.org/t/p/w500/6eUepCwv6SXPsjnq0Bf2b0Ge3RB.png" audio-track="por",Fire Force
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342456.m3u8
+#EXTINF:0 type="stream" tvg-id="1026.etv" tvg-name="Frieren e a Jornada para o Alem L" tvg-logo="https://image.tmdb.org/t/p/w500/rpkGXU1CUPCYwqi6F7iNLvE3VLS.png" audio-track="por",Frieren e a Jornada para o Alem L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342457.m3u8
+#EXTINF:0 type="stream" tvg-id="1027.etv" tvg-name="Fumetsu no Anata e" tvg-logo="https://image.tmdb.org/t/p/w500/nXXus1FPfyE0FB4nHIFQFBNHuNt.png" audio-track="por",Fumetsu no Anata e
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342458.m3u8
+#EXTINF:0 type="stream" tvg-id="1028.etv" tvg-name="Goblin Slayer" tvg-logo="https://image.tmdb.org/t/p/w500/rIKy4XQb9alJoBiAwgUiTkZdiSS.png" audio-track="por",Goblin Slayer
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342459.m3u8
+#EXTINF:0 type="stream" tvg-id="1029.etv" tvg-name="Haikyu" tvg-logo="https://image.tmdb.org/t/p/w500/p5FxSYg0sOqnOQqfT8LLFxDyfI6.png" audio-track="por",Haikyu
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342460.m3u8
+#EXTINF:0 type="stream" tvg-id="1030.etv" tvg-name="Hells Paradise L" tvg-logo="https://image.tmdb.org/t/p/w500/12gap9DNVqPvhwrAoa6W4mJj1Po.png" audio-track="por",Hells Paradise L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342461.m3u8
+#EXTINF:0 type="stream" tvg-id="1031.etv" tvg-name="Hunter x Hunter" tvg-logo="https://image.tmdb.org/t/p/w500/r20WExRYrZ37WXVxBhqT5s8GwwO.png" audio-track="por",Hunter x Hunter
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342462.m3u8
+#EXTINF:0 type="stream" tvg-id="1032.etv" tvg-name="InuYasha" tvg-logo="https://image.tmdb.org/t/p/w500/l2JVIEVh7edX8J9vZVGLkVbf8VN.png" audio-track="por",InuYasha
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342463.m3u8
+#EXTINF:0 type="stream" tvg-id="1033.etv" tvg-name="JoJos Bizarre Adventure" tvg-logo="https://image.tmdb.org/t/p/w500/bfcHax3WxaoqiRXzCkKjmd2myR8.png" audio-track="por",JoJos Bizarre Adventure
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342464.m3u8
+#EXTINF:0 type="stream" tvg-id="1034.etv" tvg-name="Jujutsu Kaisen" tvg-logo="https://image.tmdb.org/t/p/w500/2HJI1oFVjbMaMWMqqGLtdGck3JN.png" audio-track="por",Jujutsu Kaisen
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342465.m3u8
+#EXTINF:0 type="stream" tvg-id="1035.etv" tvg-name="Kaiju No 8" tvg-logo="https://image.tmdb.org/t/p/w500/mZge2y3vQx4CEWOlZplt40Smxri.png" audio-track="por",Kaiju No 8
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342466.m3u8
+#EXTINF:0 type="stream" tvg-id="1036.etv" tvg-name="Kakegurui Twin" tvg-logo="https://image.tmdb.org/t/p/w500/nEPM2RqGytep5K551NKT6903Pjb.png" audio-track="por",Kakegurui Twin
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342467.m3u8
+#EXTINF:0 type="stream" tvg-id="1037.etv" tvg-name="Kotaro Vai Morar Sozinho" tvg-logo="https://image.tmdb.org/t/p/w500/jC2AR8ZKVtYYip3eoutIrCmQLil.png" audio-track="por",Kotaro Vai Morar Sozinho
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342468.m3u8
+#EXTINF:0 type="stream" tvg-id="1038.etv" tvg-name="Level E" tvg-logo="https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png" audio-track="por",Level E
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342469.m3u8
+#EXTINF:0 type="stream" tvg-id="1039.etv" tvg-name="Lord of Mysteries L" tvg-logo="https://image.tmdb.org/t/p/w500/bP3K7sD2SJS911Tea9M1Yg6an8C.png" audio-track="por",Lord of Mysteries L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342470.m3u8
+#EXTINF:0 type="stream" tvg-id="1040.etv" tvg-name="MF GHOST L" tvg-logo="https://image.tmdb.org/t/p/w500/gsFayc9ygfTD2eNhgFRaNbhRYZF.png" audio-track="por",MF GHOST L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342471.m3u8
+#EXTINF:0 type="stream" tvg-id="1041.etv" tvg-name="Mob Psycho 100" tvg-logo="https://image.tmdb.org/t/p/w500/nH2KsyLFAj9hB0VZYVhpPkFeKPD.png" audio-track="por",Mob Psycho 100
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342472.m3u8
+#EXTINF:0 type="stream" tvg-id="1042.etv" tvg-name="My Hero Academia Vigilantes" tvg-logo="https://image.tmdb.org/t/p/w500/vimvF2sV798HPYAZRDQzRrWp7Iy.png" audio-track="por",My Hero Academia Vigilantes
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342473.m3u8
+#EXTINF:0 type="stream" tvg-id="1043.etv" tvg-name="Naruto Classico" tvg-logo="https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png" audio-track="por",Naruto Classico
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342474.m3u8
+#EXTINF:0 type="stream" tvg-id="1044.etv" tvg-name="Naruto Shippuden" tvg-logo="https://image.tmdb.org/t/p/w500/qopvxH4C4YIoeJWss0EVLv13rgW.png" audio-track="por",Naruto Shippuden
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342475.m3u8
+#EXTINF:0 type="stream" tvg-id="1045.etv" tvg-name="Neon Genesis Evangelion 1995" tvg-logo="https://image.tmdb.org/t/p/w500/jNIXy1QNfYKzHCarH043bjOjBOD.png" audio-track="por",Neon Genesis Evangelion 1995
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342476.m3u8
+#EXTINF:0 type="stream" tvg-id="1046.etv" tvg-name="One Piece L" tvg-logo="https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png" audio-track="por",One Piece L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342477.m3u8
+#EXTINF:0 type="stream" tvg-id="1047.etv" tvg-name="One Punch Man" tvg-logo="https://image.tmdb.org/t/p/w500/s4c20xXgSDjbYAcpKchuWRU3zuR.png" audio-track="por",One Punch Man
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342478.m3u8
+#EXTINF:0 type="stream" tvg-id="1048.etv" tvg-name="Os Cavaleiros do Zodiaco Saint Seiya" tvg-logo="https://image.tmdb.org/t/p/w500/pKEgFijyOrtGBbPIEd7Mo6T4Os2.png" audio-track="por",Os Cavaleiros do Zodiaco Saint Seiya
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342479.m3u8
+#EXTINF:0 type="stream" tvg-id="1049.etv" tvg-name="Overlord" tvg-logo="https://image.tmdb.org/t/p/w500/2tHAFkKMvwbR22CCMsR5eAFYzP.png" audio-track="por",Overlord
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342480.m3u8
+#EXTINF:0 type="stream" tvg-id="1050.etv" tvg-name="Parasyte The Maxim L" tvg-logo="https://image.tmdb.org/t/p/w500/8oLjgf6yA5diemvMCFlh1E97dIG.png" audio-track="por",Parasyte The Maxim L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342481.m3u8
+#EXTINF:0 type="stream" tvg-id="1051.etv" tvg-name="Platinum End" tvg-logo="https://image.tmdb.org/t/p/w500/b6dvWWnMJ3ptwBFYyK3b5JKpwTk.png" audio-track="por",Platinum End
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342482.m3u8
+#EXTINF:0 type="stream" tvg-id="1052.etv" tvg-name="Pluto 2024 L" tvg-logo="https://img.onetv.plus/icones_channels/PLUTO.png" audio-track="por",Pluto 2024 L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342483.m3u8
+#EXTINF:0 type="stream" tvg-id="1053.etv" tvg-name="Pokemon Horizontes A Serie" tvg-logo="https://image.tmdb.org/t/p/w500/8ArSKnlUAIxMSf4HbGv9VJLGsO3.png" audio-track="por",Pokemon Horizontes A Serie
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342484.m3u8
+#EXTINF:0 type="stream" tvg-id="1055.etv" tvg-name="Record of Ragnarok" tvg-logo="https://image.tmdb.org/t/p/w500/dhgGdE7XHnLp0id0dIXTVLVTn9O.png" audio-track="por",Record of Ragnarok
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342486.m3u8
+#EXTINF:0 type="stream" tvg-id="1054.etv" tvg-name="ReZERO Starting Life in Another World L" tvg-logo="https://image.tmdb.org/t/p/w500/5cfRiR2U7m3DuCTRRwB7LeJYte8.png" audio-track="por",ReZERO Starting Life in Another World L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342485.m3u8
+#EXTINF:0 type="stream" tvg-id="1057.etv" tvg-name="Sailor Moon" tvg-logo="https://image.tmdb.org/t/p/w500/6PIY5PGYlXWSOTT7UFiM3Pfln82.png" audio-track="por",Sailor Moon
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342488.m3u8
+#EXTINF:0 type="stream" tvg-id="1056.etv" tvg-name="SAKAMOTO DAYS" tvg-logo="https://image.tmdb.org/t/p/w500/4hOUNaSr76WDgxcsRL3ygaA39Ad.png" audio-track="por",SAKAMOTO DAYS
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342487.m3u8
+#EXTINF:0 type="stream" tvg-id="1058.etv" tvg-name="Sandy e Junior" tvg-logo="https://image.tmdb.org/t/p/w500/pG2lrwIIwiIzAwQw5RCCCJ590lL.png" audio-track="por",Sandy e Junior
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342489.m3u8
+#EXTINF:0 type="stream" tvg-id="1059.etv" tvg-name="Scott Pilgrim A Serie" tvg-logo="https://image.tmdb.org/t/p/w500/yJhlotxVCOKjBJBgdK1NfDUbbha.png" audio-track="por",Scott Pilgrim A Serie
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342490.m3u8
+#EXTINF:0 type="stream" tvg-id="1060.etv" tvg-name="Shaman King" tvg-logo="https://image.tmdb.org/t/p/w500/bDncrupuu8pihq1Bg7kLqUDqFFi.png" audio-track="por",Shaman King
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342491.m3u8
+#EXTINF:0 type="stream" tvg-id="1061.etv" tvg-name="Shurato" tvg-logo="https://img.onetv.plus/icones_channels/SHURATO.png" audio-track="por",Shurato
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342492.m3u8
+#EXTINF:0 type="stream" tvg-id="1062.etv" tvg-name="Sin Nanatsu no Taizai" tvg-logo="https://image.tmdb.org/t/p/w500/972fiBzUaWfhyYMFs4LAORGxXgC.png" audio-track="por",Sin Nanatsu no Taizai
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342493.m3u8
+#EXTINF:0 type="stream" tvg-id="1063.etv" tvg-name="Solo Leveling L" tvg-logo="https://image.tmdb.org/t/p/w500/piJiMJx8ubLCgiIC9fgjaQcpG8a.png" audio-track="por",Solo Leveling L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342494.m3u8
+#EXTINF:0 type="stream" tvg-id="1064.etv" tvg-name="Soul Eater" tvg-logo="https://image.tmdb.org/t/p/w500/8f7thZKwETRrxAQwU7HbcYAqPNU.png" audio-track="por",Soul Eater
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342495.m3u8
+#EXTINF:0 type="stream" tvg-id="1065.etv" tvg-name="Spy x Family L" tvg-logo="https://image.tmdb.org/t/p/w500/hbZ7fVgxEg50plxtQHpVyXAppCq.png" audio-track="por",Spy x Family L
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342496.m3u8
+#EXTINF:0 type="stream" tvg-id="1066.etv" tvg-name="Super Crooks" tvg-logo="https://image.tmdb.org/t/p/w500/1LtZKtOSgiPclfbNB66iK0tl3h8.png" audio-track="por",Super Crooks
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342497.m3u8
+#EXTINF:0 type="stream" tvg-id="1067.etv" tvg-name="Super Cubo" tvg-logo="https://image.tmdb.org/t/p/w500/sdzOXHyUt8KV9kit7r3Vu4O1uT7.png" audio-track="por",Super Cubo
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342498.m3u8
+#EXTINF:0 type="stream" tvg-id="1068.etv" tvg-name="Super Dragon Ball Heroes" tvg-logo="https://image.tmdb.org/t/p/w500/pFXtsOJRcuZjQmi97wBQwGKWFPi.png" audio-track="por",Super Dragon Ball Heroes
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342499.m3u8
+#EXTINF:0 type="stream" tvg-id="1069.etv" tvg-name="Super Onze Ares No Tenbin" tvg-logo="https://img.onetv.plus/icones_channels/SUPER_ONZE.png" audio-track="por",Super Onze Ares No Tenbin
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342500.m3u8
+#EXTINF:0 type="stream" tvg-id="1070.etv" tvg-name="Sword Art Online" tvg-logo="https://image.tmdb.org/t/p/w500/twrWwjBFKExNAsEs2BRgbMjU0qv.png" audio-track="por",Sword Art Online
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342501.m3u8
+#EXTINF:0 type="stream" tvg-id="1072.etv" tvg-name="The Rising of the Shield Hero" tvg-logo="https://image.tmdb.org/t/p/w500/z70hnNCbSaI9cNuTGI3iOLQ37mn.png" audio-track="por",The Rising of the Shield Hero
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342503.m3u8
+#EXTINF:0 type="stream" tvg-id="1073.etv" tvg-name="The Seven Deadly Sins Os Quatro Cavaleiros do Apocalipse" tvg-logo="https://image.tmdb.org/t/p/w500/qcFgYuRDKGIHwABMd7gtMWX6ViC.png" audio-track="por",The Seven Deadly Sins Os Quatro Cavaleiros do Apocalipse
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342504.m3u8
+#EXTINF:0 type="stream" tvg-id="1071.etv" tvg-name="TO BE HERO X" tvg-logo="https://image.tmdb.org/t/p/w500/e7xD7ROOlbNRmN7Z9ANihOgxBx3.png" audio-track="por",TO BE HERO X
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342502.m3u8
+#EXTINF:0 type="stream" tvg-id="1074.etv" tvg-name="Tokyo Ghoul" tvg-logo="https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png" audio-track="por",Tokyo Ghoul
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342505.m3u8
+#EXTINF:0 type="stream" tvg-id="1075.etv" tvg-name="Tokyo Revengers" tvg-logo="https://image.tmdb.org/t/p/w500/g64O5YjZSeR6FAjPEeRzFvon50B.png" audio-track="por",Tokyo Revengers
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342506.m3u8
+#EXTINF:0 type="stream" tvg-id="1076.etv" tvg-name="Vinland Saga" tvg-logo="https://image.tmdb.org/t/p/w500/3gRatXdgLfzYU9q9WRwuQaIvpGQ.png" audio-track="por",Vinland Saga
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342507.m3u8
+#EXTINF:0 type="stream" tvg-id="1078.etv" tvg-name="Yu Yu Hakusho" tvg-logo="https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png" audio-track="por",Yu Yu Hakusho
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342509.m3u8
+#EXTINF:0 type="stream" tvg-id="1077.etv" tvg-name="Yu-Gi-Oh" tvg-logo="https://image.tmdb.org/t/p/w500/o8Ha2eebaQYZv9QuyLTjFbnNS4w.png" audio-track="por",Yu-Gi-Oh
+#EXTGRP:24H | ANIMES
+http://zzzip.lat:80/65689527/29278256/2342508.m3u8

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/k5K2B2CtqwBTX1rlAU2FGvMciZz.jpg" audio-track="por" description="A Crise dos Caras S01E01 — NETFLIX.",A Crise dos Caras S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009569.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bbUF6zaXXf2a1vEyEzyYqG8rgTr.jpg" audio-track="por" description="A Crise dos Caras S01E02 — NETFLIX.",A Crise dos Caras S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009570.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/2gVUZJE9cnyaQtaIGtao2yspCrN.jpg" audio-track="por" description="A Crise dos Caras S01E03 — NETFLIX.",A Crise dos Caras S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009571.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xZKXyArk6tMZP3ffvUykWBXPYQv.jpg" audio-track="por" description="A Crise dos Caras S01E04 — NETFLIX.",A Crise dos Caras S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009572.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cg65KnxIdhHxX5XkL2vlUTfPOGV.jpg" audio-track="por" description="A Crise dos Caras S01E05 — NETFLIX.",A Crise dos Caras S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009573.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/yTAsm3YrHMHYGt9p0grmbVpuVkx.jpg" audio-track="por" description="A Crise dos Caras S01E06 — NETFLIX.",A Crise dos Caras S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009574.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/jAf4Ahm8pOirEVfRchGpwW9kEIR.jpg" audio-track="por" description="A Crise dos Caras S01E07 — NETFLIX.",A Crise dos Caras S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009575.mp4
+#EXTINF:0 type="video" tvg-name="A Crise dos Caras S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/ApcITPGzcB5eR113KiHmGRj4Btq.jpg" audio-track="por" description="A Crise dos Caras S01E08 — NETFLIX.",A Crise dos Caras S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2009576.mp4

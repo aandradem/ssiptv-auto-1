@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/jAdVnjIamt9K729e1Apkv5X5zL0.jpg" audio-track="por" description="Tempos de Crise S01E01 — PRIME VIDEO.",Tempos de Crise S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004913.mp4
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ydrvDDxIZjQAQrzYMIqQFDhNmMe.jpg" audio-track="por" description="Tempos de Crise S01E02 — PRIME VIDEO.",Tempos de Crise S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004914.mp4
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sutP3kNz8UATOjpYrSog720qAny.jpg" audio-track="por" description="Tempos de Crise S01E03 — PRIME VIDEO.",Tempos de Crise S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004915.mp4
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/irQtt6DimXXoOlzHqPLQlwbztj4.jpg" audio-track="por" description="Tempos de Crise S01E04 — PRIME VIDEO.",Tempos de Crise S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004916.mp4
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gQMemOGa7vfO0ITDGIWqHGOIU3l.jpg" audio-track="por" description="Tempos de Crise S01E05 — PRIME VIDEO.",Tempos de Crise S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004917.mp4
+#EXTINF:0 type="video" tvg-name="Tempos de Crise S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/96NNXMKpsdnZP6yb5FhDDoWX0D5.jpg" audio-track="por" description="Tempos de Crise S01E06 — PRIME VIDEO.",Tempos de Crise S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2004918.mp4

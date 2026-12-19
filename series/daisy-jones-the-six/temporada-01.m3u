@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2oaW0hL7xjbVD32gk09j2a0SOl1.jpg" audio-track="por" description="Daisy Jones & The Six S01E01 — PRIME VIDEO.",Daisy Jones & The Six S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828849.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9A6GzLCEftKRqhOYWAqQB7zhDVu.jpg" audio-track="por" description="Daisy Jones & The Six S01E02 — PRIME VIDEO.",Daisy Jones & The Six S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828851.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tDAyNK5gQu91DrTw39ZKG2MHxzA.jpg" audio-track="por" description="Daisy Jones & The Six S01E03 — PRIME VIDEO.",Daisy Jones & The Six S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828852.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/nVDQXAT7yZl5pRISd5BGA6xy4wk.jpg" audio-track="por" description="Daisy Jones & The Six S01E04 — PRIME VIDEO.",Daisy Jones & The Six S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828854.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/tALvYIo7wiryaPhhZ1rp3ykm4up.jpg" audio-track="por" description="Daisy Jones & The Six S01E05 — PRIME VIDEO.",Daisy Jones & The Six S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828855.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wdCipF3kKbr1YN05llHqY09f9fW.jpg" audio-track="por" description="Daisy Jones & The Six S01E06 — PRIME VIDEO.",Daisy Jones & The Six S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828857.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pbGhtsNFMiQ77emRGJIJdbYEci9.jpg" audio-track="por" description="Daisy Jones & The Six S01E07 — PRIME VIDEO.",Daisy Jones & The Six S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828858.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/crXGFibGnKiKWCPbvJpRsFNOJ3g.jpg" audio-track="por" description="Daisy Jones & The Six S01E08 — PRIME VIDEO.",Daisy Jones & The Six S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828860.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/4kIbmrLPVcbseaHH0vmSPqg0KbY.jpg" audio-track="por" description="Daisy Jones & The Six S01E09 — PRIME VIDEO.",Daisy Jones & The Six S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828861.mp4
+#EXTINF:0 type="video" tvg-name="Daisy Jones & The Six S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/5vW43JgWjegLtPNn6N7oMgUXf0M.jpg" audio-track="por" description="Daisy Jones & The Six S01E10 — PRIME VIDEO.",Daisy Jones & The Six S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828863.mp4

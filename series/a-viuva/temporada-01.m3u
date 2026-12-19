@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Viuva S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/iwhIcvXEodfXvsIqU4VmtrGBZeH.jpg" audio-track="por" description="A Viuva S01E01 — PRIME VIDEO.",A Viuva S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823167.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cjTQz52JSQ1E4dNWvkD5nIe1Xtn.jpg" audio-track="por" description="A Viuva S01E02 — PRIME VIDEO.",A Viuva S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823169.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/lCuNuniP0AAFgQJljb7dZ5n1XFk.jpg" audio-track="por" description="A Viuva S01E03 — PRIME VIDEO.",A Viuva S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823170.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2GpUMGIiT3zi1IksmCMDiW5Bh5Z.jpg" audio-track="por" description="A Viuva S01E04 — PRIME VIDEO.",A Viuva S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823172.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6dvkArFZeRPZde6Zm1Pfr6U8g6e.jpg" audio-track="por" description="A Viuva S01E05 — PRIME VIDEO.",A Viuva S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823173.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/x0FiKVGj2TEnlyrdVoHpkF0M2pe.jpg" audio-track="por" description="A Viuva S01E06 — PRIME VIDEO.",A Viuva S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823175.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/nXkOzmp0KzUXQQQnIQW8Lf5H0O.jpg" audio-track="por" description="A Viuva S01E07 — PRIME VIDEO.",A Viuva S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823176.mp4
+#EXTINF:0 type="video" tvg-name="A Viuva S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1wi2bMXivfHp09C57WSLhQYzrxf.jpg" audio-track="por" description="A Viuva S01E08 — PRIME VIDEO.",A Viuva S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823178.mp4

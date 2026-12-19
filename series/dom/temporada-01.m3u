@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Dom S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/tVTXxydpO7zGPJQix6a3a4hgHkH.jpg" audio-track="por" description="Dom S01E01 — PRIME VIDEO.",Dom S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331220.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5Ji2SliL4ZixWGJiYqf40dXT35o.jpg" audio-track="por" description="Dom S01E02 — PRIME VIDEO.",Dom S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331221.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7EP0oWO3Pk0fORnWvkOk08z1L1P.jpg" audio-track="por" description="Dom S01E03 — PRIME VIDEO.",Dom S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331222.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xJTzaYDR5xRMsbB3HdjCOnhy5Mc.jpg" audio-track="por" description="Dom S01E04 — PRIME VIDEO.",Dom S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331223.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/94pBhfgsJLYlPLMU8rwoiCSAxZm.jpg" audio-track="por" description="Dom S01E05 — PRIME VIDEO.",Dom S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331224.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/loBKMhKyX0xQ7KK2zYpaTXYYZAR.jpg" audio-track="por" description="Dom S01E06 — PRIME VIDEO.",Dom S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331225.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fCxi1mkfO9Fm5nqFki2Mc5B417U.jpg" audio-track="por" description="Dom S01E07 — PRIME VIDEO.",Dom S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331226.mp4
+#EXTINF:0 type="video" tvg-name="Dom S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/4XYpmUByYcHoQGNX4bXuX4eeG3A.jpg" audio-track="por" description="Dom S01E08 — PRIME VIDEO.",Dom S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331227.mp4

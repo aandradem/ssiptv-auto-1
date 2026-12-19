@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Little Voice S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xGouZJi39hdedTd6CUFQvsJhHCi.jpg" audio-track="por" description="Little Voice S01E01 — APPLE TV+.",Little Voice S01E01
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014451.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/mc2YMV0oZrjvnVzTeUCOZmj7Xn5.jpg" audio-track="por" description="Little Voice S01E02 — APPLE TV+.",Little Voice S01E02
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014452.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/moRh4ETvgLd5pWKKoc3vSRYNAsX.jpg" audio-track="por" description="Little Voice S01E03 — APPLE TV+.",Little Voice S01E03
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014453.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/f8dl9xkjHIy7VjKQS80GJzphyrO.jpg" audio-track="por" description="Little Voice S01E04 — APPLE TV+.",Little Voice S01E04
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014454.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hy3Csmrh9jrOBdeU11bQLDXTCZN.jpg" audio-track="por" description="Little Voice S01E05 — APPLE TV+.",Little Voice S01E05
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014455.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/aYxZAm9LDqLTqws6euP5UhSvU57.jpg" audio-track="por" description="Little Voice S01E06 — APPLE TV+.",Little Voice S01E06
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014456.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/hWM2eOt28ZN9JJsayeNIN0eqe6k.jpg" audio-track="por" description="Little Voice S01E07 — APPLE TV+.",Little Voice S01E07
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014457.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/khDDejzfMHyisYeHTe1AiJXhDuC.jpg" audio-track="por" description="Little Voice S01E08 — APPLE TV+.",Little Voice S01E08
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014458.mp4
+#EXTINF:0 type="video" tvg-name="Little Voice S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/4bQyXSbCaDB6EkVWP7gFFf1M5Iz.jpg" audio-track="por" description="Little Voice S01E09 — APPLE TV+.",Little Voice S01E09
+#EXTGRP:APPLE TV+
+http://zzzip.lat:80/series/65689527/29278256/2014459.mp4

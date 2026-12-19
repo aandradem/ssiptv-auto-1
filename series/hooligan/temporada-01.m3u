@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Hooligan S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6wC346A7LF9ytkMd4dxXjCzlXBK.jpg" audio-track="por" description="Hooligan S01E01 — NETFLIX.",Hooligan S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917255.mp4
+#EXTINF:0 type="video" tvg-name="Hooligan S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/y17HiID380MqxDU9MJI5p895dLa.jpg" audio-track="por" description="Hooligan S01E02 — NETFLIX.",Hooligan S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917256.mp4
+#EXTINF:0 type="video" tvg-name="Hooligan S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7oDr5qlPnZaQfAgPhh0KXUCfA4T.jpg" audio-track="por" description="Hooligan S01E03 — NETFLIX.",Hooligan S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917257.mp4
+#EXTINF:0 type="video" tvg-name="Hooligan S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2cCZs19V3XRa9QzfAUv818Jpeq0.jpg" audio-track="por" description="Hooligan S01E04 — NETFLIX.",Hooligan S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917258.mp4
+#EXTINF:0 type="video" tvg-name="Hooligan S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/9Sl8330YGScgk3FAkEylH0KLgvq.jpg" audio-track="por" description="Hooligan S01E05 — NETFLIX.",Hooligan S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1917259.mp4

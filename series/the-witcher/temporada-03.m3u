@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Witcher S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/e2acePDzVFczUGwO6qppdqjjnGu.jpg" audio-track="por" description="The Witcher S03E01 — NETFLIX.",The Witcher S03E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886314.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/iNOfRFMLUab9Xt39U9ffWo5vLYM.jpg" audio-track="por" description="The Witcher S03E02 — NETFLIX.",The Witcher S03E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886316.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/kIymMMvcDSTasaRYPHX5QOrpLiK.jpg" audio-track="por" description="The Witcher S03E03 — NETFLIX.",The Witcher S03E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886317.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/s7qPoBctK678eoGrKLgkUgwTtfb.jpg" audio-track="por" description="The Witcher S03E04 — NETFLIX.",The Witcher S03E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886319.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/ePpQeSYtWPZdyIOPCUTFQQqtsXU.jpg" audio-track="por" description="The Witcher S03E05 — NETFLIX.",The Witcher S03E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886320.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/jPc4g8j7zv70FQXbMEMsFaGyeLX.jpg" audio-track="por" description="The Witcher S03E06 — NETFLIX.",The Witcher S03E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886321.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/nbTpbjnQ4eZVsaNjDAPFpZ6jzKv.jpg" audio-track="por" description="The Witcher S03E07 — NETFLIX.",The Witcher S03E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886323.mp4
+#EXTINF:0 type="video" tvg-name="The Witcher S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/aPPP9UjwgkqOhOOCCCeUqsHgByy.jpg" audio-track="por" description="The Witcher S03E08 — NETFLIX.",The Witcher S03E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1886324.mp4

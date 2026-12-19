@@ -1,0 +1,109 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="TVGloboNordeste.br" tvg-name="GLOBO BA - OESTE FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - OESTE FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235500.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboNordeste.br" tvg-name="GLOBO BA - OESTE HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - OESTE HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235499.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboNordeste.br" tvg-name="GLOBO BA - OESTE SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - OESTE SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235498.m3u8
+#EXTINF:0 type="stream" tvg-id="TVSantaCruz.br" tvg-name="GLOBO BA - SANTA CRUZ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SANTA CRUZ FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235503.m3u8
+#EXTINF:0 type="stream" tvg-id="TVSantaCruz.br" tvg-name="GLOBO BA - SANTA CRUZ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SANTA CRUZ HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235502.m3u8
+#EXTINF:0 type="stream" tvg-id="TVSantaCruz.br" tvg-name="GLOBO BA - SANTA CRUZ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SANTA CRUZ SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235501.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-s-o-paulo-hd" tvg-name="GLOBO BA - SAO FRANCISCO FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SAO FRANCISCO FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235506.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-s-o-paulo-hd" tvg-name="GLOBO BA - SAO FRANCISCO HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SAO FRANCISCO HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235505.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-s-o-paulo-hd" tvg-name="GLOBO BA - SAO FRANCISCO SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SAO FRANCISCO SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235504.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO BA - SUBAÉ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUBAÉ FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235509.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO BA - SUBAÉ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUBAÉ HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235508.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO BA - SUBAÉ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUBAÉ SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235507.m3u8
+#EXTINF:0 type="stream" tvg-id="TVBahia.br" tvg-name="GLOBO BA - SUDOESTE FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUDOESTE FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235512.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-bahia-hd" tvg-name="GLOBO BA - SUDOESTE HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUDOESTE HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235511.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-bahia-hd" tvg-name="GLOBO BA - SUDOESTE SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO BA - SUDOESTE SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235510.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-verdes-mares-hd" tvg-name="GLOBO CE - VERDES MARES CARIRI FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO CE - VERDES MARES CARIRI FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235515.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-verdes-mares-hd" tvg-name="GLOBO CE - VERDES MARES CARIRI HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO CE - VERDES MARES CARIRI HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235514.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-verdes-mares-hd" tvg-name="GLOBO CE - VERDES MARES CARIRI SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO CE - VERDES MARES CARIRI SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235513.m3u8
+#EXTINF:0 type="stream" tvg-id="br#rede-globo" tvg-name="GLOBO MA - MIRANTE BALSAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE BALSAS FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235518.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-maranhense-hd" tvg-name="GLOBO MA - MIRANTE BALSAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE BALSAS HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235517.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-mirante-s-o-luis" tvg-name="GLOBO MA - MIRANTE BALSAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE BALSAS SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235516.m3u8
+#EXTINF:0 type="stream" tvg-id="br#rede-globo" tvg-name="GLOBO MA - MIRANTE COCAIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE COCAIS FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235521.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-maranhense-hd" tvg-name="GLOBO MA - MIRANTE COCAIS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE COCAIS HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235520.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-maranhense-hd" tvg-name="GLOBO MA - MIRANTE COCAIS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE COCAIS SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235519.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MA - MIRANTE IMPERATRIZ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE IMPERATRIZ FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235524.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MA - MIRANTE IMPERATRIZ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE IMPERATRIZ HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235523.m3u8
+#EXTINF:0 type="stream" tvg-id="TVGloboSaoPaulo.br" tvg-name="GLOBO MA - MIRANTE IMPERATRIZ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE IMPERATRIZ SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235522.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-mirante-s-o-luis" tvg-name="GLOBO MA - MIRANTE SAO LUIZ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE SAO LUIZ FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235527.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-mirante-s-o-luis" tvg-name="GLOBO MA - MIRANTE SAO LUIZ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE SAO LUIZ HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235526.m3u8
+#EXTINF:0 type="stream" tvg-id="br#tv-mirante-s-o-luis" tvg-name="GLOBO MA - MIRANTE SAO LUIZ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO MA - MIRANTE SAO LUIZ SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235525.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PB - PARAIBA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PB - PARAIBA FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235530.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PB - PARAIBA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PB - PARAIBA HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235529.m3u8
+#EXTINF:0 type="stream" tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PB - PARAIBA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PB - PARAIBA SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235528.m3u8
+#EXTINF:0 type="stream" tvg-id="br#rede-globo-aracaju" tvg-name="GLOBO PE - ASA BRANCA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PE - ASA BRANCA FHD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235533.m3u8
+#EXTINF:0 type="stream" tvg-id="br#rede-globo-aracaju" tvg-name="GLOBO PE - ASA BRANCA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PE - ASA BRANCA HD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235532.m3u8
+#EXTINF:0 type="stream" tvg-id="br#rede-globo-aracaju" tvg-name="GLOBO PE - ASA BRANCA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" audio-track="por",GLOBO PE - ASA BRANCA SD
+#EXTGRP:GLOBO | NORDESTE
+http://zzzip.lat:80/65689527/29278256/235531.m3u8

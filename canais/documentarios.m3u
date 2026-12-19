@@ -1,0 +1,55 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="AnimalPlanet.br" tvg-name="ANIMAL PLANET FHD" tvg-logo="https://img.onetv.plus/icones_channels/Animal_Planet_HD.png" audio-track="por",ANIMAL PLANET FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437954.m3u8
+#EXTINF:0 type="stream" tvg-id="AnimalPlanet.br" tvg-name="ANIMAL PLANET HD" tvg-logo="https://img.onetv.plus/icones_channels/Animal_Planet_HD.png" audio-track="por",ANIMAL PLANET HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437956.m3u8
+#EXTINF:0 type="stream" tvg-id="AnimalPlanet.br" tvg-name="ANIMAL PLANET SD" tvg-logo="https://img.onetv.plus/icones_channels/Animal_Planet_HD.png" audio-track="por",ANIMAL PLANET SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/809151.m3u8
+#EXTINF:0 type="stream" tvg-id="Arte1.br" tvg-name="ARTE1 FHD" tvg-logo="https://img.onetv.plus/icones_channels/Arte_1_HD.png" audio-track="por",ARTE1 FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437960.m3u8
+#EXTINF:0 type="stream" tvg-id="Arte1.br" tvg-name="ARTE1 HD" tvg-logo="https://img.onetv.plus/icones_channels/Arte_1_HD.png" audio-track="por",ARTE1 HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437962.m3u8
+#EXTINF:0 type="stream" tvg-id="Arte1.br" tvg-name="ARTE1 SD" tvg-logo="https://img.onetv.plus/icones_channels/Arte_1_HD.png" audio-track="por",ARTE1 SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437964.m3u8
+#EXTINF:0 type="stream" tvg-id="br#e-hd" tvg-name="E! FHD" tvg-logo="https://img.onetv.plus/icones_channels/E!.png" audio-track="por",E! FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437970.m3u8
+#EXTINF:0 type="stream" tvg-id="br#e-hd" tvg-name="E! HD" tvg-logo="https://img.onetv.plus/icones_channels/E!.png" audio-track="por",E! HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437972.m3u8
+#EXTINF:0 type="stream" tvg-id="br#e-hd" tvg-name="E! SD" tvg-logo="https://img.onetv.plus/icones_channels/E!.png" audio-track="por",E! SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437974.m3u8
+#EXTINF:0 type="stream" tvg-id="br#h2-hd" tvg-name="H2 FHD" tvg-logo="https://img.onetv.plus/icones_channels/H2_HD.png" audio-track="por",H2 FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437976.m3u8
+#EXTINF:0 type="stream" tvg-id="br#h2-hd" tvg-name="H2 HD" tvg-logo="https://img.onetv.plus/icones_channels/H2_HD.png" audio-track="por",H2 HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437978.m3u8
+#EXTINF:0 type="stream" tvg-id="br#h2-hd" tvg-name="H2 SD" tvg-logo="https://img.onetv.plus/icones_channels/H2_HD.png" audio-track="por",H2 SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437980.m3u8
+#EXTINF:0 type="stream" tvg-id="br#hgtv-hd" tvg-name="HGTV FHD" tvg-logo="https://img.onetv.plus/icones_channels/HGTV.png" audio-track="por",HGTV FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/674837.m3u8
+#EXTINF:0 type="stream" tvg-id="br#hgtv-hd" tvg-name="HGTV HD" tvg-logo="https://img.onetv.plus/icones_channels/HGTV.png" audio-track="por",HGTV HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/674839.m3u8
+#EXTINF:0 type="stream" tvg-id="br#hgtv-hd" tvg-name="HGTV SD" tvg-logo="https://img.onetv.plus/icones_channels/HGTV.png" audio-track="por",HGTV SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/674841.m3u8
+#EXTINF:0 type="stream" tvg-id="br#history-channel-hd" tvg-name="HISTORY CHANNEL FHD" tvg-logo="https://img.onetv.plus/icones_channels/History_HD.png" audio-track="por",HISTORY CHANNEL FHD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437982.m3u8
+#EXTINF:0 type="stream" tvg-id="br#history-channel-hd" tvg-name="HISTORY CHANNEL HD" tvg-logo="https://img.onetv.plus/icones_channels/History_HD.png" audio-track="por",HISTORY CHANNEL HD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437984.m3u8
+#EXTINF:0 type="stream" tvg-id="br#history-channel-hd" tvg-name="HISTORY CHANNEL SD" tvg-logo="https://img.onetv.plus/icones_channels/History_HD.png" audio-track="por",HISTORY CHANNEL SD
+#EXTGRP:DOCUMENTÁRIOS
+http://zzzip.lat:80/65689527/29278256/437986.m3u8

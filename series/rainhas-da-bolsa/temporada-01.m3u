@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/giTLNNbq97PN2aWFULF0DwxH1Ir.jpg" audio-track="por" description="Rainhas da Bolsa S01E01 — NETFLIX.",Rainhas da Bolsa S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916831.mp4
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nE4zk9R90WqZ6Zbp1p7HwatpfXK.jpg" audio-track="por" description="Rainhas da Bolsa S01E02 — NETFLIX.",Rainhas da Bolsa S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916832.mp4
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/qFadKyJzcc7hkBKYhEI3Cv69Qd1.jpg" audio-track="por" description="Rainhas da Bolsa S01E03 — NETFLIX.",Rainhas da Bolsa S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916833.mp4
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/2wwMIFNTW0lZAXcx8fUAePFz8lF.jpg" audio-track="por" description="Rainhas da Bolsa S01E04 — NETFLIX.",Rainhas da Bolsa S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916834.mp4
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/afKvKWkuNFhB9IYXUihO68oGHcC.jpg" audio-track="por" description="Rainhas da Bolsa S01E05 — NETFLIX.",Rainhas da Bolsa S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916835.mp4
+#EXTINF:0 type="video" tvg-name="Rainhas da Bolsa S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/8RX7wfJh6BKX203ngUZIb6vr7Ao.jpg" audio-track="por" description="Rainhas da Bolsa S01E06 — NETFLIX.",Rainhas da Bolsa S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1916836.mp4

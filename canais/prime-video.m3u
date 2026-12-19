@@ -1,0 +1,73 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 01 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 01 HD²
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/232860.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 01 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 01 HD³
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/233734.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 01 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 01 HD¹
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/233397.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 01 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 01 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773433.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 02 HD²" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 02 HD²
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/232861.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 02 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 02 HD³
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/233735.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 02 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 02 HD¹
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/233398.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 02 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 02 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773434.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 03 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 03 HD³
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/233736.m3u8
+#EXTINF:0 type="stream" tvg-id="PrimeBoxBrazil.br" tvg-name="PRIME VIDEO AMAZON 03 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 03 HD¹
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/232862.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 03 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 03 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773435.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 04 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 04 HD³
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773430.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 04 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 04 HD¹
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773429.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 04 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 04 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773431.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 05 HD³" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 05 HD³
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773432.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 05 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 05 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773436.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 06 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 06 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773437.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 07 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 07 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773438.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 08 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 08 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773439.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 09 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 09 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773440.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 10 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 10 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773441.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 12 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 12 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773442.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 13 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 13 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773443.m3u8
+#EXTINF:0 type="stream" tvg-name="PRIME VIDEO AMAZON 14 HD⁴" tvg-logo="https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png" audio-track="por",PRIME VIDEO AMAZON 14 HD⁴
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/65689527/29278256/1773444.m3u8

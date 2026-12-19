@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pfYuuL6zDgKGffDhHMk6lehMEnU.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E01 — NETFLIX.",Uma Familia Quase Perfeita S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920984.mp4
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/4Dq7oNfu8JMTBoTcyhGO2wSbqQA.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E02 — NETFLIX.",Uma Familia Quase Perfeita S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920985.mp4
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/amUI84bsHDrryObYpUhdliouQKY.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E03 — NETFLIX.",Uma Familia Quase Perfeita S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920986.mp4
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cEN0IXQGwpHtqrASO4sSSFRjQHy.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E04 — NETFLIX.",Uma Familia Quase Perfeita S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920987.mp4
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/dZyjmfOOGkWzBa8ywpfOKaK8id2.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E05 — NETFLIX.",Uma Familia Quase Perfeita S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920988.mp4
+#EXTINF:0 type="video" tvg-name="Uma Familia Quase Perfeita S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/4WAdG7AyAnUbOQUIuGbeymwlCMT.jpg" audio-track="por" description="Uma Familia Quase Perfeita S01E06 — NETFLIX.",Uma Familia Quase Perfeita S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1920989.mp4

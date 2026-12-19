@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ilCuu7X94ptdnKrDg0KjZdlKanl.jpg" audio-track="por" description="Terra à Venda S01E01 — NETFLIX.",Terra à Venda S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925393.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6BWRwxgCLZh2jnUyKaqjd37HHeq.jpg" audio-track="por" description="Terra à Venda S01E02 — NETFLIX.",Terra à Venda S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925394.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cXWWeunARqS1OnAcJUmZawsaV9t.jpg" audio-track="por" description="Terra à Venda S01E03 — NETFLIX.",Terra à Venda S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925395.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/AuhiRcK6cNFyaWXDrS1ZQj4xSHk.jpg" audio-track="por" description="Terra à Venda S01E04 — NETFLIX.",Terra à Venda S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925396.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/5SQUrkQX9cgE6tG8rraNIYSHN9n.jpg" audio-track="por" description="Terra à Venda S01E05 — NETFLIX.",Terra à Venda S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925397.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/e3fGItWXnPBjw4lTHlDDdk985vE.jpg" audio-track="por" description="Terra à Venda S01E06 — NETFLIX.",Terra à Venda S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925398.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/qCofKm9PtKvNEBWFkLGzIbc2GT0.jpg" audio-track="por" description="Terra à Venda S01E07 — NETFLIX.",Terra à Venda S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925399.mp4
+#EXTINF:0 type="video" tvg-name="Terra à Venda S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/9zM5Je1u2RjGoFzr6Zo1GpExcHT.jpg" audio-track="por" description="Terra à Venda S01E08 — NETFLIX.",Terra à Venda S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1925400.mp4

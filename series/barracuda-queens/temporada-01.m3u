@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/n1UD8xG11yZZfXcsrNBxox3wU3a.jpg" audio-track="por" description="Barracuda Queens S01E01 — NETFLIX.",Barracuda Queens S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990736.mp4
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/85Ph6La7IOEvf00LigJWgXnmrjP.jpg" audio-track="por" description="Barracuda Queens S01E02 — NETFLIX.",Barracuda Queens S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990737.mp4
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zsR0bgCmpiSTbYGwEp75N5a1X8.jpg" audio-track="por" description="Barracuda Queens S01E03 — NETFLIX.",Barracuda Queens S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990738.mp4
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yhY8BWiNUD4BOcerJlVmjc3zKoO.jpg" audio-track="por" description="Barracuda Queens S01E04 — NETFLIX.",Barracuda Queens S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990739.mp4
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3vGXaLGspQc9h05807EWdx7FDIa.jpg" audio-track="por" description="Barracuda Queens S01E05 — NETFLIX.",Barracuda Queens S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990740.mp4
+#EXTINF:0 type="video" tvg-name="Barracuda Queens S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/gZYgXzXcDoZ5pIwPmy9kgHfuiqr.jpg" audio-track="por" description="Barracuda Queens S01E06 — NETFLIX.",Barracuda Queens S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1990741.mp4

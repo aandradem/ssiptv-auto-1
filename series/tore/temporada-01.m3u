@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Tore S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/74Igev4aOVTXn5H5oVgNAGz9s1F.jpg" audio-track="por" description="Tore S01E01 — NETFLIX.",Tore S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921237.mp4
+#EXTINF:0 type="video" tvg-name="Tore S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/fAqcpnZYazZHGPO0WSv4Sjb4ZBz.jpg" audio-track="por" description="Tore S01E02 — NETFLIX.",Tore S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921238.mp4
+#EXTINF:0 type="video" tvg-name="Tore S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/25xaur2IsZz6KnBR6MR9vl1Xgsq.jpg" audio-track="por" description="Tore S01E03 — NETFLIX.",Tore S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921239.mp4
+#EXTINF:0 type="video" tvg-name="Tore S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vxZXxGzXZnwCVfriGlmh2NLP7By.jpg" audio-track="por" description="Tore S01E04 — NETFLIX.",Tore S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921240.mp4
+#EXTINF:0 type="video" tvg-name="Tore S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/glOeaseVSJBE2d8np3myq7EspSm.jpg" audio-track="por" description="Tore S01E05 — NETFLIX.",Tore S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921241.mp4
+#EXTINF:0 type="video" tvg-name="Tore S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dAAYNtTjRnmUdOJGAagglQqUHSj.jpg" audio-track="por" description="Tore S01E06 — NETFLIX.",Tore S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1921242.mp4

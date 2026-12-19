@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Negociador S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/uxPQOefwkQvKOOSP2aDFFWLnD9R.jpg" audio-track="por" description="Negociador S01E01 — PRIME VIDEO.",Negociador S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827722.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/bIvv7oUo5w1AmaWP7rTWbQ2oYZZ.jpg" audio-track="por" description="Negociador S01E02 — PRIME VIDEO.",Negociador S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827724.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/6DZvdFwMcFFXQCiQhh9etIx9bAa.jpg" audio-track="por" description="Negociador S01E03 — PRIME VIDEO.",Negociador S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827725.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/hWLH4MoBhyu9NB4vVhdt7FuTmfk.jpg" audio-track="por" description="Negociador S01E04 — PRIME VIDEO.",Negociador S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827727.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/lJenJOPZTCvVEuKaJgnHyS1Qzyz.jpg" audio-track="por" description="Negociador S01E05 — PRIME VIDEO.",Negociador S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827728.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tHweeFM4SKlAvZ1hVrHPvCOY3TK.jpg" audio-track="por" description="Negociador S01E06 — PRIME VIDEO.",Negociador S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827730.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/noFQLvekrKLbb9qCy9TewnDwJn5.jpg" audio-track="por" description="Negociador S01E07 — PRIME VIDEO.",Negociador S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827731.mp4
+#EXTINF:0 type="video" tvg-name="Negociador S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/3gZWfomaE1Bb8Vr1tDYhG3FqafY.jpg" audio-track="por" description="Negociador S01E08 — PRIME VIDEO.",Negociador S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827733.mp4

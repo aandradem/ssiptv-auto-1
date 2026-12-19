@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Danny Go! S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg" audio-track="por" description="Danny Go! S01E01 — NETFLIX.",Danny Go! S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2401342.mp4

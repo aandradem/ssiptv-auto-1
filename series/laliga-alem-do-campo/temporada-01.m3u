@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gLiZLVDebXJai0I4NOOACLtyN82.jpg" audio-track="por" description="LALIGA Alem do Campo S01E01 — NETFLIX.",LALIGA Alem do Campo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919476.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gPu1HtKQVket2S1TOSdfRCXIn1w.jpg" audio-track="por" description="LALIGA Alem do Campo S01E02 — NETFLIX.",LALIGA Alem do Campo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919477.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/l3fBurTs7ISMVPflVCYgGQQfJmX.jpg" audio-track="por" description="LALIGA Alem do Campo S01E03 — NETFLIX.",LALIGA Alem do Campo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919478.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/g2XGZJ41fXXwbrWBXpW0NWDhBiE.jpg" audio-track="por" description="LALIGA Alem do Campo S01E04 — NETFLIX.",LALIGA Alem do Campo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919479.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eJ8qnP3sYWk2cnYD9Wo4NxslPR4.jpg" audio-track="por" description="LALIGA Alem do Campo S01E05 — NETFLIX.",LALIGA Alem do Campo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919480.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/7qEpUbdwAlNN82cqjJvjAoLS8I7.jpg" audio-track="por" description="LALIGA Alem do Campo S01E06 — NETFLIX.",LALIGA Alem do Campo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919481.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/kifEJ1XOhJaXdSK1yDTFqn2dZAr.jpg" audio-track="por" description="LALIGA Alem do Campo S01E07 — NETFLIX.",LALIGA Alem do Campo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919482.mp4
+#EXTINF:0 type="video" tvg-name="LALIGA Alem do Campo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/h2iln7KfKfWYGmb5ED7YuPkDaNB.jpg" audio-track="por" description="LALIGA Alem do Campo S01E08 — NETFLIX.",LALIGA Alem do Campo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919483.mp4

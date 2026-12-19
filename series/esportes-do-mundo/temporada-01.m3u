@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/b7OE0yDXaUapoFNNiDxFWHtfBxM.jpg" audio-track="por" description="Esportes do Mundo S01E01 — NETFLIX.",Esportes do Mundo S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400157.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/kXGUHBjDkhhRMoOBngjqZHt9RFH.jpg" audio-track="por" description="Esportes do Mundo S01E02 — NETFLIX.",Esportes do Mundo S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400158.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/9mMKcdB9NluPFbkcc6JKZ6Wz7es.jpg" audio-track="por" description="Esportes do Mundo S01E03 — NETFLIX.",Esportes do Mundo S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400159.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8Ftz4fzhrpIBMXWWtqT8vSC9vPk.jpg" audio-track="por" description="Esportes do Mundo S01E04 — NETFLIX.",Esportes do Mundo S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400160.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/df9XUjutJDnz3rNH8n7JY6zcQ1g.jpg" audio-track="por" description="Esportes do Mundo S01E05 — NETFLIX.",Esportes do Mundo S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400161.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/w3NVMBr4Xqy5NUvH3PuTyB6MEo5.jpg" audio-track="por" description="Esportes do Mundo S01E06 — NETFLIX.",Esportes do Mundo S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400162.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/rEJxGszvHSKtcznO0xn528XFyOJ.jpg" audio-track="por" description="Esportes do Mundo S01E07 — NETFLIX.",Esportes do Mundo S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400163.mp4
+#EXTINF:0 type="video" tvg-name="Esportes do Mundo S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/rqHEQOutpYm48q1gjkZuzUqv26E.jpg" audio-track="por" description="Esportes do Mundo S01E08 — NETFLIX.",Esportes do Mundo S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400164.mp4

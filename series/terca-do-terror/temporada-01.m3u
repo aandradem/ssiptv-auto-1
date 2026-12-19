@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/twTDwoTvL1wR2XsV3qXhVbMootS.jpg" audio-track="por" description="Terca do Terror S01E01 — NETFLIX.",Terca do Terror S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919184.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/8i2Ygpj0BtaJzxm5Cqqm5mXIudT.jpg" audio-track="por" description="Terca do Terror S01E02 — NETFLIX.",Terca do Terror S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919185.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/xRK7vEgctFVcNyFITZSj9lU1iUu.jpg" audio-track="por" description="Terca do Terror S01E03 — NETFLIX.",Terca do Terror S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919186.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8BeJviaAojwWvlFjgPuTgJbPoKw.jpg" audio-track="por" description="Terca do Terror S01E04 — NETFLIX.",Terca do Terror S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919187.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/rOLlRKPxpSM4k8rfF7UoQbcfTLl.jpg" audio-track="por" description="Terca do Terror S01E05 — NETFLIX.",Terca do Terror S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919188.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/i829ORTVds2nGSGyuEaEYqC9Cfm.jpg" audio-track="por" description="Terca do Terror S01E06 — NETFLIX.",Terca do Terror S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919189.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/bvbaTwDlBYiscdqVdY0GuVQR8du.jpg" audio-track="por" description="Terca do Terror S01E07 — NETFLIX.",Terca do Terror S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919190.mp4
+#EXTINF:0 type="video" tvg-name="Terca do Terror S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/30HWX8g8rCj22zdPnQU124AU8rq.jpg" audio-track="por" description="Terca do Terror S01E08 — NETFLIX.",Terca do Terror S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/1919191.mp4

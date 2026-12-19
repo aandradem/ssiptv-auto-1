@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Away S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/zT9VLzbhAP3juCFoxbJxZsnfjNH.jpg" audio-track="por" description="Away S01E01 — NETFLIX.",Away S01E01
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400269.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xS5rh7nxoK7sORbu6NFdiuYxwN8.jpg" audio-track="por" description="Away S01E02 — NETFLIX.",Away S01E02
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400270.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/un41PCChQdDlScjU1DeNFl23u0P.jpg" audio-track="por" description="Away S01E03 — NETFLIX.",Away S01E03
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400271.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/yKZrEa5OQ95qCT8PDWYfXOShaIX.jpg" audio-track="por" description="Away S01E04 — NETFLIX.",Away S01E04
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400272.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/msDcG217Xqey30EJfIeXyoWdUgf.jpg" audio-track="por" description="Away S01E05 — NETFLIX.",Away S01E05
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400273.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lpQYYe1dngAataKBXKUr1bl2ckX.jpg" audio-track="por" description="Away S01E06 — NETFLIX.",Away S01E06
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400274.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/dRbHljjd1aXD6lz7ZU2uURrNQIk.jpg" audio-track="por" description="Away S01E07 — NETFLIX.",Away S01E07
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400275.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/pvkb8raBJGHxUcHIoIK2HAVmh1b.jpg" audio-track="por" description="Away S01E08 — NETFLIX.",Away S01E08
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400276.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/9umqZSOFdGguamNCJ9AKwxoChv9.jpg" audio-track="por" description="Away S01E09 — NETFLIX.",Away S01E09
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400277.mp4
+#EXTINF:0 type="video" tvg-name="Away S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/aG8Kc18qapV2HvwIqk1sCHDt6Je.jpg" audio-track="por" description="Away S01E10 — NETFLIX.",Away S01E10
+#EXTGRP:NETFLIX
+http://zzzip.lat:80/series/65689527/29278256/2400278.mp4

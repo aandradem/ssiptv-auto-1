@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Manhãs de Setembro S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oQwpdbfOHrwAKrYCEzYhhIc8z6S.jpg" audio-track="por" description="Manhãs de Setembro S01E01 — PRIME VIDEO.",Manhãs de Setembro S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1948100.mp4
+#EXTINF:0 type="video" tvg-name="Manhãs de Setembro S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vqR0Tq6Km2kPnIrsaknXcpFnnlV.jpg" audio-track="por" description="Manhãs de Setembro S01E02 — PRIME VIDEO.",Manhãs de Setembro S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1948101.mp4
+#EXTINF:0 type="video" tvg-name="Manhãs de Setembro S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/c3NjHfygpbtgXPTe6OEJUEBV60b.jpg" audio-track="por" description="Manhãs de Setembro S01E03 — PRIME VIDEO.",Manhãs de Setembro S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1948102.mp4
+#EXTINF:0 type="video" tvg-name="Manhãs de Setembro S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/cAUlBT8AR2CHToxt8Air9Q2V4is.jpg" audio-track="por" description="Manhãs de Setembro S01E04 — PRIME VIDEO.",Manhãs de Setembro S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1948103.mp4
+#EXTINF:0 type="video" tvg-name="Manhãs de Setembro S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wkm5eGZWCM9jCAD6ngXKWyKVf6O.jpg" audio-track="por" description="Manhãs de Setembro S01E05 — PRIME VIDEO.",Manhãs de Setembro S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1948104.mp4
