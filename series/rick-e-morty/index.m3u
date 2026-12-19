@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 01 (11 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 03 (10 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 04 (10 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 05 (10 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 06 (10 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 07 (10 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-07.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 08 (10 ep).",Temporada 08
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-08.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6UIHqNk9f8BlNsAZb30Jb3N4YBr.jpg" description="Rick e Morty - Temporada 09 (10 ep).",Temporada 09
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rick-e-morty/temporada-09.m3u

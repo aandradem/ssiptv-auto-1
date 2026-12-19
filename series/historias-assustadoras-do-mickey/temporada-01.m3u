@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Historias Assustadoras do Mickey S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xIM1aaGttqcF1eeEVIK61oepMFp.jpg" audio-track="por" description="Historias Assustadoras do Mickey S01E01 — Infantil e Animação.",Historias Assustadoras do Mickey S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1857695.mp4
+#EXTINF:0 type="video" tvg-name="Historias Assustadoras do Mickey S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/s9d4tMv7XZdiIiC0ka51SH9H39N.jpg" audio-track="por" description="Historias Assustadoras do Mickey S01E02 — Infantil e Animação.",Historias Assustadoras do Mickey S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1857696.mp4
+#EXTINF:0 type="video" tvg-name="Historias Assustadoras do Mickey S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/1n2WtFEgHt8NpKhAp83nQ9bGp23.jpg" audio-track="por" description="Historias Assustadoras do Mickey S01E03 — Infantil e Animação.",Historias Assustadoras do Mickey S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1857698.mp4
+#EXTINF:0 type="video" tvg-name="Historias Assustadoras do Mickey S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/8g1Yx5zzJzu6a6XHLOlSxVHyYju.jpg" audio-track="por" description="Historias Assustadoras do Mickey S01E04 — Infantil e Animação.",Historias Assustadoras do Mickey S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1857699.mp4
+#EXTINF:0 type="video" tvg-name="Historias Assustadoras do Mickey S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/g02W4H6kNXvrTkYLqdEq6W3q7Ri.jpg" audio-track="por" description="Historias Assustadoras do Mickey S01E05 — Infantil e Animação.",Historias Assustadoras do Mickey S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1857701.mp4

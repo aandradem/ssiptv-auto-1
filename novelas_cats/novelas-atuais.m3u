@@ -243,6 +243,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kub
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lado-a-lado/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tx2oX3AZ5UMXLsOH7TtLjRVeO7f.jpg" description="1 temp, 209 ep.",Laços de Família
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lacos-de-familia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hnap7mR5gsCsiLsaIbEH5Voe9sp.jpg" description="2 temp, 23 ep.",LEGO Friends O Proximo Capitulo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lego-friends-o-proximo-capitulo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//xm6zBDWJuHPDoFpguImipqmLAWa.jpg" description="1 temp, 179 ep.",Livre Para Voar
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/livre-para-voar/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xNuw6ihLSE74QBGzjoQVcc8s3hO.jpg" description="1 temp, 168 ep.",Locomotivas
@@ -365,7 +367,7 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pat
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/paulo-o-apostolo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zIu1pDgbEIPCXANNKSSyw7uUN8z.jpg" description="1 temp, 179 ep.",Pedra Sobre Pedra
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pedra-sobre-pedra/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aKzfehQYO1ZDNnBZ5YpHZpQy15c.jpg" description="1 temp, 184 ep.",Pega Pega
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//lLLoF9lYMsEq4jPBNczkrCwVjrR.jpg" description="1 temp, 184 ep.",Pega Pega
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pega-pega/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1oEQi2HSLgezuocBBN99XfhsoYX.jpg" description="1 temp, 185 ep.",Plumas e Paetes
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/plumas-e-paetes/index.m3u
@@ -491,7 +493,7 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vid
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viver-a-vida/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/2MvMjxiBlPVOok1wlQ1hoCpYbUR.jpg" description="1 temp, 178 ep.",Volta por Cima
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/volta-por-cima/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/x50RGRXzl2Ohib9t6aL6by4m4LW.jpg" description="1 temp, 2 ep.",Watchmen
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//mYvGHpaFWwu8w4E31VF6mjruoDY.jpg" description="1 temp, 2 ep.",Watchmen
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/watchmen/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//uWxMIZeg1Mqz0KFOZ1etFdUIuXa.jpg" description="1 temp, 187 ep.",Xica da Silva
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/xica-da-silva/index.m3u

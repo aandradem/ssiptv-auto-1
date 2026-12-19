@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="YOLO S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/unzSqcfAqb0036dKiSMa5fMQANi.jpg" audio-track="por" description="YOLO S01E01 — Infantil e Animação.",YOLO S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1959632.mp4
+#EXTINF:0 type="video" tvg-name="YOLO S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/wAAgHa0PkJNxCQhwlcTJ1kxdQRF.jpg" audio-track="por" description="YOLO S01E02 — Infantil e Animação.",YOLO S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1959633.mp4
+#EXTINF:0 type="video" tvg-name="YOLO S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7l8xIYt4EpUBdbCG98aVL5tDTdw.jpg" audio-track="por" description="YOLO S01E03 — Infantil e Animação.",YOLO S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1959634.mp4
+#EXTINF:0 type="video" tvg-name="YOLO S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/gjt8zuOopBYBiDngr0oEMqty3Og.jpg" audio-track="por" description="YOLO S01E04 — Infantil e Animação.",YOLO S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1959635.mp4
+#EXTINF:0 type="video" tvg-name="YOLO S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/w438J2MB2B7a4x7e3pZFASehAe1.jpg" audio-track="por" description="YOLO S01E05 — Infantil e Animação.",YOLO S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1959636.mp4

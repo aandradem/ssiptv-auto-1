@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Arcane S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/g7dMkFJvJECDYoL0TRzGQCfF3xD.jpg" audio-track="por" description="Arcane S01E01 — Infantil e Animação.",Arcane S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856040.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/1uubdoW7nPtpYS6T59COLEKDB7A.jpg" audio-track="por" description="Arcane S01E02 — Infantil e Animação.",Arcane S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856042.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zCc7AEH53aH8r61F5f9DkIQGeZC.jpg" audio-track="por" description="Arcane S01E03 — Infantil e Animação.",Arcane S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856043.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/b0EGdWDOFxbhaGwlJ11vO2h0az6.jpg" audio-track="por" description="Arcane S01E04 — Infantil e Animação.",Arcane S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856045.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/72Ti7nTKEAPgx4VSggb1ksl31rm.jpg" audio-track="por" description="Arcane S01E05 — Infantil e Animação.",Arcane S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856046.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sPpQYLgoSZ8UXai20CSEABG9rFz.jpg" audio-track="por" description="Arcane S01E06 — Infantil e Animação.",Arcane S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856048.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/ieYvkXKqOuIYcBps7COg8w6rJyN.jpg" audio-track="por" description="Arcane S01E07 — Infantil e Animação.",Arcane S01E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856049.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/vYIBscxveNMkxFNTcPZ6YoF6fdU.jpg" audio-track="por" description="Arcane S01E08 — Infantil e Animação.",Arcane S01E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856051.mp4
+#EXTINF:0 type="video" tvg-name="Arcane S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/3mSWRynTvvE2IYJ6sI47m8V77Jq.jpg" audio-track="por" description="Arcane S01E09 — Infantil e Animação.",Arcane S01E09
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1856052.mp4

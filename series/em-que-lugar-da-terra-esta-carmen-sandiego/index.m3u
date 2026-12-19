@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vXgsHqO6czzKnpXsIqy6shkwCko.jpg" description="Em que lugar da Terra esta Carmen Sandiego - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/em-que-lugar-da-terra-esta-carmen-sandiego/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vXgsHqO6czzKnpXsIqy6shkwCko.jpg" description="Em que lugar da Terra esta Carmen Sandiego - Temporada 02 (8 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/em-que-lugar-da-terra-esta-carmen-sandiego/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vXgsHqO6czzKnpXsIqy6shkwCko.jpg" description="Em que lugar da Terra esta Carmen Sandiego - Temporada 03 (9 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/em-que-lugar-da-terra-esta-carmen-sandiego/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vXgsHqO6czzKnpXsIqy6shkwCko.jpg" description="Em que lugar da Terra esta Carmen Sandiego - Temporada 04 (9 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/em-que-lugar-da-terra-esta-carmen-sandiego/temporada-04.m3u

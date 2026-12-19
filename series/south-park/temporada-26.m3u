@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="South Park S26E01" tvg-logo="https://image.tmdb.org/t/p/w300/bq0wXlSJfn1egIe6WFrjHG7noc1.jpg" audio-track="por" description="South Park S26E01 — Infantil e Animação.",South Park S26E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967230.mp4
+#EXTINF:0 type="video" tvg-name="South Park S26E02" tvg-logo="https://image.tmdb.org/t/p/w300/yPh6XElpM7MI6GhgCwVu8B5SqEF.jpg" audio-track="por" description="South Park S26E02 — Infantil e Animação.",South Park S26E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967231.mp4
+#EXTINF:0 type="video" tvg-name="South Park S26E03" tvg-logo="https://image.tmdb.org/t/p/w300/fiSlUZXrKROyZ29cNOBE2gGSgHS.jpg" audio-track="por" description="South Park S26E03 — Infantil e Animação.",South Park S26E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967232.mp4
+#EXTINF:0 type="video" tvg-name="South Park S26E04" tvg-logo="https://image.tmdb.org/t/p/w300/uB8a8agpPwmHVFFpMVhloCOX4WN.jpg" audio-track="por" description="South Park S26E04 — Infantil e Animação.",South Park S26E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967233.mp4
+#EXTINF:0 type="video" tvg-name="South Park S26E05" tvg-logo="https://image.tmdb.org/t/p/w300/b4JoHQhCdm9ZxIHjgdrPBwp1rqZ.jpg" audio-track="por" description="South Park S26E05 — Infantil e Animação.",South Park S26E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967234.mp4
+#EXTINF:0 type="video" tvg-name="South Park S26E06" tvg-logo="https://image.tmdb.org/t/p/w300/4gD7EPUld7GBGa6vSqaj8ImyUb7.jpg" audio-track="por" description="South Park S26E06 — Infantil e Animação.",South Park S26E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967235.mp4

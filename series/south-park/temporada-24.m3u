@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="South Park S24E00" tvg-logo="https://image.tmdb.org/t/p/w500//ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg" audio-track="por" description="South Park S24E00 — Infantil e Animação.",South Park S24E00
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967221.mp4
+#EXTINF:0 type="video" tvg-name="South Park S24E01" tvg-logo="https://image.tmdb.org/t/p/w300/paSznMWSqKapPaz0OtjFubdRYcN.jpg" audio-track="por" description="South Park S24E01 — Infantil e Animação.",South Park S24E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967222.mp4
+#EXTINF:0 type="video" tvg-name="South Park S24E02" tvg-logo="https://image.tmdb.org/t/p/w300/b8M1G78J3U6MH3cwMNal8qfROJY.jpg" audio-track="por" description="South Park S24E02 — Infantil e Animação.",South Park S24E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967223.mp4

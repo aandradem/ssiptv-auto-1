@@ -1,5 +1,5 @@
 #EXTM3U size="Big" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="Toda a base agregada (60626 itens).",Índice Geral (Toda a Base)
+#EXTINF:0 type="playlist" description="Toda a base agregada (91851 itens).",Índice Geral (Toda a Base)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/indice_geral.m3u
 #EXTINF:0 type="playlist" description="Canais separados por bloco (62).",Canais ao Vivo (Por Bloco)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/canais_blocos.m3u
@@ -9,9 +9,9 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/categorias
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes_por_ano.m3u
 #EXTINF:0 type="playlist" description="Filmes por qualidade/áudio/tags.",Filmes (Por Tags)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/filmes_por_tag.m3u
-#EXTINF:0 type="playlist" description="Séries por plataforma (2).",Séries por Streaming
+#EXTINF:0 type="playlist" description="Séries por plataforma (4).",Séries por Streaming
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_por_streaming.m3u
-#EXTINF:0 type="playlist" description="Séries por categoria (3).",Séries por Categoria
+#EXTINF:0 type="playlist" description="Séries por categoria (4).",Séries por Categoria
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_categorias.m3u
-#EXTINF:0 type="playlist" description="Novelas separadas (252 títulos).",Novelas
+#EXTINF:0 type="playlist" description="Novelas separadas (253 títulos).",Novelas
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/novelas_index.m3u

@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lN8rVsmC9sPelh0H6M0IWaTki44.jpg" description="Grizzy e os Lemmings - Temporada 01 (78 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/grizzy-e-os-lemmings/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lN8rVsmC9sPelh0H6M0IWaTki44.jpg" description="Grizzy e os Lemmings - Temporada 02 (78 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/grizzy-e-os-lemmings/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lN8rVsmC9sPelh0H6M0IWaTki44.jpg" description="Grizzy e os Lemmings - Temporada 03 (78 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/grizzy-e-os-lemmings/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lN8rVsmC9sPelh0H6M0IWaTki44.jpg" description="Grizzy e os Lemmings - Temporada 04 (78 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/grizzy-e-os-lemmings/temporada-04.m3u

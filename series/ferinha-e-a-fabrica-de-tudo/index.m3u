@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pc9XluB6YoChcHW9ORyFkZ32tVr.jpg" description="Ferinha e a Fábrica de Tudo - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ferinha-e-a-fabrica-de-tudo/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/pc9XluB6YoChcHW9ORyFkZ32tVr.jpg" description="Ferinha e a Fábrica de Tudo - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ferinha-e-a-fabrica-de-tudo/temporada-02.m3u

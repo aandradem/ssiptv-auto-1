@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="ONI: A Lenda do Deus do Trovão S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8rDsaIr0efrsjAqTvNyJ3dv7Aft.jpg" audio-track="por" description="ONI: A Lenda do Deus do Trovão S01E01 — Infantil e Animação.",ONI: A Lenda do Deus do Trovão S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1924369.mp4
+#EXTINF:0 type="video" tvg-name="ONI: A Lenda do Deus do Trovão S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/vYE2itwUZqL7dl3Ds9qk9Uke7DZ.jpg" audio-track="por" description="ONI: A Lenda do Deus do Trovão S01E02 — Infantil e Animação.",ONI: A Lenda do Deus do Trovão S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1924370.mp4
+#EXTINF:0 type="video" tvg-name="ONI: A Lenda do Deus do Trovão S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/zQ5HgsjZdbBUnqnCfO7jr8p1iCn.jpg" audio-track="por" description="ONI: A Lenda do Deus do Trovão S01E03 — Infantil e Animação.",ONI: A Lenda do Deus do Trovão S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1924371.mp4
+#EXTINF:0 type="video" tvg-name="ONI: A Lenda do Deus do Trovão S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/69WvEBzeAlOwmtlfuKFkXemVVN6.jpg" audio-track="por" description="ONI: A Lenda do Deus do Trovão S01E04 — Infantil e Animação.",ONI: A Lenda do Deus do Trovão S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1924372.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Victor S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/4aRptoDSwXX2oiEqJfmmJtLhjcX.jpg" audio-track="por" description="Victor S03E01 — Infantil e Animação.",Victor S03E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398715.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/3iqvFr9LXui6mZnFn0MezFNT8ez.jpg" audio-track="por" description="Victor S03E02 — Infantil e Animação.",Victor S03E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398716.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/kxX4Vh55eKctKlXYL1mgBf8jI4I.jpg" audio-track="por" description="Victor S03E03 — Infantil e Animação.",Victor S03E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398717.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/cZOxrpiSp2Bm5XyWCHHWSfQ9yb0.jpg" audio-track="por" description="Victor S03E04 — Infantil e Animação.",Victor S03E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398718.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/fKqRmdgAmfSQjYsaG3zCl2Ama0x.jpg" audio-track="por" description="Victor S03E05 — Infantil e Animação.",Victor S03E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398719.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/d00vr9cmraNbRuixuX4f2xmLZm.jpg" audio-track="por" description="Victor S03E06 — Infantil e Animação.",Victor S03E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398720.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/zCeEnMGagJCkN3EJ077ApIQPaAU.jpg" audio-track="por" description="Victor S03E07 — Infantil e Animação.",Victor S03E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398721.mp4
+#EXTINF:0 type="video" tvg-name="Victor S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/y3sYC5KZAaDv5OUnPI6RTBHBuAC.jpg" audio-track="por" description="Victor S03E08 — Infantil e Animação.",Victor S03E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2398363.mp4

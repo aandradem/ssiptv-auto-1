@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Pequeno Scooby Doo S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/uyFcjQp8moMiwpEUKJZgp8BfnWh.jpg" audio-track="por" description="O Pequeno Scooby Doo S03E01 — Infantil e Animação.",O Pequeno Scooby Doo S03E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2010618.mp4
+#EXTINF:0 type="video" tvg-name="O Pequeno Scooby Doo S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/A4vRpzjcwGDEd5JS4aoeFg6RItV.jpg" audio-track="por" description="O Pequeno Scooby Doo S03E02 — Infantil e Animação.",O Pequeno Scooby Doo S03E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2010619.mp4
+#EXTINF:0 type="video" tvg-name="O Pequeno Scooby Doo S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/Y2upmmQa4nCewSklNHqUuciIzq.jpg" audio-track="por" description="O Pequeno Scooby Doo S03E03 — Infantil e Animação.",O Pequeno Scooby Doo S03E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/2010620.mp4

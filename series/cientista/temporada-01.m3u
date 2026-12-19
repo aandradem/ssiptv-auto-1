@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/4nJVaq2ocf9hnqC3GuFMPs0BYw4.jpg" audio-track="por" description="cientista S01E01 — Infantil e Animação.",cientista S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898635.mp4
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cSxPZ0f4KdhsWDRsNBp2JHpsMAn.jpg" audio-track="por" description="cientista S01E02 — Infantil e Animação.",cientista S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898636.mp4
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/geMSDRRuNb8e1c9iqEqMdPy13Rj.jpg" audio-track="por" description="cientista S01E03 — Infantil e Animação.",cientista S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898637.mp4
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/sA4f87v0MjfUpFCQTPstpKU7RuT.jpg" audio-track="por" description="cientista S01E04 — Infantil e Animação.",cientista S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898638.mp4
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/i3XQcwQHiI1xdHfRs1pto4V6Voj.jpg" audio-track="por" description="cientista S01E05 — Infantil e Animação.",cientista S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898639.mp4
+#EXTINF:0 type="video" tvg-name="Ada Batista, cientista S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/qBTeTNke7pHyQDW93Apk4HJnj24.jpg" audio-track="por" description="cientista S01E06 — Infantil e Animação.",cientista S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1898640.mp4

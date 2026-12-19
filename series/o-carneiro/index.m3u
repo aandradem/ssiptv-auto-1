@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/c4Dykcu1Dmqw2nAt42nobk8ZXRe.jpg" description="o Carneiro - Temporada 01 (40 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-carneiro/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/c4Dykcu1Dmqw2nAt42nobk8ZXRe.jpg" description="o Carneiro - Temporada 02 (40 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-carneiro/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/c4Dykcu1Dmqw2nAt42nobk8ZXRe.jpg" description="o Carneiro - Temporada 03 (20 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-carneiro/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/c4Dykcu1Dmqw2nAt42nobk8ZXRe.jpg" description="o Carneiro - Temporada 04 (27 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-carneiro/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/c4Dykcu1Dmqw2nAt42nobk8ZXRe.jpg" description="o Carneiro - Temporada 05 (20 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-carneiro/temporada-05.m3u

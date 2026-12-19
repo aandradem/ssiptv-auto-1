@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hJe0qhs24IILduQYxsyRWpWI4KN.jpg" description="Cuphead: A Série - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cuphead-a-serie/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hJe0qhs24IILduQYxsyRWpWI4KN.jpg" description="Cuphead: A Série - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cuphead-a-serie/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hJe0qhs24IILduQYxsyRWpWI4KN.jpg" description="Cuphead: A Série - Temporada 03 (11 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cuphead-a-serie/temporada-03.m3u

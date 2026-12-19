@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="South Park S28E01" tvg-logo="https://image.tmdb.org/t/p/w300/uDBALP5majTX7HzQRC8NhIuVqhr.jpg" audio-track="por" description="South Park S28E01 — Infantil e Animação.",South Park S28E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967241.mp4
+#EXTINF:0 type="video" tvg-name="South Park S28E02" tvg-logo="https://image.tmdb.org/t/p/w300/xtnpWCqvYfU6RWszHMAXouGkesO.jpg" audio-track="por" description="South Park S28E02 — Infantil e Animação.",South Park S28E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967242.mp4
+#EXTINF:0 type="video" tvg-name="South Park S28E03" tvg-logo="https://image.tmdb.org/t/p/w300/uycmvin8xErvF5CBxNda4VOCoYu.jpg" audio-track="por" description="South Park S28E03 — Infantil e Animação.",South Park S28E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967243.mp4
+#EXTINF:0 type="video" tvg-name="South Park S28E04" tvg-logo="https://image.tmdb.org/t/p/w300/bOBHrO1crVQ9PErpjfvLaugB18L.jpg" audio-track="por" description="South Park S28E04 — Infantil e Animação.",South Park S28E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967244.mp4
+#EXTINF:0 type="video" tvg-name="South Park S28E05" tvg-logo="https://image.tmdb.org/t/p/w300/6XUCxqs7eejaVz4zxJlJTIA9wy0.jpg" audio-track="por" description="South Park S28E05 — Infantil e Animação.",South Park S28E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1967245.mp4

@@ -1,5 +1,9 @@
 #EXTM3U size="Medium" background="#0d0d0d"
 #EXTINF:0 type="playlist" description=" (1 títulos).",
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/geral.m3u
-#EXTINF:0 type="playlist" description="Outras Plataformas (2 títulos).",Outras Plataformas
+#EXTINF:0 type="playlist" description="Disney+ (1 títulos).",Disney+
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/disney.m3u
+#EXTINF:0 type="playlist" description="Star+ (12 títulos).",Star+
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/star.m3u
+#EXTINF:0 type="playlist" description="Outras Plataformas (678 títulos).",Outras Plataformas
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/outras-plataformas.m3u

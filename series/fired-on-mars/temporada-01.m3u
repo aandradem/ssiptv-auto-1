@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gZApkATILqYuQjiPeWsH1DIVlnC.jpg" audio-track="por" description="Fired on Mars S01E01 — Infantil e Animação.",Fired on Mars S01E01
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912157.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/t5RjsTxPjpZfN2OpuAyrvNFv1AT.jpg" audio-track="por" description="Fired on Mars S01E02 — Infantil e Animação.",Fired on Mars S01E02
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912158.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rHhjPqhWdB9DBlbXON8YbOuURXu.jpg" audio-track="por" description="Fired on Mars S01E03 — Infantil e Animação.",Fired on Mars S01E03
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912159.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tLp3BMCTl0k1nj6LIKzuWFIli8H.jpg" audio-track="por" description="Fired on Mars S01E04 — Infantil e Animação.",Fired on Mars S01E04
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912160.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/c4EsiXtn8ZGNISTRRG9BoVh2ft9.jpg" audio-track="por" description="Fired on Mars S01E05 — Infantil e Animação.",Fired on Mars S01E05
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912161.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/tFtXAiK8Jm8smoz3yt9ZlHyUoUy.jpg" audio-track="por" description="Fired on Mars S01E06 — Infantil e Animação.",Fired on Mars S01E06
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912162.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/mNCICcxo8Gbs4V6E6dlDAHrsDbL.jpg" audio-track="por" description="Fired on Mars S01E07 — Infantil e Animação.",Fired on Mars S01E07
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912163.mp4
+#EXTINF:0 type="video" tvg-name="Fired on Mars S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/iqfny9xhO0KnrrHUffvOPcdT2lF.jpg" audio-track="por" description="Fired on Mars S01E08 — Infantil e Animação.",Fired on Mars S01E08
+#EXTGRP:Infantil e Animação
+http://zzzip.lat:80/series/65689527/29278256/1912164.mp4

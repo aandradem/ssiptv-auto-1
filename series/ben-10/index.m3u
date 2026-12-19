@@ -1,0 +1,9 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4d7l7pV2cj6ZD6IKRQSLg0VLZdq.jpg" description="Ben 10 - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ben-10/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4d7l7pV2cj6ZD6IKRQSLg0VLZdq.jpg" description="Ben 10 - Temporada 02 (13 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ben-10/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4d7l7pV2cj6ZD6IKRQSLg0VLZdq.jpg" description="Ben 10 - Temporada 03 (13 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ben-10/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4d7l7pV2cj6ZD6IKRQSLg0VLZdq.jpg" description="Ben 10 - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ben-10/temporada-04.m3u

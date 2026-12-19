@@ -1,5 +1,5 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="Novelas Atuais (251 títulos).",Novelas Atuais
+#EXTINF:0 type="playlist" description="Novelas Atuais (252 títulos).",Novelas Atuais
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/novelas_cats/novelas-atuais.m3u
 #EXTINF:0 type="playlist" description="Novelas Bíblicas (1 títulos).",Novelas Bíblicas
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/novelas_cats/novelas-biblicas.m3u

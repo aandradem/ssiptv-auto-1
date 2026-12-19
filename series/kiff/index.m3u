@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//h7xhJ1uWu7FurJ3W5iKzrfiPF3K.jpg" description="Kiff - Temporada 01 (30 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kiff/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//h7xhJ1uWu7FurJ3W5iKzrfiPF3K.jpg" description="Kiff - Temporada 02 (28 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kiff/temporada-02.m3u

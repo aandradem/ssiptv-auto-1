@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/2sGuvEJ8SfuM5oIJght1X5wLpLZ.jpg" description="Lilo e Stitch A Serie - Temporada 01 (39 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lilo-e-stitch-a-serie/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/2sGuvEJ8SfuM5oIJght1X5wLpLZ.jpg" description="Lilo e Stitch A Serie - Temporada 02 (26 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lilo-e-stitch-a-serie/temporada-02.m3u

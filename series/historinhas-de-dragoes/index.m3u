@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//pwAe79bXMfzjD4l4s2k1ZFXq8T2.jpg" description="Historinhas de Dragoes - Temporada 01 (79 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/historinhas-de-dragoes/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//pwAe79bXMfzjD4l4s2k1ZFXq8T2.jpg" description="Historinhas de Dragoes - Temporada 02 (47 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/historinhas-de-dragoes/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//pwAe79bXMfzjD4l4s2k1ZFXq8T2.jpg" description="Historinhas de Dragoes - Temporada 03 (27 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/historinhas-de-dragoes/temporada-03.m3u
