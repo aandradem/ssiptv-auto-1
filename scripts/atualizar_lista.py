@@ -27,7 +27,7 @@ M3U_FONTE_URL = os.getenv(
 ).strip()
 M3U_RESERVA_URL = os.getenv(
     "M3U_RESERVA_URL",
-    "http://zzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=ts",
+    "http://zzzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=ts",
 ).strip()
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
 MAX_TMDB_POR_EXECUCAO = int(os.getenv("MAX_TMDB_POR_EXECUCAO", "120"))
