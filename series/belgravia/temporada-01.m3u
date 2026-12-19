@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Belgravia S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/ZI76gvRVG5fX1HtrOgZDekRUwD.jpg" audio-track="por" description="Belgravia S01E01 — PRIME VIDEO.",Belgravia S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887084.mp4
+#EXTINF:0 type="video" tvg-name="Belgravia S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5020leHS8JciqMztrUmuDWdQvRF.jpg" audio-track="por" description="Belgravia S01E02 — PRIME VIDEO.",Belgravia S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887085.mp4
+#EXTINF:0 type="video" tvg-name="Belgravia S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rLoV2fEkaUMbHzXa5rymS849LDP.jpg" audio-track="por" description="Belgravia S01E03 — PRIME VIDEO.",Belgravia S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887087.mp4
+#EXTINF:0 type="video" tvg-name="Belgravia S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ayUabn7M8ElCUfCGye6ojT06AoY.jpg" audio-track="por" description="Belgravia S01E04 — PRIME VIDEO.",Belgravia S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887088.mp4
+#EXTINF:0 type="video" tvg-name="Belgravia S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/3UT3quAOdOHL9ofcdAg8Ae0cHQt.jpg" audio-track="por" description="Belgravia S01E05 — PRIME VIDEO.",Belgravia S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887089.mp4
+#EXTINF:0 type="video" tvg-name="Belgravia S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wRILVKT0Q86sHjEd5LmYGaPeyr0.jpg" audio-track="por" description="Belgravia S01E06 — PRIME VIDEO.",Belgravia S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1887091.mp4

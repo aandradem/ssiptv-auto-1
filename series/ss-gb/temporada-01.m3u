@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="SS GB S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1FglmnHciGkShqy3044q0LCtEu9.jpg" audio-track="por" description="SS GB S01E01 — PRIME VIDEO.",SS GB S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029536.mp4
+#EXTINF:0 type="video" tvg-name="SS GB S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/94X0XvEPRipLECcKJtGFmKWWyVq.jpg" audio-track="por" description="SS GB S01E02 — PRIME VIDEO.",SS GB S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029537.mp4
+#EXTINF:0 type="video" tvg-name="SS GB S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/mFVWeh5kNnD7Ki1VT5kQXwWCl8G.jpg" audio-track="por" description="SS GB S01E03 — PRIME VIDEO.",SS GB S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029538.mp4
+#EXTINF:0 type="video" tvg-name="SS GB S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zEEwmFTJHHDPJPFeQ6I6QN7Sn2N.jpg" audio-track="por" description="SS GB S01E04 — PRIME VIDEO.",SS GB S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029539.mp4
+#EXTINF:0 type="video" tvg-name="SS GB S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/u6dsPQqfkoIPQpwrc4sXSeb7BD7.jpg" audio-track="por" description="SS GB S01E05 — PRIME VIDEO.",SS GB S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029540.mp4
+#EXTINF:0 type="video" tvg-name="SS GB S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//sqybrp68wbUD6tyUz5IJhii00DL.jpg" audio-track="por" description="SS GB S01E06 — PRIME VIDEO.",SS GB S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2029541.mp4

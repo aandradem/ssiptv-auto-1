@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Maxton Hall O Mundo Entre Nos S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/sOnH09On7CYF714lT4KkX6eLb8e.jpg" audio-track="por" description="Maxton Hall O Mundo Entre Nos S03E01 — PRIME VIDEO.",Maxton Hall O Mundo Entre Nos S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2407468.mp4
+#EXTINF:0 type="video" tvg-name="Maxton Hall O Mundo Entre Nos S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/uTiVOIHIVYNeuDyMHWrQqEfXtMp.jpg" audio-track="por" description="Maxton Hall O Mundo Entre Nos S03E02 — PRIME VIDEO.",Maxton Hall O Mundo Entre Nos S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2407469.mp4
+#EXTINF:0 type="video" tvg-name="Maxton Hall O Mundo Entre Nos S03E03" tvg-logo="https://image.tmdb.org/t/p/w500//1zZYpO2CH0WmoIfldwPuAWKbB4F.jpg" audio-track="por" description="Maxton Hall O Mundo Entre Nos S03E03 — PRIME VIDEO.",Maxton Hall O Mundo Entre Nos S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2418777.mp4
+#EXTINF:0 type="video" tvg-name="Maxton Hall O Mundo Entre Nos S03E04" tvg-logo="https://image.tmdb.org/t/p/w500//1zZYpO2CH0WmoIfldwPuAWKbB4F.jpg" audio-track="por" description="Maxton Hall O Mundo Entre Nos S03E04 — PRIME VIDEO.",Maxton Hall O Mundo Entre Nos S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2418778.mp4

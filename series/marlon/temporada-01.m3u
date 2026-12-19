@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Marlon S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/40Vv5o0mQAAUOSaW0zyUoyEWd8M.jpg" audio-track="por" description="Marlon S01E01 — PRIME VIDEO.",Marlon S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984247.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hETETKgobJtrAHMz0jTmhURy9lu.jpg" audio-track="por" description="Marlon S01E02 — PRIME VIDEO.",Marlon S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984248.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3rtrQs5k1HyXwtztXXtwrmoHIGi.jpg" audio-track="por" description="Marlon S01E03 — PRIME VIDEO.",Marlon S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984249.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zSL27NKnC93AsS9diM35lqNvvEV.jpg" audio-track="por" description="Marlon S01E04 — PRIME VIDEO.",Marlon S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984250.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/d2h8vHlUgQFumPYIVMfRO1X1x64.jpg" audio-track="por" description="Marlon S01E05 — PRIME VIDEO.",Marlon S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984251.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/2ocLFPSR7g5aH6XsrHepQIui6yX.jpg" audio-track="por" description="Marlon S01E06 — PRIME VIDEO.",Marlon S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984252.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/xr2C6CSt4rDtBQfJ1w5wMVTJtuE.jpg" audio-track="por" description="Marlon S01E07 — PRIME VIDEO.",Marlon S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984253.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/q3DiSOQWvet21IMa9B6XU8EqPEM.jpg" audio-track="por" description="Marlon S01E08 — PRIME VIDEO.",Marlon S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984254.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/s6QYfyuADWdCy7sUObCysETMEoR.jpg" audio-track="por" description="Marlon S01E09 — PRIME VIDEO.",Marlon S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984255.mp4
+#EXTINF:0 type="video" tvg-name="Marlon S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/te5NMR2hsXQ5Hqf24bCE4dWnfxU.jpg" audio-track="por" description="Marlon S01E10 — PRIME VIDEO.",Marlon S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1984256.mp4

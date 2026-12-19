@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Red Light S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/s37AUCEmfqI3BoDansgKbMaqsV1.jpg" audio-track="por" description="Red Light S01E01 — PRIME VIDEO.",Red Light S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834331.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/b0V9VsvHFU9Ie43o92g7yjMjunB.jpg" audio-track="por" description="Red Light S01E02 — PRIME VIDEO.",Red Light S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834333.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/sVO4VVZFbi7jRIYhpJHj1ABReSi.jpg" audio-track="por" description="Red Light S01E03 — PRIME VIDEO.",Red Light S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834334.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/vgpBtASS7a213Wbo3lnuv1Bw9ZT.jpg" audio-track="por" description="Red Light S01E04 — PRIME VIDEO.",Red Light S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834336.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/x3BmbgQAdzDul9klWmomLwto5Z7.jpg" audio-track="por" description="Red Light S01E05 — PRIME VIDEO.",Red Light S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834337.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/plwWNwbPRMfradM03WNlrGhrIhz.jpg" audio-track="por" description="Red Light S01E06 — PRIME VIDEO.",Red Light S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834339.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/pfsud98tdcX9cAcDD1qn0wFW4Mw.jpg" audio-track="por" description="Red Light S01E07 — PRIME VIDEO.",Red Light S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834340.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/1LsHwkHUDY5nXffEQDwMvCxOfNn.jpg" audio-track="por" description="Red Light S01E08 — PRIME VIDEO.",Red Light S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834342.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/uazTsz5YSt8NnKREwsS93JwplT9.jpg" audio-track="por" description="Red Light S01E09 — PRIME VIDEO.",Red Light S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834343.mp4
+#EXTINF:0 type="video" tvg-name="Red Light S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/dkoA8sgdMySVnbkSvBWQpdejAMF.jpg" audio-track="por" description="Red Light S01E10 — PRIME VIDEO.",Red Light S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834345.mp4

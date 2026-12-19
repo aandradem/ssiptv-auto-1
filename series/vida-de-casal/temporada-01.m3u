@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/eik4XIkBec73S7eDYjm9AmferRx.jpg" audio-track="por" description="Vida de Casal S01E01 — PRIME VIDEO.",Vida de Casal S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829292.mp4
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/eAHT9jCR4tI0w46RG2dbNtv5w9e.jpg" audio-track="por" description="Vida de Casal S01E02 — PRIME VIDEO.",Vida de Casal S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829293.mp4
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/gqVFfWriSf3shbkI3MRqRZlMHF1.jpg" audio-track="por" description="Vida de Casal S01E03 — PRIME VIDEO.",Vida de Casal S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829295.mp4
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tw8IN2Djzn2VI9ubsWv6JdGKCEu.jpg" audio-track="por" description="Vida de Casal S01E04 — PRIME VIDEO.",Vida de Casal S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829296.mp4
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/xqUKmPyCrNusYUNqJrxNX5jyzoZ.jpg" audio-track="por" description="Vida de Casal S01E05 — PRIME VIDEO.",Vida de Casal S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829298.mp4
+#EXTINF:0 type="video" tvg-name="Vida de Casal S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/A9C0tMQbdCWCYTmgTR75q71HO8m.jpg" audio-track="por" description="Vida de Casal S01E06 — PRIME VIDEO.",Vida de Casal S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1829299.mp4

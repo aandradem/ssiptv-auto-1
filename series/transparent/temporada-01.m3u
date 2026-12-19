@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Transparent S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fkvZegumJYgEHGkwOjXY51iIT2y.jpg" audio-track="por" description="Transparent S01E01 — PRIME VIDEO.",Transparent S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852458.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/sbCE1zzUL8w4lPZGUEHHjq5pUlP.jpg" audio-track="por" description="Transparent S01E02 — PRIME VIDEO.",Transparent S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852460.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/tbCiBGLsfzbyg7dZNUApqNb8acU.jpg" audio-track="por" description="Transparent S01E03 — PRIME VIDEO.",Transparent S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852461.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/3G2NfS9j89bIVfYj6gk5iIuAUpm.jpg" audio-track="por" description="Transparent S01E04 — PRIME VIDEO.",Transparent S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852462.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mHBUEk9G418R7KBeiMlfgD8VvEL.jpg" audio-track="por" description="Transparent S01E05 — PRIME VIDEO.",Transparent S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852464.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/vsBwMKhcmEOAb3ym1MPhLHfg1MP.jpg" audio-track="por" description="Transparent S01E06 — PRIME VIDEO.",Transparent S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852465.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/xpsoIcK0WUySPBtcoq2QSdiSJLa.jpg" audio-track="por" description="Transparent S01E07 — PRIME VIDEO.",Transparent S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852467.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/tnW5zKkreiYsPiTKexNxb8OhBUR.jpg" audio-track="por" description="Transparent S01E08 — PRIME VIDEO.",Transparent S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852468.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/iWvjY8yIcmM6VbBuuohITq7xQv6.jpg" audio-track="por" description="Transparent S01E09 — PRIME VIDEO.",Transparent S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852470.mp4
+#EXTINF:0 type="video" tvg-name="Transparent S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/fwebBHR08USVmdIRVnlTHF1f6DL.jpg" audio-track="por" description="Transparent S01E10 — PRIME VIDEO.",Transparent S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1852471.mp4

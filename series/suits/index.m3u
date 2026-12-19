@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 02 (16 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 03 (16 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 04 (16 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 05 (16 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 06 (16 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 07 (16 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-07.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 08 (16 ep).",Temporada 08
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-08.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/e7BhlfSF2DHkTAbi7OGJes347PS.jpg" description="Suits - Temporada 09 (10 ep).",Temporada 09
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suits/temporada-09.m3u

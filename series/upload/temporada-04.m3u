@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Upload S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/2ySViv7Fu3zux1Ax8t2BVpWwsVu.jpg" audio-track="por" description="Upload S04E01 — PRIME VIDEO.",Upload S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2011551.mp4
+#EXTINF:0 type="video" tvg-name="Upload S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/rF6nyQa85ay2OLs2F1BZSGPXUqg.jpg" audio-track="por" description="Upload S04E02 — PRIME VIDEO.",Upload S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2011552.mp4
+#EXTINF:0 type="video" tvg-name="Upload S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/dDNMtkuLChWr8NrzRSIyuvRaW7s.jpg" audio-track="por" description="Upload S04E03 — PRIME VIDEO.",Upload S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2011553.mp4
+#EXTINF:0 type="video" tvg-name="Upload S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/1ejVmRfWFG0bWJTrCZtIH2EyKLu.jpg" audio-track="por" description="Upload S04E04 — PRIME VIDEO.",Upload S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2011554.mp4

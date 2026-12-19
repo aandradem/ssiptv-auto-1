@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Knuckles S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/oavAE9ENSwFXswiO5FozUREftzG.jpg" audio-track="por" description="Knuckles S01E01 — PRIME VIDEO.",Knuckles S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929556.mp4
+#EXTINF:0 type="video" tvg-name="Knuckles S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jV11mJfDdJOwMokzVyGHyjBFeiA.jpg" audio-track="por" description="Knuckles S01E02 — PRIME VIDEO.",Knuckles S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929557.mp4
+#EXTINF:0 type="video" tvg-name="Knuckles S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vNZH7P192kBz7sBXWch4JnRApkA.jpg" audio-track="por" description="Knuckles S01E03 — PRIME VIDEO.",Knuckles S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929558.mp4
+#EXTINF:0 type="video" tvg-name="Knuckles S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xItrifyZP2S1XDTnaPMZuzVmhg.jpg" audio-track="por" description="Knuckles S01E04 — PRIME VIDEO.",Knuckles S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929559.mp4
+#EXTINF:0 type="video" tvg-name="Knuckles S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/toxeVznzxqSDZPCtueUEGoR9gNE.jpg" audio-track="por" description="Knuckles S01E05 — PRIME VIDEO.",Knuckles S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929560.mp4
+#EXTINF:0 type="video" tvg-name="Knuckles S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/5s4QeTOwoLxn7X5pBIYApLt024Z.jpg" audio-track="por" description="Knuckles S01E06 — PRIME VIDEO.",Knuckles S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929561.mp4

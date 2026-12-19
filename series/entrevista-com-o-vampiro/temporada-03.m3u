@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E01" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E01 — PRIME VIDEO.",Entrevista com o Vampiro S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343688.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E02" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E02 — PRIME VIDEO.",Entrevista com o Vampiro S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343689.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E03" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E03 — PRIME VIDEO.",Entrevista com o Vampiro S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343690.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E04" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E04 — PRIME VIDEO.",Entrevista com o Vampiro S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343691.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E05" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E05 — PRIME VIDEO.",Entrevista com o Vampiro S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343692.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E06" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E06 — PRIME VIDEO.",Entrevista com o Vampiro S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343693.mp4
+#EXTINF:0 type="video" tvg-name="Entrevista com o Vampiro S03E07" tvg-logo="https://image.tmdb.org/t/p/w500//IXwje9xtS8fvXhS4DkKN6RuxTa.jpg" audio-track="por" description="Entrevista com o Vampiro S03E07 — PRIME VIDEO.",Entrevista com o Vampiro S03E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2343694.mp4

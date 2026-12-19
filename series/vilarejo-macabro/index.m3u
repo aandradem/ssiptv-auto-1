@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" description="Vilarejo Macabro - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vilarejo-macabro/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//l3amr8DNfvhszpTR7wzr3Rb3RM.jpg" description="Vilarejo Macabro - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vilarejo-macabro/temporada-02.m3u

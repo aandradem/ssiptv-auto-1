@@ -1,5 +1,5 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qbzGLgO5WBwozGbOaTWALKiTXq9.jpg" description="1 temp, 89 ep.",A Bíblia
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1rw8G6VKSBhZ8zXRlymUu6LMlm2.jpg" description="1 temp, 89 ep.",A Bíblia
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-biblia/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6D9foV1ZjzZfDtaJ84xe5vfIoB.jpg" description="1 temp, 80 ep.",A Caverna Encantada
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-caverna-encantada/index.m3u
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ale
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/alem-do-tempo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//gsJf1DufI9y19iQTsr1VwEgMtvY.jpg" description="1 temp, 155 ep.",Amor com Amor se Paga
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-com-amor-se-paga/index.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//k6J6s7vc7iW4kH8U6JJR8QZ9csh.jpg" description="1 temp, 125 ep.",Amor de Mãe
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/30uR8DWqHJ232naIaUaxHYNle2M.jpg" description="1 temp, 125 ep.",Amor de Mãe
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-de-mae/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qQMvPaT1RW8LAyIVkGW4yuuV0Pw.jpg" description="1 temp, 161 ep.",Amor Eterno Amor
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-eterno-amor/index.m3u
@@ -305,6 +305,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/nin
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/no-rancho-fundo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5YW1k4mFB17STW4jy9mLGwHe53m.jpg" description="1 temp, 154 ep.",Nos Tempos do Imperador
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/nos-tempos-do-imperador/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/608hmOjrNI2wQdTq6KNi7Npmn8n.jpg" description="1 temp, 8 ep.",Novela
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/novela/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zcevG4iwVe2D26G8gMxR6kUdAGC.jpg" description="1 temp, 160 ep.",Novo Mundo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/novo-mundo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//fQsnoRyA9Fd0Zw6AUldw4sxrYyR.jpg" description="1 temp, 215 ep.",O Beijo do Vampiro
@@ -399,6 +401,8 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/res
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rock-story/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//vBZqIEIW9gZ8sJchRUjQTA8Axeg.jpg" description="1 temp, 178 ep.",Roda de Fogo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/roda-de-fogo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/mNO9FBpPuIsO9t0p0FXFcJmio3Z.jpg" description="1 temp, 3 ep.",Roosevelt Um Capitulo na Historia Americana
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/roosevelt-um-capitulo-na-historia-americana/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wYJqiKSkIqHobqrPkvHS0Ze2nqk.jpg" description="1 temp, 209 ep.",Roque Santeiro
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/roque-santeiro/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wRCTXZ6z24akgCcFU3woJFYUTmi.jpg" description="1 temp, 1 ep.",Sadako: Capitulo Final (2019)

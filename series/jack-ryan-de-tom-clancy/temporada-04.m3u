@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/rkqLHRTMqJxxl7TcdFhLR1DthrT.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E01 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827902.mp4
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/gsS1hXiD6evcXMQKVn6rHb5hE82.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E02 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827904.mp4
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/1t90MgoLaaGnK0rOUdgcp5hfO2N.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E03 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827905.mp4
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/ddtwRFNUfAMSsvwD8Yz681bmk2P.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E04 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827907.mp4
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/ctzS6JwJl5dMUvqKIacE4f0lZiJ.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E05 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827908.mp4
+#EXTINF:0 type="video" tvg-name="Jack Ryan de Tom Clancy S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/ccuT8l42kGTjSGY4CChWHReYBzk.jpg" audio-track="por" description="Jack Ryan de Tom Clancy S04E06 — PRIME VIDEO.",Jack Ryan de Tom Clancy S04E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827910.mp4

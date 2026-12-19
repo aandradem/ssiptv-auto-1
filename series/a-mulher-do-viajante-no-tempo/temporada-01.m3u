@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/qhLpeg6rha5qGyYBLLquciv5yIa.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E01 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849226.mp4
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6eXVS1ScVWaKES7NlHcOF43BHTZ.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E02 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849227.mp4
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/pAZn5pawcWDAtxGNz8Ww0a2TXGd.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E03 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849229.mp4
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xTqA2dTIlf0z60ObTQBamdDa9f.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E04 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849230.mp4
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/trf9MCWIailJj3q3WvBLTyptCSz.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E05 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849232.mp4
+#EXTINF:0 type="video" tvg-name="A Mulher do Viajante no Tempo S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AtnJ99rtHSO6qLnxqxM8h49qHyy.jpg" audio-track="por" description="A Mulher do Viajante no Tempo S01E06 — PRIME VIDEO.",A Mulher do Viajante no Tempo S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1849233.mp4

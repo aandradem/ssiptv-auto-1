@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Assassino do Zodiaco S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hrkvvEN86CE3tzUNLyMJxO2nDaS.jpg" audio-track="por" description="Assassino do Zodiaco S01E01 — PRIME VIDEO.",Assassino do Zodiaco S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851304.mp4
+#EXTINF:0 type="video" tvg-name="Assassino do Zodiaco S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/k8WnGymwFpPVjZ83prYKRTcGn0y.jpg" audio-track="por" description="Assassino do Zodiaco S01E02 — PRIME VIDEO.",Assassino do Zodiaco S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851306.mp4
+#EXTINF:0 type="video" tvg-name="Assassino do Zodiaco S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/76xxyF7RyYSBZPTfE2UMOQcyP8F.jpg" audio-track="por" description="Assassino do Zodiaco S01E03 — PRIME VIDEO.",Assassino do Zodiaco S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851307.mp4
+#EXTINF:0 type="video" tvg-name="Assassino do Zodiaco S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7BLhqVvRRWIt8SEmbTDLpyDfUCa.jpg" audio-track="por" description="Assassino do Zodiaco S01E04 — PRIME VIDEO.",Assassino do Zodiaco S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851309.mp4
+#EXTINF:0 type="video" tvg-name="Assassino do Zodiaco S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ko1t0pzastxoa9NTiJ7dqTuMw1P.jpg" audio-track="por" description="Assassino do Zodiaco S01E05 — PRIME VIDEO.",Assassino do Zodiaco S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851310.mp4

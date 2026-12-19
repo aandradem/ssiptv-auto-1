@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Knightfall S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/4mXPNZfVC5TzxHfn9UNl3d9v4zs.jpg" audio-track="por" description="Knightfall S02E01 — PRIME VIDEO.",Knightfall S02E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033027.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/1sBqBcDQiZvTJbgpu4hlUpeRmlg.jpg" audio-track="por" description="Knightfall S02E02 — PRIME VIDEO.",Knightfall S02E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033028.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/ufjasm0QzVDYYBMx2aqD0pvhIrW.jpg" audio-track="por" description="Knightfall S02E03 — PRIME VIDEO.",Knightfall S02E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033029.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/3Au0JiRxUWVIo8lgAG669YXlCUj.jpg" audio-track="por" description="Knightfall S02E04 — PRIME VIDEO.",Knightfall S02E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033030.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/dHzi2PoVqxDxPkGoGXdhZgdiN4c.jpg" audio-track="por" description="Knightfall S02E05 — PRIME VIDEO.",Knightfall S02E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033031.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/ksflVtBLLMRGee6JCSx0priNl6u.jpg" audio-track="por" description="Knightfall S02E06 — PRIME VIDEO.",Knightfall S02E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033032.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/sWL7XDwYp2jCS9MSz0eS3faiFUC.jpg" audio-track="por" description="Knightfall S02E07 — PRIME VIDEO.",Knightfall S02E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033033.mp4
+#EXTINF:0 type="video" tvg-name="Knightfall S02E08" tvg-logo="https://image.tmdb.org/t/p/w300/8vckpMK9HgbDNZxmD5cBkR8cxyY.jpg" audio-track="por" description="Knightfall S02E08 — PRIME VIDEO.",Knightfall S02E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2033034.mp4

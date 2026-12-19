@@ -1,0 +1,40 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Helix S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/wCW77XtMlpQaRxOPgb9eCazVV4h.jpg" audio-track="por" description="Helix S01E01 — PRIME VIDEO.",Helix S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937709.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/wRrHK7Vnz4U4D2ijQg7FpwiwdYa.jpg" audio-track="por" description="Helix S01E02 — PRIME VIDEO.",Helix S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937710.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/moEADJk4SaQ1vzfgkv6J60xxjIW.jpg" audio-track="por" description="Helix S01E03 — PRIME VIDEO.",Helix S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937711.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/y0bANl6mf8Nr2800wJaSWyq0A2n.jpg" audio-track="por" description="Helix S01E04 — PRIME VIDEO.",Helix S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937712.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/j0bfC16tEQCIoWzY05ITaIPXrHk.jpg" audio-track="por" description="Helix S01E05 — PRIME VIDEO.",Helix S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937713.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/l2tfyjFIIz7674KyQtwDakKlSmZ.jpg" audio-track="por" description="Helix S01E06 — PRIME VIDEO.",Helix S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937714.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/zom0XWsd9RCwjECed4ZmSGTMbwD.jpg" audio-track="por" description="Helix S01E07 — PRIME VIDEO.",Helix S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937715.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/cARP6AKCZACC3AFyipCozIFdRgB.jpg" audio-track="por" description="Helix S01E08 — PRIME VIDEO.",Helix S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937716.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/kqsLLeRtGJwOVCQbqLnGcvvycBd.jpg" audio-track="por" description="Helix S01E09 — PRIME VIDEO.",Helix S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937717.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/xzpBlyvTOMRJ51xIeMla1SFqVSl.jpg" audio-track="por" description="Helix S01E10 — PRIME VIDEO.",Helix S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937718.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E11" tvg-logo="https://image.tmdb.org/t/p/w300/iErHxSLk2SHofUDMqw6k77E96H8.jpg" audio-track="por" description="Helix S01E11 — PRIME VIDEO.",Helix S01E11
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937719.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E12" tvg-logo="https://image.tmdb.org/t/p/w300/ePq5aB6n8aWYVozyKaiJ2uydavz.jpg" audio-track="por" description="Helix S01E12 — PRIME VIDEO.",Helix S01E12
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937720.mp4
+#EXTINF:0 type="video" tvg-name="Helix S01E13" tvg-logo="https://image.tmdb.org/t/p/w300/n0SZm2ZIwUH5DubiT8tCs41QRof.jpg" audio-track="por" description="Helix S01E13 — PRIME VIDEO.",Helix S01E13
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937721.mp4

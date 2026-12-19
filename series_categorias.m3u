@@ -5,5 +5,7 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cat
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/infantil-e-animacao.m3u
 #EXTINF:0 type="playlist" description="MISTÉRIO (1 títulos).",MISTÉRIO
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/misterio.m3u
+#EXTINF:0 type="playlist" description="PRIME VIDEO (787 títulos).",PRIME VIDEO
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/prime-video.m3u
 #EXTINF:0 type="playlist" description="THRILLER (1 títulos).",THRILLER
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_cats/thriller.m3u

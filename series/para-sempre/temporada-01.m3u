@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1ldBAl5icMuUV5IHHgLyTINtt9d.jpg" audio-track="por" description="Para Sempre S01E01 — PRIME VIDEO.",Para Sempre S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389118.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qErYmq7zzYD7gQX6Gn5liPPTbdk.jpg" audio-track="por" description="Para Sempre S01E02 — PRIME VIDEO.",Para Sempre S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389119.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/iCKWVM1uKrF5L5wXMQsFjE2q1l8.jpg" audio-track="por" description="Para Sempre S01E03 — PRIME VIDEO.",Para Sempre S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389120.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/tss1fqbW123tHImr2opFsPYch5A.jpg" audio-track="por" description="Para Sempre S01E04 — PRIME VIDEO.",Para Sempre S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389121.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yH94SRBjrDYRbdVtOaqQNnggcno.jpg" audio-track="por" description="Para Sempre S01E05 — PRIME VIDEO.",Para Sempre S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389122.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dpLexF1BdjU0B2pBP5nWmdLq3PP.jpg" audio-track="por" description="Para Sempre S01E06 — PRIME VIDEO.",Para Sempre S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389123.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/isrhqNTniPplAYAUdfwJFN6vAsq.jpg" audio-track="por" description="Para Sempre S01E07 — PRIME VIDEO.",Para Sempre S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389124.mp4
+#EXTINF:0 type="video" tvg-name="Para Sempre S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/8mBa8b0BwTFhKuul5vYTHcjZHQx.jpg" audio-track="por" description="Para Sempre S01E08 — PRIME VIDEO.",Para Sempre S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2389125.mp4

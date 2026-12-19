@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ilhas Selvagens S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/kwtjKCqoAsul13DEct2zRMlnpqo.jpg" audio-track="por" description="Ilhas Selvagens S01E01 — PRIME VIDEO.",Ilhas Selvagens S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828572.mp4
+#EXTINF:0 type="video" tvg-name="Ilhas Selvagens S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/j27WktY34YP9KRVPNNt8kmBMLKc.jpg" audio-track="por" description="Ilhas Selvagens S01E02 — PRIME VIDEO.",Ilhas Selvagens S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828573.mp4
+#EXTINF:0 type="video" tvg-name="Ilhas Selvagens S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/v7dpAgrR8NrZzjIWH78BlIcq5bK.jpg" audio-track="por" description="Ilhas Selvagens S01E03 — PRIME VIDEO.",Ilhas Selvagens S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828575.mp4
+#EXTINF:0 type="video" tvg-name="Ilhas Selvagens S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/prVasyTNRleafyj67soS0qYtUEf.jpg" audio-track="por" description="Ilhas Selvagens S01E04 — PRIME VIDEO.",Ilhas Selvagens S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828576.mp4
+#EXTINF:0 type="video" tvg-name="Ilhas Selvagens S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/sQSDWhNVLUDEOzilXQoKAnQxdkv.jpg" audio-track="por" description="Ilhas Selvagens S01E05 — PRIME VIDEO.",Ilhas Selvagens S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1828578.mp4

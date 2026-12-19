@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/l3bn8WhscCrnYoi33HyUkj5WbR8.jpg" audio-track="por" description="Turismo Selvagem S01E01 — PRIME VIDEO.",Turismo Selvagem S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827316.mp4
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/b0hTgVrjtHZkIPF45EGILmPXxWz.jpg" audio-track="por" description="Turismo Selvagem S01E02 — PRIME VIDEO.",Turismo Selvagem S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827318.mp4
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/h0Zs7BssDEMbGzdIA7hJTXDJa7t.jpg" audio-track="por" description="Turismo Selvagem S01E03 — PRIME VIDEO.",Turismo Selvagem S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827319.mp4
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/rJgnLpjJHk6CvhULD2Hbrk12FJR.jpg" audio-track="por" description="Turismo Selvagem S01E04 — PRIME VIDEO.",Turismo Selvagem S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827321.mp4
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/teuQmH1OGBCMLpzpwIvWjVYsReV.jpg" audio-track="por" description="Turismo Selvagem S01E05 — PRIME VIDEO.",Turismo Selvagem S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827322.mp4
+#EXTINF:0 type="video" tvg-name="Turismo Selvagem S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/9RCJL9mQ0LTZtuKCBWelWvaAUB3.jpg" audio-track="por" description="Turismo Selvagem S01E06 — PRIME VIDEO.",Turismo Selvagem S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1827324.mp4

@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Os Farad S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/1MZeVLxSRB6c2q2D8DRdGK1e0Aw.jpg" audio-track="por" description="Os Farad S01E01 — PRIME VIDEO.",Os Farad S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825865.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/p9aPlRLS4Cwkquw52lKzbxuF7t4.jpg" audio-track="por" description="Os Farad S01E02 — PRIME VIDEO.",Os Farad S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825866.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/b5e9V6H0UHDOLxlFN1vTZCtG3M9.jpg" audio-track="por" description="Os Farad S01E03 — PRIME VIDEO.",Os Farad S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825868.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/kNtHwoQmeFhCIyXCMKJffOgfCj5.jpg" audio-track="por" description="Os Farad S01E04 — PRIME VIDEO.",Os Farad S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825869.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/r7Hk1ydua62LpKkRaTIzRHtUJfy.jpg" audio-track="por" description="Os Farad S01E05 — PRIME VIDEO.",Os Farad S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825870.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/lRCiiwHWaONhL1IxArDBNpqQM1K.jpg" audio-track="por" description="Os Farad S01E06 — PRIME VIDEO.",Os Farad S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825872.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/sYYHtmA5fZHjykdXOF4eDADiINw.jpg" audio-track="por" description="Os Farad S01E07 — PRIME VIDEO.",Os Farad S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825873.mp4
+#EXTINF:0 type="video" tvg-name="Os Farad S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/6KR5Gt5vj1bEamOxDNLBDi6AOtA.jpg" audio-track="por" description="Os Farad S01E08 — PRIME VIDEO.",Os Farad S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1825875.mp4

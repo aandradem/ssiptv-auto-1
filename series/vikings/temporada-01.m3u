@@ -1,0 +1,28 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Vikings S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/7cuiE0fvDXnCyVbQ5EXHtIz2sAr.jpg" audio-track="por" description="Vikings S01E01 — PRIME VIDEO.",Vikings S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331703.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/5IN9TOLnqt9dpIC3h6xnmGNqZuz.jpg" audio-track="por" description="Vikings S01E02 — PRIME VIDEO.",Vikings S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331704.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/srvPbivGYPH0hpFA9rqsmDXnO2Z.jpg" audio-track="por" description="Vikings S01E03 — PRIME VIDEO.",Vikings S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331705.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/lmGxHLz8EExTSrN4e44g6wCnvyE.jpg" audio-track="por" description="Vikings S01E04 — PRIME VIDEO.",Vikings S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331706.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/yKgFdIa1D4X4koiNFzfxv4G5T4b.jpg" audio-track="por" description="Vikings S01E05 — PRIME VIDEO.",Vikings S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331707.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/kbcaeoP4vz6ggqFHKGPAtTBWCgr.jpg" audio-track="por" description="Vikings S01E06 — PRIME VIDEO.",Vikings S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331708.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tJFeOQIcK7BCBbMmGTqO9FF9noi.jpg" audio-track="por" description="Vikings S01E07 — PRIME VIDEO.",Vikings S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331709.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/z8sDwBSk48Al52CdA9u4vnPvWJQ.jpg" audio-track="por" description="Vikings S01E08 — PRIME VIDEO.",Vikings S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331710.mp4
+#EXTINF:0 type="video" tvg-name="Vikings S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/oyNW4u6DhkaF9m44RXo3Lwwc0WC.jpg" audio-track="por" description="Vikings S01E09 — PRIME VIDEO.",Vikings S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2331711.mp4

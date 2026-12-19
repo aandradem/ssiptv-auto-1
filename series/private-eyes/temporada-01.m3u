@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/k4Tw5kbIVZ4Weaekj5iB8zULOgq.jpg" audio-track="por" description="Private Eyes S01E01 — PRIME VIDEO.",Private Eyes S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929258.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/varT6O74nkQg7zuPyNS2WQN4gc1.jpg" audio-track="por" description="Private Eyes S01E02 — PRIME VIDEO.",Private Eyes S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929259.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7FlOntf6OoWryZFAjq0yZh8cygZ.jpg" audio-track="por" description="Private Eyes S01E03 — PRIME VIDEO.",Private Eyes S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929260.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/7rAL7HBbF8qenfYEufmXViZQfBN.jpg" audio-track="por" description="Private Eyes S01E04 — PRIME VIDEO.",Private Eyes S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929261.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/6VcXKwWYGqYz0xSv67l7zVHYrio.jpg" audio-track="por" description="Private Eyes S01E05 — PRIME VIDEO.",Private Eyes S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929262.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/s1s3VF5NMQRJcH9yU9kfJFer5ht.jpg" audio-track="por" description="Private Eyes S01E06 — PRIME VIDEO.",Private Eyes S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929263.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/j9824JkdSOI55OcTHvsTuQX16Zh.jpg" audio-track="por" description="Private Eyes S01E07 — PRIME VIDEO.",Private Eyes S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929264.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/z4ezopdvkgJLYLmIXqesTqugoDp.jpg" audio-track="por" description="Private Eyes S01E08 — PRIME VIDEO.",Private Eyes S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929265.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/hoQxpejY0tgBaza6olYI8Upfpxu.jpg" audio-track="por" description="Private Eyes S01E09 — PRIME VIDEO.",Private Eyes S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929266.mp4
+#EXTINF:0 type="video" tvg-name="Private Eyes S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/7IhMMQr32Wtza4B7p78C7mmBzeO.jpg" audio-track="por" description="Private Eyes S01E10 — PRIME VIDEO.",Private Eyes S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1929267.mp4

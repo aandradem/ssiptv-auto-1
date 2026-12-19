@@ -1,0 +1,37 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="The Expanse S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/h6sFPmgQO1YDwiJKacCodtNVgze.jpg" audio-track="por" description="The Expanse S03E01 — PRIME VIDEO.",The Expanse S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031692.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/m3H4TZLBtxgiKQi5QSs73KzlrS6.jpg" audio-track="por" description="The Expanse S03E02 — PRIME VIDEO.",The Expanse S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031693.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/3k8GKJQjGUOqCJCUiGdOsrWa3Pv.jpg" audio-track="por" description="The Expanse S03E03 — PRIME VIDEO.",The Expanse S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031694.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/9MuriDpo8to5RSEDdDsEx5IMJGa.jpg" audio-track="por" description="The Expanse S03E04 — PRIME VIDEO.",The Expanse S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031695.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/cx9BYoZteQIuSG7k0IeNk76ZPwo.jpg" audio-track="por" description="The Expanse S03E05 — PRIME VIDEO.",The Expanse S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031696.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/8lNtU8ZowPe07B5xdVHGZDv8qyr.jpg" audio-track="por" description="The Expanse S03E06 — PRIME VIDEO.",The Expanse S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031697.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E07" tvg-logo="https://image.tmdb.org/t/p/w300/sj3mQMJmV0MFukdTeSYa0lUDzNT.jpg" audio-track="por" description="The Expanse S03E07 — PRIME VIDEO.",The Expanse S03E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031698.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E08" tvg-logo="https://image.tmdb.org/t/p/w300/vZQhZwYBtk9ITRP4cWWA77uC25N.jpg" audio-track="por" description="The Expanse S03E08 — PRIME VIDEO.",The Expanse S03E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031699.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E09" tvg-logo="https://image.tmdb.org/t/p/w300/c5H1GubNA2Zrq0M6tBER4YzK2jY.jpg" audio-track="por" description="The Expanse S03E09 — PRIME VIDEO.",The Expanse S03E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031700.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E10" tvg-logo="https://image.tmdb.org/t/p/w300/jCpRBsRBbKyEnF92kUABaWuZLvG.jpg" audio-track="por" description="The Expanse S03E10 — PRIME VIDEO.",The Expanse S03E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031701.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E11" tvg-logo="https://image.tmdb.org/t/p/w300/8xt6KnC9IP6pWUGD8mJlQMoJffk.jpg" audio-track="por" description="The Expanse S03E11 — PRIME VIDEO.",The Expanse S03E11
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031702.mp4
+#EXTINF:0 type="video" tvg-name="The Expanse S03E12" tvg-logo="https://image.tmdb.org/t/p/w300/shCp0lAR2xh6NTfl381EFk2McG0.jpg" audio-track="por" description="The Expanse S03E12 — PRIME VIDEO.",The Expanse S03E12
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2031703.mp4

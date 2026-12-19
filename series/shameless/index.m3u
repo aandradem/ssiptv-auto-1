@@ -1,0 +1,23 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 01 (12 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 02 (12 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 03 (12 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 04 (12 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 05 (12 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-05.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 06 (12 ep).",Temporada 06
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-06.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 07 (12 ep).",Temporada 07
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-07.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 08 (12 ep).",Temporada 08
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-08.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 09 (14 ep).",Temporada 09
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-09.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 10 (12 ep).",Temporada 10
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-10.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg" description="Shameless - Temporada 11 (12 ep).",Temporada 11
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/shameless/temporada-11.m3u

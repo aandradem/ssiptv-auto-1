@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fQZz58bKGWr7gh37G6gIljcvwyb.jpg" audio-track="por" description="Citadel Diana S01E01 — PRIME VIDEO.",Citadel Diana S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822292.mp4
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9gFXm9OKSERnpnvQQa55xYPMooX.jpg" audio-track="por" description="Citadel Diana S01E02 — PRIME VIDEO.",Citadel Diana S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822293.mp4
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/vXjQuftUlWfbDpqDhuAnxkoeE6I.jpg" audio-track="por" description="Citadel Diana S01E03 — PRIME VIDEO.",Citadel Diana S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822295.mp4
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pqdcBZV6FYqTZd9J3es83rILLbi.jpg" audio-track="por" description="Citadel Diana S01E04 — PRIME VIDEO.",Citadel Diana S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822296.mp4
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/jwh16a10blfYTkXjgTPYcHDjYyN.jpg" audio-track="por" description="Citadel Diana S01E05 — PRIME VIDEO.",Citadel Diana S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822298.mp4
+#EXTINF:0 type="video" tvg-name="Citadel Diana S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/51N91s7MQ4ZImtCTeJJMEsw1H3P.jpg" audio-track="por" description="Citadel Diana S01E06 — PRIME VIDEO.",Citadel Diana S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1822299.mp4

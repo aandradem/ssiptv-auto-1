@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gPekgRbLEOtLlcxmEEAIsllllA1.jpg" audio-track="por" description="O Golpe do Amor S01E01 — PRIME VIDEO.",O Golpe do Amor S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028901.mp4
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/eZg8CD9ySWTEPmyMQdTwxdKWWJm.jpg" audio-track="por" description="O Golpe do Amor S01E02 — PRIME VIDEO.",O Golpe do Amor S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028902.mp4
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ala8DqFE92ypip5uYojh2PUQCGf.jpg" audio-track="por" description="O Golpe do Amor S01E03 — PRIME VIDEO.",O Golpe do Amor S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028903.mp4
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/xF9sNPAYIjiY3EZ6w8omO3tq4Zc.jpg" audio-track="por" description="O Golpe do Amor S01E04 — PRIME VIDEO.",O Golpe do Amor S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028904.mp4
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qlMLybvV36J6SblFaTSF4rbw4yv.jpg" audio-track="por" description="O Golpe do Amor S01E05 — PRIME VIDEO.",O Golpe do Amor S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028905.mp4
+#EXTINF:0 type="video" tvg-name="O Golpe do Amor S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/x2j2dZ0u2lubmzEma5yGAXiEtK2.jpg" audio-track="por" description="O Golpe do Amor S01E06 — PRIME VIDEO.",O Golpe do Amor S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2028906.mp4

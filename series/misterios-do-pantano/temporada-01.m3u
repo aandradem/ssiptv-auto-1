@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fMrlchZQqEPdnnGe60K8ywM1sU4.jpg" audio-track="por" description="Misterios do Pantano S01E01 — PRIME VIDEO.",Misterios do Pantano S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851183.mp4
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ycr3RT8WIknPSVjK5OkSCt9TiBQ.jpg" audio-track="por" description="Misterios do Pantano S01E02 — PRIME VIDEO.",Misterios do Pantano S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851184.mp4
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/egZ17rvF9zNak89FHWCj5R7YPld.jpg" audio-track="por" description="Misterios do Pantano S01E03 — PRIME VIDEO.",Misterios do Pantano S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851185.mp4
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/ekudPbhNWgMSLzeVcvCgUkm0Dpw.jpg" audio-track="por" description="Misterios do Pantano S01E04 — PRIME VIDEO.",Misterios do Pantano S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851187.mp4
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/wj4K5o3JDx93aydvRQ4l4ErQCCl.jpg" audio-track="por" description="Misterios do Pantano S01E05 — PRIME VIDEO.",Misterios do Pantano S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851188.mp4
+#EXTINF:0 type="video" tvg-name="Misterios do Pantano S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/dfAhCqfZSEdODNW6Yjr8rIpsS5y.jpg" audio-track="por" description="Misterios do Pantano S01E06 — PRIME VIDEO.",Misterios do Pantano S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1851190.mp4

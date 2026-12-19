@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="La Jauría S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/2DgRe2g4gAEvk7rqOcwTanV04CE.jpg" audio-track="por" description="La Jauría S01E01 — PRIME VIDEO.",La Jauría S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002488.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/syOlyFZGExCShxUVnd9xODMg2ue.jpg" audio-track="por" description="La Jauría S01E02 — PRIME VIDEO.",La Jauría S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002489.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fHT4KKueoNtoiYL0VNGSvxlxKT0.jpg" audio-track="por" description="La Jauría S01E03 — PRIME VIDEO.",La Jauría S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002490.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pHqROW6LPV72qBFTBZCdOaehb7C.jpg" audio-track="por" description="La Jauría S01E04 — PRIME VIDEO.",La Jauría S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002491.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/f7slDPkqqwHDn8E2x6XwaK0HOJ3.jpg" audio-track="por" description="La Jauría S01E05 — PRIME VIDEO.",La Jauría S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002492.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/whEtq9RDz0scXKK6O3ZOmsnaWsK.jpg" audio-track="por" description="La Jauría S01E06 — PRIME VIDEO.",La Jauría S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002493.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/6bu6lWHW5pquHqN4fOlI60dgBnp.jpg" audio-track="por" description="La Jauría S01E07 — PRIME VIDEO.",La Jauría S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002494.mp4
+#EXTINF:0 type="video" tvg-name="La Jauría S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/cdINpwO3Bjqvnr8nqpxWCUjwYMy.jpg" audio-track="por" description="La Jauría S01E08 — PRIME VIDEO.",La Jauría S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2002495.mp4

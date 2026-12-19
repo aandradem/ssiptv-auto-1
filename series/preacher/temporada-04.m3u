@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Preacher S04E01" tvg-logo="https://image.tmdb.org/t/p/w300/kwGCiyT433ZTtpJlUJG6oF4AQPS.jpg" audio-track="por" description="Preacher S04E01 — PRIME VIDEO.",Preacher S04E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974687.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E02" tvg-logo="https://image.tmdb.org/t/p/w300/zEupL7Dv1LjdytxB2WS1SccZAwA.jpg" audio-track="por" description="Preacher S04E02 — PRIME VIDEO.",Preacher S04E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974688.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E03" tvg-logo="https://image.tmdb.org/t/p/w300/taay4ALzPsWRXoaWSsBTlb3UP6q.jpg" audio-track="por" description="Preacher S04E03 — PRIME VIDEO.",Preacher S04E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974689.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E04" tvg-logo="https://image.tmdb.org/t/p/w300/mXKvx9i2bxVsoKwswWefopsGuZN.jpg" audio-track="por" description="Preacher S04E04 — PRIME VIDEO.",Preacher S04E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974690.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E05" tvg-logo="https://image.tmdb.org/t/p/w300/jmNygZtSXqck3g2NxHo3jqjmjyO.jpg" audio-track="por" description="Preacher S04E05 — PRIME VIDEO.",Preacher S04E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974691.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E06" tvg-logo="https://image.tmdb.org/t/p/w300/f8MxqBuB6jPJroPakP5RFmI2KCw.jpg" audio-track="por" description="Preacher S04E06 — PRIME VIDEO.",Preacher S04E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974692.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E07" tvg-logo="https://image.tmdb.org/t/p/w300/wwz39yGL4uxUTJaNchHcbg3olZ8.jpg" audio-track="por" description="Preacher S04E07 — PRIME VIDEO.",Preacher S04E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974693.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E08" tvg-logo="https://image.tmdb.org/t/p/w300/y4iPIa4FpZ4jpqtObOaT8vO3LKM.jpg" audio-track="por" description="Preacher S04E08 — PRIME VIDEO.",Preacher S04E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974694.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E09" tvg-logo="https://image.tmdb.org/t/p/w300/ir8LQ4qFrpE7dQ9ppuQYxqjQ23J.jpg" audio-track="por" description="Preacher S04E09 — PRIME VIDEO.",Preacher S04E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974695.mp4
+#EXTINF:0 type="video" tvg-name="Preacher S04E10" tvg-logo="https://image.tmdb.org/t/p/w300/kZ6l1FPqOMyB5R5y9DcnXyQkaP.jpg" audio-track="por" description="Preacher S04E10 — PRIME VIDEO.",Preacher S04E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1974696.mp4

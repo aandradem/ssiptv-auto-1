@@ -1,0 +1,22 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Hollywood S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/8qMkp6gRf0xYQcbxfQuSyTxGmLc.jpg" audio-track="por" description="Hollywood S01E01 — PRIME VIDEO.",Hollywood S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928095.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/zA2vjXYIj8nm8F5A2m9ClYy78ax.jpg" audio-track="por" description="Hollywood S01E02 — PRIME VIDEO.",Hollywood S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928096.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/d0LmmZfRZeTaVBlXsk94HIwb9OS.jpg" audio-track="por" description="Hollywood S01E03 — PRIME VIDEO.",Hollywood S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928097.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/olctnnHPVVBDldyd9Xul8OLUoUj.jpg" audio-track="por" description="Hollywood S01E04 — PRIME VIDEO.",Hollywood S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928098.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//sWc1nvCOrSUmbkMGv8NjQzEXyv5.jpg" audio-track="por" description="Hollywood S01E05 — PRIME VIDEO.",Hollywood S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928099.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/wGNvumnkZb8GQqCNwBS1WAr88M7.jpg" audio-track="por" description="Hollywood S01E06 — PRIME VIDEO.",Hollywood S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928100.mp4
+#EXTINF:0 type="video" tvg-name="Hollywood S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//sWc1nvCOrSUmbkMGv8NjQzEXyv5.jpg" audio-track="por" description="Hollywood S01E07 — PRIME VIDEO.",Hollywood S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1928101.mp4

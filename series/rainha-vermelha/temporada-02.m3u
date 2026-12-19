@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/Atx68nTdaz1eP3hjcjbn7drskQ1.jpg" audio-track="por" description="Rainha Vermelha S02E01 — PRIME VIDEO.",Rainha Vermelha S02E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394719.mp4
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E02" tvg-logo="https://image.tmdb.org/t/p/w300/6WSLBGHk3LIePf0CykYSv7O9bvN.jpg" audio-track="por" description="Rainha Vermelha S02E02 — PRIME VIDEO.",Rainha Vermelha S02E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394720.mp4
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E03" tvg-logo="https://image.tmdb.org/t/p/w300/rSQOA54E3gJDDO79fk4MbdAPTDT.jpg" audio-track="por" description="Rainha Vermelha S02E03 — PRIME VIDEO.",Rainha Vermelha S02E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394721.mp4
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/eCfMioLcVXIJXa3StHTamTikHde.jpg" audio-track="por" description="Rainha Vermelha S02E04 — PRIME VIDEO.",Rainha Vermelha S02E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394722.mp4
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/oiZgiVQo09EupT0I5ZRw5MVDKN0.jpg" audio-track="por" description="Rainha Vermelha S02E05 — PRIME VIDEO.",Rainha Vermelha S02E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394723.mp4
+#EXTINF:0 type="video" tvg-name="Rainha Vermelha S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/xYnIV0ObAQ1R4Yg9t2YURTtjKXv.jpg" audio-track="por" description="Rainha Vermelha S02E06 — PRIME VIDEO.",Rainha Vermelha S02E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2394724.mp4

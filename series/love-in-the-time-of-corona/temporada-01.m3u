@@ -1,0 +1,13 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Love in the Time of Corona S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/gPR7RhBZKVJ5O1B5KPSBDgoCHH6.jpg" audio-track="por" description="Love in the Time of Corona S01E01 — PRIME VIDEO.",Love in the Time of Corona S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936577.mp4
+#EXTINF:0 type="video" tvg-name="Love in the Time of Corona S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/e6EqGtel0aLaxyyEdX0oy0OEbLI.jpg" audio-track="por" description="Love in the Time of Corona S01E02 — PRIME VIDEO.",Love in the Time of Corona S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936578.mp4
+#EXTINF:0 type="video" tvg-name="Love in the Time of Corona S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/7oc81zceO1Ue7uqyanGSAFTphT5.jpg" audio-track="por" description="Love in the Time of Corona S01E03 — PRIME VIDEO.",Love in the Time of Corona S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936579.mp4
+#EXTINF:0 type="video" tvg-name="Love in the Time of Corona S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wPpWgnrrSsQt9vWxOeFo7wiFZ6W.jpg" audio-track="por" description="Love in the Time of Corona S01E04 — PRIME VIDEO.",Love in the Time of Corona S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936580.mp4

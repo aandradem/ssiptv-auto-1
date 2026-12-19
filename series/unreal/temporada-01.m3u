@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="UnREAL S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/kBe1tzHp27vl3q22TKG4ANdvxXm.jpg" audio-track="por" description="UnREAL S01E01 — PRIME VIDEO.",UnREAL S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036321.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2PyAOIizyxIFnQu8SYgOo6RPeoo.jpg" audio-track="por" description="UnREAL S01E02 — PRIME VIDEO.",UnREAL S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036322.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/3Cu8l1jyDtNEu5XaZMf0iJJ2OrB.jpg" audio-track="por" description="UnREAL S01E03 — PRIME VIDEO.",UnREAL S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036323.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/rAVnC08vOQk0gAu1Tiy4L34Dcin.jpg" audio-track="por" description="UnREAL S01E04 — PRIME VIDEO.",UnREAL S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036324.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/gKkVT2y0BvTVMeUjJuSM42TK2rQ.jpg" audio-track="por" description="UnREAL S01E05 — PRIME VIDEO.",UnREAL S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036325.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xEZ5TTAxhApUpAkHe7qAiwSBz4V.jpg" audio-track="por" description="UnREAL S01E06 — PRIME VIDEO.",UnREAL S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036326.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/yrEGuYcbPHjNrQDgxR8CA4e1Dx3.jpg" audio-track="por" description="UnREAL S01E07 — PRIME VIDEO.",UnREAL S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036327.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/jMFZK4MwzKQOPQQOpUeF5ViIai3.jpg" audio-track="por" description="UnREAL S01E08 — PRIME VIDEO.",UnREAL S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036328.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/lcWEqQGjcDgHfVss603Pxwkoxa9.jpg" audio-track="por" description="UnREAL S01E09 — PRIME VIDEO.",UnREAL S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036329.mp4
+#EXTINF:0 type="video" tvg-name="UnREAL S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/1Ftb8I4LiWdrtomqdyVOBxRc6WB.jpg" audio-track="por" description="UnREAL S01E10 — PRIME VIDEO.",UnREAL S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2036330.mp4

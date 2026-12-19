@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Agência S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/r0F3JvchFKSaB1ivppRBBhiT3L.jpg" audio-track="por" description="Agência S01E01 — PRIME VIDEO.",Agência S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832242.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/jKv3tKzKNnXz7TCLxyFIGm5mjN4.jpg" audio-track="por" description="Agência S01E02 — PRIME VIDEO.",Agência S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832243.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/aYgVTKRZ30aOLJcMjH6hNHLqNPo.jpg" audio-track="por" description="Agência S01E03 — PRIME VIDEO.",Agência S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832245.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/glJaLlWaLg8xFVsFULrBMG8FcK6.jpg" audio-track="por" description="Agência S01E04 — PRIME VIDEO.",Agência S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832246.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/mRlQxUDv0lisxzI0SG0ctD66Q7v.jpg" audio-track="por" description="Agência S01E05 — PRIME VIDEO.",Agência S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832248.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/sGQsV3DdHqzGCFloPgYMDHXA5nn.jpg" audio-track="por" description="Agência S01E06 — PRIME VIDEO.",Agência S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832249.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tIig8T4bVUyJwRVBE31GjrRDpE5.jpg" audio-track="por" description="Agência S01E07 — PRIME VIDEO.",Agência S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832251.mp4
+#EXTINF:0 type="video" tvg-name="Agência S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/fMIDt8BpwbdP31rP7EsYxf4rP2t.jpg" audio-track="por" description="Agência S01E08 — PRIME VIDEO.",Agência S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1832252.mp4

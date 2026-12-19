@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E01" tvg-logo="https://image.tmdb.org/t/p/w300/jo9EVn76DwXRKVAxtExDz6rBwab.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E01 — PRIME VIDEO.",La Brea: A Terra Perdida S03E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893335.mp4
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E02" tvg-logo="https://image.tmdb.org/t/p/w300/nilHHLwz5kBNdcmYgSYKNlRSq2x.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E02 — PRIME VIDEO.",La Brea: A Terra Perdida S03E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893336.mp4
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E03" tvg-logo="https://image.tmdb.org/t/p/w300/bCButzt2DiKv765tStkIGmktgN1.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E03 — PRIME VIDEO.",La Brea: A Terra Perdida S03E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893337.mp4
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E04" tvg-logo="https://image.tmdb.org/t/p/w300/36boxSViw5fL3QwWgwe82GRafoT.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E04 — PRIME VIDEO.",La Brea: A Terra Perdida S03E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893338.mp4
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E05" tvg-logo="https://image.tmdb.org/t/p/w300/nST2T5NpV9iE0KOh2DXYoaAyD2j.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E05 — PRIME VIDEO.",La Brea: A Terra Perdida S03E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893339.mp4
+#EXTINF:0 type="video" tvg-name="La Brea: A Terra Perdida S03E06" tvg-logo="https://image.tmdb.org/t/p/w300/3cNTpM9rK0yfSJaa9HMgelzJzUF.jpg" audio-track="por" description="La Brea: A Terra Perdida S03E06 — PRIME VIDEO.",La Brea: A Terra Perdida S03E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1893340.mp4

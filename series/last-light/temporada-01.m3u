@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Last Light S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/hGw57q8yJyft9f0aZbZ9XuEe8fb.jpg" audio-track="por" description="Last Light S01E01 — PRIME VIDEO.",Last Light S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1842977.mp4
+#EXTINF:0 type="video" tvg-name="Last Light S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/eYN81xCjUacMTwvU6Uw2sRdrh1f.jpg" audio-track="por" description="Last Light S01E02 — PRIME VIDEO.",Last Light S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1842979.mp4
+#EXTINF:0 type="video" tvg-name="Last Light S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/519SZxVHAv1b7trXjEw6yl99Z5O.jpg" audio-track="por" description="Last Light S01E03 — PRIME VIDEO.",Last Light S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1842980.mp4
+#EXTINF:0 type="video" tvg-name="Last Light S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/dTi1U59jRE7tzr6uIwCrYypo5h2.jpg" audio-track="por" description="Last Light S01E04 — PRIME VIDEO.",Last Light S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1842981.mp4
+#EXTINF:0 type="video" tvg-name="Last Light S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cM4EiRbGOTlFmgCyGGnDX4ASpH8.jpg" audio-track="por" description="Last Light S01E05 — PRIME VIDEO.",Last Light S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1842983.mp4

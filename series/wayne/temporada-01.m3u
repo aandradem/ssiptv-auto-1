@@ -1,0 +1,31 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Wayne S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pwpInCIfkDLHMTOae12e1mcjV6c.jpg" audio-track="por" description="Wayne S01E01 — PRIME VIDEO.",Wayne S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936842.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/9UJJPQUs0p5wKgmf332hkjjQKh6.jpg" audio-track="por" description="Wayne S01E02 — PRIME VIDEO.",Wayne S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936843.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/cUKif8KzhgNqbolW9YJbWDhOOIF.jpg" audio-track="por" description="Wayne S01E03 — PRIME VIDEO.",Wayne S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936844.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/zBYxTcD6BXCdOyctXO69ap73V8h.jpg" audio-track="por" description="Wayne S01E04 — PRIME VIDEO.",Wayne S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936845.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qldL4TLOFVBqXC9SVCXrS94csZF.jpg" audio-track="por" description="Wayne S01E05 — PRIME VIDEO.",Wayne S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936846.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/1TBJwlQw169qP4hD5nsgEvAu7OX.jpg" audio-track="por" description="Wayne S01E06 — PRIME VIDEO.",Wayne S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936847.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/oxFRbJk6Bpqrt9Czxr3kNBgpcS2.jpg" audio-track="por" description="Wayne S01E07 — PRIME VIDEO.",Wayne S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936848.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/xp7Gm8PorGtGswWbnTB05btZZqH.jpg" audio-track="por" description="Wayne S01E08 — PRIME VIDEO.",Wayne S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936849.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E09" tvg-logo="https://image.tmdb.org/t/p/w300/8diR5uFQz1KfMxgkv19ujhb9xQ6.jpg" audio-track="por" description="Wayne S01E09 — PRIME VIDEO.",Wayne S01E09
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936850.mp4
+#EXTINF:0 type="video" tvg-name="Wayne S01E10" tvg-logo="https://image.tmdb.org/t/p/w300/lrERF1csUVRCMTkR5NFh7MBBpyA.jpg" audio-track="por" description="Wayne S01E10 — PRIME VIDEO.",Wayne S01E10
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1936851.mp4

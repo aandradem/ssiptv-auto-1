@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6BuGcpN7JKvrtOfb3O2x0SZSvXA.jpg" audio-track="por" description="Lucky Hank S01E01 — PRIME VIDEO.",Lucky Hank S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938783.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rZaSDY5JtWoeCPfu9ZT0K1Cj2X3.jpg" audio-track="por" description="Lucky Hank S01E02 — PRIME VIDEO.",Lucky Hank S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938784.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/h9L3SkjCeGNJECP06L9Kh48Y2dG.jpg" audio-track="por" description="Lucky Hank S01E03 — PRIME VIDEO.",Lucky Hank S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938785.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/oiR5ZFig6l9hXYANmcq6T72uXN4.jpg" audio-track="por" description="Lucky Hank S01E04 — PRIME VIDEO.",Lucky Hank S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938786.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/j0ga2Dzzhp3j78l3BBqqnwX6FAH.jpg" audio-track="por" description="Lucky Hank S01E05 — PRIME VIDEO.",Lucky Hank S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938787.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/3VlxqezwoLRVLpRSCVkC4R9MgMk.jpg" audio-track="por" description="Lucky Hank S01E06 — PRIME VIDEO.",Lucky Hank S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938788.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/p5sQS8H9uld0bKXpE0Gtf57PzvG.jpg" audio-track="por" description="Lucky Hank S01E07 — PRIME VIDEO.",Lucky Hank S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938789.mp4
+#EXTINF:0 type="video" tvg-name="Lucky Hank S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/vZw1iYE6zBTTvWhJ07X0UoTqYLP.jpg" audio-track="por" description="Lucky Hank S01E08 — PRIME VIDEO.",Lucky Hank S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1938790.mp4

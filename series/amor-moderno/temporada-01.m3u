@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/cdiV4wDRdqKwn3WjbDsD26LMAq9.jpg" audio-track="por" description="Amor Moderno S01E01 — PRIME VIDEO.",Amor Moderno S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019238.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/nBUbsb4VaAVD7eZIH7ARTV32wTR.jpg" audio-track="por" description="Amor Moderno S01E02 — PRIME VIDEO.",Amor Moderno S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019239.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/jFx9E8JWffMzF4rlkLecGZ3wMbb.jpg" audio-track="por" description="Amor Moderno S01E03 — PRIME VIDEO.",Amor Moderno S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019240.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/wiYN5LwukMKqC50vA9AivWZZY9o.jpg" audio-track="por" description="Amor Moderno S01E04 — PRIME VIDEO.",Amor Moderno S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019241.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/qpQuWRZIdb9ddUvc1y5ZBvFamwN.jpg" audio-track="por" description="Amor Moderno S01E05 — PRIME VIDEO.",Amor Moderno S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019242.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/AicPvu6qTWOqO74mMyoiYhNU9ve.jpg" audio-track="por" description="Amor Moderno S01E06 — PRIME VIDEO.",Amor Moderno S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019243.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/e17aes3ux3JZJ6XaYloUN5n85lT.jpg" audio-track="por" description="Amor Moderno S01E07 — PRIME VIDEO.",Amor Moderno S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019244.mp4
+#EXTINF:0 type="video" tvg-name="Amor Moderno S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/lT5kYKJzoSzDCZXafYVchfElhYe.jpg" audio-track="por" description="Amor Moderno S01E08 — PRIME VIDEO.",Amor Moderno S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2019245.mp4

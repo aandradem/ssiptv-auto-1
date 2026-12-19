@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rK8jwojH4KpAJwxDDun3iqsVoLl.jpg" description="Estados Unidos do Al - Temporada 01 (13 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/estados-unidos-do-al/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rK8jwojH4KpAJwxDDun3iqsVoLl.jpg" description="Estados Unidos do Al - Temporada 02 (22 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/estados-unidos-do-al/temporada-02.m3u

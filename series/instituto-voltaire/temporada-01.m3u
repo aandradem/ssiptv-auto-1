@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/pisgLLI0B3bWxAQXzfXAHQbOYvG.jpg" audio-track="por" description="Instituto Voltaire S01E01 — PRIME VIDEO.",Instituto Voltaire S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834442.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/cUsdB65cau0kSIuRkYK2soWTARe.jpg" audio-track="por" description="Instituto Voltaire S01E02 — PRIME VIDEO.",Instituto Voltaire S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834443.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/hSpLgRO1szsAK7xSWuTSyb6rRJG.jpg" audio-track="por" description="Instituto Voltaire S01E03 — PRIME VIDEO.",Instituto Voltaire S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834445.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pc9lEVVkuCAFSwZWtAjW7f46WHb.jpg" audio-track="por" description="Instituto Voltaire S01E04 — PRIME VIDEO.",Instituto Voltaire S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834446.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/icXMAuGBegaT878ZySnjgIXPj0e.jpg" audio-track="por" description="Instituto Voltaire S01E05 — PRIME VIDEO.",Instituto Voltaire S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834448.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rI90ixL7ZzGIaJ66oIJGkf57DgM.jpg" audio-track="por" description="Instituto Voltaire S01E06 — PRIME VIDEO.",Instituto Voltaire S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834449.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/zOzgzSdi0C4yV0eOBn4sByVqbSB.jpg" audio-track="por" description="Instituto Voltaire S01E07 — PRIME VIDEO.",Instituto Voltaire S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834451.mp4
+#EXTINF:0 type="video" tvg-name="Instituto Voltaire S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/yRsS94GCxRTlFR6mQHXcTDVmyzY.jpg" audio-track="por" description="Instituto Voltaire S01E08 — PRIME VIDEO.",Instituto Voltaire S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1834452.mp4

@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Oxen S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/bCRN4i7fRBsmDE47Mu85ahl6Hif.jpg" audio-track="por" description="Oxen S01E01 — PRIME VIDEO.",Oxen S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008911.mp4
+#EXTINF:0 type="video" tvg-name="Oxen S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/6CsGOfEpFfDm9GKhWTptWMlOffX.jpg" audio-track="por" description="Oxen S01E02 — PRIME VIDEO.",Oxen S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008912.mp4
+#EXTINF:0 type="video" tvg-name="Oxen S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/glHfCXomOA7rq1el37ZxSjovCTI.jpg" audio-track="por" description="Oxen S01E03 — PRIME VIDEO.",Oxen S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008913.mp4
+#EXTINF:0 type="video" tvg-name="Oxen S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/mP9hWYB3aZNq2CNZC18vMW4tuoW.jpg" audio-track="por" description="Oxen S01E04 — PRIME VIDEO.",Oxen S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008914.mp4
+#EXTINF:0 type="video" tvg-name="Oxen S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/a9xOJPKIq5nNIeET8FdfzKY7gON.jpg" audio-track="por" description="Oxen S01E05 — PRIME VIDEO.",Oxen S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008915.mp4
+#EXTINF:0 type="video" tvg-name="Oxen S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/rAVmBRTBJRAI3pcCxpXymzm7xKq.jpg" audio-track="por" description="Oxen S01E06 — PRIME VIDEO.",Oxen S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/2008916.mp4

@@ -1,0 +1,10 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Submarinos Perdidos da Segunda Guerra S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/wwtU1AuBSSZmN2Z2M89PRBhVLa7.jpg" audio-track="por" description="Submarinos Perdidos da Segunda Guerra S01E01 — PRIME VIDEO.",Submarinos Perdidos da Segunda Guerra S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1991745.mp4
+#EXTINF:0 type="video" tvg-name="Submarinos Perdidos da Segunda Guerra S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/rtRFXSigjvfMgjGsH6Xm82Z7nUk.jpg" audio-track="por" description="Submarinos Perdidos da Segunda Guerra S01E02 — PRIME VIDEO.",Submarinos Perdidos da Segunda Guerra S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1991746.mp4
+#EXTINF:0 type="video" tvg-name="Submarinos Perdidos da Segunda Guerra S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/rM6O7Qa7aIdCJsmolepraAyvMzJ.jpg" audio-track="por" description="Submarinos Perdidos da Segunda Guerra S01E03 — PRIME VIDEO.",Submarinos Perdidos da Segunda Guerra S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1991747.mp4

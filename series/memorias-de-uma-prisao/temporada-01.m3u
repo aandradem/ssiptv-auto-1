@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E01 — PRIME VIDEO.",Memorias de uma Prisao S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818215.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E02 — PRIME VIDEO.",Memorias de uma Prisao S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818217.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E03 — PRIME VIDEO.",Memorias de uma Prisao S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818218.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E04 — PRIME VIDEO.",Memorias de uma Prisao S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818220.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E05 — PRIME VIDEO.",Memorias de uma Prisao S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818221.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E06 — PRIME VIDEO.",Memorias de uma Prisao S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818223.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E07 — PRIME VIDEO.",Memorias de uma Prisao S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818224.mp4
+#EXTINF:0 type="video" tvg-name="Memorias de uma Prisao S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//eE2ZK7rcHi3enHn2ut46KT66xFg.jpg" audio-track="por" description="Memorias de uma Prisao S01E08 — PRIME VIDEO.",Memorias de uma Prisao S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818226.mp4

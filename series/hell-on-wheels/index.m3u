@@ -1,0 +1,11 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/okvUF2Ho3e54esPGihZePL6vgRN.jpg" description="Hell on Wheels - Temporada 01 (10 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hell-on-wheels/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/okvUF2Ho3e54esPGihZePL6vgRN.jpg" description="Hell on Wheels - Temporada 02 (10 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hell-on-wheels/temporada-02.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/okvUF2Ho3e54esPGihZePL6vgRN.jpg" description="Hell on Wheels - Temporada 03 (10 ep).",Temporada 03
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hell-on-wheels/temporada-03.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/okvUF2Ho3e54esPGihZePL6vgRN.jpg" description="Hell on Wheels - Temporada 04 (13 ep).",Temporada 04
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hell-on-wheels/temporada-04.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/okvUF2Ho3e54esPGihZePL6vgRN.jpg" description="Hell on Wheels - Temporada 05 (14 ep).",Temporada 05
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hell-on-wheels/temporada-05.m3u

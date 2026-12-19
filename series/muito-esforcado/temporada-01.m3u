@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/lskPETrq5eNSPMsNtAdR4yJJrJM.jpg" audio-track="por" description="Muito Esforcado S01E01 — PRIME VIDEO.",Muito Esforcado S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818464.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/qlseVXJiWsRGwIIVTneKvcYoC03.jpg" audio-track="por" description="Muito Esforcado S01E02 — PRIME VIDEO.",Muito Esforcado S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818465.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ey9UOB3VTRxGnIun1jkc6eFz52.jpg" audio-track="por" description="Muito Esforcado S01E03 — PRIME VIDEO.",Muito Esforcado S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818467.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/od7NMlb24NiHuKRUN3E7PpYIDNX.jpg" audio-track="por" description="Muito Esforcado S01E04 — PRIME VIDEO.",Muito Esforcado S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818468.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/ga7mjXl9qWEaLUZDqEONNSri6D5.jpg" audio-track="por" description="Muito Esforcado S01E05 — PRIME VIDEO.",Muito Esforcado S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818470.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/jEIStXTbKT9O4eXwsrZDeQZUVAe.jpg" audio-track="por" description="Muito Esforcado S01E06 — PRIME VIDEO.",Muito Esforcado S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818471.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/21duCZYSpjQYy8MELMXtkJ0Edin.jpg" audio-track="por" description="Muito Esforcado S01E07 — PRIME VIDEO.",Muito Esforcado S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818473.mp4
+#EXTINF:0 type="video" tvg-name="Muito Esforcado S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/QzAflPyr9Ho1SAf2XtnWEcpKCO.jpg" audio-track="por" description="Muito Esforcado S01E08 — PRIME VIDEO.",Muito Esforcado S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1818474.mp4

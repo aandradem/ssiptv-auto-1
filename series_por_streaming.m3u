@@ -3,6 +3,8 @@
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/geral.m3u
 #EXTINF:0 type="playlist" description="Disney+ (1 títulos).",Disney+
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/disney.m3u
+#EXTINF:0 type="playlist" description="Prime Video (787 títulos).",Prime Video
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/prime-video.m3u
 #EXTINF:0 type="playlist" description="Star+ (12 títulos).",Star+
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series_streaming/star.m3u
 #EXTINF:0 type="playlist" description="Outras Plataformas (678 títulos).",Outras Plataformas

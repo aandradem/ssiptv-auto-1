@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="O Negociador S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E01 — PRIME VIDEO.",O Negociador S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939892.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E02 — PRIME VIDEO.",O Negociador S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939893.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E03" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E03 — PRIME VIDEO.",O Negociador S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939894.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E04" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E04 — PRIME VIDEO.",O Negociador S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939895.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E05" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E05 — PRIME VIDEO.",O Negociador S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939896.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E06 — PRIME VIDEO.",O Negociador S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939897.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E07 — PRIME VIDEO.",O Negociador S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939898.mp4
+#EXTINF:0 type="video" tvg-name="O Negociador S01E08" tvg-logo="https://image.tmdb.org/t/p/w500//4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg" audio-track="por" description="O Negociador S01E08 — PRIME VIDEO.",O Negociador S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1939899.mp4

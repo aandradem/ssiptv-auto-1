@@ -1,0 +1,5 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bnji0n8eUNhfMaf5E06cxsAeZJO.jpg" description="Operação Maré Negra - Temporada 01 (4 ep).",Temporada 01
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/operacao-mare-negra/temporada-01.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bnji0n8eUNhfMaf5E06cxsAeZJO.jpg" description="Operação Maré Negra - Temporada 02 (5 ep).",Temporada 02
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/operacao-mare-negra/temporada-02.m3u

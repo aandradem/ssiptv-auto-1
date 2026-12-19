@@ -1,0 +1,19 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/xeI3nBESPQ7l5lZ9R647tXs4OgG.jpg" audio-track="por" description="Confusões de Leslie S01E01 — PRIME VIDEO.",Confusões de Leslie S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970820.mp4
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/p19BvvrZEDhRv8a4RhyJarasKIN.jpg" audio-track="por" description="Confusões de Leslie S01E02 — PRIME VIDEO.",Confusões de Leslie S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970821.mp4
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/yol1AcHO0nGFd2xQ1MyEwKM7icv.jpg" audio-track="por" description="Confusões de Leslie S01E03 — PRIME VIDEO.",Confusões de Leslie S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970822.mp4
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/4Bc1CKAwm8lezkq4Hcg99qTw4oH.jpg" audio-track="por" description="Confusões de Leslie S01E04 — PRIME VIDEO.",Confusões de Leslie S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970823.mp4
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/puQKYn7DD7C5CmuE07PJFWKkTcS.jpg" audio-track="por" description="Confusões de Leslie S01E05 — PRIME VIDEO.",Confusões de Leslie S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970824.mp4
+#EXTINF:0 type="video" tvg-name="Confusões de Leslie S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/oTVKt2I8bZIWQiYcbY3BzZFnR0A.jpg" audio-track="por" description="Confusões de Leslie S01E06 — PRIME VIDEO.",Confusões de Leslie S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1970825.mp4

@@ -1,0 +1,7 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Ben Hur S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/mGYPEYJwi7OeJ52nClWzyAXVIHD.jpg" audio-track="por" description="Ben Hur S01E01 — PRIME VIDEO.",Ben Hur S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820741.mp4
+#EXTINF:0 type="video" tvg-name="Ben Hur S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/hvhMvvQGpwD1nLbWvMyqaBlkLIE.jpg" audio-track="por" description="Ben Hur S01E02 — PRIME VIDEO.",Ben Hur S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1820742.mp4

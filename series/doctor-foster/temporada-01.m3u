@@ -1,0 +1,16 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Doctor Foster S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/6A1KdF3xXh0eBedBvpEB2NIJlLK.jpg" audio-track="por" description="Doctor Foster S01E01 — PRIME VIDEO.",Doctor Foster S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937808.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Foster S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/gFcTvALw01vArUqpBFwACblTutR.jpg" audio-track="por" description="Doctor Foster S01E02 — PRIME VIDEO.",Doctor Foster S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937809.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Foster S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/oQ90phTUJ3dpyFoZL9merZpSHF2.jpg" audio-track="por" description="Doctor Foster S01E03 — PRIME VIDEO.",Doctor Foster S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937810.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Foster S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/fLsC4j0eQfUq9SSErcSlfqgn3hR.jpg" audio-track="por" description="Doctor Foster S01E04 — PRIME VIDEO.",Doctor Foster S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937811.mp4
+#EXTINF:0 type="video" tvg-name="Doctor Foster S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/hTGYnYpLcgjdUBbowms6Q68xHx8.jpg" audio-track="por" description="Doctor Foster S01E05 — PRIME VIDEO.",Doctor Foster S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1937812.mp4

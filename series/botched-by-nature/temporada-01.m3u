@@ -1,0 +1,25 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/v3vcNVYSE1mboPzxkMv12JiQitX.jpg" audio-track="por" description="Botched By Nature S01E01 — PRIME VIDEO.",Botched By Nature S01E01
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823260.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2VKSGrtx60FqMVB6lDo9IVHf0vp.jpg" audio-track="por" description="Botched By Nature S01E02 — PRIME VIDEO.",Botched By Nature S01E02
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823262.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/kPLxz9q6dzgyakBhWWgiRZhjPAN.jpg" audio-track="por" description="Botched By Nature S01E03 — PRIME VIDEO.",Botched By Nature S01E03
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823263.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/qAivFzvupoGCpnbyUQrZCA3Kbgr.jpg" audio-track="por" description="Botched By Nature S01E04 — PRIME VIDEO.",Botched By Nature S01E04
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823265.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/zxXta1hF7BIXbuC7RAFOm45zSYM.jpg" audio-track="por" description="Botched By Nature S01E05 — PRIME VIDEO.",Botched By Nature S01E05
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823266.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/xZTU4BT5VYZAVEKAvgF1CB57C7R.jpg" audio-track="por" description="Botched By Nature S01E06 — PRIME VIDEO.",Botched By Nature S01E06
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823268.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/fsOmYAHFVdZO3C2qQipFEDDCrZr.jpg" audio-track="por" description="Botched By Nature S01E07 — PRIME VIDEO.",Botched By Nature S01E07
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823269.mp4
+#EXTINF:0 type="video" tvg-name="Botched By Nature S01E08" tvg-logo="https://image.tmdb.org/t/p/w300/fFREPHJObcrdSiSjsOKYoC5bI0U.jpg" audio-track="por" description="Botched By Nature S01E08 — PRIME VIDEO.",Botched By Nature S01E08
+#EXTGRP:PRIME VIDEO
+http://zzzip.lat:80/series/65689527/29278256/1823270.mp4
