@@ -1,10 +1,208 @@
 #EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qbzGLgO5WBwozGbOaTWALKiTXq9.jpg" description="1 temp, 89 ep.",A Bíblia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-biblia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6D9foV1ZjzZfDtaJ84xe5vfIoB.jpg" description="1 temp, 80 ep.",A Caverna Encantada
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-caverna-encantada/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kYx9UPlz8MnVlyRZ4i8lpLaqq8v.jpg" description="1 temp, 161 ep.",A Dona do Pedaço
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-dona-do-pedaco/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/5TYuz8Xqxs3AHuPSIF8lm9AxJWh.jpg" description="1 temp, 167 ep.",A Escrava Isaura
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-escrava-isaura/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lgQUxomakLPBR0DboGQqc192sVB.jpg" description="1 temp, 195 ep.",A Favorita
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-favorita/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//f3M0NBUIridW73XranVm3LAJyEQ.jpg" description="1 temp, 173 ep.",A Força do Querer
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-forca-do-querer/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//2FYvTH3UXyPwxM6RKdI72q12Vfd.jpg" description="1 temp, 160 ep.",A Gata Comeu
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-gata-comeu/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//96k795KOGYtenrmKPK91OvYKujX.jpg" description="1 temp, 257 ep.",A Historia de Ana Raio e Ze Trovao
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-historia-de-ana-raio-e-ze-trovao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qa3DYa4aA71kdxP1wIvy1kQLxGI.jpg" description="1 temp, 203 ep.",A Indomada
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-indomada/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//kW7gbPpzJnhxKJWeYAENnwTdOaU.jpg" description="1 temp, 333 ep.",A Infância de Romeu e Julieta
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-infancia-de-romeu-e-julieta/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//kVFCSXAIvVv5SwHcXkoGApWuwPR.jpg" description="1 temp, 141 ep.",A Lua Me Disse
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-lua-me-disse/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dyHZsDsS4AwGmJ1M0REXAnyykWf.jpg" description="1 temp, 79 ep.",A Moreninha
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-moreninha/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zzgk3rBIswugkFWNgJGCA48M7MC.jpg" description="1 temp, 210 ep.",A Padroeira
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-padroeira/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vbrUZnFWiMixMAnIb63FVK92cCs.jpg" description="1 temp, 203 ep.",A Proxima Vitima
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-proxima-vitima/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/426w8iwHogVQFRiRfe4wq9HQm9m.jpg" description="1 temp, 30 ep.",A Rainha da Persia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-rainha-da-persia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//nQQaMPNPfOT3iB79PSK2Kns7oHj.jpg" description="1 temp, 167 ep.",A Regra do Jogo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-regra-do-jogo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6bLJ2StH6axViaVsuLsAsfUvlA9.jpg" description="1 temp, 126 ep.",A Sucessora
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-sucessora/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/w7gkyW3trdXqJfknlFqocwgYJtG.jpg" description="1 temp, 179 ep.",A Terra Prometida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-terra-prometida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/728izcWHXlWYhCEJaBxqdoTuTIb.jpg" description="1 temp, 167 ep.",A Viagem
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-viagem/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bAMEDxY7mE7nR4hjABcApS5j4q8.jpg" description="1 temp, 137 ep.",A Vida da Gente
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-vida-da-gente/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//noSzEP1Boo9dcbh5b1TVW6HXo4C.jpg" description="1 temp, 143 ep.",Agora é Que São Elas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agora-e-que-sao-elas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7egQTkXjVEIbeb6Z3NInTpHIXuU.jpg" description="1 temp, 227 ep.",Alma Gêmea
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/alma-gemea/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//8BzuwDAMamf5TX4TepbDDEq7ima.jpg" description="1 temp, 167 ep.",Além da Ilusão
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/alem-da-ilusao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wjcnNt19WfhKQoajMYFLej8LZaJ.jpg" description="1 temp, 161 ep.",Além do Tempo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/alem-do-tempo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//gsJf1DufI9y19iQTsr1VwEgMtvY.jpg" description="1 temp, 155 ep.",Amor com Amor se Paga
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-com-amor-se-paga/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//k6J6s7vc7iW4kH8U6JJR8QZ9csh.jpg" description="1 temp, 125 ep.",Amor de Mãe
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-de-mae/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qQMvPaT1RW8LAyIVkGW4yuuV0Pw.jpg" description="1 temp, 161 ep.",Amor Eterno Amor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-eterno-amor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aOPhyvHDauWFuc3rthpHArCNyrm.jpg" description="1 temp, 160 ep.",Amor Perfeito
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-perfeito/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//h8i9XWOXNMgOHixobXIU76fnfmw.jpg" description="1 temp, 221 ep.",Amor à Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/amor-a-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hSMaND7FiiwkpLafET7pUeiME7a.jpg" description="1 temp, 23 ep.",América
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/america/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hN9pF4XjjpUE6Ik1VFdCB9baWyv.jpg" description="1 temp, 123 ep.",Anjo Mau
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/anjo-mau/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yPqg2d7b24Nh1p7KLbySIvj2lRW.jpg" description="1 temp, 155 ep.",Apocalipse
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/apocalipse/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//oDRdmhLfWpkn2kUfc9RqIbffyPT.jpg" description="1 temp, 166 ep.",Araguaia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/araguaia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//162Z6c7TjBF78LnLYFKqNEZ3ov9.jpg" description="1 temp, 191 ep.",As Aventuras de Poliana
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-aventuras-de-poliana/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//7vjAmAlz48ooqo1bO1En1LlnFJr.jpg" description="1 temp, 125 ep.",As Filhas da Mae
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-filhas-da-mae/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//119yAEtH150tWQ5pbVwubhMK3cO.jpg" description="1 temp, 120 ep.",As Pupilas do Senhor Reitor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/as-pupilas-do-senhor-reitor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/jkPss8glY4Lm58Z0VmRJjT1WpQm.jpg" description="1 temp, 179 ep.",Avenida Brasil
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/avenida-brasil/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/57cVA106xoQ6OXJXXHSYKYYQKD3.jpg" description="1 temp, 143 ep.",Babilônia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/babilonia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//jA6dfcSqoLOby1wOFKHC4qOIy5B.jpg" description="1 temp, 172 ep.",Bambolê
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bambole/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ftM850xQl9MCvQXyCgh0a0zHkrk.jpg" description="1 temp, 173 ep.",Bang Bang
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bang-bang/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//s11ZnXVqb5P11iOGECzAsE6xrvC.jpg" description="1 temp, 243 ep.",Barriga de Aluguel
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/barriga-de-aluguel/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//8Xdr9hGEdePshxOuJE85CL3QOpl.jpg" description="1 temp, 209 ep.",Bebê a Bordo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bebe-a-bordo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/cEsp56IACR709MttuR3l7sygQvM.jpg" description="1 temp, 167 ep.",Beijo-Beijo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/beijo-beijo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//wSTmIARnV3yHytBJMj719nKIvAs.jpg" description="1 temp, 134 ep.",Belaventura
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/belaventura/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eoLiRS4fWWaqLJ8WvxeXFiOeMyc.jpg" description="1 temp, 40 ep.",Beleza Fatal
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/beleza-fatal/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//jLbQtAZVtUpztZFutF4AaKoz0b7.jpg" description="1 temp, 179 ep.",Beleza Pura
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/beleza-pura/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yViZbC40QzZ8uYZhHHVS185N3W2.jpg" description="1 temp, 209 ep.",Belíssima
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/belissima/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/l7lz2WAqXaJfXYF8zyZUWVZ1NBw.jpg" description="2 temp, 120 ep.",BIA
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6Xrd9eC56xKQINbsaQQ2L3gKPYa.jpg" description="1 temp, 185 ep.",Boogie Oogie
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/boogie-oogie/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//d24zJuoXRXtqdbslNhbdnOjk69d.jpg" description="1 temp, 173 ep.",Brega & Chique
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/brega-chique/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eLZuR2zrTAkPnPJaj7L4Ievc477.jpg" description="1 temp, 167 ep.",Cabocla
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cabocla/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//nBSpLmw8GcAAeaadT8I74Jvl1mC.jpg" description="1 temp, 161 ep.",Cama de Gato
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cama-de-gato/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//vQGZziYpTYGYNTw2udfuiALOIkJ.jpg" description="1 temp, 203 ep.",Caminho das Índias
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/caminho-das-indias/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//8CXbCCGiJxi4AXPBQ1QPrehMIGG.jpg" description="1 temp, 197 ep.",Cara e Coragem
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cara-e-coragem/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//pl7C98akEFnlF9Nwx6VKzkZQo8e.jpg" description="1 temp, 212 ep.",Cara e Coroa
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cara-e-coroa/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/8I3P3E7GHYW6te9JNqcvO8u523k.jpg" description="1 temp, 230 ep.",Caras & Bocas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/caras-bocas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/nc1oU6lXJd99wLQwyKEgHB1ClwS.jpg" description="1 temp, 221 ep.",Celebridade
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/celebridade/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//9o3sRFDyLghLRpaqJsSM06OOOP3.jpg" description="1 temp, 251 ep.",Chamas da Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chamas-da-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//15eaG6UatsFMDneCK93kYjZwrmH.jpg" description="1 temp, 5 ep.",Champagne
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/champagne/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//dN6lkmUjiZhtc3Hx1Gc1shwVBpD.jpg" description="1 temp, 6 ep.",Chega Mais
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chega-mais/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/miMHmkwj2GpCchP43SKwrHIJjKl.jpg" description="1 temp, 143 ep.",Cheias de Charme
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cheias-de-charme/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//rT6FXnFMU9xkzGaISTnCCkJ3fOo.jpg" description="5 temp, 1199 ep.",Chiquititas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chiquititas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vEsThweS0WqJJts2GLRt7qO1j2a.jpg" description="1 temp, 209 ep.",Chocolate com Pimenta
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/chocolate-com-pimenta/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//8aRONXbU2bbClqFz81j72Qt0IEz.jpg" description="1 temp, 108 ep.",Cidadão Brasileiro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cidadao-brasileiro/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//a0Q6A3WEz5qx9hWO4nOjpJ2aJ0T.jpg" description="1 temp, 131 ep.",Ciranda de Pedra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ciranda-de-pedra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/nQSAB9BZobJCwJNPuXZAJgrsmH5.jpg" description="1 temp, 179 ep.",Cobras & Lagartos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cobras-lagartos/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/eVMOUqKVMB1KNEY6NjMp116cFfv.jpg" description="1 temp, 1 ep.",Coisa de Novela (2025)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/coisa-de-novela-2025/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//j5ivlvZeGETWlwr8PuZoqLx06zX.jpg" description="1 temp, 6 ep.",Coracao Alado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/coracao-alado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ocVLr97MzpOM3WflAN0MHUCeRHF.jpg" description="1 temp, 185 ep.",Coração de Estudante
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/coracao-de-estudante/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ePUC4nGISCn7EQ2YveFdMLomWXC.jpg" description="1 temp, 143 ep.",Cordel Encantado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cordel-encantado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//4BmKvi3YhCWsLejvVOl8A5mj1KY.jpg" description="1 temp, 12 ep.",Corpo Dourado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/corpo-dourado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//nZJcJJ8ZSItxZZOb70mKVXs0TyX.jpg" description="1 temp, 280 ep.",Cúmplices de um Resgate
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/cumplices-de-um-resgate/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//u93Sewx6YHaK81K03pWdUqXxabx.jpg" description="1 temp, 110 ep.",Da Cor do Pecado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/da-cor-do-pecado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//jWDIAVWrgRGtMKxe1nb14eU8sGi.jpg" description="1 temp, 16 ep.",Desejo Proibido
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/desejo-proibido/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//cTiEQafzkZ3cfwsLfkCLOPaxe8u.jpg" description="1 temp, 206 ep.",Despedida de Solteiro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/despedida-de-solteiro/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kPLGhukHKy8kbYntAOvHQgztxe4.jpg" description="1 temp, 1 ep.",Deus Não Esta Morto: O Próximo Capítulo (2021)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/deus-nao-esta-morto-o-proximo-capitulo-2021/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//v8Zk7rSe3WvvmDaeQ8YhhmqenMg.jpg" description="1 temp, 174 ep.",Deus Salve o Rei
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/deus-salve-o-rei/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9MgRXRB8RiLlPewunhcDgkYNt30.jpg" description="1 temp, 1 ep.",Digimon Adventure tri
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/digimon-adventure-tri/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yRjQLbOipDw3R3XVN941ljSR1Xc.jpg" description="1 temp, 173 ep.",Direito de Amar
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/direito-de-amar/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//AtO79AfyHSOVyTU6vvqWBwoesOS.jpg" description="1 temp, 78 ep.",Dona Beija
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/dona-beija/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/iZqgIBCBMfKCvIcGPDaQpmfC0uj.jpg" description="1 temp, 218 ep.",Dona de Mim
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/dona-de-mim/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//xZpHdhEMnN5HRvhUuNUP2OL001P.jpg" description="1 temp, 210 ep.",Duas Caras
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/duas-caras/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//b9ysG00EgQ9nSr5HzKrmieh0k2F.jpg" description="1 temp, 341 ep.",Elas por Elas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/elas-por-elas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//wEGWdqZeJv2ixx78MvU2mPwYywj.jpg" description="1 temp, 143 ep.",Em Família
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/em-familia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//fLIf6ykrguYXgpnAPbnHiWqc1Rg.jpg" description="1 temp, 66 ep.",Era uma Vez...
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/era-uma-vez/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//3YaN3JMwZ1n2AIKfLFJ971vNp7R.jpg" description="1 temp, 143 ep.",Escrito nas Estrelas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/escrito-nas-estrelas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//sDclHQ6q5pgjMWYTDAYUEcD9Um2.jpg" description="1 temp, 103 ep.",Esmeralda
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/esmeralda/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//mSPKIHUYLHp76yWbwS6kg7diica.jpg" description="1 temp, 160 ep.",Espelho da Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/espelho-da-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//fiY3s5osKcKEvxC9ZtstrKbh9si.jpg" description="1 temp, 83 ep.",Estrela-Guia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/estrela-guia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9ThTYAr5CbyTTyldBqMH38KHKAW.jpg" description="1 temp, 220 ep.",Eta Mundo Melhor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/eta-mundo-melhor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//dJhIWmusC9RjwfC6uI78GoPWGHh.jpg" description="1 temp, 155 ep.",Explode Coração
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/explode-coracao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7rH6rZsP9DcNLepFKG9v2RB9FI8.jpg" description="1 temp, 177 ep.",Familia e Tudo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/familia-e-tudo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zvGD24cVQefA6otHhU0319ZWAe9.jpg" description="1 temp, 40 ep.",Fascinacao
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/fascinacao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/A4KCI0DSNsLqjp7LCd9eUAAXAZK.jpg" description="1 temp, 203 ep.",Felicidade
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/felicidade/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//h12BFCn33NccMbFNdMgVlpCEEOL.jpg" description="1 temp, 210 ep.",Fera Ferida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/fera-ferida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/b4txYVFXLo35ZanmZ03fxViT8Zr.jpg" description="1 temp, 12 ep.",Filhos da Pátria
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/filhos-da-patria/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/zAxWbSTWOCfKtPMUI5vuE2vdXYW.jpg" description="1 temp, 155 ep.",Fina Estampa
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/fina-estampa/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//4pGJNMZm6esnHPEG4N9FFEGkEzF.jpg" description="1 temp, 226 ep.",Força de um Desejo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/forca-de-um-desejo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/nWjPXOAqkHZQbtR0YmdiMcYRPp6.jpg" description="1 temp, 173 ep.",Fuzuê
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/fuzue/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//9xK1ujz9UMxojYX6fXoXUsdyL2b.jpg" description="1 temp, 77 ep.",Gabriela
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/gabriela/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/1GRXx8U92jDmD6xJ9Ri5f3JSRIF.jpg" description="1 temp, 202 ep.",Garota do Momento
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/garota-do-momento/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1TeZEohVGg5yfH9MAngpN9oyXaI.jpg" description="1 temp, 147 ep.",Geração Brasil
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/geracao-brasil/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_fhd.png" description="1 temp, 1 ep.",GloboPlay Novelas FHD
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-fhd/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_fhd.png" description="1 temp, 1 ep.",GloboPlay Novelas FHD [Alt]
@@ -17,40 +215,228 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/glo
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-hd-alt/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/globoplay_novelas_sd.png" description="1 temp, 1 ep.",GloboPlay Novelas SD
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/globoplay-novelas-sd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6i4O50PaSEyAP7abxUPbAFGq58q.jpg" description="1 temp, 255 ep.",Guerra dos Sexos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/guerra-dos-sexos/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/itiboESfcqDlvMjJsFfSRpUdtO7.jpg" description="1 temp, 45 ep.",Guerreiros do Sol
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/guerreiros-do-sol/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/7SSarpj69vKzMUruJfcOo14xZlG.jpg" description="1 temp, 219 ep.",Gênesis
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/genesis/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//3xgPMrJtn6KAoIfExS2tx3RPv7I.jpg" description="1 temp, 138 ep.",Haja Coração
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/haja-coracao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/mZQoUCFFc535FnPkGUSJSlD02Hu.jpg" description="1 temp, 167 ep.",Hipertensao
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/hipertensao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rLrw0K10Ysquo1nEOZe9MrJb3mk.jpg" description="1 temp, 209 ep.",História de Amor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/historia-de-amor/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" description="1 temp, 2 ep.",Horizon: Uma Saga Americana
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/horizon-uma-saga-americana/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//91czmLnBNHBIsGcWvrAjZV73gRs.jpg" description="1 temp, 154 ep.",I love Paraisópolis
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/i-love-paraisopolis/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//d6Zf2gWK9sKWtU0C68seYi3Toyq.jpg" description="1 temp, 202 ep.",Império
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/imperio/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yVksBmUf2uwEruDttP3XtHamS8q.jpg" description="1 temp, 1 ep.",It Capitulo Dois (2019)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/it-capitulo-dois-2019/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/uw3SfHQSjVnuFPPfGxPJrhwpDDi.jpg" description="1 temp, 80 ep.",Jezabel
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/jezabel/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//z1lzG8OkgHOTyrcFrNSp9gBkcUA.jpg" description="1 temp, 227 ep.",Kubanacan
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kubanacan/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/A53Kk6wyowrDEAsDECCsn3W26Ov.jpg" description="1 temp, 154 ep.",Lado a Lado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lado-a-lado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tx2oX3AZ5UMXLsOH7TtLjRVeO7f.jpg" description="1 temp, 209 ep.",Laços de Família
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/lacos-de-familia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//xm6zBDWJuHPDoFpguImipqmLAWa.jpg" description="1 temp, 179 ep.",Livre Para Voar
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/livre-para-voar/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xNuw6ihLSE74QBGzjoQVcc8s3hO.jpg" description="1 temp, 168 ep.",Locomotivas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/locomotivas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1BRaocpIEseCIqw4lhIDt1H7BoC.jpg" description="1 temp, 207 ep.",Luz do Sol
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/luz-do-sol/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 180 ep.",Malhacao Pro Dia Nascer Feliz
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-pro-dia-nascer-feliz/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 460 ep.",Malhacao Toda Forma de Amar
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-toda-forma-de-amar/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 280 ep.",Malhacao Toda Forma de Amar 1995
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-toda-forma-de-amar-1995/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 241 ep.",Malhação Casa Cheia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-casa-cheia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 241 ep.",Malhação Casa Cheia 1995
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-casa-cheia-1995/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ctIN5dp62Dfy6Mb54QQh5vTGqJP.jpg" description="1 temp, 25 ep.",Malhação de Verão
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-de-verao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 228 ep.",Malhação Intensa Como A Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-intensa-como-a-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 228 ep.",Malhação Intensa Como A Vida 1995
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-intensa-como-a-vida-1995/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 249 ep.",Malhação Seu Lugar no Mundo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-seu-lugar-no-mundo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 249 ep.",Malhação Seu Lugar no Mundo 1995
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-seu-lugar-no-mundo-1995/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 280 ep.",Malhação Sonhos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-sonhos/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg" description="1 temp, 280 ep.",Malhação Sonhos 1995
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/malhacao-sonhos-1995/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/vWJ9AI1ePjMybOQHLbpRcrCWQhz.jpg" description="1 temp, 173 ep.",Mania de Voce
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mania-de-voce/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/uvKL6HrCHGjEPL5xrds14G3GQCH.jpg" description="1 temp, 178 ep.",Mar do Sertão
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mar-do-sertao/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dadAr4WuTksEGWU9tlQUV3I4Uc7.jpg" description="1 temp, 1 ep.",Maria e Jose Uma Adaptacao da Novela Jesus (2024)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/maria-e-jose-uma-adaptacao-da-novela-jesus-2024/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//9mMGWB5RVN21Ez6CgnkIIIMCVj5.jpg" description="1 temp, 134 ep.",Marido de Aluguel
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/marido-de-aluguel/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//fBZa4RU6dkOUAHJFLaUGEWQMfTq.jpg" description="1 temp, 117 ep.",Marisol
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/marisol/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/sShyWcwwp6ESXbIrrbx7OKfiprX.jpg" description="1 temp, 161 ep.",Melhor!
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/melhor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//q1nR6yLskheWEa1EggwVNZFCPq3.jpg" description="1 temp, 96 ep.",Meu Pedacinho de Chão
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/meu-pedacinho-de-chao/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3OYkUub7EAJp34nCmybBneCT1NC.jpg" description="1 temp, 1 ep.",Mononoke - O Filme
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mononoke-o-filme/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//dwNl1iIlpif5oGWI4vB0exV6vFz.jpg" description="1 temp, 179 ep.",Morde & Assopra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/morde-assopra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//f7xttU79eOEm8YOu4DCONvbPtNX.jpg" description="1 temp, 203 ep.",Mulheres Apaixonadas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mulheres-apaixonadas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zxjJx1m2Mz4zf1HtFrtyWzZfw6m.jpg" description="1 temp, 203 ep.",Mulheres de Areia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mulheres-de-areia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//cZXjhDx0RNLVZZTDiIgUnuFapR3.jpg" description="1 temp, 85 ep.",Mãe
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mae/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//2QoewyPggAgS1lgOfdga3emsHTE.jpg" description="1 temp, 9 ep.",Nina
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/nina/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/sCbk3OspMAROFWH10g1pzdVN8R7.jpg" description="1 temp, 171 ep.",No Rancho Fundo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/no-rancho-fundo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5YW1k4mFB17STW4jy9mLGwHe53m.jpg" description="1 temp, 154 ep.",Nos Tempos do Imperador
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/nos-tempos-do-imperador/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zcevG4iwVe2D26G8gMxR6kUdAGC.jpg" description="1 temp, 160 ep.",Novo Mundo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/novo-mundo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//fQsnoRyA9Fd0Zw6AUldw4sxrYyR.jpg" description="1 temp, 215 ep.",O Beijo do Vampiro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-beijo-do-vampiro/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//55r16i772LJkfeGGtlWugScVA10.jpg" description="1 temp, 221 ep.",O Clone
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-clone/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/gfKMy8mKbhdOGGhZ7fbwCjztBsY.jpg" description="1 temp, 220 ep.",O Cravo e a Rosa
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-cravo-e-a-rosa/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//4Ds4io3kQBaL8dh7ntxtiYPQ0Pf.jpg" description="1 temp, 197 ep.",O Dono do Mundo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-dono-do-mundo/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/32u0UK4GeKSkv6T0eAKqQoHDgUt.jpg" description="1 temp, 1 ep.",O Grande Dragao Branco 4 O Capitulo Final (1999)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-grande-dragao-branco-4-o-capitulo-final-1999/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/tH1CrFCGieonvOTtTwS5K3nv6xL.jpg" description="1 temp, 172 ep.",O Outro Lado do Paraíso
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-outro-lado-do-paraiso/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/qTz0vLZraMNtr40d0Y0vyVByOOw.jpg" description="1 temp, 177 ep.",O Profeta
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-profeta/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hoUy4y7JULoSyWryStY9XKpB3XY.jpg" description="1 temp, 1 ep.",O Protetor: Capitulo Final (2023)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-protetor-capitulo-final-2023/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hoUy4y7JULoSyWryStY9XKpB3XY.jpg" description="1 temp, 1 ep.",O Protetor: Capitulo Final [Hybrid] (2023)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-protetor-capitulo-final-hybrid-2023/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ddRLu4jklcYQDUmExwKShPBgBAa.jpg" description="1 temp, 36 ep.",O Rebu
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-rebu/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//gnRalif7ym8ovyDMr3glYVEq1tk.jpg" description="1 temp, 209 ep.",O Rei do Gado
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-rei-do-gado/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ehDO5edMGt32VPkMtSYalTqiShY.jpg" description="1 temp, 181 ep.",O Rico e Lázaro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-rico-e-lazaro/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//znTohwOxX7CsY4LE8PdoNA8OUjU.jpg" description="1 temp, 184 ep.",O Salvador da Pátria
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-salvador-da-patria/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hVCFhER9dRGUVbTCbGINirwCuuZ.jpg" description="1 temp, 6 ep.",O Sexo dos Anjos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-sexo-dos-anjos/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//jVn1nSS4rTh0HKsMPt4rlTIG6l3.jpg" description="1 temp, 161 ep.",O Sétimo Guardião
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-setimo-guardiao/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/lq8ktDO2uqJFgV0jRlMQlPSmNm8.jpg" description="1 temp, 1 ep.",O Último Capítulo (2016)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-ultimo-capitulo-2016/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ceIOEoo0FN7kaiSxLbg5EtrIUk.jpg" description="1 temp, 153 ep.",Olho no Olho
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/olho-no-olho/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/OeJvUOCzKyGSeYpW45EAvX8pKc.jpg" description="2 temp, 242 ep.",Os Dez Mandamentos
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-dez-mandamentos/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/jYaPXOzUFVlNIn5Cgn1dyVRYpRN.jpg" description="1 temp, 2 ep.",Os Estranhos
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-estranhos/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/jYaPXOzUFVlNIn5Cgn1dyVRYpRN.jpg" description="1 temp, 1 ep.",Os Estranhos: Capítulo Final (2026)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-estranhos-capitulo-final-2026/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/yxvbGxB7rOEaO2Oat0GHL5PiSvX.jpg" description="1 temp, 1 ep.",Os Estranhos: Capítulo Final [DV] (2026)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-estranhos-capitulo-final-dv-2026/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//74Y6IWQpjbDnCvNwbQvCJfkJY2b.jpg" description="1 temp, 243 ep.",Os Mutantes Caminhos do Coracao
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-mutantes-caminhos-do-coracao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg" description="1 temp, 203 ep.",Paginas da Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/paginas-da-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//i0t899pNu0z9NKe0AkreeRLsksx.jpg" description="1 temp, 178 ep.",Pai Heroi
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pai-heroi/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yxBYVTjGLKlPMe2rf3doNvQTkTi.jpg" description="1 temp, 340 ep.",Pantanal
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pantanal/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1njDNkBHYLL7LS6KmvAsmxqnMxD.jpg" description="1 temp, 179 ep.",Paraíso Tropical
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/paraiso-tropical/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/cWPuxdAR68kAc7j4ZilXUTSfFWh.jpg" description="1 temp, 209 ep.",Passione
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/passione/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//m3EJtyMPsByG5AfFNDCwIuGvjqP.jpg" description="1 temp, 203 ep.",Patria Minha
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/patria-minha/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yRFFSL5cid6hbi6rQQycZKgg2AN.jpg" description="1 temp, 51 ep.",Paulo O Apostolo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/paulo-o-apostolo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//zIu1pDgbEIPCXANNKSSyw7uUN8z.jpg" description="1 temp, 179 ep.",Pedra Sobre Pedra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pedra-sobre-pedra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//aKzfehQYO1ZDNnBZ5YpHZpQy15c.jpg" description="1 temp, 184 ep.",Pega Pega
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pega-pega/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//1oEQi2HSLgezuocBBN99XfhsoYX.jpg" description="1 temp, 185 ep.",Plumas e Paetes
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/plumas-e-paetes/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//sSRFeVwpyUffmqvreVbbNILHYbY.jpg" description="1 temp, 11 ep.",Poliana Moça
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/poliana-moca/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5PgrVl41V6aH3vhbEO4oYtuK6Xq.jpg" description="1 temp, 191 ep.",Por Amor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/por-amor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//3d2aKyY5EY7kGDHfe9EU2aYo5nC.jpg" description="1 temp, 203 ep.",Porto dos Milagres
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/porto-dos-milagres/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/gDnQ1T2xI5Sl7BNiK3UvNu2eOTb.jpg" description="1 temp, 1 ep.",Pânico no Lago: O Capítulo Final (2013)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/panico-no-lago-o-capitulo-final-2013/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6J5SnU2RfoFKvUwzG6cPBc3BcGI.jpg" description="1 temp, 179 ep.",Pé na Jaca
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pe-na-jaca/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5zt7MOztWaoF9WphRGHJ8WBxKw2.jpg" description="1 temp, 120 ep.",Pérola Negra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/perola-negra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/sJPjWZKWQjWxhlkLYAWknJTAs8L.jpg" description="1 temp, 233 ep.",Quatro por Quatro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/quatro-por-quatro/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//uk3wzUAEr21qh8KiQpSeTd9x4tV.jpg" description="1 temp, 185 ep.",Que Rei Sou Eu?
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/que-rei-sou-eu/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//cy2zytHLAqX00o9OUoDKZ6k911C.jpg" description="1 temp, 184 ep.",Rainha da Sucata
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rainha-da-sucata/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//opN93mii680gMSn4ud6EYQlupA2.jpg" description="2 temp, 387 ep.",Rebelde
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rebelde/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/fpalXiOSVo2AyXJlQW9cWIJR6mi.jpg" description="1 temp, 197 ep.",Renascer
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/renascer/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kgkPkKPjDOfBjlUyWBg3GQNwBer.jpg" description="1 temp, 1 ep.",Resident Evil 6: O Capítulo Final (2016)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/resident-evil-6-o-capitulo-final-2016/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//oulsdtZHkqLl73fYr1C3SpBCrVZ.jpg" description="1 temp, 179 ep.",Rock Story
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/rock-story/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//vBZqIEIW9gZ8sJchRUjQTA8Axeg.jpg" description="1 temp, 178 ep.",Roda de Fogo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/roda-de-fogo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wYJqiKSkIqHobqrPkvHS0Ze2nqk.jpg" description="1 temp, 209 ep.",Roque Santeiro
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/roque-santeiro/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wRCTXZ6z24akgCcFU3woJFYUTmi.jpg" description="1 temp, 1 ep.",Sadako: Capitulo Final (2019)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sadako-capitulo-final-2019/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ehbB6L0gMU2ILJCScO2036crfEw.jpg" description="1 temp, 181 ep.",Salve Jorge
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/salve-jorge/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//qyhHrk9dq116KJ6jaa3tucIl3H0.jpg" description="1 temp, 107 ep.",Salve-se Quem Puder
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/salve-se-quem-puder/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//v2hfZIieEpl9W0br2FuOhBOzqlE.jpg" description="1 temp, 160 ep.",Sangue Bom
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sangue-bom/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xhf0Eo7PIj22XLwGFs6bv4DNhqD.jpg" description="1 temp, 56 ep.",Saramandaia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/saramandaia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//apf7jsX5IzktDG3T9TDUnpEFr8y.jpg" description="1 temp, 185 ep.",Sassaricando
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sassaricando/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/o8nqC9ypXJtaRDnK1ocWsA2pWqU.jpg" description="1 temp, 1 ep.",Segredos de uma Novela (1991)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/segredos-de-uma-novela-1991/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//eDiqQFhJxnuAyPjdHRpOyt59XOI.jpg" description="1 temp, 155 ep.",Segundo Sol
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/segundo-sol/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//pK3vh3SLffqjcNdJuLOdDbKNseh.jpg" description="1 temp, 159 ep.",Selva de Pedra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/selva-de-pedra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/gFQHxC34SUwlia8HOFhmdyvalje.jpg" description="1 temp, 195 ep.",Senhora do Destino
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/senhora-do-destino/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/a8oJhgssKN9zOz4o4GJcQcmjHYF.jpg" description="1 temp, 1 ep.",Sexta-Feira 13 - Parte IV: O Capítulo Final (1984)
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sexta-feira-13-parte-iv-o-capitulo-final-1984/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5YbK2Ql64f1aoeRSKOgP5hM1Txa.jpg" description="1 temp, 184 ep.",Sinhá Moça
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sinha-moca/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9L8Ar7ayazSXPNLNxiaVWOCjzrf.jpg" description="1 temp, 1 ep.",Sobrenatural
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sobrenatural/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//rHtCgszGmxgHBzf1e7eLF1Lfcph.jpg" description="1 temp, 197 ep.",Sonho Meu
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/sonho-meu/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6DsyZ6Oyid66vBDYatx7gn4veK6.jpg" description="1 temp, 209 ep.",Suave Veneno
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/suave-veneno/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bJxd2JXK2jQRs6K6zuRV5lF9Pag.jpg" description="1 temp, 221 ep.",Terra e Paixão
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/terra-e-paixao/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yEXACjIps0cehcZeIPObKjccpwD.jpg" description="1 temp, 150 ep.",Terra Nostra
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/terra-nostra/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hWT4jF2Z45kET7AALnOhWyOXP9A.jpg" description="1 temp, 209 ep.",Ti Ti Ti
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/ti-ti-ti/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//3YNb7mSpuaP18W4yAXjtaV5W2lI.jpg" description="1 temp, 197 ep.",Tieta
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tieta/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_fhd.png" description="1 temp, 1 ep.",TNT Novelas FHD
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-fhd/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_fhd.png" description="1 temp, 1 ep.",TNT Novelas FHD [Alt]
@@ -61,5 +447,57 @@ https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-hd-alt/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://raphmx00.com/Variedades/tnt_novelas_sd.png" description="1 temp, 1 ep.",TNT Novelas SD
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tnt-novelas-sd/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yrLEjNsptSv8rfHFygsPunREHZd.jpg" description="1 temp, 85 ep.",Todas as Flores
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/todas-as-flores/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//i0KFKX1yO9Tig2pZvJdohMMCo3i.jpg" description="1 temp, 197 ep.",Top Model
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/top-model/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//ea0tmZB4JvRqsqpcDK7kXdGpevR.jpg" description="1 temp, 145 ep.",Topíssima
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/topissima/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//Ae6GZAoDx81kA7XJ4cszRtn28xB.jpg" description="1 temp, 609 ep.",Torre de Babel
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/torre-de-babel/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//97dc3fmnSBvGYTxMZW49FnXr2Wm.jpg" description="1 temp, 174 ep.",Totalmente Demais Especial
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/totalmente-demais-especial/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//jFZJEoPzt2RKSsZG8QEWptX5Xyw.jpg" description="1 temp, 179 ep.",Travessia
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/travessia/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bDMUrs8BalDkEXFuFGYuPceYQVc.jpg" description="1 temp, 179 ep.",Tres Gracas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tres-gracas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hJtAsTXyDiPE9Ao6Kw28Z3glYDa.jpg" description="1 temp, 194 ep.",Tropicaliente
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tropicaliente/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//hQPTjWKZnvyz6FpMSCIzlJa8DGT.jpg" description="1 temp, 221 ep.",Uga-Uga
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/uga-uga/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//63qlVcvlVzOvMaFO8tFA2VG64Yc.jpg" description="1 temp, 119 ep.",Um Lugar ao Sol
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/um-lugar-ao-sol/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//4AZcJn0V3laoilTifty7JBRQxat.jpg" description="1 temp, 145 ep.",Uma Rosa Com Amor
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/uma-rosa-com-amor/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//6QNohzb7YUJ6eWZkXAYU8KGIq.jpg" description="1 temp, 179 ep.",Vai na Fé
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vai-na-fe/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kZFV41pjTuqITqoIm001OzzYqzY.jpg" description="1 temp, 377 ep.",Vale Tudo
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vale-tudo/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//uIU87AvtHQI8tr3kNvO8aegtQRI.jpg" description="1 temp, 179 ep.",Vamp
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vamp/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//kYReG9ukBkIcHTYGjnTuyxICNsk.jpg" description="1 temp, 172 ep.",Velho Chico
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/velho-chico/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/dw2LkBwBCmnB88xzESRzgKc2xPu.jpg" description="1 temp, 64 ep.",Verdades Secretas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/verdades-secretas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//kM32hmDGTxmqNeT1x8zJExJdDCM.jpg" description="1 temp, 51 ep.",Verdades Secretas 2
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/verdades-secretas-2/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bc8Kv7F7DEzRXu4os7xm0t4y2kH.jpg" description="1 temp, 154 ep.",Verão 90
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/verao-90/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500/" description="3 temp, 22 ep.",Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//yF2RNLzjnwhUVWqRYD7OqgDoY3K.jpg" description="1 temp, 240 ep.",Vidas Opostas
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vidas-opostas/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/3NvswsBo3d8rFk2cAYK9Np35zMO.jpg" description="1 temp, 207 ep.",Viver a Vida
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viver-a-vida/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/2MvMjxiBlPVOok1wlQ1hoCpYbUR.jpg" description="1 temp, 178 ep.",Volta por Cima
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/volta-por-cima/index.m3u
 #EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/x50RGRXzl2Ohib9t6aL6by4m4LW.jpg" description="1 temp, 2 ep.",Watchmen
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/watchmen/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//uWxMIZeg1Mqz0KFOZ1etFdUIuXa.jpg" description="1 temp, 187 ep.",Xica da Silva
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/xica-da-silva/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//rRV18bRXX1jOINBGnw4ivL2mvif.jpg" description="1 temp, 159 ep.",Água Viva
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/agua-viva/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//5FycKv7Eky5pvgOYhZzhdYj1IUz.jpg" description="1 temp, 154 ep.",Éramos Seis
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/eramos-seis/index.m3u
+#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//53VMQxvTYG0YIuuHDa3TLb1jbyV.jpg" description="1 temp, 100 ep.",Êta Mundo Bom
+https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/eta-mundo-bom/index.m3u
