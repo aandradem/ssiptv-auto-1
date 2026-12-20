@@ -1,7 +1,7 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" audio-track="por" description="Horizon: Uma Saga Americana - Capítulo 1 (2024) (2024) — Novelas Atuais.",Horizon: Uma Saga Americana - Capítulo 1 (2024)
-#EXTGRP:Novelas Atuais
-http://zzzip.lat:80/movie/65689527/29278256/1852893.mp4
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" audio-track="por" description="Horizon: Uma Saga Americana - Capítulo 1 (2024) (2024) — Novelas Atuais.",Horizon: Uma Saga Americana - Capítulo 1 (2024)
+#EXTINF:0 type="video" tvg-name="Horizon: Uma Saga Americana - Capítulo 1 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" audio-track="por" description="Horizon: Uma Saga Americana - Capítulo 1 (2024) (2024) — Novelas Atuais.",Horizon: Uma Saga Americana - Capítulo 1 (2024)
 #EXTGRP:Novelas Atuais
 http://zzzip.lat:80/movie/65689527/29278256/1890425.mp4
+#EXTINF:0 type="video" tvg-name="Horizon: Uma Saga Americana - Capítulo 1 [L] (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg" audio-track="por" description="Horizon: Uma Saga Americana - Capítulo 1 [L] (2024) (2024) — Novelas Atuais.",Horizon: Uma Saga Americana - Capítulo 1 [L] (2024)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1829189.mp4

@@ -1,4 +1,19 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/9MgRXRB8RiLlPewunhcDgkYNt30.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 2 Determinacao (2016) (2016) — Novelas Atuais.",Digimon Adventure tri - Capitulo 2 Determinacao (2016)
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 1 Reuniao (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//rqLmzqeDYTMUW952kZsys058nOv.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 1 Reuniao (2015) (2015) — Novelas Atuais.",Digimon Adventure tri - Capitulo 1 Reuniao (2015)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1825023.mp4
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 2 Determinacao (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//9MgRXRB8RiLlPewunhcDgkYNt30.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 2 Determinacao (2016) (2016) — Novelas Atuais.",Digimon Adventure tri - Capitulo 2 Determinacao (2016)
 #EXTGRP:Novelas Atuais
 http://zzzip.lat:80/movie/65689527/29278256/1863919.mp4
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 3 Confissao (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//kY6foWRGKPk2u6BykQiAiWqKlZg.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 3 Confissao (2016) (2016) — Novelas Atuais.",Digimon Adventure tri - Capitulo 3 Confissao (2016)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1863758.mp4
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 4 Perda (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//uzI11Ee6jSfYqz42x03AaKxgvmk.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 4 Perda (2017) (2017) — Novelas Atuais.",Digimon Adventure tri - Capitulo 4 Perda (2017)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1827486.mp4
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 5 Simbiose (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//AkZckvYklifPYbX3ptnHWe2Bp7r.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 5 Simbiose (2017) (2017) — Novelas Atuais.",Digimon Adventure tri - Capitulo 5 Simbiose (2017)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1824738.mp4
+#EXTINF:0 type="video" tvg-name="Digimon Adventure tri - Capitulo 6 O Nosso Futuro (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//yoHgGoUcKbLszRY2bnVEvUS1xIj.jpg" audio-track="por" description="Digimon Adventure tri - Capitulo 6 O Nosso Futuro (2018) (2018) — Novelas Atuais.",Digimon Adventure tri - Capitulo 6 O Nosso Futuro (2018)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1862091.mp4

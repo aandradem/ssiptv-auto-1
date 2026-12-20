@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9Ck9OHElokTEQmNeDdhQ5VEQ3r2.jpg" description="Os 3 Lá Embaixo: Contos da Arcadia - Temporada 01 (13 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-3-la-embaixo-contos-da-arcadia/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/9Ck9OHElokTEQmNeDdhQ5VEQ3r2.jpg" description="Os 3 Lá Embaixo: Contos da Arcadia - Temporada 02 (13 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-3-la-embaixo-contos-da-arcadia/temporada-02.m3u

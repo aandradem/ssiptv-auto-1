@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-name="Jerry Springer Brigas Camera Acao S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/o3uUpCuhGjux8abptVamBaYi9a9.jpg" audio-track="por" description="Jerry Springer Brigas Camera Acao S01E01 — NETFLIX.",Jerry Springer Brigas Camera Acao S01E01
-#EXTGRP:NETFLIX
-http://zzzip.lat:80/series/65689527/29278256/1990588.mp4
-#EXTINF:0 type="video" tvg-name="Jerry Springer Brigas Camera Acao S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/xVXpWZXMwlmhTXCv54PYsB6zcj7.jpg" audio-track="por" description="Jerry Springer Brigas Camera Acao S01E02 — NETFLIX.",Jerry Springer Brigas Camera Acao S01E02
-#EXTGRP:NETFLIX
-http://zzzip.lat:80/series/65689527/29278256/1990589.mp4

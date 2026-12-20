@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-name="Angi Crime e Mentira S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/z8Nf68LbwRkvrJn4QyvDNZyaPbc.jpg" audio-track="por" description="Angi Crime e Mentira S01E01 — NETFLIX.",Angi Crime e Mentira S01E01
-#EXTGRP:NETFLIX
-http://zzzip.lat:80/series/65689527/29278256/1915042.mp4
-#EXTINF:0 type="video" tvg-name="Angi Crime e Mentira S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/oC9uL51Nu5xY8tsrycXHMPso2hY.jpg" audio-track="por" description="Angi Crime e Mentira S01E02 — NETFLIX.",Angi Crime e Mentira S01E02
-#EXTGRP:NETFLIX
-http://zzzip.lat:80/series/65689527/29278256/1915043.mp4

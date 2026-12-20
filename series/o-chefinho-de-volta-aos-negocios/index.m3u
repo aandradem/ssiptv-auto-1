@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/s2A4w3wlL6KXH05Uf7Y5BU4bBFV.jpg" description="O Chefinho: De Volta aos Negócios - Temporada 01 (13 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-chefinho-de-volta-aos-negocios/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/s2A4w3wlL6KXH05Uf7Y5BU4bBFV.jpg" description="O Chefinho: De Volta aos Negócios - Temporada 02 (13 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-chefinho-de-volta-aos-negocios/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/s2A4w3wlL6KXH05Uf7Y5BU4bBFV.jpg" description="O Chefinho: De Volta aos Negócios - Temporada 03 (11 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-chefinho-de-volta-aos-negocios/temporada-03.m3u

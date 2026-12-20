@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/cuxPJfmk2Jq217QX7OLrmBlyvWM.jpg" description="Helluva Boss - Temporada 01 (9 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/helluva-boss/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/cuxPJfmk2Jq217QX7OLrmBlyvWM.jpg" description="Helluva Boss - Temporada 02 (12 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/helluva-boss/temporada-02.m3u

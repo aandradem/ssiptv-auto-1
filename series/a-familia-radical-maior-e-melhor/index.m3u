@@ -1,9 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/juuYBW9V9V4mFL28HJ6LsSU7QbO.jpg" description="A Familia Radical Maior e Melhor - Temporada 01 (10 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-familia-radical-maior-e-melhor/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/juuYBW9V9V4mFL28HJ6LsSU7QbO.jpg" description="A Familia Radical Maior e Melhor - Temporada 02 (10 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-familia-radical-maior-e-melhor/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/juuYBW9V9V4mFL28HJ6LsSU7QbO.jpg" description="A Familia Radical Maior e Melhor - Temporada 03 (9 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-familia-radical-maior-e-melhor/temporada-03.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/juuYBW9V9V4mFL28HJ6LsSU7QbO.jpg" description="A Familia Radical Maior e Melhor - Temporada 04 (10 ep).",Temporada 04
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/a-familia-radical-maior-e-melhor/temporada-04.m3u

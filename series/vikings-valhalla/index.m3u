@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rX5IPjjU8zz26httjy7PbH85Mqw.jpg" description="Vikings: Valhalla - Temporada 01 (8 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vikings-valhalla/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rX5IPjjU8zz26httjy7PbH85Mqw.jpg" description="Vikings: Valhalla - Temporada 02 (8 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vikings-valhalla/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rX5IPjjU8zz26httjy7PbH85Mqw.jpg" description="Vikings: Valhalla - Temporada 03 (8 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/vikings-valhalla/temporada-03.m3u

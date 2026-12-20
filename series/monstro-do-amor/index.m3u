@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//m8PgssCvSOI1o17pdVw8rkAixTP.jpg" description="Monstro do Amor - Temporada 01 (27 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/monstro-do-amor/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//m8PgssCvSOI1o17pdVw8rkAixTP.jpg" description="Monstro do Amor - Temporada 02 (27 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/monstro-do-amor/temporada-02.m3u

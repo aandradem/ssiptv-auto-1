@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bbkF9HQN4altCtj7gbFuMO2Sco9.jpg" description="The Home Edit - A Arte de Organizar - Temporada 01 (8 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-home-edit-a-arte-de-organizar/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bbkF9HQN4altCtj7gbFuMO2Sco9.jpg" description="The Home Edit - A Arte de Organizar - Temporada 02 (8 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-home-edit-a-arte-de-organizar/temporada-02.m3u

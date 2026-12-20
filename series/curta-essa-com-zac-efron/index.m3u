@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/l2nxQbejKi2t6pghybVsbI7d67e.jpg" description="Curta Essa com Zac Efron - Temporada 01 (8 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/curta-essa-com-zac-efron/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/l2nxQbejKi2t6pghybVsbI7d67e.jpg" description="Curta Essa com Zac Efron - Temporada 02 (8 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/curta-essa-com-zac-efron/temporada-02.m3u

@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ys6otkzN2iRMMH5dRnFhJsu5AKs.jpg" description="Zig e Sharko - Temporada 01 (26 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/zig-e-sharko/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ys6otkzN2iRMMH5dRnFhJsu5AKs.jpg" description="Zig e Sharko - Temporada 02 (26 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/zig-e-sharko/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/ys6otkzN2iRMMH5dRnFhJsu5AKs.jpg" description="Zig e Sharko - Temporada 03 (26 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/zig-e-sharko/temporada-03.m3u

@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rkpf4kDLZX0B2rGTqb5z5lsA3oZ.jpg" description="Os Pinguins de Madagascar - Temporada 01 (48 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-pinguins-de-madagascar/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rkpf4kDLZX0B2rGTqb5z5lsA3oZ.jpg" description="Os Pinguins de Madagascar - Temporada 02 (36 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-pinguins-de-madagascar/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/rkpf4kDLZX0B2rGTqb5z5lsA3oZ.jpg" description="Os Pinguins de Madagascar - Temporada 03 (15 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-pinguins-de-madagascar/temporada-03.m3u

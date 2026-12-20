@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/Jptix8FIatX3lfoe8lb79vIKtS.jpg" description="O Sabotador - Temporada 01 (10 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-sabotador/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/Jptix8FIatX3lfoe8lb79vIKtS.jpg" description="O Sabotador - Temporada 02 (10 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-sabotador/temporada-02.m3u

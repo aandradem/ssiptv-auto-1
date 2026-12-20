@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//lt5MNc8i1h7h9plSaEmHyxGGFxp.jpg" description="Kelp o Unicornio do Mar - Temporada 01 (27 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kelp-o-unicornio-do-mar/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//lt5MNc8i1h7h9plSaEmHyxGGFxp.jpg" description="Kelp o Unicornio do Mar - Temporada 02 (12 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/kelp-o-unicornio-do-mar/temporada-02.m3u

@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hsBIbdEdZqNJOmIEC6aNpzvwJ95.jpg" description="Os Novos Filmes do Scooby-Doo - Temporada 01 (16 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-novos-filmes-do-scooby-doo/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/hsBIbdEdZqNJOmIEC6aNpzvwJ95.jpg" description="Os Novos Filmes do Scooby-Doo - Temporada 02 (8 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/os-novos-filmes-do-scooby-doo/temporada-02.m3u

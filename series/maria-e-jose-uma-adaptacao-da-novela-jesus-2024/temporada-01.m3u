@@ -1,4 +1,4 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/dadAr4WuTksEGWU9tlQUV3I4Uc7.jpg" audio-track="por" description="Maria e Jose Uma Adaptacao da Novela Jesus (2024) (2024) — Novelas Atuais.",Maria e Jose Uma Adaptacao da Novela Jesus (2024)
+#EXTINF:0 type="video" tvg-name="Maria e Jose Uma Adaptacao da Novela Jesus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dadAr4WuTksEGWU9tlQUV3I4Uc7.jpg" audio-track="por" description="Maria e Jose Uma Adaptacao da Novela Jesus (2024) (2024) — Novelas Atuais.",Maria e Jose Uma Adaptacao da Novela Jesus (2024)
 #EXTGRP:Novelas Atuais
 http://zzzip.lat:80/movie/65689527/29278256/1891715.mp4

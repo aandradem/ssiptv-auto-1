@@ -1,0 +1,4 @@
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="video" tvg-name="Poltergeist III: O Capítulo Final (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//sy9I3frVLlKFFampjlO32RvDx96.jpg" audio-track="por" description="Poltergeist III: O Capítulo Final (1988) (1988) — Novelas Atuais.",Poltergeist III: O Capítulo Final (1988)
+#EXTGRP:Novelas Atuais
+http://zzzip.lat:80/movie/65689527/29278256/1868671.mp4

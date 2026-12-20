@@ -1,4 +1,4 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/9L8Ar7ayazSXPNLNxiaVWOCjzrf.jpg" audio-track="por" description="Sobrenatural: Capítulo 2 (2013) (2013) — Novelas Atuais.",Sobrenatural: Capítulo 2 (2013)
+#EXTINF:0 type="video" tvg-name="Sobrenatural: Capítulo 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//9L8Ar7ayazSXPNLNxiaVWOCjzrf.jpg" audio-track="por" description="Sobrenatural: Capítulo 2 (2013) (2013) — Novelas Atuais.",Sobrenatural: Capítulo 2 (2013)
 #EXTGRP:Novelas Atuais
 http://zzzip.lat:80/movie/65689527/29278256/1867959.mp4

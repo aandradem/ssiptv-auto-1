@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/uiI1HS5dGU51rzXTbksyIjmSXVs.jpg" description="Garota da Lua e o Dinossauro Demônio - Temporada 01 (16 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/garota-da-lua-e-o-dinossauro-demonio/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/uiI1HS5dGU51rzXTbksyIjmSXVs.jpg" description="Garota da Lua e o Dinossauro Demônio - Temporada 02 (14 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/garota-da-lua-e-o-dinossauro-demonio/temporada-02.m3u

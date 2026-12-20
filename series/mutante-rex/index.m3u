@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4qQbaBW4j8qqpwFIu9Sr93yGOHt.jpg" description="Mutante Rex - Temporada 01 (21 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mutante-rex/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4qQbaBW4j8qqpwFIu9Sr93yGOHt.jpg" description="Mutante Rex - Temporada 02 (19 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mutante-rex/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/4qQbaBW4j8qqpwFIu9Sr93yGOHt.jpg" description="Mutante Rex - Temporada 03 (19 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/mutante-rex/temporada-03.m3u

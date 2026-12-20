@@ -1,9 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tQPDl1S1pRg2jzCQWtVUuauZSqa.jpg" description="O Marinheiro Popeye - Temporada 01 (107 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-marinheiro-popeye/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tQPDl1S1pRg2jzCQWtVUuauZSqa.jpg" description="O Marinheiro Popeye - Temporada 02 (114 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-marinheiro-popeye/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tQPDl1S1pRg2jzCQWtVUuauZSqa.jpg" description="O Marinheiro Popeye - Temporada 03 (109 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-marinheiro-popeye/temporada-03.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//tQPDl1S1pRg2jzCQWtVUuauZSqa.jpg" description="O Marinheiro Popeye - Temporada 04 (110 ep).",Temporada 04
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-marinheiro-popeye/temporada-04.m3u

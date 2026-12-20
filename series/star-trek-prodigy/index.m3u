@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/w8t01ELvJpgOP1LZw8ZOOhq0Zeu.jpg" description="Star Trek: Prodigy - Temporada 01 (18 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-trek-prodigy/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/w8t01ELvJpgOP1LZw8ZOOhq0Zeu.jpg" description="Star Trek: Prodigy - Temporada 02 (20 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-trek-prodigy/temporada-02.m3u

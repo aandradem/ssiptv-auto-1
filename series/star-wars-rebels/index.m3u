@@ -1,9 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xG4i4cY6LYOK3YY4MAkJzcufBtI.jpg" description="Star Wars: Rebels - Temporada 01 (15 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-wars-rebels/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xG4i4cY6LYOK3YY4MAkJzcufBtI.jpg" description="Star Wars: Rebels - Temporada 02 (20 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-wars-rebels/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xG4i4cY6LYOK3YY4MAkJzcufBtI.jpg" description="Star Wars: Rebels - Temporada 03 (22 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-wars-rebels/temporada-03.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/xG4i4cY6LYOK3YY4MAkJzcufBtI.jpg" description="Star Wars: Rebels - Temporada 04 (15 ep).",Temporada 04
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/star-wars-rebels/temporada-04.m3u

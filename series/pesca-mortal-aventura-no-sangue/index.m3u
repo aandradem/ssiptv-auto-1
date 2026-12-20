@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/du4vo7ws3RO2RQle6J79noivUQH.jpg" description="Pesca Mortal: Aventura no Sangue - Temporada 01 (6 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pesca-mortal-aventura-no-sangue/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/du4vo7ws3RO2RQle6J79noivUQH.jpg" description="Pesca Mortal: Aventura no Sangue - Temporada 02 (10 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/pesca-mortal-aventura-no-sangue/temporada-02.m3u

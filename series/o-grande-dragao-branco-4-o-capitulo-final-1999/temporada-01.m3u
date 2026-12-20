@@ -1,4 +1,4 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w300/32u0UK4GeKSkv6T0eAKqQoHDgUt.jpg" audio-track="por" description="O Grande Dragao Branco 4 O Capitulo Final (1999) (1999) — Novelas Atuais.",O Grande Dragao Branco 4 O Capitulo Final (1999)
+#EXTINF:0 type="video" tvg-name="O Grande Dragao Branco 4 O Capitulo Final (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//32u0UK4GeKSkv6T0eAKqQoHDgUt.jpg" audio-track="por" description="O Grande Dragao Branco 4 O Capitulo Final (1999) (1999) — Novelas Atuais.",O Grande Dragao Branco 4 O Capitulo Final (1999)
 #EXTGRP:Novelas Atuais
 http://zzzip.lat:80/movie/65689527/29278256/1860714.mp4

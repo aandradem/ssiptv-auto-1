@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg" description="O Mundo Perdido - Temporada 01 (44 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-mundo-perdido/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg" description="O Mundo Perdido - Temporada 02 (44 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-mundo-perdido/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg" description="O Mundo Perdido - Temporada 03 (44 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/o-mundo-perdido/temporada-03.m3u

@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6ta77w3EiMbT7Mr1gty80evBmRY.jpg" description="Tico e Teco Vida no Parque - Temporada 01 (12 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tico-e-teco-vida-no-parque/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6ta77w3EiMbT7Mr1gty80evBmRY.jpg" description="Tico e Teco Vida no Parque - Temporada 02 (13 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/tico-e-teco-vida-no-parque/temporada-02.m3u

@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bRWC8sxTtk3OckT74PlmoeQ32B2.jpg" description="Go Viva do seu Jeito - Temporada 01 (15 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/go-viva-do-seu-jeito/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//bRWC8sxTtk3OckT74PlmoeQ32B2.jpg" description="Go Viva do seu Jeito - Temporada 02 (16 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/go-viva-do-seu-jeito/temporada-02.m3u

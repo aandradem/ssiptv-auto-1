@@ -1,4 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-name="Ao Norte do Norte S02E01" tvg-logo="https://image.tmdb.org/t/p/w300/iV5Y257B6fcQ6ZJ7HelKpG7I6ZD.jpg" audio-track="por" description="Ao Norte do Norte S02E01 — NETFLIX.",Ao Norte do Norte S02E01
-#EXTGRP:NETFLIX
-http://zzzip.lat:80/series/65689527/29278256/2369486.mp4

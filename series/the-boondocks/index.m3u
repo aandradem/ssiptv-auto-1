@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bf0ynsdIxKN2DQ0iDsVrkuxR47S.jpg" description="The Boondocks - Temporada 01 (15 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-boondocks/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/bf0ynsdIxKN2DQ0iDsVrkuxR47S.jpg" description="The Boondocks - Temporada 02 (9 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/the-boondocks/temporada-02.m3u

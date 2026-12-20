@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-name="Lei e Ordem Toronto Intencao Criminal S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/fKLsTOBrD4neL76DgzyvoDOYtRe.jpg" audio-track="por" description="Lei e Ordem Toronto Intencao Criminal S02E06 — PRIME VIDEO.",Lei e Ordem Toronto Intencao Criminal S02E06
-#EXTGRP:PRIME VIDEO
-http://zzzip.lat:80/series/65689527/29278256/2405838.mp4
-#EXTINF:0 type="video" tvg-name="Lei e Ordem Toronto Intencao Criminal S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/3rhIsybEiFppY1au4ngjlxTP1ru.jpg" audio-track="por" description="Lei e Ordem Toronto Intencao Criminal S02E07 — PRIME VIDEO.",Lei e Ordem Toronto Intencao Criminal S02E07
-#EXTGRP:PRIME VIDEO
-http://zzzip.lat:80/series/65689527/29278256/2416821.mp4

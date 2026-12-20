@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wmyhhrrrD344hKEjBBd3xiz0vsM.jpg" description="Molly McGee e o Fantasma - Temporada 01 (20 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/molly-mcgee-e-o-fantasma/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wmyhhrrrD344hKEjBBd3xiz0vsM.jpg" description="Molly McGee e o Fantasma - Temporada 02 (20 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/molly-mcgee-e-o-fantasma/temporada-02.m3u

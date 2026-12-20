@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6NdGhkSO3muTwOjdpNm1RLpWrPx.jpg" description="Round 6 O Desafio - Temporada 01 (10 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/round-6-o-desafio/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/6NdGhkSO3muTwOjdpNm1RLpWrPx.jpg" description="Round 6 O Desafio - Temporada 02 (9 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/round-6-o-desafio/temporada-02.m3u

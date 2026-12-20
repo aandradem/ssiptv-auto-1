@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wRYBZmB0I3xM8kpX174dYqD75M1.jpg" description="Desejo Fatal - Temporada 01 (14 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/desejo-fatal/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wRYBZmB0I3xM8kpX174dYqD75M1.jpg" description="Desejo Fatal - Temporada 02 (10 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/desejo-fatal/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/wRYBZmB0I3xM8kpX174dYqD75M1.jpg" description="Desejo Fatal - Temporada 03 (11 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/desejo-fatal/temporada-03.m3u

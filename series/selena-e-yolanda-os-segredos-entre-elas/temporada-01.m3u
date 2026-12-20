@@ -1,7 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="video" tvg-name="Selena e Yolanda Os Segredos Entre Elas S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//cKwxneT7476ky0nOz9Yx7dd1k9t.jpg" audio-track="por" description="Selena e Yolanda Os Segredos Entre Elas S01E01 — PRIME VIDEO.",Selena e Yolanda Os Segredos Entre Elas S01E01
-#EXTGRP:PRIME VIDEO
-http://zzzip.lat:80/series/65689527/29278256/1822876.mp4
-#EXTINF:0 type="video" tvg-name="Selena e Yolanda Os Segredos Entre Elas S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//cKwxneT7476ky0nOz9Yx7dd1k9t.jpg" audio-track="por" description="Selena e Yolanda Os Segredos Entre Elas S01E02 — PRIME VIDEO.",Selena e Yolanda Os Segredos Entre Elas S01E02
-#EXTGRP:PRIME VIDEO
-http://zzzip.lat:80/series/65689527/29278256/1822877.mp4

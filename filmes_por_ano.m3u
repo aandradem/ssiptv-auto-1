@@ -1,15 +1,15 @@
 #EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" description="2026 - Lançamentos (1268).",2026 - Lançamentos
+#EXTINF:0 type="playlist" description="2026 - Lançamentos (1040).",2026 - Lançamentos
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/2026-lancamentos.m3u
-#EXTINF:0 type="playlist" description="2025 (1435).",2025
+#EXTINF:0 type="playlist" description="2025 (2428).",2025
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/2025.m3u
-#EXTINF:0 type="playlist" description="2024 (1566).",2024
+#EXTINF:0 type="playlist" description="2024 (2995).",2024
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/2024.m3u
-#EXTINF:0 type="playlist" description="2020 a 2023 (5596).",2020 a 2023
+#EXTINF:0 type="playlist" description="2020 a 2023 (11475).",2020 a 2023
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/2020-a-2023.m3u
-#EXTINF:0 type="playlist" description="2010 a 2019 (4873).",2010 a 2019
+#EXTINF:0 type="playlist" description="2010 a 2019 (8116).",2010 a 2019
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/2010-a-2019.m3u
-#EXTINF:0 type="playlist" description="Clássicos até 2009 (3836).",Clássicos até 2009
+#EXTINF:0 type="playlist" description="Clássicos até 2009 (6393).",Clássicos até 2009
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/classicos-ate-2009.m3u
-#EXTINF:0 type="playlist" description="Sem ano definido (114).",Sem ano definido
+#EXTINF:0 type="playlist" description="Sem ano definido (47).",Sem ano definido
 https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/anos/sem-ano-definido.m3u

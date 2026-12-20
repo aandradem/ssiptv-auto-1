@@ -1,9 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg" description="Bangkok no Limite - Temporada 01 (6 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bangkok-no-limite/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg" description="Bangkok no Limite - Temporada 05 (12 ep).",Temporada 05
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bangkok-no-limite/temporada-05.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg" description="Bangkok no Limite - Temporada 06 (20 ep).",Temporada 06
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bangkok-no-limite/temporada-06.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w500//21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg" description="Bangkok no Limite - Temporada 07 (10 ep).",Temporada 07
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/bangkok-no-limite/temporada-07.m3u

@@ -1,5 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kD9TyJDqZRjTVgIrYVMdB9qYdIm.jpg" description="HouseBroken - Temporada 01 (11 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/housebroken/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/kD9TyJDqZRjTVgIrYVMdB9qYdIm.jpg" description="HouseBroken - Temporada 02 (19 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/housebroken/temporada-02.m3u

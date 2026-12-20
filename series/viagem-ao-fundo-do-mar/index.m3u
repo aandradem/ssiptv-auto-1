@@ -1,9 +1,0 @@
-#EXTM3U size="Medium" background="#0d0d0d"
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/5mgpRADSfNdJ432djj52yTkoZPI.jpg" description="Viagem ao Fundo do Mar - Temporada 01 (32 ep).",Temporada 01
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viagem-ao-fundo-do-mar/temporada-01.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/5mgpRADSfNdJ432djj52yTkoZPI.jpg" description="Viagem ao Fundo do Mar - Temporada 02 (26 ep).",Temporada 02
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viagem-ao-fundo-do-mar/temporada-02.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/5mgpRADSfNdJ432djj52yTkoZPI.jpg" description="Viagem ao Fundo do Mar - Temporada 03 (26 ep).",Temporada 03
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viagem-ao-fundo-do-mar/temporada-03.m3u
-#EXTINF:0 type="playlist" tvg-logo="https://image.tmdb.org/t/p/w300/5mgpRADSfNdJ432djj52yTkoZPI.jpg" description="Viagem ao Fundo do Mar - Temporada 04 (26 ep).",Temporada 04
-https://raw.githubusercontent.com/aandradem/ssiptv-auto-1/ssiptv-dist/series/viagem-ao-fundo-do-mar/temporada-04.m3u
