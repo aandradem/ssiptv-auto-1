@@ -1,1 +1,4 @@
-
+#EXTM3U size="Medium" background="#0d0d0d"
+#EXTINF:0 type="stream" tvg-id="BandSaoPaulo.br" tvg-name="BAND SP - SAO PAULO HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" audio-track="por",BAND SP - SAO PAULO HD
+#EXTGRP:BAND
+http://zzzip.lat:80/65689527/29278256/236022.m3u8
